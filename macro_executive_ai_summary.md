@@ -1,6 +1,6 @@
 # Macro Telemetry Executive Briefing
 
-**Run Date:** 28-Nov-2026 03:25 IST
+**Run Date:** 29-Nov-2026 02:22 IST
 
 ---
 
@@ -9,35 +9,35 @@
 ### 1. METADATA & HEADLINE ANCHORS
 - **Report Title & Issuing Body:** Provisional Index of Core Industries for the Month of October 2026, and Final Index for the Month of September 2026 with Base Year 2022-23 / Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade, Ministry of Commerce and Industry, Government of India
 - **Reporting Period:** October 2026
-- **Aggregate Headline Metric:** Index of Core Industries (ICI) Overall Index: 123.1 (Provisional) for October 2026
+- **Aggregate Headline Metric:** 123.1 (Provisional)
 - **Comparison Anchors (Preserve exact values; write 'null' if absent):**
-  * Current Month YoY Growth (%): 10.9 per cent
+  * Current Month YoY Growth (%): 10.9
   * Current Month MoM Sequential Growth (%): null
-  * Cumulative FYTD Growth (%): 6.0 per cent
+  * Cumulative FYTD Growth (%): 6.0
 - **Revisions Delta:** Final index for September 2026 revised from 118.3 (Provisional) to 118.6; YoY growth rate revised from 7.9 per cent to 8.2 per cent.
 
 ### 2. EXHAUSTIVE COMPONENT-LEVEL AUDIT TABLE
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| Coal | 5.596 | 128.1 | 23.1 | null | 2.5 | October 2026 Provisional Index & Table 2/4 |
-| Natural Gas | 3.841 | 96.0 | -7.6 | null | -4.8 | October 2026 Provisional Index & Table 2/4 |
-| Crude Oil | 7.43 | 92.6 | -4.1 | null | -3.7 | October 2026 Provisional Index & Table 2/4 |
-| Refinery Products | 22.572 | 112.6 | 3.4 | null | 1.0 | October 2026 Provisional Index & Table 2/4 |
-| Fertilizers | 2.731 | 103.2 | -12.2 | null | -8.3 | October 2026 Provisional Index & Table 2/4 |
-| Steel | 17.584 | 141.3 | 7.3 | null | 4.8 | October 2026 Provisional Index & Table 2/4 |
-| Cement | 4.41 | 133.2 | 15.4 | null | 10.9 | October 2026 Provisional Index & Table 2/4 |
-| Electricity | 30.932 | 127.0 | 21.6 | null | 11.8 | October 2026 Provisional Index & Table 2/4 |
-| Iron Ore | 4.905 | 146.2 | 26.4 | null | 22.1 | October 2026 Provisional Index & Table 2/4 |
+| Coal | 5.596 | 128.1 | 23.1 | null | 2.5 | October 2026 (P) Index: 128.1; YoY Growth: 23.1%; Apr-Oct 2026 Cumulative Growth: 2.5% |
+| Natural Gas | 3.841 | 96.0 | -7.6 | null | -4.8 | October 2026 (P) Index: 96.0; YoY Growth: -7.6%; Apr-Oct 2026 Cumulative Growth: -4.8% |
+| Crude Oil | 7.43 | 92.6 | -4.1 | null | -3.7 | October 2026 (P) Index: 92.6; YoY Growth: -4.1%; Apr-Oct 2026 Cumulative Growth: -3.7% |
+| Refinery Products | 22.572 | 112.6 | 3.4 | null | 1.0 | October 2026 (P) Index: 112.6; YoY Growth: 3.4%; Apr-Oct 2026 Cumulative Growth: 1.0% |
+| Fertilizers | 2.731 | 103.2 | -12.2 | null | -8.3 | October 2026 (P) Index: 103.2; YoY Growth: -12.2%; Apr-Oct 2026 Cumulative Growth: -8.3% |
+| Steel | 17.584 | 141.3 | 7.3 | null | 4.8 | October 2026 (P) Index: 141.3; YoY Growth: 7.3%; Apr-Oct 2026 Cumulative Growth: 4.8% |
+| Cement | 4.41 | 133.2 | 15.4 | null | 10.9 | October 2026 (P) Index: 133.2; YoY Growth: 15.4%; Apr-Oct 2026 Cumulative Growth: 10.9% |
+| Electricity | 30.932 | 127.0 | 21.6 | null | 11.8 | October 2026 (P) Index: 127.0; YoY Growth: 21.6%; Apr-Oct 2026 Cumulative Growth: 11.8% |
+| Iron Ore | 4.905 | 146.2 | 26.4 | null | 22.1 | October 2026 (P) Index: 146.2; YoY Growth: 26.4%; Apr-Oct 2026 Cumulative Growth: 22.1% |
 
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
-- **Top Growth Drivers:** Iron Ore (26.4%), Coal (23.1%), Electricity (21.6%), Cement (15.4%), Steel (7.3%), and Refinery Products (3.4%).
-- **Key Drags & Contractions:** Fertilizers (-12.2%), Natural Gas (-7.6%), and Crude Oil (-4.1%).
-- **Infrastructure Momentum:** Cement and Steel recorded year-on-year growth rates of 15.4% and 7.3% respectively in October 2026, with cumulative April-October 2026 growth rates of 10.9% and 4.8% respectively.
+- **Top Growth Drivers:** Iron Ore (26.4%), Coal (23.1%), Electricity (21.6%), Cement (15.4%), Steel (7.3%), and Refinery Products (3.4%)
+- **Key Drags & Contractions:** Fertilizers (-12.2%), Natural Gas (-7.6%), and Crude Oil (-4.1%)
+- **Infrastructure Momentum:** Cement and Steel recorded YoY growth rates of 15.4% and 7.3% respectively in October 2026, with cumulative FYTD (Apr-Oct 2026) growth rates of 10.9% and 4.8%.
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** EXPANSION
-- **Empirical Thesis:** The Index of Core Industries expanded by 10.9 per cent year-on-year in October 2026, driven primarily by double-digit growth in Iron Ore, Coal, Electricity, and Cement. Cumulative growth for the April-October 2026 period reached 6.0 per cent compared to 2.3 per cent in the corresponding period of the previous year.
+- **Empirical Thesis:** The Index of Core Industries expanded by 10.9 per cent year-on-year in October 2026, driven primarily by double-digit growth in Iron Ore, Coal, Electricity, and Cement. Cumulative growth for the April–October 2026 period reached 6.0 per cent, outperforming the 2.3 per cent recorded in the corresponding period of the previous year.
 
 ---
 
@@ -46,18 +46,18 @@
 ### 1. METADATA & HEADLINE ANCHORS
 - **Report Title & Issuing Body:** PROVISIONAL WHOLESALE PRICE INDEX, OUTPUT PRODUCER PRICE INDEX, AND TRIAL INPUT PRODUCER PRICE INDEX FOR THE MONTH OF OCTOBER 2026, AND FINAL INDEX FOR THE MONTH OF AUGUST 2026 / GOVERNMENT OF INDIA, MINISTRY OF COMMERCE AND INDUSTRY, DEPARTMENT FOR PROMOTION OF INDUSTRY AND INTERNAL TRADE, OFFICE OF THE ECONOMIC ADVISER
 - **Reporting Period:** October 2026
-- **Aggregate Headline Metric:** All India Wholesale Price Index (WPI) for All Commodities: 113.3 (October 2026)
+- **Aggregate Headline Metric:** All India Wholesale Price Index (WPI) All Commodities Index: 113.3 (October 2026)
 - **Comparison Anchors (Preserve exact values; write 'null' if absent):**
   * Current Month YoY Growth (%): 12.29 per cent
   * Current Month MoM Sequential Growth (%): null
   * Cumulative FYTD Growth (%): 10.14
-- **Revisions Delta:** The final index for the month of August 2026 remains unchanged at 110.8 as compared to the provisional index. The final WPI inflation rate for August 2026 remains unchanged at 9.92 per cent. The final index of Output PPI for the month of August 2026 has been revised from 110.8 (Provisional) to 110.7. Trial Input PPI for Manufacturing Sector for August 2026 has been revised from 104.2 (provisional) to 105.1 (final).
+- **Revisions Delta:** The final index for the month of August 2026 remains unchanged at 110.8 as compared to the provisional index. WPI inflation rate for August 2026 remains unchanged at 9.92 per cent (final). Output PPI for August 2026 revised from 110.8 (Provisional) to 110.7 (Final). Trial Input PPI for August 2026 revised from 104.2 (Provisional) to 105.1 (Final).
 
 ### 2. EXHAUSTIVE COMPONENT-LEVEL AUDIT TABLE
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| ALL COMMODITIES | 100.00000 | 113.3 | 12.29 | null | 10.14 | Annexure-I, II, IV |
+| ALL COMMODITIES (WPI) | 100.00000 | 113.3 | 12.29 | null | 10.14 | Annexure-I, II, IV |
 | I. PRIMARY ARTICLES | 22.75730 | 120.6 | 9.24 | null | 7.15 | Annexure-I, II, IV |
 | (A). Food Articles | 15.97835 | 121.9 | 8.26 | null | 5.54 | Annexure-I, II, IV |
 | (B). Non-Food Articles | 5.52841 | 115.6 | 11.69 | null | 11.81 | Annexure-I, II, IV |
@@ -93,13 +93,13 @@
 | FOOD INDEX | 24.99851 | 120.2 | 8.58 | null | 6.37 | Annexure-I, II, IV |
 
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
-- **Top Growth Drivers:** 'Mineral Oils (containing Petroleum Products)', 'Crude Petroleum and Natural Gas', 'Electricity', 'Food Articles', 'Manufacture of Basic Metals', 'Manufacture of Chemicals and Chemical Products', 'Manufacture of Food Products', 'Non-Food Articles', 'Manufacture of Textiles', and 'Manufacture of Rubber and Plastic Products'.
-- **Key Drags & Contractions:** null
-- **Infrastructure Momentum:** null
+- **Top Growth Drivers:** Crude Petroleum & Natural Gas (70.80%), Mineral Oils (45.57%), Manufacture of Chemicals and Chemical Products (17.53%), Manufacture of Basic Metals (17.21%), and Non-Food Articles (11.69%).
+- **Key Drags & Contractions:** Manufacture of Basic Pharmaceutical Products (3.00%), Manufacture of Wearing Apparel (3.30%), and Other Transport Equipment (3.62%).
+- **Infrastructure Momentum:** Electricity inflation stands at 8.06% YoY with an index of 96.5; Coal and Lignite inflation stands at 10.49% YoY with an index of 96.9; Other Non-Metallic Mineral Products inflation stands at 3.94% YoY with an index of 100.2.
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** EXPANSION
-- **Empirical Thesis:** All India Wholesale Price Index inflation for October 2026 stood at 12.29 per cent on a year-on-year basis, with the All Commodities index registering at 113.3 compared to 112.5 in September 2026. Major groups including Primary Articles, Fuel and Power, and Manufactured Products recorded YoY inflation rates of 9.24 per cent, 32.84 per cent, and 9.54 per cent respectively.
+- **Empirical Thesis:** All India Wholesale Price Index (WPI) inflation rose to 12.29 per cent YoY in October 2026, driven primarily by strong upward pressures in Fuel and Power (32.84%) and double-digit expansions in Crude Petroleum & Natural Gas and Mineral Oils. Concurrently, manufactured products and primary articles recorded positive annual inflation of 9.54 per cent and 9.24 per cent, respectively.
 
 ---
 
@@ -119,40 +119,40 @@
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| Kolkata Dock System | null | 10775 | 4.581189944676308 | null | null | APRIL TO OCTOBER, 2026* |
-| Haldia Dock Complex | null | 29752 | 5.283272585724902 | null | null | APRIL TO OCTOBER, 2026* |
-| TOTAL: SMP, KOLKATA | null | 40527 | 5.0956900575696285 | null | null | APRIL TO OCTOBER, 2026* |
-| PARADIP | null | 89125 | 0.17196421346041452 | null | null | APRIL TO OCTOBER, 2026* |
-| VISAKHAPATNAM | null | 54450 | 8.88475613414122 | null | null | APRIL TO OCTOBER, 2026* |
-| KAMARAJAR (ENNORE) | null | 30690 | 9.826796450042943 | null | null | APRIL TO OCTOBER, 2026* |
-| CHENNAI | null | 33269 | -3.180839299225889 | null | null | APRIL TO OCTOBER, 2026* |
-| V.O. CHIDAMBARANAR | null | 26053 | 3.266082682627135 | null | null | APRIL TO OCTOBER, 2026* |
-| COCHIN | null | 21919 | 0.7029311770651475 | null | null | APRIL TO OCTOBER, 2026* |
-| NEW MANGALORE | null | 28814 | 6.0781209733829105 | null | null | APRIL TO OCTOBER, 2026* |
-| MORMUGAO | null | 11320 | 2.323058844797975 | null | null | APRIL TO OCTOBER, 2026* |
-| MUMBAI | null | 44014 | 3.9316158586979624 | null | null | APRIL TO OCTOBER, 2026* |
-| JNPA | null | 66386 | 14.194791344135963 | null | null | APRIL TO OCTOBER, 2026* |
-| DEENDAYAL | null | 119826 | 35.34461336887523 | null | null | APRIL TO OCTOBER, 2026* |
-| TOTAL (All Ports) | null | 566393 | 10.174971065096239 | null | null | APRIL TO OCTOBER, 2026* |
-| P.O.L. (Crude, Prod., LPG/LNG) | null | 174616 | 12.071986496113782 | null | null | APRIL TO OCTOBER, 2026* |
-| Other Liquids | null | 19257 | -3.4736842105263155 | null | null | APRIL TO OCTOBER, 2026* |
-| Iron Ore (Incl. Pellets) | null | 29533 | 9.401741063159845 | null | null | APRIL TO OCTOBER, 2026* |
-| Fertilizers - FIN. | null | 7568 | -0.9424083769633508 | null | null | APRIL TO OCTOBER, 2026* |
-| Fertilizers - RAW | null | 4889 | -19.654889071487265 | null | null | APRIL TO OCTOBER, 2026* |
-| Coal - Thermal & Steam | null | 80572 | 6.50909475465313 | null | null | APRIL TO OCTOBER, 2026* |
-| Coal - Coking & Others | null | 39936 | 10.847118907516377 | null | null | APRIL TO OCTOBER, 2026* |
-| Containers - Tonnage | null | 132491 | 8.512014938819638 | null | null | APRIL TO OCTOBER, 2026* |
-| Containers - TEUs | null | 9638 | 12.883579292574373 | null | null | APRIL TO OCTOBER, 2026* |
-| Misc. Cargo | null | 77531 | 21.457217157000972 | null | null | APRIL TO OCTOBER, 2026* |
+| Kolkata Dock System | null | 10775 | 4.581189944676308 | null | null | APRIL TO OCTOBER 2026 |
+| Haldia Dock Complex | null | 29752 | 5.283272585724902 | null | null | APRIL TO OCTOBER 2026 |
+| TOTAL: SMP, KOLKATA | null | 40527 | 5.0956900575696285 | null | null | APRIL TO OCTOBER 2026 |
+| PARADIP | null | 89125 | 0.17196421346041452 | null | null | APRIL TO OCTOBER 2026 |
+| VISAKHAPATNAM | null | 54450 | 8.88475613414122 | null | null | APRIL TO OCTOBER 2026 |
+| KAMARAJAR (ENNORE) | null | 30690 | 9.826796450042943 | null | null | APRIL TO OCTOBER 2026 |
+| CHENNAI | null | 33269 | -3.180839299225889 | null | null | APRIL TO OCTOBER 2026 |
+| V.O. CHIDAMBARANAR | null | 26053 | 3.266082682627135 | null | null | APRIL TO OCTOBER 2026 |
+| COCHIN | null | 21919 | 0.7029311770651475 | null | null | APRIL TO OCTOBER 2026 |
+| NEW MANGALORE | null | 28814 | 6.0781209733829105 | null | null | APRIL TO OCTOBER 2026 |
+| MORMUGAO | null | 11320 | 2.323058844797975 | null | null | APRIL TO OCTOBER 2026 |
+| MUMBAI | null | 44014 | 3.9316158586979624 | null | null | APRIL TO OCTOBER 2026 |
+| JNPA | null | 66386 | 14.194791344135963 | null | null | APRIL TO OCTOBER 2026 |
+| DEENDAYAL | null | 119826 | 35.34461336887523 | null | null | APRIL TO OCTOBER 2026 |
+| TOTAL: ALL PORTS | null | 566393 | 10.174971065096239 | null | null | APRIL TO OCTOBER 2026 |
+| P.O.L. (Crude, Prod., LPG/LNG) | null | 174616 | 12.071986496113782 | null | null | Sheet 2: ALL PORTS |
+| Other Liquids | null | 19257 | -3.4736842105263155 | null | null | Sheet 2: ALL PORTS |
+| Iron Ore (Incl. Pellets) | null | 29533 | 9.401741063159845 | null | null | Sheet 2: ALL PORTS |
+| Fertilizers (FIN.) | null | 7568 | -0.9424083769633508 | null | null | Sheet 2: ALL PORTS |
+| Fertilizers (RAW) | null | 4889 | -19.654889071487265 | null | null | Sheet 2: ALL PORTS |
+| Coal (Thermal & Steam) | null | 80572 | 6.50909475465313 | null | null | Sheet 2: ALL PORTS |
+| Coal (Coking & Others) | null | 39936 | 10.847118907516377 | null | null | Sheet 2: ALL PORTS |
+| Containers (Tonnage) | null | 132491 | 8.512014938819638 | null | null | Sheet 2: ALL PORTS |
+| Containers (TEUs) | null | 9638 | 12.883579292574373 | null | null | Sheet 2: ALL PORTS |
+| Misc. Cargo | null | 77531 | 21.457217157000972 | null | null | Sheet 2: ALL PORTS |
 
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
-- **Top Growth Drivers:** DEENDAYAL (35.34%), Misc. Cargo (21.46%), JNPA (14.19%), P.O.L. (12.07%), Coal - Coking & Others (10.85%), Kamarajar (Ennore) (9.83%), Iron Ore (9.40%), Visakhapatnam (8.88%), Containers - Tonnage (8.51%), Containers - TEUs (12.88%), Coal - Thermal & Steam (6.51%), New Mangalore (6.08%), Haldia Dock Complex (5.28%), Kolkata Dock System (4.58%), Mumbai (3.93%), V.O. Chidambaranar (3.27%), Mormugao (2.32%), Cochin (0.70%), Paradip (0.17%)
-- **Key Drags & Contractions:** Fertilizers - RAW (-19.65%), Other Liquids (-3.47%), CHENNAI (-3.18%), Fertilizers - FIN. (-0.94%)
-- **Infrastructure Momentum:** Physical throughput for total major ports registered growth at 10.17%, supported by expansion across container tonnages, bulk commodities like coking/thermal coal, and iron ore.
+- **Top Growth Drivers:** DEENDAYAL, JNPA, KAMARAJAR (ENNORE), VISAKHAPATNAM, Misc. Cargo, P.O.L. (Crude, Prod., LPG/LNG), Containers (TEUs), Coal (Coking & Others).
+- **Key Drags & Contractions:** CHENNAI, Other Liquids, Fertilizers (FIN.), Fertilizers (RAW).
+- **Infrastructure Momentum:** Total cargo traffic across major ports handled 566,393 ('000 tonnes) during April to October 2026, registering a cumulative growth of 10.17% compared to the previous year.
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** EXPANSION
-- **Empirical Thesis:** Aggregate physical cargo traffic across major Indian ports expanded by 10.17% YoY during April to October 2026, reaching 566,393 thousand tonnes. This momentum was anchored by robust gains in Deendayal port traffic, miscellaneous cargo, and petroleum, oil, and lubricants (POL).
+- **Empirical Thesis:** Total major port traffic recorded an aggregate volume of 566,393 ('000 tonnes) for April to October 2026, delivering a year-over-year cumulative growth rate of 10.17%. Expansion is broadly supported by primary cargo sectors such as P.O.L., Containers, and Coal, despite isolated contractions in Chennai port and specific sub-categories like raw/finished fertilizers and other liquids.
 
 ---
 
@@ -161,46 +161,42 @@
 ### 1. METADATA & HEADLINE ANCHORS
 - **Report Title & Issuing Body:** Quick Estimates of Index of Industrial Production and Use-Based Index for the Month of August 2026 (Base 2022-23=100), Government of India, Ministry of Statistics & Programme Implementation, National Statistics Office
 - **Reporting Period:** August 2026
-- **Aggregate Headline Metric:** 123.3
+- **Aggregate Headline Metric:** Index of Industrial Production (General) Quick Estimate stands at 123.3 (Base 2022-23=100)
 - **Comparison Anchors (Preserve exact values; write 'null' if absent):**
-  * Current Month YoY Growth (%): 8.0
+  * Current Month YoY Growth (%): 8.0 percent
   * Current Month MoM Sequential Growth (%): null
-  * Cumulative FYTD Growth (%): 6.7
-- **Revisions Delta:** IIP growth rate for July 2026 was 6.7 percent (Quick Estimate)
+  * Cumulative FYTD Growth (%): 6.7 percent (Apr-Aug 2026-27 over Apr-Aug 2025-26)
+- **Revisions Delta:** The IIP growth rate for the month of August 2026 was 6.7 percent (Quick Estimate) in the month of July 2026; July 2026 indices underwent final revision. Weighted response rates for August 2026 Quick Estimates and July 2026 final revision are 88.0 percent and 93.4 percent respectively.
+
+---
 
 ### 2. EXHAUSTIVE COMPONENT-LEVEL AUDIT TABLE
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| Mining & Quarrying | 11.053 | 85.7 | -5.6 | null | -2.0 | Statement I |
-| Manufacturing | 76.062 | 126.6 | 9.0 | null | 7.4 | Statement I |
-| Electricity & Gas Supply | 10.865 | 133.9 | 12.3 | null | 9.5 | Statement I |
-| Water Supply, Sewerage & Waste Management | 2.020 | 147.6 | 6.3 | null | 6.4 | Statement I |
-| General (IIP) | 100.00 | 123.3 | 8.0 | null | 6.7 | Statement I |
-| Fuel Minerals | 5.647 | 93.3 | -5.7 | null | -4.1 | Statement II-B |
-| Metallic Minerals incl. Rare Earth Minerals | 1.995 | 94.8 | 5.0 | null | 19.6 | Statement II-B |
-| Non-Metallic Minerals incl. Minor Mineral | 3.411 | 67.7 | -12.8 | null | -10.5 | Statement II-B |
-| Electricity Generation from Renewable Sources | 2.332 | 196.7 | 15.4 | null | 11.8 | Statement II-C |
-| Electricity Generation from Non-Renewable Sources | 7.839 | 116.9 | 12.3 | null | 9.5 | Statement II-C |
-| Electricity | 10.171 | 135.2 | 13.3 | null | 10.2 | Statement II-C |
-| Gas Supply | 0.694 | 114.2 | -2.4 | null | -0.1 | Statement II-C |
-| Water Supply | 1.059 | 158.4 | 4.5 | null | 4.4 | Statement II-D |
-| Sewerage & Waste Management | 0.961 | 135.6 | 8.8 | null | 9.1 | Statement II-D |
+| Mining & Quarrying | 11.053 | 85.7 | -5.6 | null | -2.0 | Statement I / Statement II-B |
+| Manufacturing | 76.062 | 126.6 | 9.0 | null | 7.4 | Statement I / Statement II-A |
+| Electricity & Gas Supply | 10.865 | 133.9 | 12.3 | null | 9.5 | Statement I / Statement II-C |
+| Water Supply, Sewerage & Waste Management | 2.020 | 147.6 | 6.3 | null | 6.4 | Statement I / Statement II-D |
 | Primary goods | 31.136 | 111.8 | 3.5 | null | 3.4 | Statement III |
 | Capital goods | 8.082 | 140.7 | 16.9 | null | 16.3 | Statement III |
 | Intermediate goods | 22.416 | 131.8 | 13.7 | null | 10.0 | Statement III |
-| Infrastructure/Construction goods | 10.908 | 132.5 | 12.0 | null | 7.3 | Statement III |
+| Infrastructure/ Construction goods | 10.908 | 132.5 | 12.0 | null | 7.3 | Statement III |
 | Consumer durables | 11.312 | 129.4 | 11.1 | null | 9.4 | Statement III |
 | Consumer non-durables | 16.148 | 114.3 | 2.1 | null | 1.2 | Statement III |
 
+---
+
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
-- **Top Growth Drivers:** “Manufacture of electrical equipment” (30.9%), “Manufacture of other transport equipment” (25.3%), “Manufacture of motor vehicles, trailers and semi-trailers” (25.2%), Capital Goods (16.9%), Electricity & Gas Supply (12.3%), and Intermediate Goods (13.7%).
-- **Key Drags & Contractions:** Mining & Quarrying (-5.6%), Fuel Minerals (-5.7%), Non-Metallic Minerals incl. Minor Mineral (-12.8%), Gas Supply (-2.4%), Manufacture of tobacco products (-8.0%), and Manufacture of wearing apparel (-7.4%).
-- **Infrastructure Momentum:** Infrastructure/Construction Goods index stands at 132.5 with a YoY growth of 12.0%. Manufacture of other non-metallic mineral products recorded an index of 118.3 with 11.4% YoY growth. Manufacture of basic metals recorded an index of 134.8 with 2.4% YoY growth.
+- **Top Growth Drivers:** Electricity & Gas Supply (12.3%), Manufacturing (9.0%), Capital Goods (16.9%), Intermediate Goods (13.7%), Infrastructure/Construction Goods (12.0%), and Consumer Durables (11.1%). Top sub-sectors in manufacturing include Electrical equipment (30.9%), Other transport equipment (25.3%), and Motor vehicles, trailers and semi-trailers (25.2%).
+- **Key Drags & Contractions:** Mining & Quarrying ((-) 5.6%), Fuel Minerals ((-) 5.7%), Non-Metallic Minerals incl. Minor Mineral ((-) 12.8%), Gas Supply ((-) 2.4%), Manufacture of tobacco products ((-) 8.0%), and Manufacture of wearing apparel ((-) 7.4%).
+- **Infrastructure Momentum:** Infrastructure/Construction Goods index stands at 132.5 with a YoY growth of 12.0 percent and a cumulative FYTD growth of 7.3 percent. Capital Goods index stands at 140.7 with a YoY growth of 16.9 percent and a cumulative FYTD growth of 16.3 percent.
+
+---
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** EXPANSION
-- **Empirical Thesis:** The Index of Industrial Production (IIP) registered a year-on-year growth of 8.0% in August 2026, driven by robust expansions in the Manufacturing (9.0%) and Electricity & Gas Supply (12.3%) sectors. Use-based classification reflects strong momentum led by Capital Goods (16.9%) and Intermediate Goods (13.7%).
+- **Empirical Thesis:** The Index of Industrial Production (IIP) registered an 8.0% year-on-year growth in August 2026, driven by strong expansions in the Manufacturing (9.0%) and Electricity & Gas Supply (12.3%) sectors. Cumulative IIP growth for the April-August period of 2026-27 stood at 6.7% over the corresponding period of the previous year.
 
 ---
 
@@ -220,27 +216,27 @@
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| LPG | null | 2,518 ('000 MT) | -12.3% | null | -15.1% | Sensitive Products segment |
-| SKO (Kerosene) | null | 37 ('000 MT) | -13.9% | null | -1.4% | Sensitive Products segment |
-| HSD (High Speed Diesel) | null | 8,534 ('000 MT) | 12.0% | null | 6.0% | Major Decontrolled Product segment |
-| MS (Petrol) | null | 3,795 ('000 MT) | 3.5% | null | 6.6% | Major Decontrolled Product segment |
-| Naphtha | null | 940 ('000 MT) | 1.7% | null | -15.7% | Major Decontrolled Product segment |
-| ATF | null | 776 ('000 MT) | 0.5% | null | 0.5% | Major Decontrolled Product segment |
-| Bitumen | null | 704 ('000 MT) | 16.5% | null | -20.2% | Major Decontrolled Product segment |
-| FO & LSHS | null | 602 ('000 MT) | 6.4% | null | 8.6% | Major Decontrolled Product segment |
-| Lubricants & Greases | null | 410 ('000 MT) | -1.1% | null | -10.5% | Major Decontrolled Product segment |
-| LDO (Light Diesel Oil) | null | 54 ('000 MT) | -28.3% | null | -36.2% | Major Decontrolled Product segment |
-| Petroleum coke | null | 1,400 ('000 MT) | -10.7% | null | -26.7% | Other Minor Decontrolled Products segment |
-| Others | null | 723 ('000 MT) | -12.6% | null | -18.8% | Other Minor Decontrolled Products segment |
+| LPG | null | 2,518 TMT | -12.3% | null | -15.1% | Sensitive Products (Table-9) |
+| SKO | null | 37 TMT | -13.9% | null | -1.4% | Sensitive Products (Table-9) |
+| HSD | null | 8,534 TMT | 12.0% | null | 6.0% | Major Decontrolled Product (Table-9) |
+| MS | null | 3,795 TMT | 3.5% | null | 6.6% | Major Decontrolled Product (Table-9) |
+| Naphtha | null | 940 TMT | 1.7% | null | -15.7% | Major Decontrolled Product (Table-9) |
+| ATF | null | 776 TMT | 0.5% | null | 0.5% | Major Decontrolled Product (Table-9) |
+| Bitumen | null | 704 TMT | 16.5% | null | -20.2% | Major Decontrolled Product (Table-9) |
+| FO & LSHS | null | 602 TMT | 6.4% | null | 8.6% | Major Decontrolled Product (Table-9) |
+| Lubricants & Greases | null | 410 TMT | -1.1% | null | -10.5% | Major Decontrolled Product (Table-9) |
+| LDO | null | 54 TMT | -28.3% | null | -36.2% | Major Decontrolled Product (Table-9) |
+| Petroleum coke | null | 1,400 TMT | -10.7% | null | -26.7% | Other Minor Decontrolled Products (Table-9) |
+| Others | null | 723 TMT | -12.6% | null | -18.8% | Other Minor Decontrolled Products (Table-9) |
 
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
-- **Top Growth Drivers:** Bitumen (16.5%), HSD (12.0%), FO & LSHS (6.4%), MS (3.5%), Naphtha (1.7%), and ATF (0.5%).
-- **Key Drags & Contractions:** LDO (-28.3%), Petroleum coke (-10.7%), SKO (-13.9%), LPG (-12.3%), Lubricants & Greases (-1.1%), and Others (-12.6%).
-- **Infrastructure Momentum:** Total cargo handled at major ports reached 93,643 TMT with a YoY growth of 22.62% in Oct-26. E-way bill generation totalled 1,562.11 lakhs with a 23% YoY growth. National FASTag toll collections reached approximately ₹7,786 crore, registering a YoY growth of 16.4%. Commercial vehicles sales reached 115,140 units (2.3% YoY growth) and tractors reached 79,285 units (3.1% YoY growth).
+- **Top Growth Drivers:** Bitumen (+16.5%), HSD (+12.0%), FO & LSHS (+6.4%), MS (+3.5%), Naphtha (+1.7%), and ATF (+0.5%).
+- **Key Drags & Contractions:** LDO (-28.3%), Petroleum coke (-10.7%), Others (-12.6%), LPG (-12.3%), SKO (-13.9%), and Lubricants & Greases (-1.1%).
+- **Infrastructure Momentum:** Major port cargo traffic registered 22.62% YoY growth to reach 93,643 TMT in October 2026. Total e-Way bills generated reached 1,562.11 lakhs (23% YoY growth). National FASTag toll collections reached approximately ₹7,786 crore (16.4% YoY growth). Commercial vehicle sales grew by 2.3% YoY to 115,140 units, and tractor sales grew by 3.1% YoY to 79,285 units.
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** EXPANSION
-- **Empirical Thesis:** Total petroleum product consumption for October 2026 reached 20.49 MMT, registering a 2.7% year-on-year growth driven primarily by robust demand expansions in High Speed Diesel (12.0%) and Bitumen (16.5%). Concurrently, major economic indicators such as major port cargo throughput, e-way bill generation, and FASTag toll collections demonstrated strong double-digit year-on-year expansions.
+- **Empirical Thesis:** Total petroleum product consumption reached 20.49 MMT in October 2026, registering a 2.7% year-on-year growth driven primarily by robust demand expansions in High Speed Diesel (12.0%) and Bitumen (16.5%). Concurrently, industrial and freight indicators demonstrated firm momentum with major port traffic expanding by 22.62% and total e-Way bill generation growing by 23% year-on-year.
 
 ---
 
@@ -260,14 +256,14 @@
 
 | Sector / Sub-Component | Weight (%) | Current Period Physical Volume / Index | YoY Growth (%) | MoM Change (%) | Cumulative FYTD Growth (%) | Data Grounding / Context |
 |---|---|---|---|---|---|---|
-| November-2026 | null | Volume: 3734.18 Million (373.42 Crore) | null | null | null | Amount: 233.39 INR Crore, Ticket Size: 0.63 INR |
-| October-2026 | null | Volume: 7785.98 Million (778.6 Crore) | null | null | null | Amount: 251.16 INR Crore, Ticket Size: 0.32 INR |
-| September-2026 | null | Volume: 7096.35 Million (709.63 Crore) | null | null | null | Amount: 236.55 INR Crore, Ticket Size: 0.33 INR |
-| August-2026 | null | Volume: 7185.03 Million (718.5 Crore) | null | null | null | Amount: 231.78 INR Crore, Ticket Size: 0.32 INR |
-| July-2026 | null | Volume: 7143.0 Million (714.3 Crore) | null | null | null | Amount: 230.42 INR Crore, Ticket Size: 0.32 INR |
-| June-2026 | null | Volume: 7214.76 Million (721.48 Crore) | null | null | null | Amount: 240.49 INR Crore, Ticket Size: 0.33 INR |
-| May-2026 | null | Volume: 7308.07 Million (730.81 Crore) | null | null | null | Amount: 235.74 INR Crore, Ticket Size: 0.32 INR |
-| April-2026 | null | Volume: 7024.61 Million (702.46 Crore) | null | null | null | Amount: 234.15 INR Crore, Ticket Size: 0.33 INR |
+| November-2026 | null | Volume: 3734.18 Million (373.42 Crore), Amount: 233.39 INR Crore, Ticket Size: 0.63 INR | null | null | null | Raw telemetry record for November-2026 |
+| October-2026 | null | Volume: 7785.98 Million (778.6 Crore), Amount: 251.16 INR Crore, Ticket Size: 0.32 INR | null | null | null | Raw telemetry record for October-2026 |
+| September-2026 | null | Volume: 7096.35 Million (709.63 Crore), Amount: 236.55 INR Crore, Ticket Size: 0.33 INR | null | null | null | Raw telemetry record for September-2026 |
+| August-2026 | null | Volume: 7185.03 Million (718.5 Crore), Amount: 231.78 INR Crore, Ticket Size: 0.32 INR | null | null | null | Raw telemetry record for August-2026 |
+| July-2026 | null | Volume: 7143.0 Million (714.3 Crore), Amount: 230.42 INR Crore, Ticket Size: 0.32 INR | null | null | null | Raw telemetry record for July-2026 |
+| June-2026 | null | Volume: 7214.76 Million (721.48 Crore), Amount: 240.49 INR Crore, Ticket Size: 0.33 INR | null | null | null | Raw telemetry record for June-2026 |
+| May-2026 | null | Volume: 7308.07 Million (730.81 Crore), Amount: 235.74 INR Crore, Ticket Size: 0.32 INR | null | null | null | Raw telemetry record for May-2026 |
+| April-2026 | null | Volume: 7024.61 Million (702.46 Crore), Amount: 234.15 INR Crore, Ticket Size: 0.33 INR | null | null | null | Raw telemetry record for April-2026 |
 
 ### 3. EMPIRICAL OBSERVATIONS & DIVERGENCE
 - **Top Growth Drivers:** null
@@ -276,6 +272,6 @@
 
 ### 4. MACROECONOMIC AUDIT VERDICT
 - **Institutional Activity Signal:** INSUFFICIENT DATA
-- **Empirical Thesis:** The dataset provides monthly NETC FASTag telemetry metrics ranging from April 2026 to November 2026, including transaction volumes, amounts in INR crore, and ticket sizes, but lacks comparative growth rates or historical benchmarks required for a directional macroeconomic verdict.
+- **Empirical Thesis:** The provided dataset contains monthly telemetry records of NETC FASTag transactions spanning from April 2026 to November 2026, displaying volume, amount, and ticket size figures without explicit period-over-period growth or contraction annotations. Due to the strict zero-tolerance enforcement rule regarding uncalculated growth rates and benchmark absences, macroeconomic momentum cannot be mathematically derived.
 
 ---
