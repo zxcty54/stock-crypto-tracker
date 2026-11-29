@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-11-29 13:17:55 IST",
+  "generated_at": "2026-11-30 00:18:48 IST",
   "worthy_count": 8,
   "skipped_count": 3,
   "content_feed": [
+    {
+      "hash": "078aa6d9b432",
+      "symbol": "NETWEB",
+      "company_name": "Netweb Technologies India Limited",
+      "category": "NEW_PRODUCT",
+      "event_type": "NEW_PRODUCT",
+      "broadcast_date": "27-Nov-2026 07:54:58",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/NETWEB1234_27112026075412_Intimation_Press_Release_Product_Launch.pdf",
+      "headline": "Netweb Technologies Launches Skylus Workspaces Platform",
+      "content_worthy": true,
+      "worthiness_reason": "Major new product launch by the company.",
+      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Netweb Technologies India Limited (NSE: NETWEB)</b>\n\n<b>Netweb Technologies Launches Skylus Workspaces for AI Era</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product Name:</b> Skylus Workspaces\n- <b>Platform Type:</b> Enterprise digital workspace platform\n- <b>Launch Date:</b> November 27, 2026\n- <b>Key Capabilities:</b> Unified enterprise workspaces, virtual desktops, containerized environments, and AI/HPC resource access\n\n📌 <b>What happened:</b>\n↳ The company launched Skylus Workspaces, a next-generation enterprise digital workspace platform designed to extend virtual desktop infrastructure (VDI) to include AI development environments and accelerated computing.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NETWEB1234_27112026075412_Intimation_Press_Release_Product_Launch.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-11-30 00:18:48 IST"
+    },
+    {
+      "hash": "14e09f6028e4",
+      "symbol": "SEAMECLTD",
+      "company_name": "Seamec Limited",
+      "category": "ORDER",
+      "event_type": "CONTRACT",
+      "broadcast_date": "28-Nov-2026 14:55:58",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SEAMECLTD_28112026145542_BSENSEWorkorderAdsunDivingPRPX28112026.pdf",
+      "headline": "Seamec Limited Awards Sub-Contract Worth USD 3.96 Million to Adsun Offshore",
+      "content_worthy": true,
+      "worthiness_reason": "Material contract award for diving services in an offshore project.",
+      "telegram_post": "📜 <b>#CONTRACT</b> | <b>Seamec Limited (NSE: SEAMECLTD)</b>\n\n<b>Seamec Limited Awards Sub-Contract Worth USD 3.96 Million to Adsun Offshore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> M/s. Adsun Offshore Diving Contractors Pvt. Ltd.\n- <b>Contract Value:</b> USD 3.96 million exclusive of GST\n- <b>Scope:</b> Providing Diving Services on board vessel SEAMEC PRINCESS for ONGC's Pipeline Replacement Project PRP-X\n- <b>Execution Period:</b> Working Season 2026-27\n\n📌 <b>What happened:</b>\n↳ Seamec Limited has awarded a Letter of Award to Adsun Offshore Diving Contractors for diving services including SPRU, redundant riser removal, and free span correction.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SEAMECLTD_28112026145542_BSENSEWorkorderAdsunDivingPRPX28112026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-11-30 00:18:27 IST"
+    },
+    {
+      "hash": "1208d662eb78",
+      "symbol": "OPTIEMUS",
+      "company_name": "Optiemus Infracom Limited",
+      "category": "JV",
+      "event_type": "JOINT_VENTURE",
+      "broadcast_date": "28-Nov-2026 17:57:55",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/OPTIEMUS_28112026175747_OILOutcomeOfOACForGrantingUnsecuredLoanToBigtech28112026.pdf",
+      "headline": "Optiemus Infracom Approves Unsecured Loan Up to Rs 10 Crore for Subsidiary JV",
+      "content_worthy": true,
+      "worthiness_reason": "Material loan agreement and financial assistance provided to a joint venture and subsidiary company.",
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Optiemus Infracom Limited (NSE: OPTIEMUS)</b>\n\n<b>Optiemus Infracom Approves Unsecured Loan Up to Rs 10 Crore for Subsidiary JV</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Borrower:</b> Bharat Innovative Glass Technologies Private Limited (Bigtech)\n- <b>Relationship:</b> Joint Venture and 70% Subsidiary Company\n- <b>Loan Amount:</b> Up to Rs 10,00,,00,000 (Rs 10 Crore)\n- <b>Tenure:</b> Up to 1 year from the date of receipt of each tranche\n- <b>Interest Rate:</b> 7.50% per annum\n\n📌 <b>What happened:</b>\n↳ The Operations & Administration Committee of the Board approved entering into a loan agreement to provide financial assistance to Bigtech for meeting its current business requirements.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/OPTIEMUS_28112026175747_OILOutcomeOfOACForGrantingUnsecuredLoanToBigtech28112026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-11-30 00:18:27 IST"
+    },
     {
       "hash": "856aa954dab6",
       "symbol": "ACMESOLAR",
@@ -72,48 +114,6 @@
       "worthiness_reason": "Receipt of a trial purchase order for Steel Tyre Cord from a reputed tyre manufacturer, expanding the customer base.",
       "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Bansal Wire Industries Limited (NSE: BANSALWIRE)</b>\n\n<b>Bansal Wire Industries receives trial purchase order for Steel Tyre Cord</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product:</b> Steel Tyre Cord\n- <b>Client:</b> Reputed tyre manufacturer\n- <b>Nature:</b> Trial purchase order\n\n📌 <b>What happened:</b>\n↳ The company announced the receipt of a trial purchase order for its Steel Tyre Cord product from another reputed tyre manufacturer following sample evaluation, taking the company closer to commercialisation.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BANSALWIRE_26112026164002_Intimation_of_Trial_Purchase_Order.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-11-29 05:20:28 IST"
-    },
-    {
-      "hash": "078aa6d9b432",
-      "symbol": "NETWEB",
-      "company_name": "Netweb Technologies India Limited",
-      "category": "NEW_PRODUCT",
-      "event_type": "NEW_PRODUCT",
-      "broadcast_date": "27-Nov-2026 07:54:58",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/NETWEB1234_27112026075412_Intimation_Press_Release_Product_Launch.pdf",
-      "headline": "Netweb Technologies Launches Skylus Workspaces Enterprise Digital Workspace Platform",
-      "content_worthy": true,
-      "worthiness_reason": "Material product launch of a new enterprise digital workspace platform by the company.",
-      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Netweb Technologies India Limited (NSE: NETWEB)</b>\n\n<b>Netweb Technologies Launches Skylus Workspaces Enterprise Digital Workspace Platform</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product Name:</b> Skylus Workspaces\n- <b>Platform Type:</b> Next-generation enterprise digital workspace platform for the AI era\n- <b>Launch Date:</b> November 27, 2026\n- <b>Offerings:</b> Unified virtual desktops, enterprise applications, containerised environments, and access to AI and HPC resources\n\n📌 <b>What happened:</b>\n↳ Netweb Technologies has announced the launch of Skylus Workspaces, a unified and secure platform designed to deliver role-specific computing environments, virtual desktops, and accelerated AI infrastructure access to enterprise users.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NETWEB1234_27112026075412_Intimation_Press_Release_Product_Launch.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-28 23:50:34 IST"
-    },
-    {
-      "hash": "14e09f6028e4",
-      "symbol": "SEAMECLTD",
-      "company_name": "Seamec Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "28-Nov-2026 14:55:58",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SEAMECLTD_28112026145542_BSENSEWorkorderAdsunDivingPRPX28112026.pdf",
-      "headline": "Seamec Limited Awards Sub-Contract Worth USD 3.96 Million to Adsun Offshore Diving Contractors",
-      "content_worthy": true,
-      "worthiness_reason": "Material contract/order award worth USD 3.96 million.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Seamec Limited (NSE: SEAMECLTD)</b>\n\n<b>Seamec Limited Awards Sub-Contract Worth USD 3.96 Million to Adsun Offshore Diving Contractors</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> M/s. Adsun Offshore Diving Contractors Pvt. Ltd.\n- <b>Contract Value:</b> USD 3.96 million (exclusive of GST)\n- <b>Scope:</b> Diving services on board vessel SEAMEC PRINCESS for ONGC Pipeline Replacement Project PRP-X\n- <b>Execution Period:</b> Working Season 2026-27\n\n📌 <b>What happened:</b>\n↳ Seamec Limited awarded a Letter of Award to Adsun Offshore Diving Contractors for providing diving services for the Pipeline Replacement Project PRP-X.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SEAMECLTD_28112026145542_BSENSEWorkorderAdsunDivingPRPX28112026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-28 23:50:12 IST"
-    },
-    {
-      "hash": "1208d662eb78",
-      "symbol": "OPTIEMUS",
-      "company_name": "Optiemus Infracom Limited",
-      "category": "JV",
-      "event_type": "FUNDRAISING",
-      "broadcast_date": "28-Nov-2026 17:57:55",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/OPTIEMUS_28112026175747_OILOutcomeOfOACForGrantingUnsecuredLoanToBigtech28112026.pdf",
-      "headline": "Optiemus Infracom Approves Unsecured Loan of up to Rs. 10 Crore to Subsidiary JV",
-      "content_worthy": true,
-      "worthiness_reason": "Material financial agreement for granting unsecured loan to a joint venture and subsidiary company.",
-      "telegram_post": "💰 <b>#FUNDRAISING</b> | <b>Optiemus Infracom Limited (NSE: OPTIEMUS)</b>\n\n<b>Optiemus Infracom Approves Unsecured Loan of up to Rs. 10 Crore to Subsidiary JV</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Borrower:</b> Bharat Innovative Glass Technologies Private Limited\n- <b>Relationship:</b> Joint Venture and Subsidiary (70% equity holding)\n- <b>Loan Amount:</b> Up to Rs. 10,00,00,000/-\n- <b>Tenure:</b> Up to 1 year from the date of receipt of each tranche\n- <b>Interest Rate:</b> 7.50% per annum\n\n📌 <b>What happened:</b>\n↳ The Operations & Administration Committee of the Board approved entering into a loan agreement to provide financial assistance to its subsidiary JV, Bharat Innovative Glass Technologies, to meet current business requirements.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/OPTIEMUS_28112026175747_OILOutcomeOfOACForGrantingUnsecuredLoanToBigtech28112026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-28 23:50:12 IST"
     }
   ],
   "skipped_archive": [
