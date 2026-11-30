@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-11-30 00:18:48 IST",
-  "worthy_count": 8,
-  "skipped_count": 3,
+  "worthy_count": 4,
+  "skipped_count": 0,
   "content_feed": [
     {
       "hash": "078aa6d9b432",
@@ -58,106 +58,7 @@
       "worthiness_reason": "Commissioning of commercial power generation capacity is a material operational milestone.",
       "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Acme Solar Holdings Limited (NSE: ACMESOLAR)</b>\n\n<b>Acme Solar Commissions 50.01 MW Solar Capacity in Rajasthan</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Capacity Commissioned:</b> 50.01 MW (Solar component)\n- <b>Cumulative Capacity:</b> 250.05 MW out of 300 MW\n- <b>Location:</b> Village- Kelan, Tehsil-Chhatargarh, District- Bikaner, Rajasthan\n- <b>Commercial Operation Date:</b> November 28, 2026\n- <b>Client:</b> NTPC Limited (PPA signed)\n\n📌 <b>What happened:</b>\n↳ The company's subsidiary, ACME Renewtech Private Limited, commissioned an additional 50.01 MW solar capacity of its Hybrid Power Project, taking its cumulative commissioned solar capacity to 250.05 MW.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/ACMECS_27112026000021_Intimation261126.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-11-29 13:17:55 IST"
-    },
-    {
-      "hash": "ed26792a7f6d",
-      "symbol": "ACMESOLAR",
-      "company_name": "Acme Solar Holdings Limited",
-      "category": "COMMERCIAL_PRODUCTION",
-      "event_type": "COMMERCIAL_PRODUCTION",
-      "broadcast_date": "26-Nov-2026 08:29:20",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/ACME122002_26112026082635_Intimation26112026.pdf",
-      "headline": "Acme Solar Commissions Part Battery Energy Storage System Project in Rajasthan",
-      "content_worthy": true,
-      "worthiness_reason": "Commissioning of commercial operations for a material BESS project component.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Acme Solar Holdings Limited (NSE: ACMESOLAR)</b>\n\n<b>Acme Solar Commissions Part Battery Energy Storage System Project in Rajasthan</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiary:</b> ACME Hybrid Urja Private Limited\n- <b>Project:</b> NHPC FDRE Power Project (BESS component)\n- <b>Discharge Capacity Commissioned:</b> 63.78 MW / 255.120 MWh\n- <b>Installed Capacity Commissioned:</b> 63.78 MW / 300.00 MWh\n- <b>Location:</b> Village-Mehar Nagar, Tehsil-Pokaran, District-Jaisalmer, Rajasthan\n- <b>Commercial Operation Date (COD):</b> November 27, 2026\n- <b>Client/Counterparty:</b> NHPC Limited\n\n📌 <b>What happened:</b>\n↳ The company announced the commissioning of a portion of the Battery Energy Storage System (BESS) component for the NHPC FDRE Power Project, with commercial operations effective November 27, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/ACME122002_26112026082635_Intimation26112026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-29 05:21:33 IST"
-    },
-    {
-      "hash": "685537178b69",
-      "symbol": "JYOTISTRUC",
-      "company_name": "Jyoti Structures Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Nov-2026 12:41:59",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/JYOTISTRUC_26112026124137_Press_release_Sterlite.pdf",
-      "headline": "Jyoti Structures Secures ₹272 Crore Transmission Line Project LOI",
-      "content_worthy": true,
-      "worthiness_reason": "Fresh LOI order win worth ₹272 crore.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Jyoti Structures Limited (NSE: JYOTISTRUC)</b>\n\n<b>Jyoti Structures Receives Fresh LOI Worth ₹272 Crore for 400 kV Xeldom–Narendra Transmission Line Project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> Sterlite Grid 5 Limited\n- <b>Total Order Value:</b> ₹272 crore (excluding GST)\n- <b>Incremental Value:</b> ₹175.67 crore (excluding GST)\n- <b>Scope:</b> Supply of materials and services including civil and erection works for balance and executed portions\n- <b>Geography:</b> Goa and Karnataka\n- <b>Execution Timeline:</b> 18 months from LOI date\n\n📌 <b>What happened:</b>\n↳ The company received a fresh Letter of Intent (LOI) covering the balance and executed works for the 400 kV Double Circuit Xeldom - Narendra Transmission Line Project.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JYOTISTRUC_26112026124137_Press_release_Sterlite.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-29 05:21:11 IST"
-    },
-    {
-      "hash": "6a9fa59e11d5",
-      "symbol": "SKFINDIA",
-      "company_name": "SKF India Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "CAPEX",
-      "broadcast_date": "26-Nov-2026 16:29:46",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SKFINDIA25_26112026162923_NSE.pdf",
-      "headline": "SKF India commences operations at Haridwar plant capacity expansion",
-      "content_worthy": true,
-      "worthiness_reason": "Commercial commissioning of capacity expansion at the Haridwar plant.",
-      "telegram_post": "🏭 <b>#CAPEX</b> | <b>SKF India Limited (NSE: SKFINDIA)</b>\n\n<b>SKF India completes capacity expansion and commences operations at Haridwar plant</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Haridwar Plant\n- <b>Milestone:</b> Installation of the first channel completed\n- <b>Action:</b> Facility inaugurated and operations commenced\n- <b>Date:</b> 26th November 2026\n\n📌 <b>What happened:</b>\n↳ SKF India announced the successful completion and inauguration of capacity expansion through the installation of the first channel at its Haridwar plant, with commercial operations commencing on 26th November 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SKFINDIA25_26112026162923_NSE.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-29 05:20:50 IST"
-    },
-    {
-      "hash": "db63234e49b5",
-      "symbol": "BANSALWIRE",
-      "company_name": "Bansal Wire Industries Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Nov-2026 16:40:39",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BANSALWIRE_26112026164002_Intimation_of_Trial_Purchase_Order.pdf",
-      "headline": "Bansal Wire Industries receives trial purchase order for Steel Tyre Cord",
-      "content_worthy": true,
-      "worthiness_reason": "Receipt of a trial purchase order for Steel Tyre Cord from a reputed tyre manufacturer, expanding the customer base.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Bansal Wire Industries Limited (NSE: BANSALWIRE)</b>\n\n<b>Bansal Wire Industries receives trial purchase order for Steel Tyre Cord</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product:</b> Steel Tyre Cord\n- <b>Client:</b> Reputed tyre manufacturer\n- <b>Nature:</b> Trial purchase order\n\n📌 <b>What happened:</b>\n↳ The company announced the receipt of a trial purchase order for its Steel Tyre Cord product from another reputed tyre manufacturer following sample evaluation, taking the company closer to commercialisation.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BANSALWIRE_26112026164002_Intimation_of_Trial_Purchase_Order.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-11-29 05:20:28 IST"
     }
   ],
-  "skipped_archive": [
-    {
-      "hash": "faa6101080b3",
-      "symbol": "SMARTLINK",
-      "company_name": "Smartlink Holdings Limited",
-      "category": "ACQUISITION",
-      "event_type": "OTHER",
-      "broadcast_date": "26-Nov-2026 15:29:22",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/team_jfutak_25112026152340_Dis21.pdf",
-      "headline": "Disclosure under SEBI Takeover Regulations",
-      "content_worthy": false,
-      "worthiness_reason": "Promoter inter-se transfer by way of gift under SEBI SAST Regulation 10(1)(a). Mandatory rejection.",
-      "telegram_post": "",
-      "analyzed_at": "2026-11-29 05:21:11 IST"
-    },
-    {
-      "hash": "a93bd83881aa",
-      "symbol": "SUDARCOLOR",
-      "company_name": "Sudarshan Colorants India Limited",
-      "category": "ACQUISITION",
-      "event_type": "OTHER",
-      "broadcast_date": "26-Nov-2026 16:17:01",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/team_jfutak_26112026160259_Dis312.pdf",
-      "headline": "Disclosure under SEBI Takeover Regulations",
-      "content_worthy": false,
-      "worthiness_reason": "Inter-se promoter transfer under SEBI SAST Regulation 10(5) between group entities with no change in total promoter shareholding.",
-      "telegram_post": "",
-      "analyzed_at": "2026-11-29 05:20:50 IST"
-    },
-    {
-      "hash": "b9a9f6048d66",
-      "symbol": "DALBHARAT",
-      "company_name": "Dalmia Bharat Limited",
-      "category": "SPLIT",
-      "event_type": "OTHER",
-      "broadcast_date": "26-Nov-2026 16:37:32",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/DALBHARAT_26112026163637_SEfilingPA26112026.pdf",
-      "headline": "Public Announcement - Buyback of Shares",
-      "content_worthy": false,
-      "worthiness_reason": "Post-event publication notice of a previously approved buyback public announcement, which is procedural.",
-      "telegram_post": "",
-      "analyzed_at": "2026-11-29 05:20:28 IST"
-    }
-  ]
+  "skipped_archive": []
 }
