@@ -45,7 +45,9 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Tmc-Transformers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-30",
-    "last_posted_gmp": ""
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-10",
+    "last_updated": "2026-12-01T10:06:36.643772+05:30"
   },
   {
     "id": "encube-ethicals",
@@ -95,7 +97,7 @@
     "telegraph_url": "https://telegra.ph/Encube-Ethicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-25",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-09",
-    "last_updated": "2026-11-30T18:48:40.890650+05:30"
+    "last_updated": "2026-12-01T10:06:36.643772+05:30"
   },
   {
     "id": "swara-baby-products",
@@ -107,7 +109,7 @@
     "close_date": "2026-12-04",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹105 - ₹111",
+    "price_band": "Rs.105 to Rs.111",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -172,7 +174,7 @@
     "telegraph_url": "https://telegra.ph/Swara-Baby-Products-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-26",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-11-30T18:48:40.890650+05:30",
+    "last_updated": "2026-12-01T10:06:36.643772+05:30",
     "demand_graph": {
       "total_issue_size": "76203006",
       "total_bids": null,
@@ -209,7 +211,7 @@
     "allotment_date": "2026-12-07",
     "demat_credit_date": "2026-12-08",
     "listing_date": "2026-12-10",
-    "price_band": "₹60 - ₹65",
+    "price_band": "Rs.60 to Rs.65",
     "cut_off_price": 148,
     "face_value": 5,
     "lot_size": 100,
@@ -274,7 +276,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-11-30T18:48:40.890650+05:30",
+    "last_updated": "2026-12-01T10:06:36.643772+05:30",
     "telegraph_url": "https://telegra.ph/Monomark-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹22.00",
     "demand_graph": {
@@ -309,7 +311,7 @@
     "close_date": "2026-12-03",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹163 - ₹172",
+    "price_band": "Rs.163 to Rs.172",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -323,13 +325,13 @@
     "subscription": {
       "status": "Awaiting Bidding",
       "note": "NSE Bidding opens on 01-Dec-2026",
-      "shares_offered": "0",
+      "shares_offered": "5093891",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "7276981",
-        "total_bids": null,
+        "total_issue_size": "5093891",
+        "total_bids": "403071",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "0.08x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -346,9 +348,18 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "0.08x",
+      "total_bids": "394110",
+      "updated_at": "Updated as on 01-Dec-2026 10:03:00",
+      "qib": "0.00x",
+      "qib_bids": "0",
+      "qib_offered": "1455395",
+      "nii": "0.13x",
+      "nii_bids": "47850",
+      "nii_offered": "363850",
+      "retail_bids": "228723",
+      "retail": "0.09x",
+      "retail_offered": "2546946"
     },
     "registrar": {
       "name": "",
@@ -367,21 +378,22 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 172,
     "created_at": "2026-11-23T17:04:11.889030+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Matangi-Rubber-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-11-30T18:48:40.890650+05:30",
+    "last_updated": "2026-12-01T10:06:36.643772+05:30",
     "demand_graph": {
-      "total_issue_size": "7276981",
-      "total_bids": null,
+      "total_issue_size": "5093891",
+      "total_bids": "403071",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "0.08x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -456,7 +468,8 @@
     "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹35.00",
     "posted_events": [
-      "IPO_OPENS_TODAY"
+      "IPO_OPENS_TODAY",
+      "IPO_CLOSING_TODAY"
     ]
   },
   {
@@ -467,7 +480,7 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Luxury Hospitality & Institutional Catering",
-    "status": "OPEN",
+    "status": "CLOSED",
     "open_date": "2026-11-26",
     "close_date": "2026-11-30",
     "allotment_date": "2026-12-01",
@@ -547,7 +560,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-11-30T18:48:40.890650+05:30",
+    "last_updated": "2026-12-01T10:06:36.643772+05:30",
     "telegraph_url": "https://telegra.ph/Foodlink-FB-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹15.00",
     "demand_graph": {
