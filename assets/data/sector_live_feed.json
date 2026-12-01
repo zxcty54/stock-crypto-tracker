@@ -1,9 +1,9 @@
 {
-  "last_updated": "30-Nov-2026 17:48 IST",
+  "last_updated": "01-Dec-2026 06:48 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_141440",
+      "id": "rss_684167",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_672886",
+      "id": "rss_104238",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_692771",
+      "id": "rss_794584",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_313779",
+      "id": "rss_620854",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_692771",
+      "id": "rss_794584",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_196621",
+      "id": "rss_366758",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_658077",
+      "id": "rss_396876",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_226912",
+      "id": "rss_920509",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_226912",
+      "id": "rss_920509",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_313779",
+      "id": "rss_620854",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_497014",
+      "id": "rss_404517",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_620963",
+      "id": "rss_638631",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_930744",
+      "id": "rss_621058",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_622416",
+      "id": "rss_213609",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_140518",
+      "id": "rss_193088",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_140518",
+      "id": "rss_193088",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_140518",
+      "id": "rss_193088",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_140518",
+      "id": "rss_193088",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_779904",
+      "id": "rss_632021",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_864215",
+      "id": "rss_010141",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_854036",
+      "id": "rss_371573",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India’s Defence 2035: Owning the Technology, Not Just the Platform",
-      "summary": "Editor&#8217;s Note India’s defence indigenisation story has made impressive strides, but manufacturing platforms at home is not the same as owning the technologies that power them. As warfare becomes increasingly defined by semiconductors, artificial intelligence, electronic war",
-      "published_at": "Sat, 28 Nov 2026 12:30:33",
+      "title": "Defence Minister Calls for DRDO Overhaul to Accelerate R&D",
+      "summary": "Military strength will increasingly be determined by technological superiority, effective utilisation of advanced systems and the ability to adapt to changing operational requirements, rather than the sheer quantity of weaponry, Defence Minister Rajnath Singh said on Monday, call",
+      "published_at": "Mon, 30 Nov 2026 23:48:18",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/indias-defence-2035-owning-the-technology-not-just-the-platform/",
+      "source_url": "https://bharatshakti.in/defence-minister-calls-for-drdo-overhaul-to-accelerate-rd/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_257015",
+      "id": "rss_472322",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_086829",
+      "id": "rss_877103",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Sarjak Container lines expands India network with Delhi office",
-      "summary": "Sarjak Container Lines (SCL), part of the Saksham Group, has expanded its presence in North and West India with new offices in New Delhi and Ahmedabad, strengthening its access to industrial and manufacturing centres across the country. The company has opened a full-fledged offic",
-      "published_at": "Mon, 30 Nov 2026 13:33:41",
+      "title": "DGCA clears My Freighter for Dangerous Goods transport",
+      "summary": "My Freighter, a Central Asian air cargo carrier and part of Centrum Holding, has received approval from India's Directorate General of Civil Aviation (DGCA) to transport dangerous goods to and from the country. The approval follows the introduction of India's new Aircraft (Carria",
+      "published_at": "Mon, 30 Nov 2026 17:29:22",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/shipping/sarjak-container-lines-expands-india-network-with-delhi-office-12852967",
+      "source_url": "https://www.itln.in/aviation/dgca-clears-my-freighter-for-dangerous-goods-transport-12853877",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_086829",
+      "id": "rss_877103",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Sarjak Container lines expands India network with Delhi office",
-      "summary": "Sarjak Container Lines (SCL), part of the Saksham Group, has expanded its presence in North and West India with new offices in New Delhi and Ahmedabad, strengthening its access to industrial and manufacturing centres across the country. The company has opened a full-fledged offic",
-      "published_at": "Mon, 30 Nov 2026 13:33:41",
+      "title": "DGCA clears My Freighter for Dangerous Goods transport",
+      "summary": "My Freighter, a Central Asian air cargo carrier and part of Centrum Holding, has received approval from India's Directorate General of Civil Aviation (DGCA) to transport dangerous goods to and from the country. The approval follows the introduction of India's new Aircraft (Carria",
+      "published_at": "Mon, 30 Nov 2026 17:29:22",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/shipping/sarjak-container-lines-expands-india-network-with-delhi-office-12852967",
+      "source_url": "https://www.itln.in/aviation/dgca-clears-my-freighter-for-dangerous-goods-transport-12853877",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_577716",
+      "id": "rss_198431",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India continues flight suspension to Saudi Arabia till Dec 31 amid West Asia tensions",
-      "summary": "Air India on Sunday announced the continuation of the suspension of its flights to and from Jeddah, Dammam and Riyadh in Saudi Arabia until December 31, 2026, in view of the prevailing hostile situation in West Asia.",
-      "published_at": "Mon, 30 Nov 2026 16:09:19",
+      "title": "Airlines&#039; grouping IATA seeks urgent govt intervention on Mumbai airport slots issue",
+      "summary": "IATA has requested the civil aviation ministry&#039;s intervention to resolve slot allocation issues at Mumbai airport. International carriers are concerned due to the shift of operations to Navi Mumbai airport.",
+      "published_at": "Mon, 30 Nov 2026 16:41:00",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/air-india-continues-flight-suspension-to-saudi-arabia-till-dec-31-amid-west-asia-tensions/136291784",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/airlines-grouping-iata-seeks-urgent-govt-intervention-on-mumbai-airport-slots-issue/136293155",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_864764",
+      "id": "rss_764556",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "summary": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "published_at": "27 Nov, 2026 +0530",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex I",
+      "summary": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Inc",
+      "published_at": "30 Nov, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_936798",
+      "id": "rss_073745",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
-      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
-      "published_at": "Tue, 21 Jul 2026 07:00:00",
+      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
+      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
+      "published_at": "Mon, 15 Jun 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_864764",
+      "id": "rss_764556",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "summary": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "published_at": "27 Nov, 2026 +0530",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex I",
+      "summary": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Inc",
+      "published_at": "30 Nov, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_864764",
+      "id": "rss_764556",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "summary": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "published_at": "27 Nov, 2026 +0530",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex I",
+      "summary": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Inc",
+      "published_at": "30 Nov, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_864764",
+      "id": "rss_764556",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "summary": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "published_at": "27 Nov, 2026 +0530",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex I",
+      "summary": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Inc",
+      "published_at": "30 Nov, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_864764",
+      "id": "rss_764556",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "summary": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
-      "published_at": "27 Nov, 2026 +0530",
+      "title": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex I",
+      "summary": "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Inc",
+      "published_at": "30 Nov, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_877110",
+      "id": "rss_750325",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "TCS: US green card programme suspension won't impact workforce strategy - Rediff.com",
-      "summary": "TCS: US green card programme suspension won't impact workforce strategy &nbsp;&nbsp; Rediff.com",
-      "published_at": "Fri, 09 Oct 2026 07:00:00",
+      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
+      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
+      "published_at": "Mon, 02 Feb 2026 08:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZXBsUEdKQkJVSmlCSFFiSWpjUjBJYjBRYXl6bTFBT2VCRDNNbFNNb0Vtd0N4MkZtWGY5MzBuYXRaU1NfanFGSFIyejFPR0FDQ05UbmJSLUpYblA3VnRXQmpVTkw4WVFaNGdlYy1qaXFzLTNvc3ZBZ0VWV2lmVVVadXdrSjQ2SmtqTnJtUmZKaDJZNVFmMDB5MWI4Zm9XVVZzRWIzaXNpOVRIdkE0TTE3WVhNNVdCM0pSZVBqNkh6Wm5oaEZLVTB1UHRSOGFIdHlrbEVHR3A4eWFqZC16ZFhN0gHiAUFVX3lxTFBzZFBtS2c3ZTNhTi1GcTk5U2VqLU1ZTjFvUDF6UkduOGdzXzRxd2pQcVdsSWU0UElhczhLc3daQkFuaWlGWkx2QkFsbi1ndkVGWWd5R21mMjBySnl2TU95VFRJTHZMYkxlOUhWYTkwUkt4SjZ3UGhjdDJlWDI0VEtDOXAxa29wcW5UU2IxbjJZRGJZOVRSclJ3NGc2VU1Ua3dnSlBsaHo4V2hXVS1veDBySzBVU0VfNjBNbEdKN2w4Q1JQclV2LXZHbzhVZmdzMUFVdjd6LUVVMXZ4T1J0VXFaWWc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_626118",
+      "id": "rss_477695",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Wardha (Maharashtra) by Bharti Airtel Limited",
-      "summary": "Consumer Education Workshop at Wardha (Maharashtra) by Bharti Airtel Limited nitinkumar Mon, 11/30/2026 - 17:45 Date Mon, 12/21/2026 - 12:00 District Wardha Division Consumer Affairs Date &amp; Time Mon, 12/21/2026 - 11:30 Programme Category CEW By TSP's Event Status In progress ",
-      "published_at": "Mon, 30 Nov 2026 12:15:37",
+      "title": "Consumer Education Workshop at Hooghly (West Bengal) by Vodafone Idea Limited",
+      "summary": "Consumer Education Workshop at Hooghly (West Bengal) by Vodafone Idea Limited nitinkumar Mon, 11/30/2026 - 17:59 Date Tue, 12/01/2026 - 12:00 District Hoogly Division Consumer Affairs Date &amp; Time Tue, 12/01/2026 - 10:00 Programme Category CEW By TSP's Event Status In progress",
+      "published_at": "Mon, 30 Nov 2026 12:29:29",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-wardha-maharashtra-bharti-airtel-limited",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-hooghly-west-bengal-vodafone-idea-limited",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_434326",
+      "id": "rss_530770",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_930646",
+      "id": "rss_688311",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_361686",
+      "id": "rss_423309",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_361686",
+      "id": "rss_423309",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_361686",
+      "id": "rss_423309",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_148044",
+      "id": "rss_346342",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC - ANI News",
-      "summary": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC &nbsp;&nbsp; ANI News",
-      "published_at": "Wed, 22 Jul 2026 07:00:00",
+      "title": "India's gems, jewellery exports dip 35 pc in March on West Asia conflict: GJEPC - ET Retail",
+      "summary": "India's gems, jewellery exports dip 35 pc in March on West Asia conflict: GJEPC &nbsp;&nbsp; ET Retail",
+      "published_at": "Wed, 15 Apr 2026 07:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkhHcllNM1RSTUJfODBYRE80YkZZVDltTU1xdTk4LTRndzZGMGUwVGYyMmp1NHRvaVFSX3pKRnNud3htVkZQWlFJWjgyVFo4VTFDUVpyU3JvYjA0azY2UDZ1ZHZtN1dTZEh6dThiTWZTLWNxbUxIZFZCQ25ic0RFVldUZWl6Sjd0NTJWcFZfUTBKVmpJTnZhZHg5N0lIM1pCNzlETkJmUmh6OGpWNUtYa3o4czFsRTJnRGNVUTZsZklOM0QzTEQzQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0FHZ1QwdWg4dndINjVDQVN0LXZ1LTFxZGNJSWZxQzczczNJMTRjc0lpNDh1Y3hvQTNlOUxOUmctUE5SYUVwbzZXTDJjYWo0VHhqUFp2LU9nSlhlN1J2bkVzWTEwMmNROFNkeHF3bGpHU1hveS1aQVdzcVFxcC11dkx1Xzg2eXk0YndWa0tDY1dvSXBLRi01Sm1TN0duU0ZxeXlBem1iUnVhNGpqN0JOelIxeERBbWhlNFRTaHdkcXlud1ZDazhDdktVUU52VnBYWEpVZHI1aUhVRjNLVE10YXhuUnBweG5qbjMySVRkQ3NhclXSAfgBQVVfeXFMTlZaaVZwOGYxYVlZWXBTenVVLUo2V1lYM0tJRVV6U2hJSFY5LUpZU2J5VWZsVkdrRUhkUmZUdXJSaGVOeG5sbmVSNnJfRVVzQ2xVOEJsYjlLNGdkdnl2Yk1lUjdsTFBkUlJ1Rms3UFM3bkF1Vk9KZ2kyaXJDVWJtZUdvOUNrU2E4X2VwOWt1d21JNWswWHVRUDFxVGpyTEd1YW91VmVxR3JyZXJCbnRYc3hXLUdqaE1ncjVfbGdmSEdsMUFkWm0teFBQLUxzUUNmQWs4MkZmeFRudXpTOWRCdHpSRmZiVUtYakJnai16X1lHSnU5MnV0Z2s?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_251821",
+      "id": "rss_891396",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_975418",
+      "id": "rss_229647",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_229284",
+      "id": "rss_730280",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_594130",
+      "id": "rss_697877",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "NISM-SEBI financial literacy quiz 2026 sees participation from over 4 lakh students",
-      "summary": "The NISM-SEBI National Financial Literacy Quiz 2026 attracted over 4 lakh students across India, with top undergraduate and postgraduate teams competing in the national finale. Winners received cash prizes of up to ₹1.5 lakh for promoting financial awareness.",
-      "published_at": "Mon, 30 Nov 2026 16:50:06",
+      "title": "17-year-old innovator develops VR-based system to help students overcome medical anxiety",
+      "summary": "Neev Kadari’s NeuroBridge combines virtual reality and EEG-based biofeedback to familiarise students with clinical procedures. The technology has been piloted in partner government schools, reaching around 6,000 students.",
+      "published_at": "Mon, 30 Nov 2026 20:09:43",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/nism-sebi-financial-literacy-quiz-2026-sees-participation-from-over-4-lakh-students/136293088",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/17-year-old-innovator-develops-vr-based-system-to-help-students-overcome-medical-anxiety/136299674",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
