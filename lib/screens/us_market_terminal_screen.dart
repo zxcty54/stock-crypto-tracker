@@ -6,6 +6,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 import '../widgets/us_stock_chart_viewer.dart';
 import '../services/us_paper_trading_service.dart';
+import '../data/us_stocks_catalog.dart';
 
 class UsMarketTerminalScreen extends StatefulWidget {
   const UsMarketTerminalScreen({super.key});
@@ -403,42 +404,73 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   }
 
   List<dynamic> _getActiveStockList() {
-    List<dynamic> baseList;
-    switch (_selectedTab) {
-      case 'GAINERS':
-        baseList = _gainers;
-        break;
-      case 'LOSERS':
-        baseList = _losers;
-        break;
-      case 'VOLUME':
-        baseList = _volumeShockers;
-        break;
-      case '52W_HIGH':
-        baseList = _highs52w;
-        break;
-      case '52W_LOW':
-        baseList = _lows52w;
-        break;
-      case 'MAG7':
-        baseList = _mag7;
-        break;
-      default:
-        baseList = _gainers;
-    }
-
     if (_searchQuery.trim().isEmpty) {
-      return baseList;
+      switch (_selectedTab) {
+        case 'GAINERS':
+          return _gainers;
+        case 'LOSERS':
+          return _losers;
+        case 'VOLUME':
+          return _volumeShockers;
+        case '52W_HIGH':
+          return _highs52w;
+        case '52W_LOW':
+          return _lows52w;
+        case 'MAG7':
+          return _mag7;
+        default:
+          return _gainers;
+      }
     }
 
     final q = _searchQuery.trim().toUpperCase();
-    final filtered = baseList.where((item) {
+    final Map<String, dynamic> combinedMap = {};
+
+    // 1. Search all screener categories first
+    final allScreener = [
+      ..._mag7,
+      ..._gainers,
+      ..._losers,
+      ..._volumeShockers,
+      ..._highs52w,
+      ..._lows52w,
+      ..._indices,
+    ];
+
+    for (final item in allScreener) {
       final s = (item['symbol'] ?? '').toString().toUpperCase();
       final n = (item['name'] ?? '').toString().toUpperCase();
-      return s.contains(q) || n.contains(q);
-    }).toList();
+      final sec = (item['sector'] ?? '').toString().toUpperCase();
 
-    return filtered;
+      if (s.contains(q) || n.contains(q) || sec.contains(q)) {
+        combinedMap[s] = item;
+      }
+    }
+
+    // 2. Search comprehensive US stock master catalog (100+ stocks)
+    for (final catItem in kUsStocksMasterCatalog) {
+      final s = catItem.symbol.toUpperCase();
+      final n = catItem.name.toUpperCase();
+      final sec = catItem.sector.toUpperCase();
+
+      if (s.contains(q) || n.contains(q) || sec.contains(q)) {
+        if (!combinedMap.containsKey(s)) {
+          combinedMap[s] = {
+            'symbol': catItem.symbol,
+            'name': catItem.name,
+            'price': catItem.defaultPrice,
+            'change': 0.0,
+            'change_pct': 0.0,
+            'day_high': catItem.defaultPrice * 1.015,
+            'day_low': catItem.defaultPrice * 0.985,
+            'prev_close': catItem.defaultPrice,
+            'sector': catItem.sector,
+          };
+        }
+      }
+    }
+
+    return combinedMap.values.toList();
   }
 
   Future<void> _searchTickerDirectly(String ticker) async {
@@ -850,15 +882,17 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
                   _buildSearchBar(),
                   const SizedBox(height: 12),
 
-                  // 3. Key US Indices Ticker Tape
-                  if (_indices.isNotEmpty) ...[
+                  // 3. Key US Indices Ticker Tape (Only when not searching)
+                  if (_searchQuery.trim().isEmpty && _indices.isNotEmpty) ...[
                     _buildIndicesCarousel(),
                     const SizedBox(height: 12),
                   ],
 
-                  // 4. Category Filter Tabs
-                  _buildCategoryTabs(),
-                  const SizedBox(height: 12),
+                  // 4. Category Filter Tabs (Only when not searching)
+                  if (_searchQuery.trim().isEmpty) ...[
+                    _buildCategoryTabs(),
+                    const SizedBox(height: 12),
+                  ],
 
                   // 5. Section Header
                   _buildSectionHeader(),
@@ -1031,7 +1065,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         },
         onSubmitted: (val) => _searchTickerDirectly(val),
         decoration: InputDecoration(
-          hintText: "Search US Tickers (NVDA, TSLA, PLTR, AMD, COIN)...",
+          hintText: "Search stock by name or ticker (Apple, Tesla, NVDA, Coin)...",
           hintStyle: const TextStyle(color: kTextMuted, fontSize: 11),
           prefixIcon: const Icon(Icons.search_rounded, color: kAccentCyan, size: 18),
           suffixIcon: _searchQuery.isNotEmpty
@@ -1182,7 +1216,11 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     String title = "TOP GAINERS TODAY";
     String subtitle = "US stocks with highest intraday percentage expansion";
 
-    if (_selectedTab == 'LOSERS') {
+    if (_searchQuery.trim().isNotEmpty) {
+      final count = _getActiveStockList().length;
+      title = "SEARCH RESULTS: ${_searchQuery.toUpperCase()} ($count)";
+      subtitle = "Matching stocks across Wall Street master catalog & live screeners";
+    } else if (_selectedTab == 'LOSERS') {
       title = "TOP LOSERS TODAY";
       subtitle = "US stocks under intense intraday distribution & selling pressure";
     } else if (_selectedTab == 'VOLUME') {
