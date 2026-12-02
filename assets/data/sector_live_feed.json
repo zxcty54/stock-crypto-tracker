@@ -1,20 +1,20 @@
 {
-  "last_updated": "02-Dec-2026 01:24 IST",
+  "last_updated": "02-Dec-2026 15:48 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_684167",
+      "id": "rss_119669",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "A deficit year: India must manage the shortage without losing the long game",
-      "summary": "For almost a decade, an Indian sugar mill&#8217;s numbers followed the same uncomfortable pattern. Every season the cane price went up, and every season the sugar price stayed where it was. The Fair and Remunerative Price (FRP) rose from Rs 230 per quintal in 2015-16 to Rs 355 pe",
-      "published_at": "Sun, 29 Nov 2026 10:26:17",
+      "title": "Brazil’s ethanol supply expected to grow 2.5% annually through 2036, with corn-based production gaining share",
+      "summary": "Brazil’s ethanol supply is projected to increase by an average of 2.5% annually between 2026 and 2036, with corn-based production expected to nearly double and account for around 40% of total supply by the end of the period, according to the country’s Energy Research Office (EPE)",
+      "published_at": "Wed, 02 Dec 2026 05:04:26",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/a-deficit-year-india-must-manage-the-shortage-without-losing-the-long-game/",
+      "source_url": "https://www.chinimandi.com/brazils-ethanol-supply-expected-to-grow-2-5-annually-through-2036-with-corn-based-production-gaining-share/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_485759",
+      "id": "rss_339036",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,18 +44,18 @@
       ]
     },
     {
-      "id": "rss_125154",
+      "id": "rss_824878",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 30.11.2026",
+      "title": "Tariff Structure as on 1st December 2026",
       "summary": "Sector news and market update from SEA India - Statistical Updates and Industry Posts.",
-      "published_at": "Mon, 30 Nov 2026 05:55:13",
+      "published_at": "Tue, 01 Dec 2026 04:30:00",
       "kya_dekhna_hai": "Cabinet NBS subsidy rates, gas pooling tariffs, international DAP prices.",
-      "source_url": "https://seaofindia.com/press-clips-30-11-2026/",
+      "source_url": "https://seaofindia.com/tariff-structure/",
       "key_tickers": [
         "COROMANDEL",
         "CHAMBLFERT",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_238290",
+      "id": "rss_640190",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hydrogen Hubs: Materializing India's aspirations for a decarbonized economy",
-      "summary": "India's hydrogen initiatives hold immense export potential, aiming to capture 10% of global green hydrogen demand by 2030",
-      "published_at": "Tue, 01 Dec 2026 00:00:00",
+      "title": "Archroma wins third consecutive EcoVadis Gold Rating with record score",
+      "summary": "The company is also advancing sustainable solutions for the textile, packaging, paper and coatings industries",
+      "published_at": "Wed, 02 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/hydrogen-hubs-materializing-indias-aspirations-for-a-decarbonized-economy-32858",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/sustainability/archroma-wins-third-consecutive-ecovadis-gold-rating-with-record-score-32872",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_125154",
+      "id": "rss_824878",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 30.11.2026",
+      "title": "Tariff Structure as on 1st December 2026",
       "summary": "Sector news and market update from SEA India - Statistical Updates and Industry Posts.",
-      "published_at": "Mon, 30 Nov 2026 05:55:13",
+      "published_at": "Tue, 01 Dec 2026 04:30:00",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-30-11-2026/",
+      "source_url": "https://seaofindia.com/tariff-structure/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_264528",
+      "id": "rss_500635",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_245708",
+      "id": "rss_037630",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_772806",
+      "id": "rss_630903",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_772806",
+      "id": "rss_630903",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_238290",
+      "id": "rss_640190",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hydrogen Hubs: Materializing India's aspirations for a decarbonized economy",
-      "summary": "India's hydrogen initiatives hold immense export potential, aiming to capture 10% of global green hydrogen demand by 2030",
-      "published_at": "Tue, 01 Dec 2026 00:00:00",
+      "title": "Archroma wins third consecutive EcoVadis Gold Rating with record score",
+      "summary": "The company is also advancing sustainable solutions for the textile, packaging, paper and coatings industries",
+      "published_at": "Wed, 02 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/hydrogen-hubs-materializing-indias-aspirations-for-a-decarbonized-economy-32858",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/sustainability/archroma-wins-third-consecutive-ecovadis-gold-rating-with-record-score-32872",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_364455",
+      "id": "rss_113951",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_291523",
+      "id": "rss_799488",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_616378",
+      "id": "rss_510001",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_289092",
+      "id": "rss_367754",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Compact AVoIP Transceiver Targets 4K60 Video Distribution",
-      "summary": "The new video distribution system offers low-latency technology and centralised management with encoder-decoder capabilities. Kramer has announced a new KDS-17 Lite &#8211; a 1G AV-over-IP (AVoIP) transceiver which is built to deliver visually lossless 4K60 video with 4:4:4 chrom",
-      "published_at": "Tue, 01 Dec 2026 06:53:49",
+      "title": "BPI-JC10 Integrates RISC-V Control For Robotic Joints",
+      "summary": "The BPI-JC10 robotic joint driver combines a RISC-V controller, dual magnetic encoders and CAN FD communication in a 60mm board. Banana Pi and Fortior Technology have teamed up to launch the BPI-JC10, an open-source motor driver built specifically for the tight spaces inside huma",
+      "published_at": "Wed, 02 Dec 2026 07:03:35",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/compact-avoip-transceiver-targets-4k60-video-distribution",
+      "source_url": "https://www.electronicsforu.com/news/bpi-jc10-integrates-risc-v-control-for-robotic-joints",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_419822",
+      "id": "rss_083231",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "Ministry of Coal - Website Updates",
-      "source_type": "GOVERNMENT",
-      "title": "Handbook On Sexual Harassment of Women at Workplace",
-      "summary": "Handbook On Sexual Harassment of Women at Workplace admin Mon, 11/30/2026 - 13:20 Attachment File 30-11-2026a-cti.pdf (1.79 MB) Public Information Category Citizen Charter Date Mon, 11/30/2026 - 12:00 - Fri, 11/30/2035 - 12:00 Is What's New On",
-      "published_at": "Mon, 30 Nov 2026 07:50:40",
+      "source_name": "ETEnergyworld - Renewable",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
+      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
+      "published_at": "Wed, 02 Dec 2026 11:12:42",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/public-information/citizen-charter/handbook-sexual-harassment-women-workplace",
+      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_419822",
+      "id": "rss_083231",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "Ministry of Coal - Website Updates",
-      "source_type": "GOVERNMENT",
-      "title": "Handbook On Sexual Harassment of Women at Workplace",
-      "summary": "Handbook On Sexual Harassment of Women at Workplace admin Mon, 11/30/2026 - 13:20 Attachment File 30-11-2026a-cti.pdf (1.79 MB) Public Information Category Citizen Charter Date Mon, 11/30/2026 - 12:00 - Fri, 11/30/2035 - 12:00 Is What's New On",
-      "published_at": "Mon, 30 Nov 2026 07:50:40",
+      "source_name": "ETEnergyworld - Renewable",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
+      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
+      "published_at": "Wed, 02 Dec 2026 11:12:42",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/public-information/citizen-charter/handbook-sexual-harassment-women-workplace",
+      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_419822",
+      "id": "rss_083231",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "Ministry of Coal - Website Updates",
-      "source_type": "GOVERNMENT",
-      "title": "Handbook On Sexual Harassment of Women at Workplace",
-      "summary": "Handbook On Sexual Harassment of Women at Workplace admin Mon, 11/30/2026 - 13:20 Attachment File 30-11-2026a-cti.pdf (1.79 MB) Public Information Category Citizen Charter Date Mon, 11/30/2026 - 12:00 - Fri, 11/30/2035 - 12:00 Is What's New On",
-      "published_at": "Mon, 30 Nov 2026 07:50:40",
+      "source_name": "ETEnergyworld - Renewable",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
+      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
+      "published_at": "Wed, 02 Dec 2026 11:12:42",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/public-information/citizen-charter/handbook-sexual-harassment-women-workplace",
+      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_419822",
+      "id": "rss_083231",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "Ministry of Coal - Website Updates",
-      "source_type": "GOVERNMENT",
-      "title": "Handbook On Sexual Harassment of Women at Workplace",
-      "summary": "Handbook On Sexual Harassment of Women at Workplace admin Mon, 11/30/2026 - 13:20 Attachment File 30-11-2026a-cti.pdf (1.79 MB) Public Information Category Citizen Charter Date Mon, 11/30/2026 - 12:00 - Fri, 11/30/2035 - 12:00 Is What's New On",
-      "published_at": "Mon, 30 Nov 2026 07:50:40",
+      "source_name": "ETEnergyworld - Renewable",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
+      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
+      "published_at": "Wed, 02 Dec 2026 11:12:42",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/public-information/citizen-charter/handbook-sexual-harassment-women-workplace",
+      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_496996",
+      "id": "rss_123851",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Groundwater levels fall across 9 blocks in and around Bhubaneswar, Cuttack",
-      "summary": "Balipatna recorded a decline of 1.69 metres, followed by Begunia at 1.62 metres, Pipili at 0.97 metres, Balianta at 0.89 metres, Cuttack Sadar at 0.45 metres and Barang at 0.39 metres.",
-      "published_at": "Fri, 27 Nov 2026 20:03:53",
+      "title": "Tamil Nadu government approves ₹1,075 crore for revamping 33 water supply schemes across 20 districts",
+      "summary": "The Tamil Nadu government has approved the revamping of 33 water supply schemes across 20 districts. An estimated expenditure of ₹1,075.94 crore has been allocated to upgrade these combined schemes.",
+      "published_at": "Tue, 01 Dec 2026 16:11:58",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/groundwater-levels-fall-across-9-blocks-in-and-around-bhubaneswar-cuttack/136225581",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/tamil-nadu-government-approves-1075-crore-for-revamping-33-water-supply-schemes-across-20-districts/136325100",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_955240",
+      "id": "rss_741056",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "NCRTC invites bids for commercial development above Anand Vihar Namo Bharat Station",
-      "summary": "The National Capital Region Transport Corporation (NCRTC) has invited bids for an air-rights property development project at Anand&#8230; The post NCRTC invites bids for commercial development above Anand Vihar Namo Bharat Station appeared first on Rail Analysis India .",
-      "published_at": "Tue, 01 Dec 2026 09:12:10",
+      "title": "CMRL achieves TBM Siruvani tunnel breakthrough on Corridor-3 between Royapettah and Thousand Lights stations",
+      "summary": "Chennai Metro Rail Limited (CMRL) has achieved a major tunnelling milestone in Phase-2, with Tunnel Boring Machine (TBM)&#8230; The post CMRL achieves TBM Siruvani tunnel breakthrough on Corridor-3 between Royapettah and Thousand Lights stations appeared first on Rail Analysis In",
+      "published_at": "Wed, 02 Dec 2026 07:18:23",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rrts/ncrtc-invites-bids-for-commercial-development-above-anand-vihar-namo-bharat-station/",
+      "source_url": "https://railanalysis.in/metro/cmrl-achieves-tbm-siruvani-tunnel-breakthrough-on-corridor-3-between-royapettah-and-thousand-lights-stations/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_987446",
+      "id": "rss_028021",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India’s Defence Manufacturing Ambitions: Strategic Partnerships Key To Global Supply Chain Integration",
-      "summary": "India’s ambition to become a global defence manufacturing hub will depend on its ability to move beyond domestic production and become an integral part of international defence supply chains. This was the key takeaway from the inaugural panel discussion, titled India as a Global ",
-      "published_at": "Tue, 01 Dec 2026 14:14:08",
+      "title": "AI and Autonomy to Reshape Warfare, Says Air Chief",
+      "summary": "Multi-domain operations, artificial intelligence, autonomous systems and resilient military networks will shape the future of warfare, Chief of the Air Staff Air Chief Marshal Ashutosh Dixit said in his keynote address on the second day of the BharatShakti Indian Defence Conclave",
+      "published_at": "Wed, 02 Dec 2026 07:39:05",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/indias-defence-manufacturing-ambitions-strategic-partnerships-key-to-global-supply-chain-integration/",
+      "source_url": "https://bharatshakti.in/ai-and-autonomy-to-reshape-warfare-says-air-chief/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_878269",
+      "id": "rss_696072",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_318758",
+      "id": "rss_057296",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_318758",
+      "id": "rss_057296",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_215111",
+      "id": "rss_096757",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India weighs easing airport access as delays hurt aircraft repair firms",
-      "summary": "India is considering requests from the aircraft repair industry to speed up security clearances for airport access for foreign inspectors and technicians amid concerns the current process is causing the sector to lose out to overseas businesses.",
-      "published_at": "Tue, 01 Dec 2026 12:03:11",
+      "title": "Singapore Airlines greenlights up to ₹8,700 crore investment in Air India",
+      "summary": "The investment forms part of Air India&#039;s proposed ₹30,000 crore equity fundraising from shareholders Tata Sons and Singapore Airlines.",
+      "published_at": "Wed, 02 Dec 2026 12:06:33",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/india-weighs-easing-airport-access-as-delays-hurt-aircraft-repair-firms/136316559",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/singapore-airlines-greenlights-up-to-8700-crore-investment-in-air-india/136362487",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_073303",
+      "id": "rss_471942",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_943501",
+      "id": "rss_143241",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
-      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
-      "published_at": "Mon, 15 Jun 2026 07:00:00",
+      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
+      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
+      "published_at": "Tue, 21 Jul 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_073303",
+      "id": "rss_471942",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_073303",
+      "id": "rss_471942",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_073303",
+      "id": "rss_471942",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_073303",
+      "id": "rss_471942",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_458227",
+      "id": "rss_831229",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
-      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
-      "published_at": "Mon, 02 Feb 2026 08:00:00",
+      "title": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News - Kotak Neo",
+      "summary": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News &nbsp;&nbsp; Kotak Neo",
+      "published_at": "Fri, 09 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdVc5VW9YYnh1enphWXNaNlR0MXUteUhmZmprNmx0Y0pqUC0zYzAydU1CVlVJdmoyT05wRkdEMzMtQVRpNC1qSmMyQngwQzE4NGdlclduWEpEbUNTNmdHUlRxd0Q?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_201800",
+      "id": "rss_035480",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Manendragarh (Chhattisgarh) by SAMARPIT Centre for Poverty Alleviation and Social Research",
-      "summary": "Consumer Awareness Program at Manendragarh (Chhattisgarh) by SAMARPIT Centre for Poverty Alleviation and Social Research nitinkumar Tue, 12/01/2026 - 18:28 Date Wed, 12/16/2026 - 12:00 District Manendragarh Division Consumer Affairs Date &amp; Time Wed, 12/16/2026 - 11:30 Program",
-      "published_at": "Tue, 01 Dec 2026 12:58:41",
+      "title": "TRAI releases Telecom Subscription Data as on October 2026",
+      "summary": "TRAI releases Telecom Subscription Data as on October 2026 nitinkumar Wed, 12/02/2026 - 13:00 File Press Release No. 166 (6.06 MB) Date Wed, 12/02/2026 - 12:00",
+      "published_at": "Wed, 02 Dec 2026 07:30:03",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-manendragarh-chhattisgarh-samarpit-centre-poverty",
+      "source_url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_536053",
+      "id": "rss_349526",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Merck names global commercial lead Gozde Gulluoglu as new India MD",
-      "summary": "Gulluoglu has over 20 years of leadership experience. Prior to this, she served as Merck’s, global commercial lead. and also headed the company&#039;s Hungary and Turkey cluster as managing director.",
-      "published_at": "Tue, 01 Dec 2026 16:47:12",
+      "title": "AbbVie to move psychedelic depression drug to late-stage trial after mixed data",
+      "summary": "Scotiabank analyst Louise Chen described the data as &quot;mixed&quot; and said the &quot;first cohort achieved statistical significance while high dose ​of second cohort did not.&quot;",
+      "published_at": "Wed, 02 Dec 2026 09:58:57",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/merck-names-global-commercial-lead-gozde-gulluoglu-as-new-india-md/136327652",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/research-and-development/abbvie-to-move-psychedelic-depression-drug-to-late-stage-trial-after-mixed-data/136358391",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_585020",
+      "id": "rss_762492",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Intuitive to set up first India manufacturing plant in Tamil Nadu",
-      "summary": "Intuitive has proposed to invest more than Rs 820 crore over five years in the facility. In the initial phase, the facility will manufacture its most advanced da Vinci 5 systems which have been used for more than 22 million procedures performed to date across 70 countries. it add",
-      "published_at": "Mon, 30 Nov 2026 15:54:13",
+      "title": "Integris Medtech to float ₹1,113 cr IPO on Dec 4, price band set at ₹450-473",
+      "summary": "The public offering comprises a fresh issue of up to Rs 600 crore, while the remaining portion will be raised through an OFS of up to 1.08 crore equity shares by promoter selling shareholder Evercure Holdings, valued at around ₹513 crore at the upper end of the price band.",
+      "published_at": "Tue, 01 Dec 2026 07:52:27",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/intuitive-to-set-up-first-india-manufacturing-plant-in-tamil-nadu/136291271",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/integris-medtech-to-float-1113-cr-ipo-on-dec-4-price-band-set-at-450-473/136311512",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_225096",
+      "id": "rss_908889",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple to expand India retail footprint with first Hyderabad store on December 10",
-      "summary": "Apple is set to launch its first retail store in Hyderabad, Telangana, on December 10. This new location, named Apple Kukatpally, will be situated at Lake Shore-Y Junction Mall. With this opening, Apple will have a total of seven retail stores across India. The store aims to prov",
-      "published_at": "Thu, 26 Nov 2026 12:57:34",
+      "title": "Urban Company enters air conditioner market with Native",
+      "summary": "The range includes smart features such as real-time gas-level and energy monitoring through an app, voice control and a remote that senses the temperature where the user is sitting. Select models also include a built-in HEPA H13 air purifier. Urban Company said the ACs were devel",
+      "published_at": "Thu, 26 Nov 2026 16:22:45",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-to-expand-india-retail-footprint-with-first-hyderabad-store-on-december-10/136182751",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/urban-company-enters-air-conditioner-market-with-native/136188508",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_225096",
+      "id": "rss_908889",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple to expand India retail footprint with first Hyderabad store on December 10",
-      "summary": "Apple is set to launch its first retail store in Hyderabad, Telangana, on December 10. This new location, named Apple Kukatpally, will be situated at Lake Shore-Y Junction Mall. With this opening, Apple will have a total of seven retail stores across India. The store aims to prov",
-      "published_at": "Thu, 26 Nov 2026 12:57:34",
+      "title": "Urban Company enters air conditioner market with Native",
+      "summary": "The range includes smart features such as real-time gas-level and energy monitoring through an app, voice control and a remote that senses the temperature where the user is sitting. Select models also include a built-in HEPA H13 air purifier. Urban Company said the ACs were devel",
+      "published_at": "Thu, 26 Nov 2026 16:22:45",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-to-expand-india-retail-footprint-with-first-hyderabad-store-on-december-10/136182751",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/urban-company-enters-air-conditioner-market-with-native/136188508",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_225096",
+      "id": "rss_908889",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple to expand India retail footprint with first Hyderabad store on December 10",
-      "summary": "Apple is set to launch its first retail store in Hyderabad, Telangana, on December 10. This new location, named Apple Kukatpally, will be situated at Lake Shore-Y Junction Mall. With this opening, Apple will have a total of seven retail stores across India. The store aims to prov",
-      "published_at": "Thu, 26 Nov 2026 12:57:34",
+      "title": "Urban Company enters air conditioner market with Native",
+      "summary": "The range includes smart features such as real-time gas-level and energy monitoring through an app, voice control and a remote that senses the temperature where the user is sitting. Select models also include a built-in HEPA H13 air purifier. Urban Company said the ACs were devel",
+      "published_at": "Thu, 26 Nov 2026 16:22:45",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-to-expand-india-retail-footprint-with-first-hyderabad-store-on-december-10/136182751",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/urban-company-enters-air-conditioner-market-with-native/136188508",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_741844",
+      "id": "rss_901650",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_426796",
+      "id": "rss_568327",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_179025",
+      "id": "rss_046602",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Has the Logo Left the Haveli?",
-      "summary": "Branding is at a crossroads, as many logos today are seen as devoid of depth, searching instead for a sleek, modern look. Research shows that logos that resonate with deeper meanings resonate more with consumers. Gen Z, in particular, craves brands that offer personal relevance. ",
-      "published_at": "Tue, 01 Dec 2026 08:46:42",
+      "title": "India Didn’t Play GTA VI. It Watched. 5 Lessons for Brands",
+      "summary": "Rockstar Games sold no ad slots. Smart brands got in anyway, says Tushaar Garg",
+      "published_at": "Wed, 02 Dec 2026 07:57:49",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/has-the-logo-left-the-haveli/136305133",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/india-didnt-play-gta-vi-it-watched-5-lessons-for-brands/136345319",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_291583",
+      "id": "rss_505692",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "India's flexi staffing surges 2.6% in Q1 FY27: Report - ETHRWorld.com",
-      "summary": "India's flexi staffing surges 2.6% in Q1 FY27: Report &nbsp;&nbsp; ETHRWorld.com",
-      "published_at": "Thu, 08 Oct 2026 07:00:00",
+      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
+      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
+      "published_at": "Wed, 10 Jun 2026 07:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTnZQaEpNNHRwbTNUV2FIalJZYkswb2FzNnhwdkpiYU4tdE56TzkydHY1emtneF9HOEtOMWw2RThjc3RwOEdxRHVvaFJQTXFKQ041LS10M3BmMG5uNUFqZ0JBV1pXVHdlaDM3MnR0T0dSTVg0QlBGQlhaeEl2a0tndERNMUgwN19KLWktRnplRGJRUlNDcUJZT09sTUlNVkpoZkt0eDNQSmTSAa4BQVVfeXFMTjZPenhTSlZvZXNZdS00dVBHSGtRNnB5N0xTcFJPNjlkdk5jTlBvMkZlczRQRkxaUkF3U2pNR1I0Nm1YSFVZRGktdUhoMDBFRkRyX3NHU0UwRWNlSDRJTG43cFJ0Ti1qUEJyRTBEN1BvaXVlME1aV3NxX3U0R0JDNFRuZjJXRG54QTZwbm9BZFlZSUl3ekk4aXBQVjEtZjNhaUNzWEVmcFFFMENOUzd3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_964102",
+      "id": "rss_220925",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "PhysicsWallah expands higher-ed play with 30% stake in College Vidya, 51% in TeamLease EdTech",
-      "summary": "The acquisitions mark PW&#039;s deeper push into online higher education, adding student admissions, university programme management and corporate learning capabilities as it targets becoming one of India&#039;s largest online degree players by FY30.",
-      "published_at": "Wed, 02 Dec 2026 00:05:15",
+      "title": "Bengal to transfer 215 teachers from zero-enrolment schools amid staff shortage",
+      "summary": "West Bengal has ordered the reallocation of 215 assistant teachers from zero-enrolment schools to institutions facing staff shortages. The move is part of a teacher rationalisation drive, following data that identified 4,133 zero-enrolment schools across the state.",
+      "published_at": "Wed, 02 Dec 2026 12:12:38",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/edutech/physicswallah-expands-higher-ed-play-with-30-stake-in-college-vidya-51-in-teamlease-edtech/136345252",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/bengal-to-transfer-215-teachers-from-zero-enrolment-schools-amid-staff-shortage/136362221",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
