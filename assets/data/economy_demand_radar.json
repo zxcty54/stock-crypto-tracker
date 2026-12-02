@@ -1,16 +1,16 @@
 {
   "title": "Indian Economy Physical Demand Radar",
   "description": "Ground-truth physical activity telemetry from DPIIT 8-Core, Major Ports, Fuel Freight, and FASTag mapped to Sector Demand and Equities.",
-  "last_updated": "2026-12-02 16:49:57 IST",
+  "last_updated": "2026-12-02 16:59:08 IST",
   "economy_headline": {
     "core_infra_growth_pct": 10.9,
     "port_cargo_growth_pct": 10.17,
     "diesel_freight_growth_pct": 12.0,
     "fastag_toll_growth_pct": 8.5,
     "verdict": "BROAD-BASED PHYSICAL EXPANSION",
-    "momentum_score": 88,
-    "momentum_label": "HIGH INDUSTRIAL PULSE",
-    "headline_summary": "India Core Infrastructure & Ground Logistics Expand at +10.1% YoY Pace"
+    "momentum_score": 92,
+    "momentum_label": "PEAK INDUSTRIAL PULSE",
+    "headline_summary": "India Ground Freight & Core Infra Expand at +10.9% YoY Pace"
   },
   "telemetry_modules": {
     "dpiit_eight_core": {
@@ -211,7 +211,7 @@
           "thesis": "3PL supply chain logistics and integrated cargo movement peer"
         }
       ],
-      "macro_correlation_note": "Diesel consumption surged +12.0% YoY; NETC FASTag toll collections rose +8.5% YoY to ₹5840 Cr."
+      "macro_correlation_note": "HSD diesel consumption +12.0% YoY alongside FASTag tolls at +8.5% YoY (₹5,840 Cr); indicates robust cross-border trucking velocity."
     },
     {
       "sector": "Power Generation & Capital Goods",
@@ -254,7 +254,7 @@
           "thesis": "Industrial HT/LT power cables and transmission equipment peer"
         }
       ],
-      "macro_correlation_note": "Electricity generation spiked +11.4% YoY alongside +10.7% YoY growth in domestic coal dispatch."
+      "macro_correlation_note": "Electricity surges +11.4% YoY paired with Coal dispatch up +10.7% YoY; points to high-capacity thermal plant utilization and factory electrification."
     },
     {
       "sector": "Infrastructure & Cement Construction",
@@ -297,7 +297,7 @@
           "thesis": "National highway EPC and road construction contractor peer"
         }
       ],
-      "macro_correlation_note": "Cement output grew +9.8% YoY while Bitumen road capex expanded +16.5% YoY."
+      "macro_correlation_note": "Cement production expands +9.8% YoY with Bitumen road capex up +16.5% YoY; confirms heavy state and private civil execution."
     },
     {
       "sector": "Port Logistics & Maritime Trade",
@@ -340,7 +340,7 @@
           "thesis": "Global LCL container consolidation and multi-modal logistics peer"
         }
       ],
-      "macro_correlation_note": "IPA major ports total cargo volume reached 566.4 MMT (+10.17% YoY) with containers up +8.51%."
+      "macro_correlation_note": "Major ports cargo hits 566.4 MMT (+10.17% YoY) and containers climb +8.51% YoY; signals strong external trade throughput."
     },
     {
       "sector": "Steel & Metals Fabrication",
@@ -383,7 +383,7 @@
           "thesis": "Public sector long products and railway track infrastructure peer"
         }
       ],
-      "macro_correlation_note": "Finished steel production maintained steady momentum at +4.9% YoY driven by domestic consumption."
+      "macro_correlation_note": "Steel output prints +4.9% YoY; reflects steady structural fabrication demand supporting ongoing heavy industrial capex."
     },
     {
       "sector": "Fertilizers & Agro-Chemicals",
@@ -411,7 +411,7 @@
           "thesis": "Urea production and domestic crop protection peer"
         }
       ],
-      "macro_correlation_note": "Rabi nutrient application steady; domestic urea offtake tracking seasonal inventory norms."
+      "macro_correlation_note": "Rabi nutrient off-take stabilizes seasonal inventory drawdown; wholesale dealer pipelines remain structurally balanced."
     },
     {
       "sector": "Upstream Crude Oil & Gas",
@@ -444,7 +444,7 @@
           "thesis": "North-east domestic oil exploration and refining subsidiary peer"
         }
       ],
-      "macro_correlation_note": "Refinery throughput tracking strong petroleum demand; domestic gas off-take remains resilient."
+      "macro_correlation_note": "Refinery throughput tracks domestic HSD/petrol demand elasticity; upstream margins driven by robust domestic transportation fuel intake."
     }
   ]
 }
