@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 17:09:09 IST",
+  "timestamp": "2026-12-02 17:12:56 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": null,
@@ -19,7 +19,7 @@
     "ppac_petroleum_icr": {
       "title": " Industry Consumption Report",
       "pdf_url": "https://ppac.gov.in/download.php?file=menu/1795436709_ICR_Oct26.pdf",
-      "local_path": null
+      "local_path": "downloaded_macro_pdfs/PPAC_Petroleum_Consumption_Latest.pdf"
     },
     "netc_fastag": {
       "title": "NETC FASTag Monthly Product Statistics",
