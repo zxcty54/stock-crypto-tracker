@@ -7,6 +7,7 @@ import 'economy_demand_radar_screen.dart';
 import 'institutional_internals_radar_screen.dart';
 import 'company_intelligence_screen.dart';
 import 'stock_delivery_history_screen.dart';
+import 'us_market_terminal_screen.dart';
 import '../widgets/macro_research_desk_view.dart';
 
 class GlobalEconomyRadarScreen extends StatefulWidget {
@@ -286,6 +287,19 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
                     color: kAccentCyan, size: 20),
             tooltip: "Refresh Global Telemetry",
             onPressed: _isSyncing ? null : () => _loadDataset(isRefresh: true),
+          ),
+          IconButton(
+            icon: const Icon(Icons.candlestick_chart_rounded,
+                color: Color(0xFF00E5FF), size: 20),
+            tooltip: "Switch to US Market Terminal & Live Charts",
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const UsMarketTerminalScreen(),
+                ),
+              );
+            },
           ),
           IconButton(
             icon: const Icon(Icons.account_balance_rounded,

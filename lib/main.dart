@@ -18,6 +18,7 @@ import 'screens/global_economy_radar_screen.dart'; // 🌍 Global Economy Radar
 import 'screens/institutional_internals_radar_screen.dart'; // 🏛️ Institutional & Risk Radar
 import 'screens/sector_sources_directory_screen.dart'; // 🏭 47 Sectors & Sources Hub
 import 'screens/ipo_radar_screen.dart'; // 🚀 NSE Mainboard IPO Radar
+import 'screens/us_market_terminal_screen.dart'; // 🇺🇸 US Market Screener & Interactive Charts
 import 'widgets/legal_disclaimer_dialog.dart';
 import 'widgets/create_chart_post_sheet.dart';
 import 'services/auth_service.dart';
@@ -228,6 +229,41 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           ),
           Row(
             children: [
+              InkWell(
+                onTap: () {
+                  HapticFeedback.selectionClick();
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const UsMarketTerminalScreen(),
+                    ),
+                  );
+                },
+                borderRadius: BorderRadius.circular(6),
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 4),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF00E5FF).withOpacity(0.12),
+                    borderRadius: BorderRadius.circular(6),
+                    border: Border.all(color: const Color(0xFF00E5FF).withOpacity(0.35)),
+                  ),
+                  child: Row(
+                    children: const [
+                      Text("🇺🇸", style: TextStyle(fontSize: 10)),
+                      SizedBox(width: 4),
+                      Text(
+                        'US MKT',
+                        style: TextStyle(
+                          color: Color(0xFF00E5FF),
+                          fontSize: 8.5,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(width: 6),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                 decoration: BoxDecoration(
@@ -386,6 +422,21 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                   context,
                   MaterialPageRoute(
                     builder: (_) => const GlobalEconomyRadarScreen(),
+                  ),
+                );
+              },
+            ),
+            _drawerTile(
+              icon: Icons.candlestick_chart_rounded,
+              title: 'US Market Terminal & Live Charts',
+              subtitle: 'Yahoo Finance Free Real-Time Screener & Interactive OHLC',
+              isHighlight: true,
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const UsMarketTerminalScreen(),
                   ),
                 );
               },

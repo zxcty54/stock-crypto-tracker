@@ -54,6 +54,10 @@ import '../widgets/global_economy_preview_card.dart';
 import 'global_economy_radar_screen.dart';
 import 'institutional_internals_radar_screen.dart';
 
+// 🇺🇸 US Market Screener & Live Chart Terminal
+import '../widgets/us_market_preview_card.dart';
+import 'us_market_terminal_screen.dart';
+
 class NewsScreen extends StatefulWidget {
   const NewsScreen({super.key});
 
@@ -914,6 +918,11 @@ class _NewsScreenState extends State<NewsScreen> with AutomaticKeepAliveClientMi
               // 🌍 7B. GLOBAL ECONOMY RADAR ENTRY BANNER (Pressure vs Expansion across Superpowers)
               const SliverToBoxAdapter(
                 child: GlobalEconomyPreviewCard(),
+              ),
+
+              // 🇺🇸 7B-2. US MARKET TERMINAL (Yahoo Finance Real-Time Screener & Interactive OHLC Charts)
+              const SliverToBoxAdapter(
+                child: UsMarketPreviewCard(),
               ),
 
               // 🏛️ 7C. INSTITUTIONAL FLOWS & MARKET RISK RADAR ENTRY BANNER
