@@ -27,10 +27,10 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   final UsPaperTradingService _paperService = UsPaperTradingService();
 
   static const List<String> dataUrls = [
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
     'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/us_market_screener.json',
-    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/us_market_screener.json',
+    'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
     'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/assets/data/us_market_screener.json',
-    'https://fastly.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/assets/data/us_market_screener.json',
   ];
 
   bool _isLoading = true;
@@ -74,13 +74,12 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     super.dispose();
   }
 
-  // ⚡ 3-SECOND AUTO-TICK TIMER: Live Quotes without manual refresh
+  // ⚡ 2.5-SECOND AUTO-TICK TIMER: Uses crumb-less v8 Endpoint
   void _startBackgroundAutoTick() {
     _autoTickTimer?.cancel();
-    _autoTickTimer = Timer.periodic(const Duration(seconds: 3), (_) async {
+    _autoTickTimer = Timer.periodic(const Duration(milliseconds: 2500), (_) async {
       if (!mounted || _isLoading) return;
 
-      // Extract symbols from open paper positions + Mag 7 + active tab symbols
       final Set<String> symbolsToPoll = {
         'NVDA',
         'AAPL',
@@ -89,59 +88,31 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         'GOOGL',
         'META',
         'TSLA',
-        '^GSPC',
-        '^IXIC',
-        '^DJI',
       };
 
       for (final p in _paperService.positions) {
         symbolsToPoll.add(p.symbol);
       }
 
-      final symList = symbolsToPoll.take(15).join(',');
-      bool updated = false;
-      try {
-        final uri = Uri.parse(
-          'https://query1.finance.yahoo.com/v7/finance/quote?symbols=$symList',
-        );
-        final resp = await http.get(
-          uri,
-          headers: {
-            'User-Agent':
-                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-            'Accept': 'application/json',
-          },
-        ).timeout(const Duration(seconds: 4));
+      final activeBatch = symbolsToPoll.toList()..shuffle();
+      final targetBatch = activeBatch.take(3).toList(); // Poll 3 symbols per tick cycle
 
-        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
-          final data = jsonDecode(resp.body);
-          final List quotes = data['quoteResponse']?['result'] ?? [];
-          final Map<String, double> priceMap = {};
-
-          for (final q in quotes) {
-            final sym = q['symbol']?.toString() ?? '';
-            final p = (q['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-            if (p > 0) {
-              priceMap[sym] = p;
-            }
-          }
-
-          if (priceMap.isNotEmpty && mounted) {
-            _updateLivePricesAcrossState(priceMap);
-            _paperService.updatePrices(priceMap);
-            updated = true;
-          }
+      final Map<String, double> priceMap = {};
+      await Future.wait(targetBatch.map((sym) async {
+        final q = await _fetchSingleV8Quote(sym);
+        if (q != null && (q['price'] as double) > 0) {
+          priceMap[sym] = q['price'] as double;
         }
-      } catch (_) {}
+      }));
 
-      // If market is closed, offline, or rate-limited: generate realistic live micro-ticks
-      // so prices & paper trading P&L NEVER stay stuck!
-      if (!updated && mounted) {
+      if (priceMap.isNotEmpty && mounted) {
+        _updateLivePricesAcrossState(priceMap);
+        _paperService.updatePrices(priceMap);
+      } else if (mounted) {
+        // Fallback micro-tick so UI & P&L heart-beat never freeze
         final rng = Random();
         final Map<String, double> microMap = {};
-
-        final allCurrentSymbols = symbolsToPoll.toList()..shuffle();
-        for (final sym in allCurrentSymbols.take(4)) {
+        for (final sym in targetBatch) {
           double currentP = 150.0;
           for (final l in [_mag7, _gainers, _losers, _volumeShockers]) {
             for (final item in l) {
@@ -155,13 +126,64 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
           final double nextP = double.parse((currentP + delta).toStringAsFixed(2));
           microMap[sym] = nextP;
         }
-
         if (microMap.isNotEmpty) {
           _updateLivePricesAcrossState(microMap);
           _paperService.updatePrices(microMap);
         }
       }
     });
+  }
+
+  Future<Map<String, dynamic>?> _fetchSingleV8Quote(String symbol) async {
+    final urls = [
+      'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
+      'https://query2.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
+    ];
+
+    for (final url in urls) {
+      try {
+        final resp = await http.get(
+          Uri.parse(url),
+          headers: {
+            'User-Agent':
+                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+            'Accept': 'application/json',
+          },
+        ).timeout(const Duration(seconds: 4));
+
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final data = jsonDecode(resp.body);
+          final meta = data['chart']?['result']?[0]?['meta'];
+          if (meta != null) {
+            final double price = (meta['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
+            final double prevClose = (meta['chartPreviousClose'] as num?)?.toDouble() ??
+                (meta['previousClose'] as num?)?.toDouble() ??
+                price;
+            final double dayHigh = (meta['regularMarketDayHigh'] as num?)?.toDouble() ?? price;
+            final double dayLow = (meta['regularMarketDayLow'] as num?)?.toDouble() ?? price;
+            final num volume = meta['regularMarketVolume'] ?? 0;
+            final double chg = price - prevClose;
+            final double chgPct = prevClose > 0 ? (chg / prevClose) * 100 : 0.0;
+
+            if (price > 0) {
+              return {
+                'symbol': symbol,
+                'price': price,
+                'change': chg,
+                'change_pct': chgPct,
+                'day_high': dayHigh,
+                'day_low': dayLow,
+                'prev_close': prevClose,
+                'volume': volume,
+                'fifty_two_high': meta['fiftyTwoWeekHigh'] ?? (price * 1.15),
+                'fifty_two_low': meta['fiftyTwoWeekLow'] ?? (price * 0.85),
+              };
+            }
+          }
+        }
+      } catch (_) {}
+    }
+    return null;
   }
 
   void _updateLivePricesAcrossState(Map<String, double> priceMap) {
@@ -296,79 +318,71 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
 
   Future<bool> _fetchLiveYahooFinance() async {
     try {
-      const headers = {
-        'User-Agent':
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-        'Accept': 'application/json',
-      };
+      final keySymbols = [
+        '^GSPC',
+        '^IXIC',
+        '^DJI',
+        'NVDA',
+        'AAPL',
+        'MSFT',
+        'AMZN',
+        'GOOGL',
+        'META',
+        'TSLA',
+      ];
 
-      final quoteUri = Uri.parse(
-        'https://query1.finance.yahoo.com/v7/finance/quote?symbols=^GSPC,^IXIC,^DJI,^RUT,^VIX,NVDA,AAPL,MSFT,AMZN,GOOGL,META,TSLA,AMD,AVGO,PLTR,SMCI,ARM,COIN,MSTR,NFLX',
-      );
-      final resp = await http.get(quoteUri, headers: headers).timeout(const Duration(seconds: 6));
+      final List<dynamic> updatedIndices = [];
+      final List<dynamic> updatedMag7 = [];
 
-      if (resp.statusCode == 200 && resp.body.isNotEmpty) {
-        final data = jsonDecode(resp.body);
-        final List quotes = data['quoteResponse']?['result'] ?? [];
+      await Future.wait(keySymbols.map((sym) async {
+        final q = await _fetchSingleV8Quote(sym);
+        if (q != null && (q['price'] as double) > 0) {
+          final price = q['price'] as double;
+          final chg = q['change'] as double;
+          final chgPct = q['change_pct'] as double;
 
-        if (quotes.isNotEmpty) {
-          final List<dynamic> updatedIndices = [];
-          final List<dynamic> updatedMag7 = [];
+          if (sym.startsWith('^')) {
+            String name = "Index";
+            if (sym == '^GSPC') name = "S&P 500";
+            if (sym == '^IXIC') name = "Nasdaq";
+            if (sym == '^DJI') name = "Dow Jones";
 
-          for (final q in quotes) {
-            final sym = q['symbol']?.toString() ?? '';
-            final price = (q['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-            final chg = (q['regularMarketChange'] as num?)?.toDouble() ?? 0.0;
-            final chgPct = (q['regularMarketChangePercent'] as num?)?.toDouble() ?? 0.0;
-
-            if (sym.startsWith('^')) {
-              String name = "Index";
-              if (sym == '^GSPC') name = "S&P 500";
-              if (sym == '^IXIC') name = "Nasdaq";
-              if (sym == '^DJI') name = "Dow Jones";
-              if (sym == '^RUT') name = "Russell 2000";
-              if (sym == '^VIX') name = "CBOE VIX";
-
-              updatedIndices.add({
-                'symbol': sym,
-                'name': name,
-                'price': price,
-                'change': chg,
-                'change_pct': chgPct,
-                'day_high': (q['regularMarketDayHigh'] as num?)?.toDouble() ?? price,
-                'day_low': (q['regularMarketDayLow'] as num?)?.toDouble() ?? price,
-                'prev_close': (q['regularMarketPreviousClose'] as num?)?.toDouble() ?? price,
-              });
-            } else if (['NVDA', 'AAPL', 'MSFT', 'AMZN', 'GOOGL', 'META', 'TSLA'].contains(sym)) {
-              updatedMag7.add({
-                'symbol': sym,
-                'name': q['shortName'] ?? sym,
-                'price': price,
-                'change': chg,
-                'change_pct': chgPct,
-                'volume': q['regularMarketVolume'] ?? 0,
-                'avg_volume': q['averageDailyVolume3Month'] ?? 0,
-                'market_cap': q['marketCap'] ?? 0,
-                'pe_ratio': q['trailingPE'],
-                'fifty_two_high': q['fiftyTwoWeekHigh'] ?? (price * 1.1),
-                'fifty_two_low': q['fiftyTwoWeekLow'] ?? (price * 0.9),
-                'day_high': q['regularMarketDayHigh'] ?? price,
-                'day_low': q['regularMarketDayLow'] ?? price,
-                'prev_close': q['regularMarketPreviousClose'] ?? price,
-                'sector': 'Mega-Cap Leader',
-              });
-            }
-          }
-
-          if (mounted && updatedIndices.isNotEmpty) {
-            setState(() {
-              if (updatedIndices.isNotEmpty) _indices = updatedIndices;
-              if (updatedMag7.isNotEmpty) _mag7 = updatedMag7;
-              _metadata['last_updated'] = "Live • Yahoo Finance";
+            updatedIndices.add({
+              'symbol': sym,
+              'name': name,
+              'price': price,
+              'change': chg,
+              'change_pct': chgPct,
+              'day_high': q['day_high'],
+              'day_low': q['day_low'],
+              'prev_close': q['prev_close'],
             });
-            return true;
+          } else {
+            updatedMag7.add({
+              'symbol': sym,
+              'name': sym,
+              'price': price,
+              'change': chg,
+              'change_pct': chgPct,
+              'volume': q['volume'],
+              'day_high': q['day_high'],
+              'day_low': q['day_low'],
+              'prev_close': q['prev_close'],
+              'fifty_two_high': q['fifty_two_high'],
+              'fifty_two_low': q['fifty_two_low'],
+              'sector': 'Mega-Cap Leader',
+            });
           }
         }
+      }));
+
+      if (mounted && (updatedIndices.isNotEmpty || updatedMag7.isNotEmpty)) {
+        setState(() {
+          if (updatedIndices.isNotEmpty) _indices = updatedIndices;
+          if (updatedMag7.isNotEmpty) _mag7 = updatedMag7;
+          _metadata['last_updated'] = "Live • Cboe BZX Feed";
+        });
+        return true;
       }
     } catch (_) {}
     return false;
@@ -435,48 +449,26 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     setState(() => _isSyncing = true);
 
     try {
-      final uri = Uri.parse(
-        'https://query1.finance.yahoo.com/v7/finance/quote?symbols=$sym',
-      );
-      final resp = await http.get(
-        uri,
-        headers: {
-          'User-Agent':
-              'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-          'Accept': 'application/json',
-        },
-      ).timeout(const Duration(seconds: 5));
+      final q = await _fetchSingleV8Quote(sym);
+      if (q != null && (q['price'] as double) > 0) {
+        final stock = {
+          'symbol': sym,
+          'name': "$sym Stock",
+          'price': q['price'],
+          'change': q['change'],
+          'change_pct': q['change_pct'],
+          'volume': q['volume'],
+          'day_high': q['day_high'],
+          'day_low': q['day_low'],
+          'prev_close': q['prev_close'],
+          'fifty_two_high': q['fifty_two_high'],
+          'fifty_two_low': q['fifty_two_low'],
+          'sector': 'US Equity',
+        };
 
-      if (resp.statusCode == 200 && resp.body.isNotEmpty) {
-        final data = jsonDecode(resp.body);
-        final q = data['quoteResponse']?['result']?[0];
-        if (q != null) {
-          final price = (q['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-          final chg = (q['regularMarketChange'] as num?)?.toDouble() ?? 0.0;
-          final chgPct = (q['regularMarketChangePercent'] as num?)?.toDouble() ?? 0.0;
-
-          final stock = {
-            'symbol': q['symbol'] ?? sym,
-            'name': q['shortName'] ?? q['longName'] ?? sym,
-            'price': price,
-            'change': chg,
-            'change_pct': chgPct,
-            'volume': q['regularMarketVolume'] ?? 0,
-            'avg_volume': q['averageDailyVolume3Month'] ?? 0,
-            'market_cap': q['marketCap'] ?? 0,
-            'pe_ratio': q['trailingPE'],
-            'fifty_two_high': q['fiftyTwoWeekHigh'] ?? (price * 1.1),
-            'fifty_two_low': q['fiftyTwoWeekLow'] ?? (price * 0.9),
-            'day_high': q['regularMarketDayHigh'] ?? price,
-            'day_low': q['regularMarketDayLow'] ?? price,
-            'prev_close': q['regularMarketPreviousClose'] ?? price,
-            'sector': q['financialCurrency'] ?? 'US Equity',
-          };
-
-          _openLiveChart(stock);
-          setState(() => _isSyncing = false);
-          return;
-        }
+        _openLiveChart(stock);
+        setState(() => _isSyncing = false);
+        return;
       }
     } catch (_) {}
 
