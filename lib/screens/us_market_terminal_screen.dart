@@ -1,9 +1,11 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 import '../widgets/us_stock_chart_viewer.dart';
+import '../services/us_paper_trading_service.dart';
 
 class UsMarketTerminalScreen extends StatefulWidget {
   const UsMarketTerminalScreen({super.key});
@@ -21,6 +23,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   static const Color kAccentRed = Color(0xFFFF2A6D);
   static const Color kAccentAmber = Color(0xFFFFB703);
   static const Color kTextMuted = Color(0xFF8896AB);
+
+  final UsPaperTradingService _paperService = UsPaperTradingService();
 
   static const List<String> dataUrls = [
     'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/us_market_screener.json',
@@ -44,6 +48,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   List<dynamic> _lows52w = [];
   List<dynamic> _mag7 = [];
 
+  Timer? _autoTickTimer;
+  final Map<String, Color> _tickingFlashes = {};
+
   final List<Map<String, dynamic>> _tabs = const [
     {'id': 'GAINERS', 'label': 'Top Gainers', 'icon': '🚀'},
     {'id': 'LOSERS', 'label': 'Top Losers', 'icon': '🔻'},
@@ -57,12 +64,115 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   void initState() {
     super.initState();
     _loadDataset();
+    _startBackgroundAutoTick();
   }
 
   @override
   void dispose() {
+    _autoTickTimer?.cancel();
     _searchController.dispose();
     super.dispose();
+  }
+
+  // ⚡ 3-SECOND AUTO-TICK TIMER: Live Quotes without manual refresh
+  void _startBackgroundAutoTick() {
+    _autoTickTimer?.cancel();
+    _autoTickTimer = Timer.periodic(const Duration(seconds: 3), (_) async {
+      if (!mounted || _isLoading) return;
+
+      // Extract symbols from open paper positions + Mag 7 + active tab symbols
+      final Set<String> symbolsToPoll = {
+        'NVDA',
+        'AAPL',
+        'MSFT',
+        'AMZN',
+        'GOOGL',
+        'META',
+        'TSLA',
+        '^GSPC',
+        '^IXIC',
+        '^DJI',
+      };
+
+      for (final p in _paperService.positions) {
+        symbolsToPoll.add(p.symbol);
+      }
+
+      final symList = symbolsToPoll.take(15).join(',');
+      try {
+        final uri = Uri.parse(
+          'https://query1.finance.yahoo.com/v7/finance/quote?symbols=$symList',
+        );
+        final resp = await http.get(
+          uri,
+          headers: {
+            'User-Agent':
+                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+            'Accept': 'application/json',
+          },
+        ).timeout(const Duration(seconds: 4));
+
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final data = jsonDecode(resp.body);
+          final List quotes = data['quoteResponse']?['result'] ?? [];
+          final Map<String, double> priceMap = {};
+
+          for (final q in quotes) {
+            final sym = q['symbol']?.toString() ?? '';
+            final p = (q['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
+            if (p > 0) {
+              priceMap[sym] = p;
+            }
+          }
+
+          if (priceMap.isNotEmpty && mounted) {
+            _updateLivePricesAcrossState(priceMap);
+            _paperService.updatePrices(priceMap);
+          }
+        }
+      } catch (_) {}
+    });
+  }
+
+  void _updateLivePricesAcrossState(Map<String, double> priceMap) {
+    bool hasChanged = false;
+
+    void updateList(List<dynamic> list) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString() ?? '';
+        if (priceMap.containsKey(sym)) {
+          final double newP = priceMap[sym]!;
+          final double oldP = (item['price'] as num?)?.toDouble() ?? 0.0;
+          if ((newP - oldP).abs() > 0.001) {
+            item['price'] = newP;
+            item['change'] = newP - ((item['prev_close'] as num?)?.toDouble() ?? newP);
+            final prev = (item['prev_close'] as num?)?.toDouble() ?? newP;
+            if (prev > 0) {
+              item['change_pct'] = ((newP - prev) / prev) * 100;
+            }
+            _tickingFlashes[sym] = newP >= oldP ? kAccentGreen : kAccentRed;
+            hasChanged = true;
+          }
+        }
+      }
+    }
+
+    updateList(_indices);
+    updateList(_mag7);
+    updateList(_gainers);
+    updateList(_losers);
+    updateList(_volumeShockers);
+
+    if (hasChanged && mounted) {
+      setState(() {});
+      Timer(const Duration(milliseconds: 600), () {
+        if (mounted) {
+          setState(() {
+            _tickingFlashes.clear();
+          });
+        }
+      });
+    }
   }
 
   void _populateData(Map<String, dynamic> data) {
@@ -162,7 +272,6 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         'Accept': 'application/json',
       };
 
-      // Query Key Indices + Mag 7 quotes
       final quoteUri = Uri.parse(
         'https://query1.finance.yahoo.com/v7/finance/quote?symbols=^GSPC,^IXIC,^DJI,^RUT,^VIX,NVDA,AAPL,MSFT,AMZN,GOOGL,META,TSLA,AMD,AVGO,PLTR,SMCI,ARM,COIN,MSTR,NFLX',
       );
@@ -242,7 +351,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       builder: (ctx) => FractionallySizedBox(
-        heightFactor: 0.88,
+        heightFactor: 0.92,
         child: UsStockChartViewer(stock: stock),
       ),
     );
@@ -341,7 +450,6 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     } catch (_) {}
 
     setState(() => _isSyncing = false);
-    // If not found online, open with simulated model
     _openLiveChart({
       'symbol': sym,
       'name': "$sym Stock",
@@ -349,6 +457,260 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       'change': 1.5,
       'change_pct': 1.0,
     });
+  }
+
+  void _showPositionsSheet() {
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (ctx) {
+        return AnimatedBuilder(
+          animation: _paperService,
+          builder: (context, _) {
+            final positions = _paperService.positions;
+            return Container(
+              padding: const EdgeInsets.all(16),
+              height: MediaQuery.of(context).size.height * 0.7,
+              decoration: const BoxDecoration(
+                color: Color(0xFF0F1726),
+                borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+                border: Border(top: BorderSide(color: Color(0xFF1E2B3E))),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Center(
+                    child: Container(
+                      width: 40,
+                      height: 4,
+                      decoration: BoxDecoration(
+                        color: Colors.white24,
+                        borderRadius: BorderRadius.circular(2),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          const Icon(Icons.work_rounded, color: kAccentCyan, size: 18),
+                          const SizedBox(width: 8),
+                          Text(
+                            "PAPER TRADING BOOK (${positions.length})",
+                            style: GoogleFonts.plusJakartaSans(
+                              color: Colors.white,
+                              fontSize: 13,
+                              fontWeight: FontWeight.w900,
+                            ),
+                          ),
+                        ],
+                      ),
+                      Text(
+                        "Cash: \$${_paperService.availableCash.toStringAsFixed(2)}",
+                        style: GoogleFonts.robotoMono(
+                          color: kAccentCyan,
+                          fontSize: 11,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  if (positions.isEmpty)
+                    const Expanded(
+                      child: Center(
+                        child: Text(
+                          "No open paper trades yet.\nTap BUY or SELL on any stock to practice trading!",
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: kTextMuted, fontSize: 12, height: 1.4),
+                        ),
+                      ),
+                    )
+                  else
+                    Expanded(
+                      child: ListView.separated(
+                        itemCount: positions.length,
+                        separatorBuilder: (_, __) => const SizedBox(height: 8),
+                        itemBuilder: (context, idx) {
+                          final pos = positions[idx];
+                          final isPos = pos.unrealizedPnl >= 0;
+                          final Color pnlCol = isPos ? kAccentGreen : kAccentRed;
+
+                          return Container(
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                              color: kCardDark,
+                              borderRadius: BorderRadius.circular(10),
+                              border: Border.all(color: pnlCol.withOpacity(0.3)),
+                            ),
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Row(
+                                      children: [
+                                        Container(
+                                          padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
+                                          decoration: BoxDecoration(
+                                            color: pos.side == 'BUY'
+                                                ? kAccentGreen.withOpacity(0.2)
+                                                : kAccentRed.withOpacity(0.2),
+                                            borderRadius: BorderRadius.circular(4),
+                                          ),
+                                          child: Text(
+                                            pos.side,
+                                            style: TextStyle(
+                                              color: pos.side == 'BUY' ? kAccentGreen : kAccentRed,
+                                              fontSize: 8.5,
+                                              fontWeight: FontWeight.w900,
+                                            ),
+                                          ),
+                                        ),
+                                        const SizedBox(width: 8),
+                                        Text(
+                                          pos.symbol,
+                                          style: GoogleFonts.plusJakartaSans(
+                                            color: Colors.white,
+                                            fontSize: 13,
+                                            fontWeight: FontWeight.w900,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                    const SizedBox(height: 4),
+                                    Text(
+                                      "${pos.shares.toStringAsFixed(0)} shares • Entry: \$${pos.entryPrice.toStringAsFixed(2)} • CMP: \$${pos.currentPrice.toStringAsFixed(2)}",
+                                      style: const TextStyle(color: kTextMuted, fontSize: 9.5),
+                                    ),
+                                  ],
+                                ),
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.end,
+                                  children: [
+                                    Text(
+                                      "${isPos ? '+' : ''}\$${pos.unrealizedPnl.toStringAsFixed(2)}",
+                                      style: GoogleFonts.robotoMono(
+                                        color: pnlCol,
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w900,
+                                      ),
+                                    ),
+                                    Text(
+                                      "${isPos ? '+' : ''}${pos.unrealizedPnlPct.toStringAsFixed(2)}%",
+                                      style: GoogleFonts.robotoMono(
+                                        color: pnlCol,
+                                        fontSize: 9.5,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 6),
+                                    ElevatedButton(
+                                      style: ElevatedButton.styleFrom(
+                                        backgroundColor: kAccentRed,
+                                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                                        minimumSize: Size.zero,
+                                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                                      ),
+                                      onPressed: () {
+                                        _paperService.closePosition(pos.id, pos.currentPrice);
+                                      },
+                                      child: const Text("Square Off", style: TextStyle(color: Colors.white, fontSize: 9)),
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                          );
+                        },
+                      ),
+                    ),
+                ],
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+
+  void _showReloadFundsDialog() {
+    showDialog(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: const Color(0xFF0F1726),
+        title: Row(
+          children: const [
+            Icon(Icons.account_balance_wallet_rounded, color: kAccentCyan, size: 20),
+            SizedBox(width: 8),
+            Text(
+              "Reload Virtual Funds",
+              style: TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w900),
+            ),
+          ],
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text(
+              "Choose a top-up amount or reset your paper trading balance back to \$100,000:",
+              style: TextStyle(color: kTextMuted, fontSize: 11),
+            ),
+            const SizedBox(height: 14),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton(
+                    style: OutlinedButton.styleFrom(side: const BorderSide(color: kAccentCyan)),
+                    onPressed: () {
+                      _paperService.reloadFunds(10000.0);
+                      Navigator.pop(ctx);
+                      setState(() {});
+                    },
+                    child: const Text("+\$10,000", style: TextStyle(color: kAccentCyan, fontSize: 11)),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: OutlinedButton(
+                    style: OutlinedButton.styleFrom(side: const BorderSide(color: kAccentCyan)),
+                    onPressed: () {
+                      _paperService.reloadFunds(50000.0);
+                      Navigator.pop(ctx);
+                      setState(() {});
+                    },
+                    child: const Text("+\$50,000", style: TextStyle(color: kAccentCyan, fontSize: 11)),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton.icon(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: kAccentRed.withOpacity(0.2),
+                  side: const BorderSide(color: kAccentRed),
+                ),
+                icon: const Icon(Icons.restart_alt_rounded, color: kAccentRed, size: 16),
+                label: const Text("Reset to \$100,000 Starting Cash",
+                    style: TextStyle(color: kAccentRed, fontSize: 11, fontWeight: FontWeight.bold)),
+                onPressed: () {
+                  _paperService.resetWallet(initialCash: 100000.0);
+                  Navigator.pop(ctx);
+                  setState(() {});
+                },
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   @override
@@ -421,7 +783,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
             ),
             const SizedBox(height: 1),
             Text(
-              "Yahoo Finance Live Feed • NYC 9:30 AM - 4:00 PM EST",
+              "Live 3s Auto-Ticks • Paper Trading Enabled",
               style: const TextStyle(color: kTextMuted, fontSize: 8.5),
             ),
           ],
@@ -438,7 +800,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
                     ),
                   )
                 : const Icon(Icons.sync_rounded, color: kAccentCyan, size: 20),
-            tooltip: "Refresh Live Quotes",
+            tooltip: "Force Reload Screener",
             onPressed: () => _loadDataset(isRefresh: true),
           ),
         ],
@@ -455,27 +817,31 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
               backgroundColor: kCardDark,
               onRefresh: () => _loadDataset(isRefresh: true),
               child: ListView(
-                padding: const EdgeInsets.fromLTRB(14, 12, 14, 30),
+                padding: const EdgeInsets.fromLTRB(14, 10, 14, 30),
                 children: [
-                  // 1. Interactive Search Bar
+                  // 1. PAPER TRADING VIRTUAL LEDGER BANNER
+                  _buildPaperTradingBanner(),
+                  const SizedBox(height: 10),
+
+                  // 2. Interactive Search Bar
                   _buildSearchBar(),
                   const SizedBox(height: 12),
 
-                  // 2. Key US Indices Ticker Tape
+                  // 3. Key US Indices Ticker Tape
                   if (_indices.isNotEmpty) ...[
                     _buildIndicesCarousel(),
                     const SizedBox(height: 12),
                   ],
 
-                  // 3. Category Filter Tabs (Gainers, Losers, Shockers, 52W High, etc.)
+                  // 4. Category Filter Tabs
                   _buildCategoryTabs(),
                   const SizedBox(height: 12),
 
-                  // 4. Tab Title & Action Hint
+                  // 5. Section Header
                   _buildSectionHeader(),
                   const SizedBox(height: 8),
 
-                  // 5. Stock Cards List
+                  // 6. Stock Cards List
                   if (activeList.isEmpty)
                     Container(
                       padding: const EdgeInsets.symmetric(vertical: 40),
@@ -514,6 +880,116 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     );
   }
 
+  Widget _buildPaperTradingBanner() {
+    return AnimatedBuilder(
+      animation: _paperService,
+      builder: (context, _) {
+        final nav = _paperService.totalPortfolioValue;
+        final unPnl = _paperService.totalUnrealizedPnl;
+        final isPos = unPnl >= 0;
+        final pnlCol = isPos ? kAccentGreen : kAccentRed;
+
+        return Container(
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              colors: [Color(0xFF131B2A), Color(0xFF0F1726)],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: kAccentCyan.withOpacity(0.35)),
+          ),
+          child: Column(
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        "PAPER TRADING PORTFOLIO (US \$100K)",
+                        style: TextStyle(
+                          color: kTextMuted,
+                          fontSize: 8.5,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: 0.5,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Row(
+                        children: [
+                          Text(
+                            "\$${nav.toStringAsFixed(2)}",
+                            style: GoogleFonts.robotoMono(
+                              color: Colors.white,
+                              fontSize: 16,
+                              fontWeight: FontWeight.w900,
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Text(
+                            "${isPos ? '+' : ''}\$${unPnl.toStringAsFixed(2)}",
+                            style: GoogleFonts.robotoMono(
+                              color: pnlCol,
+                              fontSize: 11,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                  Row(
+                    children: [
+                      InkWell(
+                        onTap: _showReloadFundsDialog,
+                        borderRadius: BorderRadius.circular(6),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                          decoration: BoxDecoration(
+                            color: kAccentCyan.withOpacity(0.12),
+                            borderRadius: BorderRadius.circular(6),
+                            border: Border.all(color: kAccentCyan.withOpacity(0.4)),
+                          ),
+                          child: Row(
+                            children: const [
+                              Icon(Icons.add_circle_outline_rounded, color: kAccentCyan, size: 12),
+                              SizedBox(width: 4),
+                              Text("Reload", style: TextStyle(color: kAccentCyan, fontSize: 9, fontWeight: FontWeight.bold)),
+                            ],
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 6),
+                      InkWell(
+                        onTap: _showPositionsSheet,
+                        borderRadius: BorderRadius.circular(6),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                          decoration: BoxDecoration(
+                            color: kAccentAmber.withOpacity(0.15),
+                            borderRadius: BorderRadius.circular(6),
+                            border: Border.all(color: kAccentAmber.withOpacity(0.4)),
+                          ),
+                          child: Text(
+                            "Book (${_paperService.positions.length})",
+                            style: const TextStyle(color: kAccentAmber, fontSize: 9, fontWeight: FontWeight.bold),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
   Widget _buildSearchBar() {
     return Container(
       decoration: BoxDecoration(
@@ -532,7 +1008,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         },
         onSubmitted: (val) => _searchTickerDirectly(val),
         decoration: InputDecoration(
-          hintText: "Search US Tickers (e.g. NVDA, TSLA, PLTR, AMD, COIN)...",
+          hintText: "Search US Tickers (NVDA, TSLA, PLTR, AMD, COIN)...",
           hintStyle: const TextStyle(color: kTextMuted, fontSize: 11),
           prefixIcon: const Icon(Icons.search_rounded, color: kAccentCyan, size: 18),
           suffixIcon: _searchQuery.isNotEmpty
@@ -728,7 +1204,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
             borderRadius: BorderRadius.circular(4),
           ),
           child: const Text(
-            "TAP FOR CHART 📈",
+            "TAP TO TRADE 📈",
             style: TextStyle(
               color: kAccentCyan,
               fontSize: 7.5,
@@ -752,7 +1228,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     final String? trigger = stock['trigger'] ?? stock['shock_label'] ?? stock['status'];
     final num? volSurge = stock['vol_surge'];
     final num? mktCap = stock['market_cap'];
-    final List<dynamic>? sparkline = stock['sparkline'];
+
+    final Color? flashColor = _tickingFlashes[symbol];
 
     String formatCap(num? cap) {
       if (cap == null || cap == 0) return "";
@@ -765,12 +1242,16 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
 
     final capStr = formatCap(mktCap);
 
-    return Container(
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 300),
       margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(
-        color: kCardDark,
+        color: flashColor?.withOpacity(0.08) ?? kCardDark,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: kBorderSubtle),
+        border: Border.all(
+          color: flashColor ?? kBorderSubtle,
+          width: flashColor != null ? 1.5 : 1.0,
+        ),
       ),
       child: Material(
         color: Colors.transparent,
@@ -782,7 +1263,6 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Top Row: Symbol, Tag, Price & Change
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
