@@ -1,5 +1,109 @@
 [
   {
+    "id": "travelstack-tech",
+    "company_name": "Travelstack Tech Limited",
+    "symbol": "TRAVELPLUS",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-04",
+    "close_date": "2026-12-08",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.166 to Rs.175",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "38485428",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C-101, 247 Park, 1st Floor, L B S Marg, Vikhroli (West) Mumbai 400083 Maharashtra, India \"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"Motilal Oswal Investment Advisors Limited",
+      "IIFL Capital Services Limited and Nuvama Wealth Management Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "/travelstack-tech-ipo-details/",
+    "sources": [
+      "nse_official",
+      "ipowatch"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs. 1 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "38485428",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 175,
+    "created_at": "2026-12-02T07:26:49.142996+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Travelstack-Tech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-02",
+    "last_posted_gmp": ""
+  },
+  {
     "id": "tmc-transformers",
     "company_name": "Tmc Transformers",
     "symbol": "",
@@ -50,16 +154,78 @@
     "last_updated": "2026-12-01T10:06:36.643772+05:30"
   },
   {
+    "id": "integris-medtech",
+    "company_name": "Integris Medtech Limited",
+    "symbol": "INTEGRIS",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "series": "EQ",
+    "sector": "Medical Devices & Diagnostic Radiology",
+    "status": "UPCOMING",
+    "open_date": "2026-12-04",
+    "close_date": "2026-12-08",
+    "allotment_date": "2026-12-02",
+    "demat_credit_date": "2026-12-04",
+    "listing_date": "2026-12-05",
+    "price_band": "₹450 - ₹473",
+    "cut_off_price": 325,
+    "face_value": 10,
+    "lot_size": 45,
+    "min_investment": 14625,
+    "issue_size_cr": 820,
+    "fresh_issue_cr": 520,
+    "ofs_cr": 300,
+    "gmp": "+₹35.00",
+    "gmp_percent": 10.77,
+    "gmp_unofficial": true,
+    "est_listing_price": "—",
+    "subscription": {
+      "status": "Awaiting Bidding",
+      "note": "NSE Bidding opens on 27-Nov-2026"
+    },
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "about": "Domestic developer and manufacturer of advanced diagnostic imaging systems including portable MRI, ultrasound scanners, digital radiography consoles, and AI-enabled radiology workstations.",
+    "drhp_objects": [
+      "Construction of an ISO-certified Class-100 Cleanroom production unit in Bengaluru (₹280 Cr)",
+      "Clinical validation trials and CE/USFDA certification for export medical devices (₹140 Cr)",
+      "Prepayment of working capital credit lines (₹100 Cr)"
+    ],
+    "lead_managers": [
+      "ICICI Securities Limited",
+      "Nuvama Wealth Management"
+    ],
+    "registrar": {
+      "name": "KFin Technologies Limited",
+      "url": "https://kosmic.kfintech.com/ipostatus/"
+    },
+    "sources": [
+      "nse_official",
+      "ipowatch"
+    ],
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
+    "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
+    "last_posted_gmp": "+₹35.00",
+    "posted_events": [
+      "IPO_OPENS_TODAY",
+      "IPO_CLOSING_TODAY",
+      "ALLOTMENT_OUT"
+    ]
+  },
+  {
     "id": "encube-ethicals",
     "company_name": "Encube Ethicals",
-    "symbol": "",
+    "symbol": "ENCUBE",
     "issue_type": "Mainboard",
     "exchange": "NSE & BSE",
     "open_date": "2026-12-03",
     "close_date": "2026-12-07",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹625 - ₹657",
+    "price_band": "Rs.625 to Rs.657",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -70,7 +236,34 @@
     "est_listing_price": "",
     "kostak": "",
     "sub2sauda": "",
-    "subscription": {},
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "45293341",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
     "registrar": {
       "name": "",
       "url": ""
@@ -97,7 +290,28 @@
     "telegraph_url": "https://telegra.ph/Encube-Ethicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-25",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-09",
-    "last_updated": "2026-12-01T10:06:36.643772+05:30"
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
+    "demand_graph": {
+      "total_issue_size": "45293341",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    }
   },
   {
     "id": "swara-baby-products",
@@ -124,7 +338,7 @@
       "shares_offered": "0",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "76203006",
+        "total_issue_size": "53381578",
         "total_bids": null,
         "cut_off_bids": null,
         "no_of_times": null,
@@ -165,18 +379,19 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 0,
     "created_at": "2026-11-27T04:24:22.883358+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Swara-Baby-Products-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-26",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-12-01T10:06:36.643772+05:30",
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
     "demand_graph": {
-      "total_issue_size": "76203006",
+      "total_issue_size": "53381578",
       "total_bids": null,
       "cut_off_bids": null,
       "no_of_times": null,
@@ -205,7 +420,7 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Defense & Precision Engineering Components",
-    "status": "UPCOMING",
+    "status": "OPEN",
     "open_date": "2026-12-02",
     "close_date": "2026-12-04",
     "allotment_date": "2026-12-07",
@@ -229,7 +444,7 @@
       "shares_offered": "0",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "27000000",
+        "total_issue_size": "18909900",
         "total_bids": null,
         "cut_off_bids": null,
         "no_of_times": null,
@@ -276,11 +491,11 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-01T10:06:36.643772+05:30",
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
     "telegraph_url": "https://telegra.ph/Monomark-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹22.00",
     "demand_graph": {
-      "total_issue_size": "27000000",
+      "total_issue_size": "18909900",
       "total_bids": null,
       "cut_off_bids": null,
       "no_of_times": null,
@@ -299,7 +514,10 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "posted_events": [
+      "IPO_OPENS_TODAY"
+    ]
   },
   {
     "id": "matangi-rubber",
@@ -329,9 +547,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "5093891",
-        "total_bids": "403071",
+        "total_bids": "25193808",
         "cut_off_bids": null,
-        "no_of_times": "0.08x",
+        "no_of_times": "4.95x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -348,17 +566,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.08x",
-      "total_bids": "394110",
-      "updated_at": "Updated as on 01-Dec-2026 10:03:00",
-      "qib": "0.00x",
-      "qib_bids": "0",
+      "total": "9.62x",
+      "total_bids": "48995181",
+      "updated_at": "Updated as on 01-Dec-2026 17:03:00",
+      "qib": "10.52x",
+      "qib_bids": "15306345",
       "qib_offered": "1455395",
-      "nii": "0.13x",
-      "nii_bids": "47850",
+      "nii": "14.04x",
+      "nii_bids": "5107596",
       "nii_offered": "363850",
-      "retail_bids": "228723",
-      "retail": "0.09x",
+      "retail_bids": "21254535",
+      "retail": "8.35x",
       "retail_offered": "2546946"
     },
     "registrar": {
@@ -388,12 +606,12 @@
     "telegraph_url": "https://telegra.ph/Matangi-Rubber-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-12-01T10:06:36.643772+05:30",
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
     "demand_graph": {
       "total_issue_size": "5093891",
-      "total_bids": "403071",
+      "total_bids": "25193808",
       "cut_off_bids": null,
-      "no_of_times": "0.08x",
+      "no_of_times": "4.95x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -410,67 +628,6 @@
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
     }
-  },
-  {
-    "id": "integris-medtech",
-    "company_name": "Integris Medtech Limited",
-    "symbol": "INTEGRIS",
-    "issue_type": "Mainboard",
-    "exchange": "NSE & BSE",
-    "series": "EQ",
-    "sector": "Medical Devices & Diagnostic Radiology",
-    "status": "UPCOMING",
-    "open_date": "2026-11-27",
-    "close_date": "2026-12-01",
-    "allotment_date": "2026-12-02",
-    "demat_credit_date": "2026-12-04",
-    "listing_date": "2026-12-05",
-    "price_band": "₹0",
-    "cut_off_price": 325,
-    "face_value": 10,
-    "lot_size": 45,
-    "min_investment": 14625,
-    "issue_size_cr": 820,
-    "fresh_issue_cr": 520,
-    "ofs_cr": 300,
-    "gmp": "+₹35.00",
-    "gmp_percent": 10.77,
-    "gmp_unofficial": true,
-    "est_listing_price": "—",
-    "subscription": {
-      "status": "Awaiting Bidding",
-      "note": "NSE Bidding opens on 27-Nov-2026"
-    },
-    "reservation": {
-      "qib_pct": "50%",
-      "nii_pct": "15%",
-      "retail_pct": "35%"
-    },
-    "about": "Domestic developer and manufacturer of advanced diagnostic imaging systems including portable MRI, ultrasound scanners, digital radiography consoles, and AI-enabled radiology workstations.",
-    "drhp_objects": [
-      "Construction of an ISO-certified Class-100 Cleanroom production unit in Bengaluru (₹280 Cr)",
-      "Clinical validation trials and CE/USFDA certification for export medical devices (₹140 Cr)",
-      "Prepayment of working capital credit lines (₹100 Cr)"
-    ],
-    "lead_managers": [
-      "ICICI Securities Limited",
-      "Nuvama Wealth Management"
-    ],
-    "registrar": {
-      "name": "KFin Technologies Limited",
-      "url": "https://kosmic.kfintech.com/ipostatus/"
-    },
-    "sources": [
-      "nse_official",
-      "ipowatch"
-    ],
-    "last_updated": "2026-11-26T17:40:25.383294+05:30",
-    "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
-    "last_posted_gmp": "+₹35.00",
-    "posted_events": [
-      "IPO_OPENS_TODAY",
-      "IPO_CLOSING_TODAY"
-    ]
   },
   {
     "id": "foodlink-f-b-holdings",
@@ -560,7 +717,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-01T10:06:36.643772+05:30",
+    "last_updated": "2026-12-02T07:26:49.142996+05:30",
     "telegraph_url": "https://telegra.ph/Foodlink-FB-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹15.00",
     "demand_graph": {
