@@ -38,8 +38,13 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
           if (indices.length >= 2) {
             final sp = indices[0];
             final nq = indices[1];
-            _sp500Str = "S&P 500: ${(sp['price'] as num?)?.toStringAsFixed(0) ?? '5,983'} (${(sp['change_pct'] as num?)?.toDouble() ?? 0 >= 0 ? '+' : ''}${(sp['change_pct'] as num?)?.toStringAsFixed(2) ?? '0.57'}%)";
-            _nasdaqStr = "Nasdaq: ${(nq['price'] as num?)?.toStringAsFixed(0) ?? '19,081'} (${(nq['change_pct'] as num?)?.toDouble() ?? 0 >= 0 ? '+' : ''}${(nq['change_pct'] as num?)?.toStringAsFixed(2) ?? '0.63'}%)";
+            final double spChg = (sp['change_pct'] as num?)?.toDouble() ?? 0.0;
+            final double nqChg = (nq['change_pct'] as num?)?.toDouble() ?? 0.0;
+            final String spPrice = (sp['price'] as num?)?.toStringAsFixed(0) ?? '5,983';
+            final String nqPrice = (nq['price'] as num?)?.toStringAsFixed(0) ?? '19,081';
+
+            _sp500Str = "S&P 500: $spPrice (${spChg >= 0 ? '+' : ''}${spChg.toStringAsFixed(2)}%)";
+            _nasdaqStr = "Nasdaq: $nqPrice (${nqChg >= 0 ? '+' : ''}${nqChg.toStringAsFixed(2)}%)";
           }
           if (gainers.isNotEmpty) {
             final top = gainers[0];
