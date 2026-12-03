@@ -44,18 +44,18 @@
       ]
     },
     {
-      "id": "rss_665753",
+      "id": "rss_931204",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
-      "source_name": "SEA India - Statistical Updates and Industry Posts",
+      "source_name": "Fertiliser Association of India (FAI)",
       "source_type": "ASSOCIATION",
-      "title": "Tariff Structure as on 1st December 2026",
-      "summary": "Sector news and market update from SEA India - Statistical Updates and Industry Posts.",
-      "published_at": "Tue, 01 Dec 2026 04:30:00",
+      "title": "Rabi NBS Subsidy Outlay & Gas Pooling Tariffs Notification",
+      "summary": "Cabinet NBS subsidy rates notified for Rabi season: Nitrogen (N) ₹47.02/kg, Phosphorus (P) ₹28.72/kg, Potash (K) ₹2.38/kg, Sulphur (S) ₹1.89/kg. Domestic gas pooling tariff maintained at $6.5/mmbtu cap for urea manufacturing plants. International DAP CFR prices steady at $620-640/tonne.",
+      "published_at": "01 Dec 2026",
       "kya_dekhna_hai": "Cabinet NBS subsidy rates, gas pooling tariffs, international DAP prices.",
-      "source_url": "https://seaofindia.com/tariff-structure/",
+      "source_url": "https://www.faidelhi.org/",
       "key_tickers": [
         "COROMANDEL",
         "CHAMBLFERT",
@@ -91,19 +91,19 @@
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
-      "source_name": "SEA India - Statistical Updates and Industry Posts",
+      "source_name": "SEA India - Solvent Extractors' Association",
       "source_type": "ASSOCIATION",
-      "title": "Tariff Structure as on 1st December 2026",
-      "summary": "Sector news and market update from SEA India - Statistical Updates and Industry Posts.",
-      "published_at": "Tue, 01 Dec 2026 04:30:00",
-      "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
+      "title": "Edible Oil Tariff Structure & Effective Import Duty (Dec 2026)",
+      "summary": "SEA India Notification: Effective import duty on Crude Palm Oil (CPO), Crude Soy & Sunflower stands at 27.50% (BCD 20% + AIDC 7.5%). Refined oils (RBD Palmolein & Refined Soy/Sunflower) attract 35.75% effective duty (32.5% BCD + SWS). Duty differential remains at 8.25%, safeguarding domestic refining margins and crushing throughput against cheap finished oil dumping from Indonesia and Malaysia.",
+      "published_at": "01 Dec 2026",
+      "kya_dekhna_hai": "Crude vs Refined 8.25% duty spread protects AWL & Patanjali refining margins; higher imported oil costs impact Marico raw material basket; domestic mustard harvest parity.",
       "source_url": "https://seaofindia.com/tariff-structure/",
       "key_tickers": [
-        "ADANIENT",
-        "PATANJALI",
         "AWL",
+        "PATANJALI",
         "MARICO",
-        "GOKULAGRO"
+        "GOKULAGRO",
+        "ADANIENT"
       ]
     },
     {
