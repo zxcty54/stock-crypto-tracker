@@ -1,5 +1,5 @@
 {
-  "last_updated": "02-Dec-2026 15:48 IST",
+  "last_updated": "03-Dec-2026 06:34 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_339036",
+      "id": "rss_088235",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_824878",
+      "id": "rss_665753",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_640190",
+      "id": "rss_184365",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_824878",
+      "id": "rss_665753",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_500635",
+      "id": "rss_527145",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_037630",
+      "id": "rss_972747",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_630903",
+      "id": "rss_145355",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_630903",
+      "id": "rss_145355",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_640190",
+      "id": "rss_184365",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_113951",
+      "id": "rss_375467",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_799488",
+      "id": "rss_271675",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Sector news and market update from IPMA - Association Updates.",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Subam Papers to Acquire 70% Stake in Star Boxes for INR 19.60 Crore",
+      "summary": "Subam Papers has signed an agreement to acquire a 70% stake in Star Boxes for INR 19.60 crore, expanding its operations into finished packaging. Nov 30, 2026 Subam Papers Limited has entered into a Share Purchase Agreement (SPA) to acquire 70% of the paid-up equity share capital ",
+      "published_at": "Tue, 01 Dec 2026 04:32:18",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/subam-papers-to-acquire/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_510001",
+      "id": "rss_219299",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_367754",
+      "id": "rss_956944",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_083231",
+      "id": "rss_267242",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "ETEnergyworld - Renewable",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
-      "published_at": "Wed, 02 Dec 2026 11:12:42",
+      "source_name": "Ministry of Coal - Website Updates",
+      "source_type": "GOVERNMENT",
+      "title": "National Coal Index with Base year 2017-18 for the month of October 2026",
+      "summary": "National Coal Index with Base year 2017-18 for the month of October 2026 admin Wed, 12/02/2026 - 15:15 Attachment File 02-12-2026-oct-en-nci.pdf (71.99 KB) Date Wed, 12/02/2026 - 12:00 - Sun, 12/02/2035 - 12:00 category National Coal Index",
+      "published_at": "Wed, 02 Dec 2026 09:45:57",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
+      "source_url": "http://coal.gov.in/public-information/coal-auction/national-coal-index/national-coal-index-base-year-2017-18-month-october-2026",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_083231",
+      "id": "rss_267242",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "ETEnergyworld - Renewable",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
-      "published_at": "Wed, 02 Dec 2026 11:12:42",
+      "source_name": "Ministry of Coal - Website Updates",
+      "source_type": "GOVERNMENT",
+      "title": "National Coal Index with Base year 2017-18 for the month of October 2026",
+      "summary": "National Coal Index with Base year 2017-18 for the month of October 2026 admin Wed, 12/02/2026 - 15:15 Attachment File 02-12-2026-oct-en-nci.pdf (71.99 KB) Date Wed, 12/02/2026 - 12:00 - Sun, 12/02/2035 - 12:00 category National Coal Index",
+      "published_at": "Wed, 02 Dec 2026 09:45:57",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
+      "source_url": "http://coal.gov.in/public-information/coal-auction/national-coal-index/national-coal-index-base-year-2017-18-month-october-2026",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_083231",
+      "id": "rss_267242",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "ETEnergyworld - Renewable",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
-      "published_at": "Wed, 02 Dec 2026 11:12:42",
+      "source_name": "Ministry of Coal - Website Updates",
+      "source_type": "GOVERNMENT",
+      "title": "National Coal Index with Base year 2017-18 for the month of October 2026",
+      "summary": "National Coal Index with Base year 2017-18 for the month of October 2026 admin Wed, 12/02/2026 - 15:15 Attachment File 02-12-2026-oct-en-nci.pdf (71.99 KB) Date Wed, 12/02/2026 - 12:00 - Sun, 12/02/2035 - 12:00 category National Coal Index",
+      "published_at": "Wed, 02 Dec 2026 09:45:57",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
+      "source_url": "http://coal.gov.in/public-information/coal-auction/national-coal-index/national-coal-index-base-year-2017-18-month-october-2026",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_083231",
+      "id": "rss_267242",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
-      "source_name": "ETEnergyworld - Renewable",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Solar’s long boom faces a reckoning as Chinese growth craters",
-      "summary": "BloombergNEF has revised its global solar installation forecasts downward for 2026 and beyond due to new rules in China. The report indicates that China’s contribution to solar installations will also decline significantly, impacting global energy transitions.",
-      "published_at": "Wed, 02 Dec 2026 11:12:42",
+      "source_name": "Ministry of Coal - Website Updates",
+      "source_type": "GOVERNMENT",
+      "title": "National Coal Index with Base year 2017-18 for the month of October 2026",
+      "summary": "National Coal Index with Base year 2017-18 for the month of October 2026 admin Wed, 12/02/2026 - 15:15 Attachment File 02-12-2026-oct-en-nci.pdf (71.99 KB) Date Wed, 12/02/2026 - 12:00 - Sun, 12/02/2035 - 12:00 category National Coal Index",
+      "published_at": "Wed, 02 Dec 2026 09:45:57",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "https://energy.economictimes.indiatimes.com/news/renewable/solars-long-boom-faces-a-reckoning-as-chinese-growth-craters/136360726",
+      "source_url": "http://coal.gov.in/public-information/coal-auction/national-coal-index/national-coal-index-base-year-2017-18-month-october-2026",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_123851",
+      "id": "rss_916222",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_741056",
+      "id": "rss_993628",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CMRL achieves TBM Siruvani tunnel breakthrough on Corridor-3 between Royapettah and Thousand Lights stations",
-      "summary": "Chennai Metro Rail Limited (CMRL) has achieved a major tunnelling milestone in Phase-2, with Tunnel Boring Machine (TBM)&#8230; The post CMRL achieves TBM Siruvani tunnel breakthrough on Corridor-3 between Royapettah and Thousand Lights stations appeared first on Rail Analysis In",
-      "published_at": "Wed, 02 Dec 2026 07:18:23",
+      "title": "Upcoming Event: HSR Asia 2027",
+      "summary": "As Vietnam advances plans for its North–South high-speed railway, Hanoi provides a timely setting for HSR Asia 27.&#8230; The post Upcoming Event: HSR Asia 2027 appeared first on Rail Analysis India .",
+      "published_at": "Wed, 02 Dec 2026 10:00:41",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/cmrl-achieves-tbm-siruvani-tunnel-breakthrough-on-corridor-3-between-royapettah-and-thousand-lights-stations/",
+      "source_url": "https://railanalysis.in/events/upcoming-event-hsr-asia-2027/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_028021",
+      "id": "rss_406900",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AI and Autonomy to Reshape Warfare, Says Air Chief",
-      "summary": "Multi-domain operations, artificial intelligence, autonomous systems and resilient military networks will shape the future of warfare, Chief of the Air Staff Air Chief Marshal Ashutosh Dixit said in his keynote address on the second day of the BharatShakti Indian Defence Conclave",
-      "published_at": "Wed, 02 Dec 2026 07:39:05",
+      "title": "Fadnavis Targets Rs 1 Lakh Crore Defence Exports",
+      "summary": "Maharashtra is seeking to strengthen its position as a manufacturing and technology hub, with defence, aerospace, advanced manufacturing and artificial intelligence emerging as priority sectors. Chief Minister Devendra Fadnavis has outlined an ambitious expansion plan, including ",
+      "published_at": "Wed, 02 Dec 2026 09:46:28",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/ai-and-autonomy-to-reshape-warfare-says-air-chief/",
+      "source_url": "https://bharatshakti.in/fadnavis-targets-rs-1-lakh-crore-defence-exports/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_696072",
+      "id": "rss_257846",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_057296",
+      "id": "rss_692657",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_057296",
+      "id": "rss_692657",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_096757",
+      "id": "rss_327606",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_471942",
+      "id": "rss_816642",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "summary": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "published_at": "01 Dec, 2026 +0530",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS87",
+      "summary": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published_at": "02 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_143241",
+      "id": "rss_777716",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_471942",
+      "id": "rss_816642",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "summary": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "published_at": "01 Dec, 2026 +0530",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS87",
+      "summary": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published_at": "02 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_471942",
+      "id": "rss_816642",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "summary": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "published_at": "01 Dec, 2026 +0530",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS87",
+      "summary": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published_at": "02 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_471942",
+      "id": "rss_816642",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "summary": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "published_at": "01 Dec, 2026 +0530",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS87",
+      "summary": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published_at": "02 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_471942",
+      "id": "rss_816642",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "summary": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
-      "published_at": "01 Dec, 2026 +0530",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS87",
+      "summary": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "published_at": "02 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_831229",
+      "id": "rss_628588",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_035480",
+      "id": "rss_672290",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "TRAI releases Telecom Subscription Data as on October 2026",
-      "summary": "TRAI releases Telecom Subscription Data as on October 2026 nitinkumar Wed, 12/02/2026 - 13:00 File Press Release No. 166 (6.06 MB) Date Wed, 12/02/2026 - 12:00",
-      "published_at": "Wed, 02 Dec 2026 07:30:03",
+      "title": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
+      "summary": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer &amp; Civic Action Group nitinkumar Wed, 12/02/2026 - 18:54 Date Wed, 12/16/2026 - 12:00 District Tiruppur Division Consumer Affairs Date &amp; Time Wed, 12/16/2026 - 13:00 Programme Category CAP by CAG's Eve",
+      "published_at": "Wed, 02 Dec 2026 13:24:52",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecom-subscription-data-october-2026",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-tiruppur-tamil-nadu-citizen-consumer-civic-action-group",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_349526",
+      "id": "rss_124396",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_762492",
+      "id": "rss_381518",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_908889",
+      "id": "rss_210483",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_908889",
+      "id": "rss_210483",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_908889",
+      "id": "rss_210483",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_901650",
+      "id": "rss_545554",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_568327",
+      "id": "rss_656576",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_046602",
+      "id": "rss_024000",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_505692",
+      "id": "rss_154280",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_220925",
+      "id": "rss_787232",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Bengal to transfer 215 teachers from zero-enrolment schools amid staff shortage",
-      "summary": "West Bengal has ordered the reallocation of 215 assistant teachers from zero-enrolment schools to institutions facing staff shortages. The move is part of a teacher rationalisation drive, following data that identified 4,133 zero-enrolment schools across the state.",
-      "published_at": "Wed, 02 Dec 2026 12:12:38",
+      "title": "Moonrider backs Formula Bharat 2027, opens industry pathway for engineering students",
+      "summary": "The 11th edition of India&#039;s Formula Student competition will see 81 teams participate, alongside the launch of the country&#039;s first Formula Student Driverless Cup.",
+      "published_at": "Wed, 02 Dec 2026 20:08:07",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/bengal-to-transfer-215-teachers-from-zero-enrolment-schools-amid-staff-shortage/136362221",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/moonrider-backs-formula-bharat-2027-opens-industry-pathway-for-engineering-students/136380089",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
