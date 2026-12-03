@@ -152,7 +152,7 @@ class SectorSourcesDirectoryScreen extends StatefulWidget {
 }
 
 class _SectorSourcesDirectoryScreenState
-    extends State<SectorSourcesDirectoryScreen> with SingleTickerProviderStateMixin {
+    extends State<SectorSourcesDirectoryScreen> {
   static const Color kBgDark = Color(0xFF090D16);
   static const Color kCardDark = Color(0xFF131B2A);
   static const Color kBorderSubtle = Color(0xFF1E2B3E);
@@ -162,12 +162,10 @@ class _SectorSourcesDirectoryScreenState
   static const Color kAccentPurple = Color(0xFFBB86FC);
   static const Color kTextMuted = Color(0xFF8896AB);
 
-  List<SectorTheme> _themes = [];
   List<SectorLiveFeedItem> _liveFeeds = [];
   bool _isLoading = true;
   String _searchQuery = '';
   String _selectedThemeFilter = 'ALL';
-  int _currentTabIndex = 0; // 0: Live Telemetry, 1: 47 Sectors Directory
 
   final TextEditingController _searchController = TextEditingController();
 
@@ -185,13 +183,6 @@ class _SectorSourcesDirectoryScreenState
 
   Future<void> _loadDirectoryAndFeeds() async {
     try {
-      final dirStr = await rootBundle
-          .loadString('assets/data/sector_sources_directory.json');
-      final dirJson = jsonDecode(dirStr);
-      final rawThemes = (dirJson['themes'] as List? ?? [])
-          .map((t) => SectorTheme.fromJson(t))
-          .toList();
-
       final feedStr =
           await rootBundle.loadString('assets/data/sector_live_feed.json');
       final feedJson = jsonDecode(feedStr);
@@ -201,7 +192,6 @@ class _SectorSourcesDirectoryScreenState
 
       if (mounted) {
         setState(() {
-          _themes = rawThemes;
           _liveFeeds = rawFeeds;
           _isLoading = false;
         });
@@ -543,15 +533,18 @@ class _SectorSourcesDirectoryScreenState
   }
 
   // ============================================================================
-  // TAB 1: LIVE SECTOR TELEMETRY CARDS
+  // UNIFIED SECTOR TELEMETRY & NEWS WIRE STREAM
   // ============================================================================
 
-  Widget _buildLiveTelemetryTab() {
+  Widget _buildUnifiedTelemetryStream() {
     final filtered = _liveFeeds.where((item) {
+      final q = _searchQuery.toLowerCase();
       final matchesSearch = _searchQuery.isEmpty ||
-          item.sectorName.toLowerCase().contains(_searchQuery.toLowerCase()) ||
-          item.title.toLowerCase().contains(_searchQuery.toLowerCase()) ||
-          item.sourceName.toLowerCase().contains(_searchQuery.toLowerCase());
+          item.sectorName.toLowerCase().contains(q) ||
+          item.title.toLowerCase().contains(q) ||
+          item.sourceName.toLowerCase().contains(q) ||
+          item.keyTickers.any((t) => t.toLowerCase().contains(q)) ||
+          item.kyaDekhnaHai.toLowerCase().contains(q);
 
       final matchesTheme = _selectedThemeFilter == 'ALL' ||
           item.themeName.toLowerCase().contains(_selectedThemeFilter.toLowerCase());
@@ -580,35 +573,9 @@ class _SectorSourcesDirectoryScreenState
 
     return ListView.builder(
       padding: const EdgeInsets.fromLTRB(14, 4, 14, 20),
-      itemCount: filtered.length + 1,
+      itemCount: filtered.length,
       itemBuilder: (ctx, idx) {
-        if (idx == 0) {
-          return Padding(
-            padding: const EdgeInsets.only(bottom: 10, top: 2),
-            child: Row(
-              children: [
-                const Icon(Icons.rss_feed_rounded, size: 13, color: kAccentGreen),
-                const SizedBox(width: 6),
-                Text(
-                  "LIVE NEWS WIRE STREAM (${filtered.length} SECTOR DISPATCHES)",
-                  style: GoogleFonts.robotoMono(
-                    color: kAccentGreen,
-                    fontSize: 9.5,
-                    fontWeight: FontWeight.w900,
-                    letterSpacing: 0.5,
-                  ),
-                ),
-                const Spacer(),
-                const Text(
-                  "Real-Time Telemetry",
-                  style: TextStyle(color: kTextMuted, fontSize: 8.5),
-                ),
-              ],
-            ),
-          );
-        }
-
-        final item = filtered[idx - 1];
+        final item = filtered[idx];
         final typeColor = _getSourceTypeColor(item.sourceType);
 
         return Container(
@@ -641,6 +608,22 @@ class _SectorSourcesDirectoryScreenState
                   // Sector Header & Source Badge
                   Row(
                     children: [
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
+                        decoration: BoxDecoration(
+                          color: kAccentCyan.withOpacity(0.12),
+                          borderRadius: BorderRadius.circular(4),
+                        ),
+                        child: Text(
+                          "#${item.sectorId.toString().padLeft(2, '0')}",
+                          style: GoogleFonts.robotoMono(
+                            color: kAccentCyan,
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.w900,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 6),
                       Text(item.themeIcon, style: const TextStyle(fontSize: 13)),
                       const SizedBox(width: 5),
                       Expanded(
@@ -649,8 +632,8 @@ class _SectorSourcesDirectoryScreenState
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: GoogleFonts.robotoMono(
-                            color: kAccentCyan,
-                            fontSize: 10.5,
+                            color: Colors.white,
+                            fontSize: 11,
                             fontWeight: FontWeight.bold,
                           ),
                         ),
@@ -700,6 +683,7 @@ class _SectorSourcesDirectoryScreenState
                     ),
                   ),
 
+                  // Key Tickers
                   if (item.keyTickers.isNotEmpty) ...[
                     const SizedBox(height: 8),
                     Wrap(
@@ -726,9 +710,40 @@ class _SectorSourcesDirectoryScreenState
                     ),
                   ],
 
+                  // "Kya Dekhna Hai" inline watchlist pill
+                  if (item.kyaDekhnaHai.isNotEmpty) ...[
+                    const SizedBox(height: 8),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFF090D16),
+                        borderRadius: BorderRadius.circular(6),
+                        border: Border.all(color: const Color(0xFF1B2636)),
+                      ),
+                      child: Row(
+                        children: [
+                          const Icon(Icons.track_changes_rounded, size: 11, color: kAccentAmber),
+                          const SizedBox(width: 5),
+                          Expanded(
+                            child: Text(
+                              "WATCH: ${item.kyaDekhnaHai}",
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: GoogleFonts.robotoMono(
+                                color: const Color(0xFFE2B053),
+                                fontSize: 9,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+
                   const SizedBox(height: 10),
 
-                  // Bottom Action Bar: Kya Dekhna Hai preview + In-App Tap Guide
+                  // Bottom Action Bar: Time + In-App Tap Guide
                   Row(
                     children: [
                       const Icon(Icons.access_time_rounded, size: 11, color: kTextMuted),
@@ -772,362 +787,6 @@ class _SectorSourcesDirectoryScreenState
   }
 
   // ============================================================================
-  // TAB 2: 47 SECTORS INTELLIGENCE DIRECTORY
-  // ============================================================================
-
-  Widget _buildDirectoryTab() {
-    final filteredThemes = _themes.where((theme) {
-      if (_selectedThemeFilter != 'ALL' &&
-          !theme.themeName.toLowerCase().contains(_selectedThemeFilter.toLowerCase())) {
-        return false;
-      }
-      return true;
-    }).toList();
-
-    return ListView.builder(
-      padding: const EdgeInsets.fromLTRB(14, 8, 14, 20),
-      itemCount: filteredThemes.length,
-      itemBuilder: (ctx, tIdx) {
-        final theme = filteredThemes[tIdx];
-
-        final matchedSectors = theme.sectors.where((sector) {
-          if (_searchQuery.isEmpty) return true;
-          final q = _searchQuery.toLowerCase();
-          return sector.sectorName.toLowerCase().contains(q) ||
-              sector.keyFocus.toLowerCase().contains(q) ||
-              sector.sources.any((s) => s.name.toLowerCase().contains(q) || s.authority.toLowerCase().contains(q));
-        }).toList();
-
-        if (matchedSectors.isEmpty) return const SizedBox.shrink();
-
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            // Theme Category Header Pill
-            Padding(
-              padding: const EdgeInsets.only(top: 8, bottom: 8),
-              child: Row(
-                children: [
-                  Text(theme.icon, style: const TextStyle(fontSize: 16)),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      theme.themeName.toUpperCase(),
-                      style: GoogleFonts.plusJakartaSans(
-                        color: Colors.white,
-                        fontSize: 12,
-                        fontWeight: FontWeight.w900,
-                        letterSpacing: 0.4,
-                      ),
-                    ),
-                  ),
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFF1E283A),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
-                    child: Text(
-                      "${matchedSectors.length} Sectors",
-                      style: const TextStyle(color: kTextMuted, fontSize: 8.5, fontWeight: FontWeight.bold),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-
-            // Sector Cards inside this Theme
-            ...matchedSectors.map((sector) {
-              SectorLiveFeedItem? sectorFeed;
-              for (final f in _liveFeeds) {
-                if (f.sectorId == sector.id) {
-                  sectorFeed = f;
-                  break;
-                }
-              }
-
-              return Container(
-                margin: const EdgeInsets.only(bottom: 12),
-                padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(
-                  color: kCardDark,
-                  borderRadius: BorderRadius.circular(14),
-                  border: Border.all(color: kBorderSubtle),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // Sector ID & Title
-                    Row(
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                          decoration: BoxDecoration(
-                            color: kAccentCyan.withOpacity(0.12),
-                            borderRadius: BorderRadius.circular(4),
-                          ),
-                          child: Text(
-                            "#${sector.id.toString().padLeft(2, '0')}",
-                            style: GoogleFonts.robotoMono(
-                              color: kAccentCyan,
-                              fontSize: 10,
-                              fontWeight: FontWeight.w900,
-                            ),
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            sector.sectorName,
-                            style: GoogleFonts.plusJakartaSans(
-                              color: Colors.white,
-                              fontSize: 13,
-                              fontWeight: FontWeight.w800,
-                            ),
-                          ),
-                        ),
-                        Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF1E283A),
-                            borderRadius: BorderRadius.circular(4),
-                            border: Border.all(color: const Color(0xFF2A3950)),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              const Icon(Icons.schedule_rounded, size: 10, color: kTextMuted),
-                              const SizedBox(width: 3),
-                              Text(
-                                sector.cadence.length > 24
-                                    ? "${sector.cadence.substring(0, 22)}..."
-                                    : sector.cadence,
-                                style: const TextStyle(
-                                  color: kTextMuted,
-                                  fontSize: 8.5,
-                                  fontWeight: FontWeight.w600,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-
-                    // KEY EQUITIES / STOCKS ROW
-                    if (sectorFeed != null && sectorFeed.keyTickers.isNotEmpty) ...[
-                      const SizedBox(height: 10),
-                      Row(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        children: [
-                          Text(
-                            "KEY STOCKS:",
-                            style: GoogleFonts.robotoMono(
-                              color: kTextMuted,
-                              fontSize: 8.5,
-                              fontWeight: FontWeight.bold,
-                              letterSpacing: 0.5,
-                            ),
-                          ),
-                          const SizedBox(width: 6),
-                          Expanded(
-                            child: Wrap(
-                              spacing: 5,
-                              runSpacing: 4,
-                              children: sectorFeed.keyTickers.map((t) {
-                                return Container(
-                                  padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
-                                  decoration: BoxDecoration(
-                                    color: kAccentCyan.withOpacity(0.10),
-                                    borderRadius: BorderRadius.circular(4),
-                                    border: Border.all(color: kAccentCyan.withOpacity(0.28)),
-                                  ),
-                                  child: Text(
-                                    t,
-                                    style: GoogleFonts.robotoMono(
-                                      color: kAccentCyan,
-                                      fontSize: 9,
-                                      fontWeight: FontWeight.bold,
-                                    ),
-                                  ),
-                                );
-                              }).toList(),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-
-                    const SizedBox(height: 10),
-
-                    // KYA DEKHNA HAI (KEY TELEMETRY METRICS) - Playbook Box
-                    Container(
-                      padding: const EdgeInsets.all(10),
-                      decoration: BoxDecoration(
-                        color: const Color(0xFF090D16),
-                        borderRadius: BorderRadius.circular(8),
-                        border: Border.all(color: const Color(0xFF1B2636)),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            children: [
-                              const Icon(Icons.track_changes_rounded, size: 12, color: kAccentAmber),
-                              const SizedBox(width: 5),
-                              Text(
-                                "KYA DEKHNA HAI (KEY TELEMETRY METRICS):",
-                                style: GoogleFonts.robotoMono(
-                                  color: kAccentAmber,
-                                  fontSize: 8.5,
-                                  fontWeight: FontWeight.bold,
-                                  letterSpacing: 0.3,
-                                ),
-                              ),
-                            ],
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            sector.keyFocus,
-                            style: GoogleFonts.plusJakartaSans(
-                              color: const Color(0xFFBAC7DB),
-                              fontSize: 10.5,
-                              height: 1.45,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-
-                    const SizedBox(height: 10),
-
-                    // VERIFIED REPOSITORIES & SPECIALIST SOURCES CHIPS
-                    Row(
-                      children: [
-                        const Icon(Icons.verified_user_outlined, size: 11, color: kAccentGreen),
-                        const SizedBox(width: 4),
-                        Text(
-                          "OFFICIAL REPOSITORIES & REGULATORS (${sector.sources.length}):",
-                          style: GoogleFonts.robotoMono(
-                            color: kAccentGreen,
-                            fontSize: 8.5,
-                            fontWeight: FontWeight.bold,
-                            letterSpacing: 0.3,
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 6),
-
-                    Wrap(
-                      spacing: 6,
-                      runSpacing: 5,
-                      children: sector.sources.map((src) {
-                        final typeColor = _getSourceTypeColor(src.type);
-                        return InkWell(
-                          borderRadius: BorderRadius.circular(6),
-                          onTap: () {
-                            _openInAppReaderSheet(
-                              context: context,
-                              title: "${sector.sectorName} • ${src.name}",
-                              subtitle: "${theme.icon} ${theme.themeName}",
-                              body: "${src.description}\n\nOfficial Authority: ${src.authority} [${src.type}]\nPrimary regulatory and telemetry repository for ${sector.sectorName}.",
-                              cadence: "${sector.cadence}\n\nWHAT TO WATCH:\n${sector.keyFocus}",
-                              url: src.url,
-                              authority: src.authority,
-                              type: src.type,
-                              tickers: sectorFeed?.keyTickers,
-                            );
-                          },
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3.5),
-                            decoration: BoxDecoration(
-                              color: typeColor.withOpacity(0.12),
-                              borderRadius: BorderRadius.circular(6),
-                              border: Border.all(color: typeColor.withOpacity(0.35)),
-                            ),
-                            child: Row(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Icon(Icons.hub_rounded, size: 10, color: typeColor),
-                                const SizedBox(width: 4),
-                                Text(
-                                  src.name,
-                                  style: TextStyle(
-                                    color: typeColor,
-                                    fontSize: 9.5,
-                                    fontWeight: FontWeight.w800,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                        );
-                      }).toList(),
-                    ),
-
-                    // Sleek one-line Latest Wire link to switch to Live Feed tab
-                    if (sectorFeed != null) ...[
-                      const SizedBox(height: 10),
-                      InkWell(
-                        borderRadius: BorderRadius.circular(8),
-                        onTap: () {
-                          HapticFeedback.lightImpact();
-                          setState(() {
-                            _currentTabIndex = 0;
-                            _searchQuery = sector.sectorName;
-                            _searchController.text = sector.sectorName;
-                          });
-                        },
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF0F1726),
-                            borderRadius: BorderRadius.circular(8),
-                            border: Border.all(color: const Color(0xFF1E2D44)),
-                          ),
-                          child: Row(
-                            children: [
-                              const Icon(Icons.flash_on_rounded, size: 12, color: kAccentAmber),
-                              const SizedBox(width: 5),
-                              Expanded(
-                                child: Text(
-                                  "Latest Wire: ${sectorFeed.title}",
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: GoogleFonts.plusJakartaSans(
-                                    color: Colors.white70,
-                                    fontSize: 10,
-                                    fontWeight: FontWeight.w600,
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(width: 6),
-                              Text(
-                                "View Feed →",
-                                style: GoogleFonts.robotoMono(
-                                  color: kAccentCyan,
-                                  fontSize: 9,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ],
-                  ],
-                ),
-              );
-            }).toList(),
-            const SizedBox(height: 12),
-          ],
-        );
-      },
-    );
-  }
-
-  // ============================================================================
   // SCREEN SCAFFOLD & APPBAR
   // ============================================================================
 
@@ -1155,7 +814,7 @@ class _SectorSourcesDirectoryScreenState
               ),
             ),
             const Text(
-              "47 Sectors • 6 Themes • 92 Industry Portals (In-App)",
+              "47 Sectors • Real-Time Ground Reality & Regulators",
               style: TextStyle(color: kTextMuted, fontSize: 8.5),
             ),
           ],
@@ -1165,90 +824,9 @@ class _SectorSourcesDirectoryScreenState
           ? const Center(child: CircularProgressIndicator(color: kAccentCyan))
           : Column(
               children: [
-                // Top Tab Selector (Live Telemetry vs 47 Sectors Directory)
-                Container(
-                  margin: const EdgeInsets.fromLTRB(14, 10, 14, 6),
-                  padding: const EdgeInsets.all(3),
-                  decoration: BoxDecoration(
-                    color: const Color(0xFF131B2A),
-                    borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: kBorderSubtle),
-                  ),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: InkWell(
-                          borderRadius: BorderRadius.circular(6),
-                          onTap: () {
-                            HapticFeedback.lightImpact();
-                            setState(() => _currentTabIndex = 0);
-                          },
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(vertical: 8),
-                            decoration: BoxDecoration(
-                              color: _currentTabIndex == 0 ? kAccentCyan.withOpacity(0.18) : Colors.transparent,
-                              borderRadius: BorderRadius.circular(6),
-                              border: _currentTabIndex == 0 ? Border.all(color: kAccentCyan.withOpacity(0.4)) : null,
-                            ),
-                            alignment: Alignment.center,
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Icon(Icons.flash_on_rounded, size: 12, color: _currentTabIndex == 0 ? kAccentCyan : kTextMuted),
-                                const SizedBox(width: 4),
-                                Text(
-                                  "⚡ Live News Wires",
-                                  style: GoogleFonts.plusJakartaSans(
-                                    color: _currentTabIndex == 0 ? kAccentCyan : kTextMuted,
-                                    fontSize: 10.5,
-                                    fontWeight: FontWeight.w900,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
-                      Expanded(
-                        child: InkWell(
-                          borderRadius: BorderRadius.circular(6),
-                          onTap: () {
-                            HapticFeedback.lightImpact();
-                            setState(() => _currentTabIndex = 1);
-                          },
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(vertical: 8),
-                            decoration: BoxDecoration(
-                              color: _currentTabIndex == 1 ? kAccentCyan.withOpacity(0.18) : Colors.transparent,
-                              borderRadius: BorderRadius.circular(6),
-                              border: _currentTabIndex == 1 ? Border.all(color: kAccentCyan.withOpacity(0.4)) : null,
-                            ),
-                            alignment: Alignment.center,
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Icon(Icons.menu_book_rounded, size: 12, color: _currentTabIndex == 1 ? kAccentCyan : kTextMuted),
-                                const SizedBox(width: 4),
-                                Text(
-                                  "🏛️ 47 Sectors Playbook",
-                                  style: GoogleFonts.plusJakartaSans(
-                                    color: _currentTabIndex == 1 ? kAccentCyan : kTextMuted,
-                                    fontSize: 10.5,
-                                    fontWeight: FontWeight.w900,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-
                 // Search Bar
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(14, 4, 14, 6),
+                  padding: const EdgeInsets.fromLTRB(14, 10, 14, 6),
                   child: Container(
                     height: 38,
                     decoration: BoxDecoration(
@@ -1261,7 +839,7 @@ class _SectorSourcesDirectoryScreenState
                       onChanged: (val) => setState(() => _searchQuery = val),
                       style: GoogleFonts.plusJakartaSans(color: Colors.white, fontSize: 11),
                       decoration: InputDecoration(
-                        hintText: "Search sector, regulator, association (ISMA, FADA, RBI...)",
+                        hintText: "Search sector, ticker, association, regulator...",
                         hintStyle: GoogleFonts.plusJakartaSans(color: kTextMuted, fontSize: 10.5),
                         prefixIcon: const Icon(Icons.search_rounded, color: kTextMuted, size: 16),
                         suffixIcon: _searchQuery.isNotEmpty
@@ -1287,7 +865,7 @@ class _SectorSourcesDirectoryScreenState
                     scrollDirection: Axis.horizontal,
                     padding: const EdgeInsets.symmetric(horizontal: 14),
                     children: [
-                      _buildThemeFilterPill("ALL", "All 47"),
+                      _buildThemeFilterPill("ALL", "All 47 Sectors"),
                       _buildThemeFilterPill("AGRI", "🌾 Agri & Inputs"),
                       _buildThemeFilterPill("MANUFACTURING", "🏭 Manufacturing"),
                       _buildThemeFilterPill("ENERGY", "⚡ Energy & Infra"),
@@ -1297,13 +875,11 @@ class _SectorSourcesDirectoryScreenState
                     ],
                   ),
                 ),
-                const SizedBox(height: 6),
+                const SizedBox(height: 8),
 
-                // Content View
+                // Unified Telemetry Stream
                 Expanded(
-                  child: _currentTabIndex == 0
-                      ? _buildLiveTelemetryTab()
-                      : _buildDirectoryTab(),
+                  child: _buildUnifiedTelemetryStream(),
                 ),
               ],
             ),
