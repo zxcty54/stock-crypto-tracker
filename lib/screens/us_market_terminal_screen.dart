@@ -96,8 +96,17 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         symbolsToPoll.add(p.symbol);
       }
 
+      // Actively poll symbols from the currently visible screener tab/search so list prices never lag
+      final activeList = _getActiveStockList();
+      for (final item in activeList.take(8)) {
+        final s = item['symbol']?.toString();
+        if (s != null && s.isNotEmpty && !s.startsWith('^')) {
+          symbolsToPoll.add(s);
+        }
+      }
+
       final activeBatch = symbolsToPoll.toList()..shuffle();
-      final targetBatch = activeBatch.take(3).toList(); // Poll 3 symbols per tick cycle
+      final targetBatch = activeBatch.take(4).toList(); // Poll 4 symbols per tick cycle
 
       final Map<String, double> priceMap = {};
       await Future.wait(targetBatch.map((sym) async {
@@ -216,6 +225,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_gainers);
     updateList(_losers);
     updateList(_volumeShockers);
+    updateList(_highs52w);
+    updateList(_lows52w);
 
     if (hasChanged && mounted) {
       setState(() {});
@@ -392,6 +403,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
 
   void _openLiveChart(Map<String, dynamic> stock) {
     HapticFeedback.mediumImpact();
+    final String sym = stock['symbol']?.toString() ?? '';
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
@@ -399,7 +411,19 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       backgroundColor: Colors.transparent,
       builder: (ctx) => FractionallySizedBox(
         heightFactor: 0.94,
-        child: UsStockChartViewer(stock: stock),
+        child: UsStockChartViewer(
+          stock: stock,
+          onPriceUpdate: (newPrice, chg, chgPct) {
+            if (mounted && sym.isNotEmpty) {
+              setState(() {
+                stock['price'] = newPrice;
+                stock['change'] = chg;
+                stock['change_pct'] = chgPct;
+                _updateLivePricesAcrossState({sym: newPrice});
+              });
+            }
+          },
+        ),
       ),
     );
   }
