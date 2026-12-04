@@ -104,7 +104,7 @@ class UsQuoteSyncService extends ChangeNotifier {
   }
 
   /// Batch fetch quotes for multiple symbols with v7 batch primary and v8 concurrent fallback
-  Future<Map<String, UsStockQuote>> fetchBatchQuotes(List<String> symbols) async {
+  Future<Map<String, UsStockQuote>> fetchBatchQuotes(List<String> symbols, {int maxV8Fallback = 24}) async {
     final uniqueSymbols = symbols
         .map((s) => s.trim().toUpperCase())
         .where((s) => s.isNotEmpty)
@@ -124,8 +124,8 @@ class UsQuoteSyncService extends ChangeNotifier {
       }
     }
 
-    // 2. Identify missing symbols and fetch concurrently via v8 endpoint
-    final missingSymbols = uniqueSymbols.where((s) => !v7Results.containsKey(s)).toList();
+    // 2. Identify missing symbols and fetch concurrently via v8 endpoint (capped to maxV8Fallback)
+    final missingSymbols = uniqueSymbols.where((s) => !v7Results.containsKey(s)).take(maxV8Fallback).toList();
     if (missingSymbols.isNotEmpty) {
       final v8Results = await _fetchYahooV8Concurrent(missingSymbols);
       _cache.addAll(v8Results);
@@ -167,7 +167,7 @@ class UsQuoteSyncService extends ChangeNotifier {
                   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
               'Accept': 'application/json',
             },
-          ).timeout(const Duration(seconds: 5));
+          ).timeout(const Duration(seconds: 3, milliseconds: 500));
 
           if (resp.statusCode == 200 && resp.body.isNotEmpty) {
             final data = jsonDecode(resp.body);
@@ -217,7 +217,7 @@ class UsQuoteSyncService extends ChangeNotifier {
   /// Concurrent v8 chart endpoint fetches (crumb-less public endpoint)
   Future<Map<String, UsStockQuote>> _fetchYahooV8Concurrent(List<String> symbols) async {
     final Map<String, UsStockQuote> results = {};
-    const int batchSize = 6;
+    const int batchSize = 12;
 
     for (int i = 0; i < symbols.length; i += batchSize) {
       final chunk = symbols.sublist(i, min(i + batchSize, symbols.length));
@@ -249,7 +249,7 @@ class UsQuoteSyncService extends ChangeNotifier {
                 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
             'Accept': 'application/json',
           },
-        ).timeout(const Duration(seconds: 4));
+        ).timeout(const Duration(seconds: 3));
 
         if (resp.statusCode == 200 && resp.body.isNotEmpty) {
           final data = jsonDecode(resp.body);

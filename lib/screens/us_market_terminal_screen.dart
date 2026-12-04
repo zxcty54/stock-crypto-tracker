@@ -30,7 +30,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   final UsPaperTradingService _paperService = UsPaperTradingService();
   final UsQuoteSyncService _quoteSync = UsQuoteSyncService();
 
-  bool _isLoading = true;
+  bool _isLoading = false; // Fast instant render - never block screen with full-screen spinner
   bool _isSyncing = false;
   String _selectedTab = 'GAINERS';
   String _searchQuery = '';
@@ -519,7 +519,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     }
 
     // 1. Instant cold-boot from bundled asset so UI renders immediately
-    if (!isRefresh && _indices.isEmpty) {
+    if (!isRefresh) {
       try {
         final localJson = await rootBundle
             .loadString('assets/data/us_market_screener.json');
@@ -535,7 +535,11 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       } catch (_) {}
     }
 
-    // 2. Fetch live quotes for ALL screener categories directly from Yahoo Finance
+    if (_isLoading && mounted) {
+      setState(() => _isLoading = false);
+    }
+
+    // 2. Fetch live quotes for visible priority symbols & predefined screeners
     await _fetchAllScreenerQuotesLive();
 
     if (mounted) {
@@ -577,7 +581,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         'TSLA',
       };
 
-      for (final item in activeList.take(12)) {
+      for (final item in activeList.take(15)) {
         final s = item['symbol']?.toString();
         if (s != null && s.isNotEmpty) prioritySymbols.add(s);
       }
@@ -595,7 +599,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         });
       }
 
-      // 2. Fetch Yahoo Finance official predefined screeners concurrently
+      // 2. Fetch Yahoo Finance official predefined screeners concurrently in background
       _quoteSync.fetchPredefinedScreener('day_gainers').then((quotes) {
         if (mounted && quotes.isNotEmpty) {
           _ingestPredefinedQuotes('day_gainers', quotes);
@@ -612,24 +616,31 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         }
       });
 
-      // 3. Gather all remaining symbols across all categories (Gainers, Losers, Large Cap, Mid Cap, etc.)
+      // 3. Background fetch for remaining symbols (non-blocking)
+      _fetchRemainingSymbolsInBackground(prioritySymbols);
+    } catch (_) {}
+  }
+
+  void _fetchRemainingSymbolsInBackground(Set<String> excludeSymbols) {
+    Future.delayed(const Duration(milliseconds: 600), () async {
+      if (!mounted) return;
       final remainingSymbols = <String>{};
       for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w, _largeCap, _midCap]) {
         for (final item in list) {
           final sym = item['symbol']?.toString();
-          if (sym != null && sym.isNotEmpty && !prioritySymbols.contains(sym)) {
+          if (sym != null && sym.isNotEmpty && !excludeSymbols.contains(sym)) {
             remainingSymbols.add(sym);
           }
         }
       }
 
-      if (remainingSymbols.isNotEmpty) {
-        final restQuotes = await _quoteSync.fetchBatchQuotes(remainingSymbols.toList());
+      if (remainingSymbols.isNotEmpty && mounted) {
+        final restQuotes = await _quoteSync.fetchBatchQuotes(remainingSymbols.take(35).toList());
         if (restQuotes.isNotEmpty && mounted) {
           _applyQuotes(restQuotes);
         }
       }
-    } catch (_) {}
+    });
   }
 
   void _refreshVisibleQuotes() {
