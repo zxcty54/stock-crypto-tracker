@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-04T22:14:10.331407+00:00",
+    "generated_timestamp": "2026-12-04T23:59:01.435258+00:00",
     "last_updated": "December 2026 / Automated Telemetry Sync",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
     "regime_headline": "US 10Y breaks 5.02% psychological handle alongside DXY at 104.94 and Brent at $83.07/bbl",
@@ -10,7 +10,7 @@
   "executive_hud": {
     "global_health_score": 51.0,
     "global_health_label": "MODERATE FRAGMENTED EXPANSION",
-    "health_verdict": "Global growth bifurcation: US Services expanding at 54.9 while Eurozone Mfg contracts at 46.0",
+    "health_verdict": "US Services resilient at 54.9 offset by Eurozone Mfg contraction at 46.0 and China property deflation at -10.3%",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -574,7 +574,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "RANGEBOUND COMFORT",
-        "trigger": "Brent Crude prints at $83.07/bbl with USD/INR at 93.09 driving imported energy inflation",
+        "trigger": "Brent Crude stable at $83.07/bbl keeps refining margins and input cost inflation manageable",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$27.1B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b993.09; RBI defending currency with foreign exchange market interventions.",
@@ -1143,58 +1143,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Capital Goods & Heavy Engineering",
+      "theme": "Domestic Manufacturing & Capital Goods",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Metal input costs at 40-45% of total COGS; mitigated by strong order book pricing power",
-      "transmission_channel": "India Composite PMI prints high at 58.6 driving local industrial capex cycles",
+      "cost_sensitivity": "Raw material metals and component import costs stable; India Composite PMI at 58.6 driving volume growth",
+      "transmission_channel": "Robust domestic demand absorption offsets global export headwinds via 58.6 PMI momentum",
       "exposed_segments": [
-        "Heavy Electricals",
+        "Capital Goods",
         "Industrial Machinery",
-        "Railway Infrastructure"
+        "Defense Electronics"
       ],
       "stocks": []
     },
     {
-      "theme": "Petroleum Derivatives & Aviation Logistics",
-      "benchmark_index": "Nifty Consumption / FMCG",
-      "impact_direction": "PRESSURE_FACING",
-      "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Crude derivative inputs (solvent, base oil) form 50-55% of raw material cost bucket",
-      "transmission_channel": "Brent at $83.07/bbl elevates solvent and feedstock costs, squeezing operating margins",
+      "theme": "Paints, Adhesives & Aviation Logistics",
+      "benchmark_index": "Nifty Consumption",
+      "impact_direction": "BENEFICIARY",
+      "status": "MARGIN EXPANSION",
+      "cost_sensitivity": "Crude derivative input costs (emulsions, solvents, ATF) anchored by Brent at $83.07/bbl",
+      "transmission_channel": "Stable crude prices protect gross margins against pricing pressures",
       "exposed_segments": [
         "Decorative Paints",
-        "Commercial Aviation",
-        "Specialty Chemicals"
+        "Specialty Chemicals",
+        "Aviation Fuel Logistics"
       ],
       "stocks": []
     },
     {
-      "theme": "Tier-1 IT Services & Digital Transformation",
+      "theme": "Tier-1 IT & Enterprise Software Services",
       "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "Employee wage costs comprise 55-65% of operating expenses against USD/INR at 93.09",
-      "transmission_channel": "US 10Y at 5.02% dampens enterprise tech discretionary spending and deal velocity",
+      "cost_sensitivity": "High wage inflation offset by USD/INR at \u20b993.09 export realization tailwinds",
+      "transmission_channel": "US 10Y yield at 5.02% triggers enterprise tech budget discounting and higher discount rates",
       "exposed_segments": [
-        "BFSI IT Solutions",
+        "BFSI IT Outsourcing",
         "Cloud Engineering",
         "Enterprise SaaS"
       ],
       "stocks": []
     },
     {
-      "theme": "Primary Metals & Industrial Commodities",
-      "benchmark_index": "Nifty Metal / Commodities",
+      "theme": "Primary Steel & Industrial Commodities",
+      "benchmark_index": "Nifty Metal",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Coking coal and energy input costs represent 35-40% of smelting production expenses",
-      "transmission_channel": "China PPI at -2.9% and Property YoY at -10.3% drive global metal dumping pressures",
+      "cost_sensitivity": "China PPI at -2.9% and Property YoY at -10.3% driving global steel dumping risks",
+      "transmission_channel": "Weak Chinese industrial demand depresses global metal realization prices",
       "exposed_segments": [
-        "Flat Steel Products",
-        "Aluminium Smelting",
-        "Copper Refining"
+        "Flat Steel",
+        "Long Steel",
+        "Non-Ferrous Smelters"
       ],
       "stocks": []
     }
