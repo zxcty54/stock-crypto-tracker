@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-03 08:21 PM IST",
+  "updated_at": "2026-12-04 09:14 PM IST",
   "source": "IBJA Official & Market Benchmark",
-  "usd_inr_rate": 92.87,
+  "usd_inr_rate": 92.96,
   "rates_per_10g": {
-    "24k": 124591.33,
-    "22k": 114208.72,
-    "18k": 93443.5,
-    "silver_per_kg": 152791.4
+    "24k": 123327.99,
+    "22k": 113050.66,
+    "18k": 92495.99,
+    "silver_per_kg": 149421.73
   },
   "trend_1y": {
-    "rate_1y_ago_24k": 128053.88,
-    "rate_6m_ago_24k": 112132.2,
+    "rate_1y_ago_24k": 127368.38,
+    "rate_6m_ago_24k": 110995.19,
     "cpi_inflation_1y": 5.4,
-    "nifty_1y_return": -1.3
+    "nifty_1y_return": -1.29
   }
 }
