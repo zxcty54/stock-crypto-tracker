@@ -170,6 +170,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_midCap);
     updateList(_allStocks);
 
+    _recomputeDynamicScreenerLists();
+
     if (hasChanged && mounted) {
       setState(() {});
       Timer(const Duration(milliseconds: 650), () {
@@ -223,6 +225,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_midCap);
     updateList(_allStocks);
 
+    _recomputeDynamicScreenerLists();
+
     if (hasChanged && mounted) {
       setState(() {});
       Timer(const Duration(milliseconds: 650), () {
@@ -250,6 +254,81 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     _largeCap = kLargeCapStocks.map((c) => _createCatalogMapItem(c)).toList();
     _midCap = kMidCapStocks.map((c) => _createCatalogMapItem(c)).toList();
     _allStocks = kAllEquities.map((c) => _createCatalogMapItem(c)).toList();
+
+    _recomputeDynamicScreenerLists();
+  }
+
+  /// Automatically re-ranks Top Gainers, Top Losers, and Volume Shockers
+  /// so that Gainers NEVER contain negative stocks, and Losers NEVER contain positive stocks!
+  void _recomputeDynamicScreenerLists() {
+    final Map<String, dynamic> uniqueMap = {};
+    for (final list in [
+      _allStocks,
+      _largeCap,
+      _midCap,
+      _mag7,
+      _gainers,
+      _losers,
+      _volumeShockers,
+      _highs52w,
+      _lows52w,
+    ]) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
+        if (sym.isNotEmpty && !sym.startsWith('^')) {
+          uniqueMap[sym] = item;
+        }
+      }
+    }
+
+    final List<dynamic> allEquities = uniqueMap.values.toList();
+    if (allEquities.isEmpty) return;
+
+    // 1. TOP GAINERS: Strictly positive percentage change, sorted descending (+15% -> +0.01%)
+    final validGainers = allEquities.where((s) {
+      final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return pct > 0;
+    }).toList();
+    validGainers.sort((a, b) {
+      final aPct = (a['change_pct'] as num?)?.toDouble() ?? 0.0;
+      final bPct = (b['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return bPct.compareTo(aPct);
+    });
+
+    if (validGainers.isNotEmpty) {
+      _gainers = validGainers;
+    }
+
+    // 2. TOP LOSERS: Strictly negative percentage change, sorted ascending (-15% -> -0.01%)
+    final validLosers = allEquities.where((s) {
+      final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return pct < 0;
+    }).toList();
+    validLosers.sort((a, b) {
+      final aPct = (a['change_pct'] as num?)?.toDouble() ?? 0.0;
+      final bPct = (b['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return aPct.compareTo(bPct); // most negative first
+    });
+
+    if (validLosers.isNotEmpty) {
+      _losers = validLosers;
+    }
+
+    // 3. VOLUME SHOCKERS: Sorted by volume or surge descending
+    final volumeList = List<dynamic>.from(allEquities);
+    volumeList.sort((a, b) {
+      final aSurge = (a['vol_surge'] as num?)?.toDouble() ?? 0.0;
+      final bSurge = (b['vol_surge'] as num?)?.toDouble() ?? 0.0;
+      if (aSurge > 0 || bSurge > 0) {
+        return bSurge.compareTo(aSurge);
+      }
+      final aVol = (a['volume'] as num?)?.toDouble() ?? 0.0;
+      final bVol = (b['volume'] as num?)?.toDouble() ?? 0.0;
+      return bVol.compareTo(aVol);
+    });
+    if (volumeList.isNotEmpty) {
+      _volumeShockers = volumeList.take(30).toList();
+    }
   }
 
   Map<String, dynamic> _createCatalogMapItem(UsStockCatalogItem c) {
@@ -442,9 +521,17 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     if (_searchQuery.trim().isEmpty) {
       switch (_selectedTab) {
         case 'GAINERS':
-          return _gainers;
+          final strictlyGreen = _gainers.where((s) {
+            final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+            return pct > 0;
+          }).toList();
+          return strictlyGreen.isNotEmpty ? strictlyGreen : _gainers;
         case 'LOSERS':
-          return _losers;
+          final strictlyRed = _losers.where((s) {
+            final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+            return pct < 0;
+          }).toList();
+          return strictlyRed.isNotEmpty ? strictlyRed : _losers;
         case 'VOLUME':
           return _volumeShockers;
         case 'LARGE_CAP':
