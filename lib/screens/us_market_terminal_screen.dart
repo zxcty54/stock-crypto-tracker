@@ -51,6 +51,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   List<dynamic> _highs52w = [];
   List<dynamic> _lows52w = [];
   List<dynamic> _mag7 = [];
+  List<dynamic> _largeCap = [];
+  List<dynamic> _midCap = [];
+  List<dynamic> _allStocks = [];
 
   Timer? _autoTickTimer;
   final Map<String, Color> _tickingFlashes = {};
@@ -59,6 +62,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     {'id': 'GAINERS', 'label': 'Top Gainers', 'icon': '🚀'},
     {'id': 'LOSERS', 'label': 'Top Losers', 'icon': '🔻'},
     {'id': 'VOLUME', 'label': 'Volume Shockers', 'icon': '⚡'},
+    {'id': 'LARGE_CAP', 'label': 'Large Cap Leaders', 'icon': '🏛️'},
+    {'id': 'MID_CAP', 'label': 'Mid Cap Growth', 'icon': '📈'},
+    {'id': 'ALL_STOCKS', 'label': 'All Liquid Stocks (200+)', 'icon': '🌐'},
     {'id': '52W_HIGH', 'label': '52W Highs', 'icon': '🎯'},
     {'id': '52W_LOW', 'label': '52W Lows', 'icon': '⚠️'},
     {'id': 'MAG7', 'label': 'Mag 7 Leaders', 'icon': '👑'},
@@ -67,6 +73,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   @override
   void initState() {
     super.initState();
+    _populateData({});
     _quoteSync.addListener(_onQuoteSyncUpdated);
     _loadDataset();
     _startBackgroundAutoTick();
@@ -159,6 +166,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_volumeShockers);
     updateList(_highs52w);
     updateList(_lows52w);
+    updateList(_largeCap);
+    updateList(_midCap);
+    updateList(_allStocks);
 
     if (hasChanged && mounted) {
       setState(() {});
@@ -209,6 +219,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_volumeShockers);
     updateList(_highs52w);
     updateList(_lows52w);
+    updateList(_largeCap);
+    updateList(_midCap);
+    updateList(_allStocks);
 
     if (hasChanged && mounted) {
       setState(() {});
@@ -225,14 +238,37 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   }
 
   void _populateData(Map<String, dynamic> data) {
-    _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
-    _indices = List<dynamic>.from(data['key_indices'] ?? []);
-    _gainers = List<dynamic>.from(data['top_gainers'] ?? []);
-    _losers = List<dynamic>.from(data['top_losers'] ?? []);
-    _volumeShockers = List<dynamic>.from(data['volume_shockers'] ?? []);
-    _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
-    _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
-    _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
+    if (data.containsKey('metadata')) _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
+    if (data.containsKey('key_indices')) _indices = List<dynamic>.from(data['key_indices'] ?? []);
+    if (data.containsKey('top_gainers')) _gainers = List<dynamic>.from(data['top_gainers'] ?? []);
+    if (data.containsKey('top_losers')) _losers = List<dynamic>.from(data['top_losers'] ?? []);
+    if (data.containsKey('volume_shockers')) _volumeShockers = List<dynamic>.from(data['volume_shockers'] ?? []);
+    if (data.containsKey('week_52_highs')) _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
+    if (data.containsKey('week_52_lows')) _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
+    if (data.containsKey('magnificent_seven')) _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
+
+    _largeCap = kLargeCapStocks.map((c) => _createCatalogMapItem(c)).toList();
+    _midCap = kMidCapStocks.map((c) => _createCatalogMapItem(c)).toList();
+    _allStocks = kAllEquities.map((c) => _createCatalogMapItem(c)).toList();
+  }
+
+  Map<String, dynamic> _createCatalogMapItem(UsStockCatalogItem c) {
+    final cached = _quoteSync.getQuote(c.symbol);
+    return {
+      'symbol': c.symbol,
+      'name': c.name,
+      'price': cached?.price ?? c.defaultPrice,
+      'change': cached?.change ?? 0.0,
+      'change_pct': cached?.changePct ?? 0.0,
+      'day_high': cached?.dayHigh ?? (c.defaultPrice * 1.015),
+      'day_low': cached?.dayLow ?? (c.defaultPrice * 0.985),
+      'prev_close': cached?.prevClose ?? c.defaultPrice,
+      'volume': cached?.volume ?? 5000000,
+      'fifty_two_high': cached?.fiftyTwoWeekHigh ?? (c.defaultPrice * 1.2),
+      'fifty_two_low': cached?.fiftyTwoWeekLow ?? (c.defaultPrice * 0.8),
+      'sector': c.sector,
+      'market_cap_tier': c.marketCapTier,
+    };
   }
 
   Future<void> _loadDataset({bool isRefresh = false}) async {
@@ -318,9 +354,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         });
       }
 
-      // 2. Gather all remaining symbols across all categories (Gainers, Losers, 52W High, etc.)
+      // 2. Gather all remaining symbols across all categories (Gainers, Losers, Large Cap, Mid Cap, etc.)
       final remainingSymbols = <String>{};
-      for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w]) {
+      for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w, _largeCap, _midCap]) {
         for (final item in list) {
           final sym = item['symbol']?.toString();
           if (sym != null && sym.isNotEmpty && !prioritySymbols.contains(sym)) {
@@ -341,7 +377,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   void _refreshVisibleQuotes() {
     final activeList = _getActiveStockList();
     final symbols = <String>[];
-    for (final item in activeList) {
+    for (final item in activeList.take(35)) {
       final s = item['symbol']?.toString();
       if (s != null && s.isNotEmpty) symbols.add(s);
     }
@@ -411,6 +447,12 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
           return _losers;
         case 'VOLUME':
           return _volumeShockers;
+        case 'LARGE_CAP':
+          return _largeCap;
+        case 'MID_CAP':
+          return _midCap;
+        case 'ALL_STOCKS':
+          return _allStocks;
         case '52W_HIGH':
           return _highs52w;
         case '52W_LOW':
@@ -434,6 +476,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       ..._highs52w,
       ..._lows52w,
       ..._indices,
+      ..._largeCap,
+      ..._midCap,
     ];
 
     for (final item in allScreener) {
@@ -446,7 +490,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       }
     }
 
-    // 2. Search comprehensive US stock master catalog (100+ stocks)
+    // 2. Search comprehensive US stock master catalog (200+ liquid stocks)
     for (final catItem in kUsStocksMasterCatalog) {
       final s = catItem.symbol.toUpperCase();
       final n = catItem.name.toUpperCase();
@@ -454,16 +498,21 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
 
       if (s.contains(q) || n.contains(q) || sec.contains(q)) {
         if (!combinedMap.containsKey(s)) {
+          final cached = _quoteSync.getQuote(s);
           combinedMap[s] = {
             'symbol': catItem.symbol,
             'name': catItem.name,
-            'price': catItem.defaultPrice,
-            'change': 0.0,
-            'change_pct': 0.0,
-            'day_high': catItem.defaultPrice * 1.015,
-            'day_low': catItem.defaultPrice * 0.985,
-            'prev_close': catItem.defaultPrice,
+            'price': cached?.price ?? catItem.defaultPrice,
+            'change': cached?.change ?? 0.0,
+            'change_pct': cached?.changePct ?? 0.0,
+            'day_high': cached?.dayHigh ?? (catItem.defaultPrice * 1.015),
+            'day_low': cached?.dayLow ?? (catItem.defaultPrice * 0.985),
+            'prev_close': cached?.prevClose ?? catItem.defaultPrice,
+            'volume': cached?.volume ?? 5000000,
+            'fifty_two_high': cached?.fiftyTwoWeekHigh ?? (catItem.defaultPrice * 1.2),
+            'fifty_two_low': cached?.fiftyTwoWeekLow ?? (catItem.defaultPrice * 0.8),
             'sector': catItem.sector,
+            'market_cap_tier': catItem.marketCapTier,
           };
         }
       }
@@ -1227,6 +1276,15 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     } else if (_selectedTab == 'VOLUME') {
       title = "VOLUME SHOCKERS (MOST ACTIVE)";
       subtitle = "Stocks with 2x to 5x+ abnormal volume surge over 3-Month average";
+    } else if (_selectedTab == 'LARGE_CAP') {
+      title = "LARGE-CAP LEADERS (S&P 500 / NASDAQ)";
+      subtitle = "Bluechip market leaders across Mega-Cap Tech, Finance, Healthcare & Energy";
+    } else if (_selectedTab == 'MID_CAP') {
+      title = "MID-CAP GROWTH & HIGH BETA MOMENTUM";
+      subtitle = "High-velocity liquid mid-caps with intense institutional & retail volume";
+    } else if (_selectedTab == 'ALL_STOCKS') {
+      title = "ALL ACTIVE US EQUITIES (200+ LIQUID STOCKS)";
+      subtitle = "Comprehensive Wall Street master catalog across all sectors";
     } else if (_selectedTab == '52W_HIGH') {
       title = "52-WEEK HIGH BREAKOUTS";
       subtitle = "Stocks trading at or within 2% of their 52-week all-time record highs";
@@ -1399,12 +1457,38 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
                 ),
                 const SizedBox(height: 2),
 
-                // Company Name
-                Text(
-                  name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(color: kTextMuted, fontSize: 9.5),
+                // Company Name & Sector Badge
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        name,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(color: kTextMuted, fontSize: 9.5),
+                      ),
+                    ),
+                    if (stock['sector'] != null) ...[
+                      const SizedBox(width: 6),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFF1E2B3E).withOpacity(0.5),
+                          borderRadius: BorderRadius.circular(3),
+                        ),
+                        child: Text(
+                          stock['sector'].toString(),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: Color(0xFF8896AB),
+                            fontSize: 7.5,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
 
                 if (trigger != null) ...[
