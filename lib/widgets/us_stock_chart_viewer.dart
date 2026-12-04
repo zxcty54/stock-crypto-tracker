@@ -822,8 +822,9 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
           ),
           child: SafeArea(
             top: widget.isFullScreen,
+            bottom: true,
             child: Column(
-              mainAxisSize: MainAxisSize.min,
+              mainAxisSize: MainAxisSize.max,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 // Drag handle (if bottom sheet)
@@ -1224,113 +1225,122 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
                 const SizedBox(height: 4),
 
                 // CHART CANVAS WITH TRADINGVIEW GESTURES & ENHANCED VOLUME PANEL
-                Container(
-                  height: 285,
-                  margin: const EdgeInsets.symmetric(horizontal: 14),
-                  decoration: BoxDecoration(
-                    color: const Color(0xFF131722),
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: const Color(0xFF2A2E39)),
-                  ),
-                  child: _isLoadingChart
-                      ? const Center(
-                          child: CircularProgressIndicator(
-                            strokeWidth: 2,
-                            color: kAccentCyan,
-                          ),
-                        )
-                      : _candles.isEmpty
-                          ? const Center(
-                              child: Text(
-                                "No market data available",
-                                style: TextStyle(color: kTextMuted, fontSize: 11),
-                              ),
-                            )
-                          : Column(
-                              children: [
-                                _buildTradingViewOhlcvHud(),
-                                Expanded(
-                                  child: GestureDetector(
-                                    behavior: HitTestBehavior.opaque,
-                                    onDoubleTap: () {
-                                      HapticFeedback.selectionClick();
-                                      setState(() {
-                                        _zoomLevel = 1.0;
-                                        _scrollOffset = 0.0;
-                                        _verticalScale = 1.0;
-                                        _scrubIndex = null;
-                                      });
-                                    },
-                                    onScaleStart: (details) {
-                                      _baseZoom = _zoomLevel;
-                                      _baseScrollOffset = _scrollOffset;
-                                      _baseVerticalScale = _verticalScale;
-                                    },
-                                    onScaleUpdate: (details) {
-                                      if (details.pointerCount == 2) {
-                                        // Pinch to zoom / stretch / compress horizontally
-                                        setState(() {
-                                          _zoomLevel = (_baseZoom * details.scale).clamp(0.4, 3.2);
-                                        });
-                                      } else if (details.pointerCount == 1) {
-                                        final double deltaX = details.focalPointDelta.dx;
-                                        final double deltaY = details.focalPointDelta.dy;
+                Expanded(
+                  child: Container(
+                    margin: const EdgeInsets.symmetric(horizontal: 14),
+                    decoration: BoxDecoration(
+                      color: const Color(0xFF131722),
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: const Color(0xFF2A2E39)),
+                    ),
+                    child: _isLoadingChart
+                        ? const Center(
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: kAccentCyan,
+                            ),
+                          )
+                        : _candles.isEmpty
+                            ? const Center(
+                                child: Text(
+                                  "No market data available",
+                                  style: TextStyle(color: kTextMuted, fontSize: 11),
+                                ),
+                              )
+                            : LayoutBuilder(
+                                builder: (context, boxConstraints) {
+                                  final double boxW = boxConstraints.maxWidth;
+                                  final double rightAxisBoundary = max(260.0, boxW - 58.0);
+                                  final double plotW = boxW - 58.0;
 
-                                        // If dragging near the right edge (price scale Y-axis): stretch vertical scale!
-                                        if (details.localFocalPoint.dx > 270) {
-                                          setState(() {
-                                            _verticalScale = (_verticalScale - (deltaY * 0.015)).clamp(0.5, 3.0);
-                                          });
-                                        } else if (deltaX.abs() > 1.2) {
-                                          // Pan horizontally through time
-                                          final double maxPan = max(600.0, _candles.length * 9.0 * _zoomLevel);
-                                          setState(() {
-                                            _scrollOffset = (_scrollOffset + deltaX).clamp(-maxPan, 160.0);
-                                          });
-                                        } else {
-                                          _handleScrub(details.localFocalPoint.dx, details.localFocalPoint.dy);
-                                        }
-                                      }
-                                    },
-                                    onTapDown: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy),
-                                    onTapUp: (_) => setState(() => _scrubIndex = null),
-                                    onLongPressStart: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy),
-                                    onLongPressMoveUpdate: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy),
-                                    onLongPressEnd: (_) => setState(() => _scrubIndex = null),
-                                    child: ClipRRect(
-                                      borderRadius: const BorderRadius.vertical(bottom: Radius.circular(10)),
-                                      child: CustomPaint(
-                                        size: const Size(double.infinity, double.infinity),
-                                        painter: UsStockChartPainter(
-                                          candles: _candles,
-                                          isCandleMode: _isCandleMode,
-                                          scrubIndex: _scrubIndex,
-                                          accentColor: trendColor,
-                                          zoomLevel: _zoomLevel,
-                                          scrollOffset: _scrollOffset,
-                                          verticalScale: _verticalScale,
-                                          showVwap: _showVwap,
-                                          showEma9: _showEma9,
-                                          showEma20: _showEma20,
-                                          livePrice: _livePrice,
-                                          prevClose: (widget.stock['prev_close'] as num?)?.toDouble() ?? _livePrice,
-                                          selectedRange: _selectedRange,
+                                  return Column(
+                                    children: [
+                                      _buildTradingViewOhlcvHud(),
+                                      Expanded(
+                                        child: GestureDetector(
+                                          behavior: HitTestBehavior.opaque,
+                                          onDoubleTap: () {
+                                            HapticFeedback.selectionClick();
+                                            setState(() {
+                                              _zoomLevel = 1.0;
+                                              _scrollOffset = 0.0;
+                                              _verticalScale = 1.0;
+                                              _scrubIndex = null;
+                                            });
+                                          },
+                                          onScaleStart: (details) {
+                                            _baseZoom = _zoomLevel;
+                                            _baseScrollOffset = _scrollOffset;
+                                            _baseVerticalScale = _verticalScale;
+                                          },
+                                          onScaleUpdate: (details) {
+                                            if (details.pointerCount == 2) {
+                                              // Pinch to zoom / stretch / compress horizontally
+                                              setState(() {
+                                                _zoomLevel = (_baseZoom * details.scale).clamp(0.4, 3.2);
+                                              });
+                                            } else if (details.pointerCount == 1) {
+                                              final double deltaX = details.focalPointDelta.dx;
+                                              final double deltaY = details.focalPointDelta.dy;
+
+                                              // If dragging near the right edge (price scale Y-axis): stretch vertical scale!
+                                              if (details.localFocalPoint.dx >= rightAxisBoundary) {
+                                                setState(() {
+                                                  _verticalScale = (_verticalScale - (deltaY * 0.015)).clamp(0.5, 3.0);
+                                                });
+                                              } else if (deltaX.abs() > 1.2) {
+                                                // Pan horizontally through time
+                                                final double maxPan = max(600.0, _candles.length * 9.0 * _zoomLevel);
+                                                setState(() {
+                                                  _scrollOffset = (_scrollOffset + deltaX).clamp(-maxPan, 160.0);
+                                                });
+                                              } else {
+                                                _handleScrub(details.localFocalPoint.dx, details.localFocalPoint.dy, plotW);
+                                              }
+                                            }
+                                          },
+                                          onTapDown: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onTapUp: (_) => setState(() => _scrubIndex = null),
+                                          onLongPressStart: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onLongPressMoveUpdate: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onLongPressEnd: (_) => setState(() => _scrubIndex = null),
+                                          child: ClipRRect(
+                                            borderRadius: const BorderRadius.vertical(bottom: Radius.circular(10)),
+                                            child: CustomPaint(
+                                              size: const Size(double.infinity, double.infinity),
+                                              painter: UsStockChartPainter(
+                                                candles: _candles,
+                                                isCandleMode: _isCandleMode,
+                                                scrubIndex: _scrubIndex,
+                                                accentColor: trendColor,
+                                                zoomLevel: _zoomLevel,
+                                                scrollOffset: _scrollOffset,
+                                                verticalScale: _verticalScale,
+                                                showVwap: _showVwap,
+                                                showEma9: _showEma9,
+                                                showEma20: _showEma20,
+                                                livePrice: _livePrice,
+                                                prevClose: (widget.stock['prev_close'] as num?)?.toDouble() ?? _livePrice,
+                                                selectedRange: _selectedRange,
+                                              ),
+                                            ),
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                  ),
-                                ),
-                              ],
-                            ),
+                                    ],
+                                  );
+                                },
+                              ),
+                  ),
                 ),
-                const SizedBox(height: 10),
+                const SizedBox(height: 8),
 
                 // 💼 PAPER TRADING ACTION HUB
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 14),
                   child: _buildPaperTradingActionHub(symbol, name),
                 ),
-                const SizedBox(height: 12),
+                const SizedBox(height: 6),
               ],
             ),
           ),
@@ -1693,13 +1703,16 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
     );
   }
 
-  void _handleScrub(double localX, [double? localY]) {
+  void _handleScrub(double localX, [double? localY, double? explicitPlotWidth]) {
     if (_candles.isEmpty) return;
     const double rightScaleWidth = 58.0;
     const double defaultRightBlank = 35.0;
-    final renderBox = context.findRenderObject() as RenderBox?;
-    final double totalW = (renderBox?.size.width ?? 360.0) - 28.0;
-    final double plotWidth = totalW - rightScaleWidth;
+    double plotWidth = explicitPlotWidth ?? 0.0;
+    if (plotWidth <= 0) {
+      final renderBox = context.findRenderObject() as RenderBox?;
+      final double totalW = (renderBox?.size.width ?? 360.0) - 28.0;
+      plotWidth = totalW - rightScaleWidth;
+    }
     if (plotWidth <= 0) return;
 
     final int targetFitCount = _candles.length <= 75 ? _candles.length : 65;
@@ -1824,7 +1837,7 @@ class UsStockChartPainter extends CustomPainter {
 
     const double rightScaleWidth = 58.0;
     const double timeScaleHeight = 22.0;
-    const double volumePanelHeight = 44.0;
+    final double volumePanelHeight = (size.height * 0.12).clamp(38.0, 50.0);
     final double chartWidth = size.width - rightScaleWidth;
     final double priceChartHeight = size.height - timeScaleHeight - volumePanelHeight - 6.0;
     final double volumeTopY = priceChartHeight + 4.0;
@@ -1907,7 +1920,7 @@ class UsStockChartPainter extends CustomPainter {
     final List<double?> ema20Series = showEma20 ? calculateEma(candles, 20) : [];
 
     // Subtle Horizontal Price Grid & Right Axis Ticks
-    const int numYGrid = 4;
+    final int numYGrid = (priceChartHeight / 55.0).clamp(3, 7).round();
     for (int step = 0; step <= numYGrid; step++) {
       final double ratio = step / numYGrid;
       final double pVal = minP + (priceRange * ratio);

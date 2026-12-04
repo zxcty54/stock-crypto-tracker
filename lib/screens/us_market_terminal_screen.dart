@@ -692,7 +692,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       enableDrag: false,
       backgroundColor: Colors.transparent,
       builder: (ctx) => FractionallySizedBox(
-        heightFactor: 0.94,
+        heightFactor: 0.95,
         child: UsStockChartViewer(
           stock: stock,
           onPriceUpdate: (newPrice, chg, chgPct) {
