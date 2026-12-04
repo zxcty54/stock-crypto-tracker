@@ -372,6 +372,7 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
   }
 
   void _synthesizeOfflineSeries(String range, String interval) {
+    final String symbol = widget.stock['symbol'] ?? 'AAPL';
     final double cmp = _livePrice > 0 ? _livePrice : ((widget.stock['price'] as num?)?.toDouble() ?? 150.0);
     final double prev = (widget.stock['prev_close'] as num?)?.toDouble() ?? cmp * 0.985;
     final double dayHigh = (widget.stock['day_high'] as num?)?.toDouble() ?? max(cmp, prev) * 1.02;
