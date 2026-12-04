@@ -8,6 +8,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 import 'package:intl/intl.dart' hide TextDirection;
 import '../services/us_paper_trading_service.dart';
+import '../services/us_quote_sync_service.dart';
 
 class UsCandlePoint {
   final DateTime timestamp;
@@ -205,7 +206,14 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
       }
     });
 
-    // Notify parent to sync outside list immediately
+    // Notify centralized quote sync service & parent terminal
+    UsQuoteSyncService().updateQuote(
+      symbol,
+      price: newPrice,
+      change: newChg,
+      changePct: newChgPct,
+      prevClose: prevClose,
+    );
     widget.onPriceUpdate?.call(newPrice, newChg, newChgPct);
 
     // Auto-update paper trading portfolio live P&L
@@ -341,6 +349,13 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
                   _liveChangePct = chgPct;
                 });
 
+                UsQuoteSyncService().updateQuote(
+                  symbol,
+                  price: latestClose,
+                  change: chg,
+                  changePct: chgPct,
+                  prevClose: pClose,
+                );
                 widget.onPriceUpdate?.call(latestClose, chg, chgPct);
               }
               success = true;
@@ -426,6 +441,13 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
       _liveChangePct = synthChgPct;
     });
 
+    UsQuoteSyncService().updateQuote(
+      symbol,
+      price: lastP,
+      change: synthChg,
+      changePct: synthChgPct,
+      prevClose: prev,
+    );
     widget.onPriceUpdate?.call(lastP, synthChg, synthChgPct);
   }
 
