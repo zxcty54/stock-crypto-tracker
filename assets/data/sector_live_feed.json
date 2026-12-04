@@ -1,20 +1,20 @@
 {
-  "last_updated": "04-Dec-2026 09:04 IST",
+  "last_updated": "05-Dec-2026 01:56 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_764689",
+      "id": "rss_717075",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Honda explores flex-fuel hybrid SUV, local battery sourcing in India",
-      "summary": "Honda is evaluating the possibility of introducing a flex-fuel hybrid vehicle in India as it considers expanding its hybrid portfolio beyond the City e:HEV and ZR-V, reported Autocar India, citing Toshiyuki Yanagisawa, the President and CEO of Honda Cars India. Speaking at a media roundtable, Yanagisawa said the company has a plan to introduce more [&#8230;] ChiniMandi",
-      "published_at": "Thu, 03 Dec 2026 06:59:36",
+      "title": "Karnataka plans third-party fuel testing to address concerns over ethanol blending",
+      "summary": "Bengaluru: Karnataka is preparing a new fuel quality monitoring framework that will require third-party certification at petrol pumps and oil supply terminals, replacing the existing system of self-certification by oil marketing companies (OMCs). The proposed measures follow complaints about irregular ethanol blending and concerns over fuel quality, The Indian Express reported. The state government’s decision [&#8230",
+      "published_at": "Fri, 04 Dec 2026 11:35:58",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/honda-explores-flex-fuel-hybrid-suv-local-battery-sourcing-in-india/",
+      "source_url": "https://www.chinimandi.com/karnataka-plans-third-party-fuel-testing-to-address-concerns-over-ethanol-blending/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_297515",
+      "id": "rss_537614",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_627162",
+      "id": "rss_361314",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_018857",
+      "id": "rss_439509",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AEQUITA completes acquisition of SABIC’s European Petrochemicals business",
-      "summary": "This deal marks AEQUITA’s second European chemicals carve-out in seven months",
-      "published_at": "Thu, 03 Dec 2026 00:00:00",
+      "title": "Teknovace Remmers ramps up India UV coatings push with new R&D centre & plans 12,000-tonne plant",
+      "summary": "The new R&D centre at the company's Pune headquarters marks a key milestone in its strategy to localise German coating technologies",
+      "published_at": "Fri, 04 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/aequita-completes-acquisition-of-sabics-european-petrochemicals-business-32887",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/teknovace-remmers-ramps-up-india-uv-coatings-push-with-new-rd-centre-plans-12000-tonne-plant-32898",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_325815",
+      "id": "rss_460595",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "SEA India Edible Oil Tariff Structure & Effective Import Duty (Dec 2026)",
-      "summary": "SEA Notification on Effective Import Duty: Crude Palm Oil (CPO), Crude Soy & Sunflower stand at 27.50% (Basic Customs Duty 20% + AIDC 7.5%). Refined oils (RBD Palmolein & Refined Soy/Sunflower) attract 35.75% effective duty (32.5% BCD + SWS). Duty spread remains at 8.25%, safeguarding domestic refining margins and crushing throughput against cheap finished oil dumping from Indonesia and Malaysia.",
-      "published_at": "Tue, 01 Dec 2026 04:30:00",
+      "title": "Press Clips 2.12.2026",
+      "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
+      "published_at": "Wed, 02 Dec 2026 05:30:08",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/tariff-structure/",
+      "source_url": "https://seaofindia.com/press-clips-2-12-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_086104",
+      "id": "rss_254412",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_115956",
+      "id": "rss_088718",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_168844",
+      "id": "rss_513630",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_168844",
+      "id": "rss_513630",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_018857",
+      "id": "rss_439509",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AEQUITA completes acquisition of SABIC’s European Petrochemicals business",
-      "summary": "This deal marks AEQUITA’s second European chemicals carve-out in seven months",
-      "published_at": "Thu, 03 Dec 2026 00:00:00",
+      "title": "Teknovace Remmers ramps up India UV coatings push with new R&D centre & plans 12,000-tonne plant",
+      "summary": "The new R&D centre at the company's Pune headquarters marks a key milestone in its strategy to localise German coating technologies",
+      "published_at": "Fri, 04 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/aequita-completes-acquisition-of-sabics-european-petrochemicals-business-32887",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/teknovace-remmers-ramps-up-india-uv-coatings-push-with-new-rd-centre-plans-12000-tonne-plant-32898",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,18 +254,18 @@
       ]
     },
     {
-      "id": "rss_989717",
+      "id": "rss_229074",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Polymer & Pipes Wire",
       "source_type": "NEWS_PRICING",
-      "title": "Petrochemical News - Reliance Industries plans to set up a 1.5 MTPA PVC and CPVC facilities by FY 2026-27 - Polymerupdate",
-      "summary": "Petrochemical News - Reliance Industries plans to set up a 1.5 MTPA PVC and CPVC facilities by FY 2026-27 &nbsp;&nbsp; Polymerupdate",
-      "published_at": "Thu, 29 Aug 2024 07:00:00",
+      "title": "Polymerupdate Asian resin pricing, June 22-26: LDPE, LLDPE, and PVC ri - PlasticsToday",
+      "summary": "Polymerupdate Asian resin pricing, June 22-26: LDPE, LLDPE, and PVC ri &nbsp;&nbsp; PlasticsToday",
+      "published_at": "Fri, 01 Dec 2023 14:37:22",
       "kya_dekhna_hai": "Domestic PVC resin prices, anti-dumping investigations, Jal Jeevan pipe off-take.",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NcFVveUk2RXVvSGdIX2twSVJYSjUyakxXWktDVHFFdTJOamZoTV9ROElsQUg4Mi1QYXJjU0M2NjFicndCa19iekNraldlWjhhRzZRV21PZlR4emoyMEZV?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZTNjVTdMZDZHbkRONkxld1FValFWbENFTTEyYmlsQnF2NFIyMnVuRl9KYWtJSWpLSHAxVFFuaE5mOVhfRWx4U1I2Q1pnMDdhelJ1cmRnSHdSd1k5U3RCbFlHNkxmaXVvU2ZZWnlkRm90bVJtMVcwcVJlOGNNTnhBT3Z2a0RISi1LTjREMkFRdVUyUXhCVUF0QzNmNGszRnYwUG1MZEhTdUJUUDdNYUYxMGQzMmtoZTU5V1lUSTJn?oc=5",
       "key_tickers": [
         "ASTRAL",
         "FINPIPE",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_690217",
+      "id": "rss_455607",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Andritz ATMP 250 Line and 595 Lots of Paper Mill Equipment from Germany to Be Auctioned by Troostwijk on December 8",
-      "summary": "Troostwijk Auctions is conducting two online auctions featuring an unused Andritz ATMP 250 process plant and 595 lots of paper mill machinery, process equipment and spare parts from the former Kabel Premium Pulp &#38; Paper mill in Hagen, Germany. Both auctions will close on December 8, 2026. Nov 27, 2026...",
-      "published_at": "Tue, 01 Dec 2026 05:10:34",
+      "title": "Lineomatic Installs Crown RB200 Square Bottom Paper Bag Machine in Turkey",
+      "summary": "Lineomatic has successfully installed its Crown RB200 square bottom paper bag machine in Turkey, strengthening its presence in the Turkish market and expanding its international footprint in paper packaging machinery. Dec 2, 2026 Lineomatic India Private Limited has completed the installation of its Crown RB200 square bottom paper bag machine...",
+      "published_at": "Thu, 03 Dec 2026 03:39:42",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/andritz-atmp-250-line/",
+      "source_url": "https://papermart.in/lineomatic-installs-2/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_687367",
+      "id": "rss_601376",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_064504",
+      "id": "rss_653085",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_905301",
+      "id": "rss_420162",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects admin Thu, 12/03/2026 - 17:30 Attachment File 03-12-2026-a.pdf (99.69 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:00:20",
+      "title": "Data Sharing Framework Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-round-iii-under-category-ii-iii-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_905301",
+      "id": "rss_420162",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects admin Thu, 12/03/2026 - 17:30 Attachment File 03-12-2026-a.pdf (99.69 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:00:20",
+      "title": "Data Sharing Framework Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-round-iii-under-category-ii-iii-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_905301",
+      "id": "rss_420162",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects admin Thu, 12/03/2026 - 17:30 Attachment File 03-12-2026-a.pdf (99.69 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:00:20",
+      "title": "Data Sharing Framework Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-round-iii-under-category-ii-iii-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_905301",
+      "id": "rss_420162",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects admin Thu, 12/03/2026 - 17:30 Attachment File 03-12-2026-a.pdf (99.69 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:00:20",
+      "title": "Data Sharing Framework Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-round-iii-under-category-ii-iii-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_444408",
+      "id": "rss_292791",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_924211",
+      "id": "rss_209562",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Exclusive interview with Shri Champak Panda, Managing Director, Rolling Stock & Components, Alstom India and Director, Alstom Transport Indi",
-      "summary": "Rail Analysis: What emerging technologies are being incorporated into Mumbai Metro Line-4 trains to improve operational safety, reliability,&#8230; The post Exclusive interview with Shri Champak Panda, Managing Director, Rolling Stock &#038; Components, Alstom India and Director, Alstom Transport India Ltd. Board appeared first on Rail Analysis India .",
-      "published_at": "Thu, 03 Dec 2026 05:29:58",
+      "title": "Product Expertise: GDR Mektek’s Innovative Slack Adjuster-Less Dual-Action Brake System for freight wagon",
+      "summary": "A freight wagon brake design that compensates for shoe wear automatically, with a preset 5 mm radial clearance.&#8230; The post Product Expertise: GDR Mektek’s Innovative Slack Adjuster-Less Dual-Action Brake System for freight wagon appeared first on Rail Analysis India .",
+      "published_at": "Fri, 04 Dec 2026 08:51:26",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/expert-perspectives/exclusive-interview-with-shri-champak-panda-managing-director-rolling-stock-components-alstom-india-and-director-alstom-transport-india-ltd-board/",
+      "source_url": "https://railanalysis.in/product-expertise/product-expertise-gdr-mekteks-innovative-slack-adjuster-less-dual-action-brake-system-for-freight-wagon/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_110394",
+      "id": "rss_431529",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Admiral D.K. Joshi Receives BharatShakti Lifetime Achievement Award, Says His Voyage Is Far From Over",
-      "summary": "The former Navy Chief and Andaman and Nicobar Islands Lieutenant Governor was honoured for a lifetime of distinguished service to the nation. Accepting the award, he made it clear that his commitment to national service remains undiminished. Admiral Devendra Kumar Joshi (Retd), former Chief of the Naval Staff and Lieutenant Governor of the Andaman and [&#8230;] The post Admiral D.K. Joshi Receives BharatShakti Lifeti",
-      "published_at": "Thu, 03 Dec 2026 10:26:18",
+      "title": "MoD Signs RS 767-Crore Deal With BEML for Indigenous Mine-Burying Systems for Army",
+      "summary": "The Ministry of Defence (MoD) on Thursday, December 3, signed a Rs 767.54-crore contract with Bharat Earth Movers Limited (BEML) for the procurement of Self-Propelled Mine Buriers (SPMB) for the Indian Army. The contract was signed in New Delhi in the presence of Additional Secretary and Director General (Acquisition) A Anbarasu. The procurement marks a [&#8230;] The post MoD Signs RS 767-Crore Deal With BEML for Ind",
+      "published_at": "Thu, 03 Dec 2026 11:43:43",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/admiral-d-k-joshi-receives-bharatshakti-lifetime-achievement-award-says-his-voyage-is-far-from-over/",
+      "source_url": "https://bharatshakti.in/mod-signs-rs-767-crore-deal-with-beml-for-indigenous-mine-burying-systems-for-army/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_360447",
+      "id": "rss_756880",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_193835",
+      "id": "rss_469591",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Softlink unveils AI-powered Freight Desk to help forwarders quote faster",
-      "summary": "Softlink Global has launched Freight Desk, an artificial intelligence (AI)-powered platform that helps freight forwarders respond faster to requests for quotations (RFQs) by automating email processing and streamlining coordination between sales teams, pricing teams and vendors. The logistics technology company also showcased its AI Workbench for automating data entry, a revamped customer visibility portal with ChatG",
-      "published_at": "Thu, 03 Dec 2026 13:04:32",
+      "title": "Hapag-Lloyd shifts MIAX service port call from Mundra to Kandla",
+      "summary": "Hapag-Lloyd will replace Mundra with Kandla as its port of call in India on the Middle East India Africa Express (MIAX) service, effective January 11, 2027. The change will be introduced with the deployment of MV Kartika V.2702W, marking the transition from the carrier's existing Mundra call to Kandla. The vessel Yokohama Star will make the last call at Mundra, while Kartika will make the first call at Kandla. Accord",
+      "published_at": "Fri, 04 Dec 2026 19:03:13",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/technology/softlink-launches-ai-powered-freight-desk-to-help-forwarders-quote-faster-12862163",
+      "source_url": "https://www.itln.in/shipping/hapag-lloyd-shifts-miax-service-port-call-from-mundra-to-kandla-12866862",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_193835",
+      "id": "rss_469591",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Softlink unveils AI-powered Freight Desk to help forwarders quote faster",
-      "summary": "Softlink Global has launched Freight Desk, an artificial intelligence (AI)-powered platform that helps freight forwarders respond faster to requests for quotations (RFQs) by automating email processing and streamlining coordination between sales teams, pricing teams and vendors. The logistics technology company also showcased its AI Workbench for automating data entry, a revamped customer visibility portal with ChatG",
-      "published_at": "Thu, 03 Dec 2026 13:04:32",
+      "title": "Hapag-Lloyd shifts MIAX service port call from Mundra to Kandla",
+      "summary": "Hapag-Lloyd will replace Mundra with Kandla as its port of call in India on the Middle East India Africa Express (MIAX) service, effective January 11, 2027. The change will be introduced with the deployment of MV Kartika V.2702W, marking the transition from the carrier's existing Mundra call to Kandla. The vessel Yokohama Star will make the last call at Mundra, while Kartika will make the first call at Kandla. Accord",
+      "published_at": "Fri, 04 Dec 2026 19:03:13",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/technology/softlink-launches-ai-powered-freight-desk-to-help-forwarders-quote-faster-12862163",
+      "source_url": "https://www.itln.in/shipping/hapag-lloyd-shifts-miax-service-port-call-from-mundra-to-kandla-12866862",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_067998",
+      "id": "rss_238977",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Tamil Nadu seeks two new airports near Chennai, more international flights: TN Industries Minister",
-      "summary": "Tamil Nadu Industries Minister S Selvi Keerthana has urged the Centre to expedite the development of two proposed greenfield airports near Chennai and grant necessary clearances for airport projects at Hosur and Rameswaram.",
-      "published_at": "Thu, 03 Dec 2026 11:48:11",
+      "title": "Air India investigates alleged irregularities in engineering contracts, procurement",
+      "summary": "The investigation comes as the loss-making airline pursues a ₹6,000 crore cost-reduction target as part of its efforts to restore profitability.",
+      "published_at": "Fri, 04 Dec 2026 17:39:46",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/tamil-nadu-seeks-two-new-airports-near-chennai-more-international-flights-tn-industries-minister/136404135",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/air-india-investigates-alleged-irregularities-in-engineering-contracts-procurement/136452992",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_182102",
+      "id": "rss_169459",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published_at": "03 Dec, 2026 +0530",
+      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
+      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_995659",
+      "id": "rss_072080",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
-      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
-      "published_at": "Tue, 21 Jul 2026 07:00:00",
+      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
+      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
+      "published_at": "Mon, 15 Jun 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_182102",
+      "id": "rss_169459",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published_at": "03 Dec, 2026 +0530",
+      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
+      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_182102",
+      "id": "rss_169459",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published_at": "03 Dec, 2026 +0530",
+      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
+      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_182102",
+      "id": "rss_169459",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published_at": "03 Dec, 2026 +0530",
+      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
+      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_182102",
+      "id": "rss_169459",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "summary": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
-      "published_at": "03 Dec, 2026 +0530",
+      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
+      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_528523",
+      "id": "rss_789751",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News - Kotak Neo",
-      "summary": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News &nbsp;&nbsp; Kotak Neo",
-      "published_at": "Fri, 09 Oct 2026 07:00:00",
+      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
+      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
+      "published_at": "Mon, 02 Feb 2026 08:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdVc5VW9YYnh1enphWXNaNlR0MXUteUhmZmprNmx0Y0pqUC0zYzAydU1CVlVJdmoyT05wRkdEMzMtQVRpNC1qSmMyQngwQzE4NGdlclduWEpEbUNTNmdHUlRxd0Q?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_746148",
+      "id": "rss_718020",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
-      "summary": "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer &amp; Civic Action Group nitinkumar Wed, 12/02/2026 - 18:54 Date Wed, 12/16/2026 - 12:00 District Tiruppur Division Consumer Affairs Date &amp; Time Wed, 12/16/2026 - 13:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Subramani Muthukumar Contact person Email subramani.muthukumar@cag.org.in Event Category COP By TR",
-      "published_at": "Wed, 02 Dec 2026 13:24:52",
+      "title": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
+      "summary": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society nitinkumar Fri, 12/04/2026 - 15:54 Date Thu, 12/17/2026 - 12:00 District Paschim Medinipur Division Consumer Affairs Date &amp; Time Thu, 12/17/2026 - 13:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Mokter Hossain Contact person Email irrwsngo@gmail.com Event Category COP ",
+      "published_at": "Fri, 04 Dec 2026 10:24:17",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-tiruppur-tamil-nadu-citizen-consumer-civic-action-group",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_550419",
+      "id": "rss_048422",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Aurobindo Pharma&#039;s Andhra facility receives EIR from FDA",
-      "summary": "The inspection, which concluded with two observations, was conducted from June 22-26, 2026 and the EIR indicates that the pre-approval inspection is now closed.",
-      "published_at": "Thu, 03 Dec 2026 22:05:16",
+      "title": "Over-priced medicines: Maharashtra FDA orders pharmacy to stop drug purchase and sale",
+      "summary": "The Maharashtra Food and Drug Administration has taken strict action against a Malad pharmacy for violating pricing rules by selling medicines far above the Maximum Retail Price. Inspections uncovered alarming irregularities, such as sales bills being tampered with and the distribution of scheduled medicines without proper prescriptions. To add to the concern, expired medicines were mixed with current inventory, jeop",
+      "published_at": "Fri, 04 Dec 2026 21:16:22",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/aurobindo-pharmas-andhra-facility-receives-eir-from-fda/136427536",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/over-priced-medicines-maharashtra-fda-orders-pharmacy-to-stop-drug-purchase-and-sale/136459291",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_393935",
+      "id": "rss_406227",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_063944",
+      "id": "rss_986400",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_063944",
+      "id": "rss_986400",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_063944",
+      "id": "rss_986400",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_684521",
+      "id": "rss_288489",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_720030",
+      "id": "rss_895321",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_540087",
+      "id": "rss_612502",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_470311",
+      "id": "rss_394747",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_531610",
+      "id": "rss_551446",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "NAMTECH to support ITI upgradation as institutional partner under PM-SETU scheme",
-      "summary": "NAMTECH has been empanelled by the Directorate General of Training as an institutional partner under the PM-SETU scheme. The institute will support participating industries in preparing investment plans to upgrade government ITIs and strengthen industry-aligned vocational training.",
-      "published_at": "Thu, 03 Dec 2026 18:54:00",
+      "title": "Centre launches Skill Instructor Registry (SIR) to create national database of trainers",
+      "summary": "The Centre has launched the Skill Instructor Registry, a national digital platform to connect trainers across India&#039;s skilling ecosystem. It will create unified trainer profiles, improve access to qualified professionals and help identify capacity gaps and training needs.",
+      "published_at": "Fri, 04 Dec 2026 20:09:58",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/namtech-to-support-iti-upgradation-as-institutional-partner-under-pm-setu-scheme/136420375",
+      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/centre-launches-skill-instructor-registry-sir-to-create-national-database-of-trainers/136457579",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
