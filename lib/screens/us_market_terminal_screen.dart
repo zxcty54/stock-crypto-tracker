@@ -502,7 +502,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       }
     }
 
-    _applyQuotes(quotes);
+    final quoteMap = {for (final q in quotes) q.symbol.toUpperCase(): q};
+    _applyQuotes(quoteMap);
   }
 
   Future<void> _loadDataset({bool isRefresh = false}) async {
