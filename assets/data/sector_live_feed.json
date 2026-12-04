@@ -1,9 +1,9 @@
 {
-  "last_updated": "03-Dec-2026 20:09 IST",
+  "last_updated": "04-Dec-2026 09:04 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_094621",
+      "id": "rss_764689",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_029169",
+      "id": "rss_297515",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_872808",
+      "id": "rss_627162",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_157983",
+      "id": "rss_018857",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_739980",
+      "id": "rss_325815",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_684646",
+      "id": "rss_086104",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_353061",
+      "id": "rss_115956",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_893062",
+      "id": "rss_168844",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_893062",
+      "id": "rss_168844",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_157983",
+      "id": "rss_018857",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_783139",
+      "id": "rss_989717",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_076368",
+      "id": "rss_690217",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_005398",
+      "id": "rss_687367",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_787992",
+      "id": "rss_064504",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Carbon Nanotube Fabric Replaces Copper In Lithium Battery Anodes",
-      "summary": "The battery design retains 1,000mAh/g capacity for more than 700 charge cycles in laboratory tests. Researchers at Rice University and Spain’s IMDEA Materials Institute have replaced the copper current collector in a lithium-ion battery anode with a lightweight carbon nanotube fabric. The material weighs around one-sixtieth as much as copper foil of the same area. [&#8230;]",
-      "published_at": "Thu, 03 Dec 2026 05:49:54",
+      "title": "Extended Infrared Detection Improves Optical Sensing",
+      "summary": "New photodiodes provide an improved infrared detection range and allow more sensitive devices to detect low level optical signals. These can be applied within a number of sectors such as spectroscopy, life sciences and industry. Marktech Optoelectronics and Optrans have developed a new generation of Indium Gallium Arsenide (InGaAs) PIN photodiodes. Alongside providing an increased [&#8230;]",
+      "published_at": "Thu, 03 Dec 2026 06:58:06",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/carbon-nanotube-fabric-replaces-copper-in-lithium-battery-anodes",
+      "source_url": "https://www.electronicsforu.com/news/extended-infrared-detection-improves-optical-sensing",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_029213",
+      "id": "rss_905301",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_029213",
+      "id": "rss_905301",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_029213",
+      "id": "rss_905301",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_029213",
+      "id": "rss_905301",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_950273",
+      "id": "rss_444408",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_954848",
+      "id": "rss_924211",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_797068",
+      "id": "rss_110394",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_697387",
+      "id": "rss_360447",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_076095",
+      "id": "rss_193835",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_076095",
+      "id": "rss_193835",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_247507",
+      "id": "rss_067998",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_346900",
+      "id": "rss_182102",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_262475",
+      "id": "rss_995659",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_346900",
+      "id": "rss_182102",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_346900",
+      "id": "rss_182102",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_346900",
+      "id": "rss_182102",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_346900",
+      "id": "rss_182102",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_628588",
+      "id": "rss_528523",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_142468",
+      "id": "rss_746148",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_485194",
+      "id": "rss_550419",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Piramal Pharma to invest $50 Mn in Digwal plant to expand API mfg capacity",
-      "summary": "The new manufacturing block will initially add 243 KL of reactor capacity, with scope for a further expansion of over 70 KL to meet future requirements.",
-      "published_at": "Thu, 03 Dec 2026 08:01:50",
+      "title": "Aurobindo Pharma&#039;s Andhra facility receives EIR from FDA",
+      "summary": "The inspection, which concluded with two observations, was conducted from June 22-26, 2026 and the EIR indicates that the pre-approval inspection is now closed.",
+      "published_at": "Thu, 03 Dec 2026 22:05:16",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/piramal-pharma-to-invest-50-mn-in-digwal-plant-to-expand-api-mfg-capacity/136397938",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/aurobindo-pharmas-andhra-facility-receives-eir-from-fda/136427536",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_181966",
+      "id": "rss_393935",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_699173",
+      "id": "rss_063944",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_699173",
+      "id": "rss_063944",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_699173",
+      "id": "rss_063944",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_003814",
+      "id": "rss_684521",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_189307",
+      "id": "rss_720030",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_536666",
+      "id": "rss_540087",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "When a brand delivers on its promise, it builds deep consumer trust: P&amp;G’s Mukta Maheshwari",
-      "summary": "As consumer expectations evolve, P&amp;G is rethinking how its brands communicate product superiority, build trust and stay relevant beyond traditional advertising.",
-      "published_at": "Thu, 03 Dec 2026 08:17:33",
+      "title": "Sula Vineyards bets on ready-to-drink wine to crack younger Indian market",
+      "summary": "India’s largest winemaker is launching a 15 per cent alcohol-by-volume (ABV) carbonated drink in single-serve bottles, testing whether casual convenience can overcome a recent industry slowdown and wine’s sub-1 per cent share of alcohol consumption.",
+      "published_at": "Fri, 04 Dec 2026 05:57:26",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/when-a-brand-delivers-on-its-promise-it-builds-deep-consumer-trust-pgs-mukta-maheshwari/136398268",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/sula-vineyards-bets-on-ready-to-drink-wine-to-crack-younger-indian-market/136436998",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_762109",
+      "id": "rss_470311",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,7 +963,7 @@
       ]
     },
     {
-      "id": "rss_841924",
+      "id": "rss_531610",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
