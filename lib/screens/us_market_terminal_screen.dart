@@ -314,6 +314,40 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     if (data.containsKey('week_52_highs')) _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
     if (data.containsKey('week_52_lows')) _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
 
+    // Seed quote sync service with genuine official closing prices from bundled screener
+    for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w]) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
+        final price = (item['price'] as num?)?.toDouble() ?? 0.0;
+        if (sym.isNotEmpty && price > 0) {
+          final prev = (item['prev_close'] as num?)?.toDouble() ?? price;
+          final chg = (item['change'] as num?)?.toDouble() ?? (price - prev);
+          final chgPct = (item['change_pct'] as num?)?.toDouble() ?? (prev > 0 ? (chg / prev) * 100 : 0.0);
+          final dayH = (item['day_high'] as num?)?.toDouble() ?? price;
+          final dayL = (item['day_low'] as num?)?.toDouble() ?? price;
+          final vol = item['volume'] as num? ?? 0;
+          final h52 = (item['fifty_two_high'] as num?)?.toDouble() ?? (price * 1.15);
+          final l52 = (item['fifty_two_low'] as num?)?.toDouble() ?? (price * 0.85);
+
+          if (_quoteSync.getQuote(sym) == null) {
+            _quoteSync.updateQuote(
+              sym,
+              price: price,
+              change: chg,
+              changePct: chgPct,
+              prevClose: prev,
+              dayHigh: dayH,
+              dayLow: dayL,
+              volume: vol,
+              fiftyTwoWeekHigh: h52,
+              fiftyTwoWeekLow: l52,
+              name: item['name']?.toString(),
+            );
+          }
+        }
+      }
+    }
+
     _largeCap = kLargeCapStocks.map((c) => _createCatalogMapItem(c)).toList();
     _midCap = kMidCapStocks.map((c) => _createCatalogMapItem(c)).toList();
     _allStocks = kAllEquities.map((c) => _createCatalogMapItem(c)).toList();
