@@ -268,7 +268,18 @@ List<UsStockCatalogItem> get kAllEquities => kUsStocksMasterCatalog
     .where((s) => !s.symbol.startsWith('^'))
     .toList();
 
+List<UsStockCatalogItem> get kIndexBenchmarks => kUsStocksMasterCatalog
+    .where((s) => s.symbol.startsWith('^'))
+    .toList();
+
+const List<String> kMag7Symbols = ['NVDA', 'AAPL', 'MSFT', 'AMZN', 'GOOGL', 'META', 'TSLA'];
+
+List<UsStockCatalogItem> get kMag7Stocks => kUsStocksMasterCatalog
+    .where((s) => kMag7Symbols.contains(s.symbol))
+    .toList();
+
 final Map<String, UsStockCatalogItem> kCatalogBySymbol = {
   for (final item in kUsStocksMasterCatalog) item.symbol.toUpperCase(): item,
 };
+
 

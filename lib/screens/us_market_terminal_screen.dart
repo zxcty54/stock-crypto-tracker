@@ -30,13 +30,6 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   final UsPaperTradingService _paperService = UsPaperTradingService();
   final UsQuoteSyncService _quoteSync = UsQuoteSyncService();
 
-  static const List<String> dataUrls = [
-    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
-    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/us_market_screener.json',
-    'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
-    'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/assets/data/us_market_screener.json',
-  ];
-
   bool _isLoading = true;
   bool _isSyncing = false;
   String _selectedTab = 'GAINERS';
@@ -69,6 +62,50 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     {'id': '52W_LOW', 'label': '52W Lows', 'icon': '⚠️'},
     {'id': 'MAG7', 'label': 'Mag 7 Leaders', 'icon': '👑'},
   ];
+
+  Map<String, dynamic> _computeCurrentMarketState() {
+    final nowUtc = DateTime.now().toUtc();
+    final bool isDst = (nowUtc.month > 3 && nowUtc.month < 11) ||
+        (nowUtc.month == 3 && nowUtc.day >= 8) ||
+        (nowUtc.month == 11 && nowUtc.day < 7);
+    final int tzOffset = isDst ? -4 : -5;
+    final nowEst = nowUtc.add(Duration(hours: tzOffset));
+
+    final weekday = nowEst.weekday; // 1 = Monday, 7 = Sunday
+    final totalMinutes = nowEst.hour * 60 + nowEst.minute;
+
+    if (weekday == DateTime.saturday || weekday == DateTime.sunday) {
+      return {
+        'market_state': 'CLOSED',
+        'market_state_label': 'Weekend Closed',
+        'market_state_desc': 'US Markets open Monday 9:30 AM EST',
+      };
+    } else if (totalMinutes >= 570 && totalMinutes < 960) {
+      return {
+        'market_state': 'REGULAR',
+        'market_state_label': 'Market Open',
+        'market_state_desc': 'Regular Trading Hours (9:30 AM - 4:00 PM EST)',
+      };
+    } else if (totalMinutes >= 240 && totalMinutes < 570) {
+      return {
+        'market_state': 'PRE',
+        'market_state_label': 'Pre-Market',
+        'market_state_desc': 'US Pre-Market Trading (4:00 AM - 9:30 AM EST)',
+      };
+    } else if (totalMinutes >= 960 && totalMinutes < 1200) {
+      return {
+        'market_state': 'POST',
+        'market_state_label': 'After-Hours',
+        'market_state_desc': 'US After-Hours Trading (4:00 PM - 8:00 PM EST)',
+      };
+    } else {
+      return {
+        'market_state': 'CLOSED',
+        'market_state_label': 'Market Closed',
+        'market_state_desc': 'Overnight Session (Pre-market opens 4:00 AM EST)',
+      };
+    }
+  }
 
   @override
   void initState() {
@@ -242,14 +279,34 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   }
 
   void _populateData(Map<String, dynamic> data) {
-    if (data.containsKey('metadata')) _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
-    if (data.containsKey('key_indices')) _indices = List<dynamic>.from(data['key_indices'] ?? []);
+    if (data.containsKey('metadata')) {
+      _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
+    }
+    // Always compute real-time market session state dynamically
+    final computedState = _computeCurrentMarketState();
+    _metadata['market_state'] = computedState['market_state'];
+    _metadata['market_state_label'] = computedState['market_state_label'];
+    _metadata['market_state_desc'] = computedState['market_state_desc'];
+
+    if (data.containsKey('key_indices')) {
+      _indices = List<dynamic>.from(data['key_indices'] ?? []);
+    }
+    if (_indices.isEmpty) {
+      _indices = kIndexBenchmarks.map((c) => _createCatalogMapItem(c)).toList();
+    }
+
+    if (data.containsKey('magnificent_seven')) {
+      _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
+    }
+    if (_mag7.isEmpty) {
+      _mag7 = kMag7Stocks.map((c) => _createCatalogMapItem(c)).toList();
+    }
+
     if (data.containsKey('top_gainers')) _gainers = List<dynamic>.from(data['top_gainers'] ?? []);
     if (data.containsKey('top_losers')) _losers = List<dynamic>.from(data['top_losers'] ?? []);
     if (data.containsKey('volume_shockers')) _volumeShockers = List<dynamic>.from(data['volume_shockers'] ?? []);
     if (data.containsKey('week_52_highs')) _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
     if (data.containsKey('week_52_lows')) _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
-    if (data.containsKey('magnificent_seven')) _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
 
     _largeCap = kLargeCapStocks.map((c) => _createCatalogMapItem(c)).toList();
     _midCap = kMidCapStocks.map((c) => _createCatalogMapItem(c)).toList();
@@ -258,7 +315,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     _recomputeDynamicScreenerLists();
   }
 
-  /// Automatically re-ranks Top Gainers, Top Losers, and Volume Shockers
+  /// Automatically re-ranks Top Gainers, Top Losers, Volume Shockers,
+  /// 52-Week Highs, and 52-Week Lows across the entire 200+ liquid stock catalog
   /// so that Gainers NEVER contain negative stocks, and Losers NEVER contain positive stocks!
   void _recomputeDynamicScreenerLists() {
     final Map<String, dynamic> uniqueMap = {};
@@ -328,6 +386,48 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     });
     if (volumeList.isNotEmpty) {
       _volumeShockers = volumeList.take(30).toList();
+    }
+
+    // 4. 52-WEEK HIGHS: Dynamically ranked by proximity to 52-week high ((price / fifty_two_high) descending)
+    final high52List = allEquities.where((s) {
+      final price = (s['price'] as num?)?.toDouble() ?? 0.0;
+      final high = (s['fifty_two_high'] as num?)?.toDouble() ?? 0.0;
+      return price > 0 && high > 0;
+    }).toList();
+    high52List.sort((a, b) {
+      final aPrice = (a['price'] as num?)?.toDouble() ?? 0.0;
+      final aHigh = (a['fifty_two_high'] as num?)?.toDouble() ?? 1.0;
+      final aRatio = aHigh > 0 ? aPrice / aHigh : 0.0;
+
+      final bPrice = (b['price'] as num?)?.toDouble() ?? 0.0;
+      final bHigh = (b['fifty_two_high'] as num?)?.toDouble() ?? 1.0;
+      final bRatio = bHigh > 0 ? bPrice / bHigh : 0.0;
+
+      return bRatio.compareTo(aRatio); // closest to 1.0 or breaking out first
+    });
+    if (high52List.isNotEmpty) {
+      _highs52w = high52List.take(30).toList();
+    }
+
+    // 5. 52-WEEK LOWS: Dynamically ranked by proximity to 52-week low ((price / fifty_two_low) ascending)
+    final low52List = allEquities.where((s) {
+      final price = (s['price'] as num?)?.toDouble() ?? 0.0;
+      final low = (s['fifty_two_low'] as num?)?.toDouble() ?? 0.0;
+      return price > 0 && low > 0;
+    }).toList();
+    low52List.sort((a, b) {
+      final aPrice = (a['price'] as num?)?.toDouble() ?? 0.0;
+      final aLow = (a['fifty_two_low'] as num?)?.toDouble() ?? 1.0;
+      final aRatio = aLow > 0 ? aPrice / aLow : 0.0;
+
+      final bPrice = (b['price'] as num?)?.toDouble() ?? 0.0;
+      final bLow = (b['fifty_two_low'] as num?)?.toDouble() ?? 1.0;
+      final bRatio = bLow > 0 ? bPrice / bLow : 0.0;
+
+      return aRatio.compareTo(bRatio); // closest to 1.0 or breaking down first
+    });
+    if (low52List.isNotEmpty) {
+      _lows52w = low52List.take(30).toList();
     }
   }
 
