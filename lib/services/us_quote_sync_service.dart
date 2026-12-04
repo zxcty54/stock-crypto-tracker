@@ -136,6 +136,14 @@ class UsQuoteSyncService extends ChangeNotifier {
     return v7Results;
   }
 
+  /// Single quote convenience method using existing cache & batch logic
+  Future<UsStockQuote?> fetchSingleQuote(String symbol) async {
+    final sym = symbol.trim().toUpperCase();
+    if (sym.isEmpty) return null;
+    final results = await fetchBatchQuotes([sym]);
+    return results[sym] ?? _cache[sym];
+  }
+
   /// Single HTTP call querying comma-separated symbols from Yahoo Finance v7
   Future<Map<String, UsStockQuote>> _fetchYahooV7Batch(List<String> symbols) async {
     final Map<String, UsStockQuote> results = {};

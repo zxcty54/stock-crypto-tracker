@@ -130,11 +130,17 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     }
   }
 
-  // ⚡ CONTINUOUS 2.5-SECOND BATCH AUTO-TICK: Syncs visible tab symbols & indices
+  // ⚡ CONTINUOUS 3.5-SECOND BATCH AUTO-TICK: Syncs visible tab symbols & indices during market hours
   void _startBackgroundAutoTick() {
     _autoTickTimer?.cancel();
-    _autoTickTimer = Timer.periodic(const Duration(milliseconds: 2500), (_) async {
+    _autoTickTimer = Timer.periodic(const Duration(milliseconds: 3500), (_) async {
       if (!mounted || _isLoading) return;
+
+      final mState = _computeCurrentMarketState()['market_state'];
+      if (mState == 'CLOSED') {
+        // Market is closed; stock prices remain strictly frozen at official close
+        return;
+      }
 
       final Set<String> symbolsToPoll = {
         '^GSPC',

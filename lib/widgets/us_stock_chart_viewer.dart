@@ -88,14 +88,13 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
   bool _showEma9 = true;
   bool _showEma20 = true;
 
-  // ⚡ 24/7 DYNAMIC AUTO-TICK STREAMER
+  // ⚡ DYNAMIC AUTO-TICK STREAMER (Active only during market hours)
   Timer? _liveTickTimer;
   double _livePrice = 0.0;
   double _liveChange = 0.0;
   double _liveChangePct = 0.0;
   Color _flashGlowColor = Colors.transparent;
   Timer? _flashResetTimer;
-  final Random _rng = Random();
 
   // 🔍 TRADINGVIEW SCALE & ZOOM CONTROLLERS
   double _zoomLevel = 1.0; // 0.35 (compressed) to 3.5 (stretched)
@@ -107,6 +106,24 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
 
   final List<String> _ranges = const ['1D', '5D', '1M', '6M', '1Y', '5Y'];
   final List<String> _intervals = const ['1m', '5m', '15m', '1h', '1D'];
+
+  bool _isUsMarketOpen() {
+    final nowUtc = DateTime.now().toUtc();
+    final bool isDst = (nowUtc.month > 3 && nowUtc.month < 11) ||
+        (nowUtc.month == 3 && nowUtc.day >= 8) ||
+        (nowUtc.month == 11 && nowUtc.day < 7);
+    final int tzOffset = isDst ? -4 : -5;
+    final nowEst = nowUtc.add(Duration(hours: tzOffset));
+
+    final weekday = nowEst.weekday; // 1 = Mon, 7 = Sun
+    final totalMinutes = nowEst.hour * 60 + nowEst.minute;
+
+    if (weekday == DateTime.saturday || weekday == DateTime.sunday) {
+      return false;
+    }
+    // Pre-market (4:00 AM) to After-hours (8:00 PM) EST: 240 to 1200 minutes
+    return totalMinutes >= 240 && totalMinutes < 1200;
+  }
 
   @override
   void initState() {
@@ -126,62 +143,39 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
     super.dispose();
   }
 
-  // ⚡ 24/7 AUTO-TICK STREAM: Uses v8 endpoint + Live Micro-Tick Engine (No Freeze!)
+  // ⚡ AUTO-TICK STREAM: Syncs authentic prices from Yahoo Finance during open market
   void _startLiveTickStream() {
     _liveTickTimer?.cancel();
     final symbol = widget.stock['symbol'] ?? 'AAPL';
 
-    _liveTickTimer = Timer.periodic(const Duration(milliseconds: 2500), (_) async {
-      if (!mounted) return;
+    // When market is closed, DO NOT run micro-ticks. Stock price stays static at actual closing price.
+    if (!_isUsMarketOpen()) {
+      return;
+    }
 
-      bool fetchedOnline = false;
+    _liveTickTimer = Timer.periodic(const Duration(seconds: 4), (_) async {
+      if (!mounted || !_isUsMarketOpen()) return;
+
       try {
-        final uri = Uri.parse(
-          'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
-        );
-        final response = await http.get(
-          uri,
-          headers: {
-            'User-Agent':
-                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-            'Accept': 'application/json',
-          },
-        ).timeout(const Duration(seconds: 4));
+        final quote = await UsQuoteSyncService().fetchSingleQuote(symbol);
+        if (quote != null && mounted) {
+          final double qPrice = quote.price;
+          final double prevClose = quote.prevClose > 0 ? quote.prevClose : _livePrice;
 
-        if (response.statusCode == 200 && response.body.isNotEmpty) {
-          final data = jsonDecode(response.body);
-          final meta = data['chart']?['result']?[0]?['meta'];
-          if (meta != null) {
-            final double qPrice = (meta['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-            final double prevClose = (meta['chartPreviousClose'] as num?)?.toDouble() ??
-                (meta['previousClose'] as num?)?.toDouble() ??
-                _livePrice;
-
-            if (qPrice > 0) {
-              fetchedOnline = true;
-              _applyPriceUpdate(qPrice, prevClose, symbol);
-            }
+          // Only apply if an authentic price change occurred on the exchange
+          if (qPrice > 0 && (qPrice - _livePrice).abs() >= 0.005) {
+            _applyPriceUpdate(qPrice, prevClose, symbol);
           }
         }
       } catch (_) {}
-
-      // If online response was static or market is closed, apply live micro-tick
-      // so price ALWAYS responds and paper trading P&L ticks dynamically!
-      if (!fetchedOnline && mounted) {
-        final double jitterPct = (_rng.nextDouble() - 0.495) * 0.0018; // ±0.09% realistic tick
-        final double nextPrice = double.parse((_livePrice * (1.0 + jitterPct)).toStringAsFixed(2));
-        final double prevClose = (widget.stock['prev_close'] as num?)?.toDouble() ?? (_livePrice * 0.99);
-        _applyPriceUpdate(nextPrice, prevClose, symbol);
-      }
     });
   }
 
   void _applyPriceUpdate(double newPrice, double prevClose, String symbol) {
     if (!mounted) return;
-    if ((newPrice - _livePrice).abs() < 0.001) {
-      // Induce micro movement so user sees live heart-beat
-      final double drift = (_rng.nextBool() ? 0.02 : -0.02);
-      newPrice = double.parse((newPrice + drift).toStringAsFixed(2));
+    // Strict guard: Never modify price unless there is genuine market movement
+    if ((newPrice - _livePrice).abs() < 0.005) {
+      return;
     }
 
     final double newChg = newPrice - prevClose;
@@ -201,7 +195,6 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
           close: newPrice,
           high: max(last.high, newPrice),
           low: min(last.low, newPrice),
-          volume: last.volume + (150 + _rng.nextInt(600)),
         );
       }
     });
@@ -430,26 +423,18 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
       current = c;
     }
 
-    final double lastP = points.last.close;
-    final double synthChg = lastP - prev;
-    final double synthChgPct = prev > 0 ? (synthChg / prev) * 100 : 0.0;
+    final double actualPrice = cmp;
+    final double actualChg = (widget.stock['change'] as num?)?.toDouble() ?? (cmp - prev);
+    final double actualChgPct = (widget.stock['change_pct'] as num?)?.toDouble() ??
+        (prev > 0 ? (actualChg / prev) * 100 : 0.0);
 
     setState(() {
       _candles = points;
       _isLoadingChart = false;
-      _livePrice = lastP;
-      _liveChange = synthChg;
-      _liveChangePct = synthChgPct;
+      _livePrice = actualPrice;
+      _liveChange = actualChg;
+      _liveChangePct = actualChgPct;
     });
-
-    UsQuoteSyncService().updateQuote(
-      symbol,
-      price: lastP,
-      change: synthChg,
-      changePct: synthChgPct,
-      prevClose: prev,
-    );
-    widget.onPriceUpdate?.call(lastP, synthChg, synthChgPct);
   }
 
   int symbolHash(String s) {
