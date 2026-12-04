@@ -280,4 +280,72 @@ class UsQuoteSyncService extends ChangeNotifier {
     }
     return null;
   }
+
+  /// Official Yahoo Finance Predefined Screener Query
+  /// scrId: 'day_gainers', 'day_losers', 'most_actives'
+  Future<List<UsStockQuote>> fetchPredefinedScreener(String scrId, {int count = 25}) async {
+    final urls = [
+      'https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?formatted=false&scrIds=$scrId&count=$count',
+      'https://query2.finance.yahoo.com/v1/finance/screener/predefined/saved?formatted=false&scrIds=$scrId&count=$count',
+    ];
+
+    for (final url in urls) {
+      try {
+        final resp = await http.get(
+          Uri.parse(url),
+          headers: {
+            'User-Agent':
+                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+            'Accept': 'application/json',
+          },
+        ).timeout(const Duration(seconds: 5));
+
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final data = jsonDecode(resp.body);
+          final quotesList = data['finance']?['result']?[0]?['quotes'] as List?;
+          if (quotesList != null && quotesList.isNotEmpty) {
+            final List<UsStockQuote> list = [];
+            for (final it in quotesList) {
+              final sym = it['symbol']?.toString().toUpperCase();
+              final double price = (it['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
+              if (sym != null && price > 0) {
+                final double prev = (it['regularMarketPreviousClose'] as num?)?.toDouble() ?? price;
+                final double chg = (it['regularMarketChange'] as num?)?.toDouble() ?? (price - prev);
+                final double chgPct = (it['regularMarketChangePercent'] as num?)?.toDouble() ??
+                    (prev > 0 ? (chg / prev) * 100 : 0.0);
+                final double dayHigh = (it['regularMarketDayHigh'] as num?)?.toDouble() ?? price;
+                final double dayLow = (it['regularMarketDayLow'] as num?)?.toDouble() ?? price;
+                final num volume = it['regularMarketVolume'] ?? 0;
+                final double high52 = (it['fiftyTwoWeekHigh'] as num?)?.toDouble() ?? (price * 1.15);
+                final double low52 = (it['fiftyTwoWeekLow'] as num?)?.toDouble() ?? (price * 0.85);
+                final String? name = it['shortName']?.toString() ?? it['longName']?.toString();
+
+                final quote = UsStockQuote(
+                  symbol: sym,
+                  name: name,
+                  price: price,
+                  change: chg,
+                  changePct: chgPct,
+                  dayHigh: dayHigh,
+                  dayLow: dayLow,
+                  prevClose: prev,
+                  volume: volume,
+                  fiftyTwoWeekHigh: high52,
+                  fiftyTwoWeekLow: low52,
+                  updatedAt: DateTime.now(),
+                );
+                list.add(quote);
+                _cache[sym] = quote;
+              }
+            }
+            if (list.isNotEmpty) {
+              notifyListeners();
+              return list;
+            }
+          }
+        }
+      } catch (_) {}
+    }
+    return [];
+  }
 }

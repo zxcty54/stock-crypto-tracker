@@ -267,3 +267,8 @@ List<UsStockCatalogItem> get kMidCapStocks => kUsStocksMasterCatalog
 List<UsStockCatalogItem> get kAllEquities => kUsStocksMasterCatalog
     .where((s) => !s.symbol.startsWith('^'))
     .toList();
+
+final Map<String, UsStockCatalogItem> kCatalogBySymbol = {
+  for (final item in kUsStocksMasterCatalog) item.symbol.toUpperCase(): item,
+};
+

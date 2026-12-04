@@ -350,6 +350,61 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     };
   }
 
+  Map<String, dynamic> _quoteToStockMap(UsStockQuote q) {
+    final catalogItem = kCatalogBySymbol[q.symbol.toUpperCase()];
+    return {
+      'symbol': q.symbol,
+      'name': q.name ?? catalogItem?.name ?? q.symbol,
+      'price': q.price,
+      'change': q.change,
+      'change_pct': q.changePct,
+      'day_high': q.dayHigh,
+      'day_low': q.dayLow,
+      'prev_close': q.prevClose,
+      'volume': q.volume,
+      'fifty_two_high': q.fiftyTwoWeekHigh,
+      'fifty_two_low': q.fiftyTwoWeekLow,
+      'sector': catalogItem?.sector ?? 'US Equities',
+      'market_cap_tier': catalogItem?.marketCapTier ?? 'Large Cap',
+    };
+  }
+
+  void _ingestPredefinedQuotes(String scrId, List<UsStockQuote> quotes) {
+    if (quotes.isEmpty) return;
+
+    if (scrId == 'day_gainers') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        if (q.changePct > 0) {
+          updated.add(_quoteToStockMap(q));
+        }
+      }
+      if (updated.isNotEmpty) {
+        _gainers = updated;
+      }
+    } else if (scrId == 'day_losers') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        if (q.changePct < 0) {
+          updated.add(_quoteToStockMap(q));
+        }
+      }
+      if (updated.isNotEmpty) {
+        _losers = updated;
+      }
+    } else if (scrId == 'most_actives') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        updated.add(_quoteToStockMap(q));
+      }
+      if (updated.isNotEmpty) {
+        _volumeShockers = updated;
+      }
+    }
+
+    _applyQuotes(quotes);
+  }
+
   Future<void> _loadDataset({bool isRefresh = false}) async {
     if (isRefresh) {
       HapticFeedback.lightImpact();
@@ -433,7 +488,24 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         });
       }
 
-      // 2. Gather all remaining symbols across all categories (Gainers, Losers, Large Cap, Mid Cap, etc.)
+      // 2. Fetch Yahoo Finance official predefined screeners concurrently
+      _quoteSync.fetchPredefinedScreener('day_gainers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_gainers', quotes);
+        }
+      });
+      _quoteSync.fetchPredefinedScreener('day_losers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_losers', quotes);
+        }
+      });
+      _quoteSync.fetchPredefinedScreener('most_actives').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('most_actives', quotes);
+        }
+      });
+
+      // 3. Gather all remaining symbols across all categories (Gainers, Losers, Large Cap, Mid Cap, etc.)
       final remainingSymbols = <String>{};
       for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w, _largeCap, _midCap]) {
         for (final item in list) {
@@ -454,6 +526,26 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   }
 
   void _refreshVisibleQuotes() {
+    if (_selectedTab == 'GAINERS') {
+      _quoteSync.fetchPredefinedScreener('day_gainers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_gainers', quotes);
+        }
+      });
+    } else if (_selectedTab == 'LOSERS') {
+      _quoteSync.fetchPredefinedScreener('day_losers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_losers', quotes);
+        }
+      });
+    } else if (_selectedTab == 'VOLUME') {
+      _quoteSync.fetchPredefinedScreener('most_actives').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('most_actives', quotes);
+        }
+      });
+    }
+
     final activeList = _getActiveStockList();
     final symbols = <String>[];
     for (final item in activeList.take(35)) {
