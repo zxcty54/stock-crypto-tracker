@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-05 00:51:47 IST",
+  "generated_at": "2026-12-06 00:22:53 IST",
   "worthy_count": 13,
   "skipped_count": 7,
   "content_feed": [
+    {
+      "hash": "e281d7d8df8f",
+      "symbol": "INDOCO",
+      "company_name": "Indoco Remedies Limited",
+      "category": "CAPACITY_EXPANSION",
+      "event_type": "REGULATORY_APPROVAL",
+      "broadcast_date": "04-Dec-2026 10:43:43",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/INDOCO_04122026104249_IntimationGoaPlantIIsn.pdf",
+      "headline": "Indoco Remedies receives USFDA EIR for Goa Sterile Facility",
+      "content_worthy": true,
+      "worthiness_reason": "Receipt of USFDA Establishment Inspection Report (EIR) is a material regulatory development for a pharmaceutical company.",
+      "telegram_post": "✅ <b>#REGULATORY_APPROVAL</b> | <b>Indoco Remedies (NSE: INDOCO)</b>\n\n<b>Indoco's sterile manufacturing facility in Goa (Plant II) receives EIR from the USFDA</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Sterile Manufacturing Facility (Plant II), Goa\n- <b>Regulatory Body:</b> USFDA\n- <b>Classification:</b> Voluntary Action Indicated (VAI)\n- <b>Inspection Period:</b> August 27, 2026 – September 04, 2026\n- <b>Status:</b> Inspection closed\n\n📌 <b>What happened:</b>\n↳ Indoco Remedies has received the Establishment Inspection Report (EIR) from the USFDA for its sterile facility in Goa. The regulator has classified the facility as 'Voluntary Action Indicated' (VAI) and concluded the inspection process.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INDOCO_04122026104249_IntimationGoaPlantIIsn.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-06 00:22:53 IST"
+    },
+    {
+      "hash": "6e219c4997aa",
+      "symbol": "INDIGOPNTS",
+      "company_name": "Indigo Paints Limited",
+      "category": "BUYBACK",
+      "event_type": "BUYBACK",
+      "broadcast_date": "04-Dec-2026 11:47:01",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/INDIGOPNTS_04122026114641_BM_Outcome_SD.pdf",
+      "headline": "Indigo Paints Board Approves Share Buyback of ₹200 Crore",
+      "content_worthy": true,
+      "worthiness_reason": "Board approval of a share buyback program is a material corporate action.",
+      "telegram_post": "💰 <b>#BUYBACK</b> | <b>Indigo Paints Limited (NSE: INDIGOPNTS)</b>\n\n<b>Indigo Paints Board Approves Share Buyback of ₹200 Crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Buyback Size:</b> Up to 14,28,571 equity shares\n- <b>Buyback Price:</b> ₹1,400 per share\n- <b>Total Consideration:</b> Up to ₹200 crore\n- <b>Route:</b> Tender offer\n\n📌 <b>What happened:</b>\n↳ The board of directors has approved the buyback of 3% of the company's total paid-up equity capital. The record date for the buyback will be announced subsequently.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INDIGOPNTS_04122026114641_BM_Outcome_SD.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-06 00:22:31 IST"
+    },
+    {
+      "hash": "b37122e1fcca",
+      "symbol": "NBCC",
+      "company_name": "NBCC (India) Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "ORDER_WIN",
+      "broadcast_date": "04-Dec-2026 13:09:22",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/NBCC_04122026130910_IntimationMOU.pdf",
+      "headline": "NBCC (India) signs MoU for Rs 3,400 crore project in Bihar",
+      "content_worthy": true,
+      "worthiness_reason": "Material order win involving a large-scale infrastructure project.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>NBCC (India) Limited (NSE: NBCC)</b>\n\n<b>NBCC signs MoU with Building Construction Department, Patna for land development.</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project Value:</b> Rs 3,400 crore (approx.)\n- <b>Scope:</b> Development of land parcels at Nehru Path and Mangles Road, Bihar\n- <b>PMC Fee:</b> 6% of project cost\n- <b>Marketing Fee:</b> 1.25% of actual sale proceeds\n\n📌 <b>What happened:</b>\n↳ NBCC has entered into a Memorandum of Understanding with the Building Construction Department of Bihar to act as the project management consultant for land development projects in Patna.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NBCC_04122026130910_IntimationMOU.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-06 00:22:09 IST"
+    },
     {
       "hash": "76d4e7a3adb3",
       "symbol": "SUKHJITS",
@@ -142,51 +184,37 @@
       "worthiness_reason": "Material project launch and RERA registration for a real estate project.",
       "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Omaxe Limited (NSE: OMAXE)</b>\n\n<b>Omaxe Limited subsidiary registers new project 'OMAXE CITY' in Ujjain</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project Name:</b> OMAXE CITY\n- <b>Developer:</b> Secure Properties Private Limited (Wholly Owned Subsidiary)\n- <b>Location:</b> Ujjain, Madhya Pradesh\n- <b>Project Type:</b> Plotted (Mixed Use)\n- <b>Launch Date:</b> December 04, 2026\n- <b>RERA Registration No:</b> P-OTH-26-6779\n\n📌 <b>What happened:</b>\n↳ Omaxe Limited has received RERA registration for its new project 'OMAXE CITY' in Ujjain, Madhya Pradesh. The registration allows the subsidiary to commence sales, marketing, and advertising for the project.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/OMAXE_03122026172934_Intimation_RERA_031226_sd.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-05 00:48:55 IST"
-    },
-    {
-      "hash": "e281d7d8df8f",
-      "symbol": "INDOCO",
-      "company_name": "Indoco Remedies Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "REGULATORY_APPROVAL",
-      "broadcast_date": "04-Dec-2026 10:43:43",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/INDOCO_04122026104249_IntimationGoaPlantIIsn.pdf",
-      "headline": "Indoco Remedies receives USFDA EIR for Goa Sterile Facility",
-      "content_worthy": true,
-      "worthiness_reason": "Receipt of USFDA Establishment Inspection Report (EIR) is a material regulatory development for a pharmaceutical company.",
-      "telegram_post": "✅ <b>#REGULATORY_APPROVAL</b> | <b>Indoco Remedies (NSE: INDOCO)</b>\n\n<b>Indoco's sterile manufacturing facility in Goa (Plant II) receives EIR from the USFDA</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Sterile Manufacturing Facility (Plant II), Goa\n- <b>Regulatory Body:</b> USFDA\n- <b>Classification:</b> Voluntary Action Indicated (VAI)\n- <b>Inspection Period:</b> August 27, 2026 – September 04, 2026\n- <b>Status:</b> Inspection Closed\n\n📌 <b>What happened:</b>\n↳ Indoco Remedies has received the Establishment Inspection Report (EIR) from the USFDA for its sterile facility in Goa. The USFDA has classified the facility as 'Voluntary Action Indicated' (VAI) and officially concluded the inspection process.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INDOCO_04122026104249_IntimationGoaPlantIIsn.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-04 14:11:18 IST"
-    },
-    {
-      "hash": "6e219c4997aa",
-      "symbol": "INDIGOPNTS",
-      "company_name": "Indigo Paints Limited",
-      "category": "BUYBACK",
-      "event_type": "BUYBACK",
-      "broadcast_date": "04-Dec-2026 11:47:01",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/INDIGOPNTS_04122026114641_BM_Outcome_SD.pdf",
-      "headline": "Indigo Paints Board Approves Share Buyback of up to ₹200 Crore",
-      "content_worthy": true,
-      "worthiness_reason": "Board approval of a share buyback program is a material corporate action.",
-      "telegram_post": "💰 <b>#BUYBACK</b> | <b>Indigo Paints Limited (NSE: INDIGOPNTS)</b>\n\n<b>Indigo Paints Board Approves Share Buyback of up to ₹200 Crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Buyback Size:</b> Up to 14,28,571 equity shares\n- <b>Buyback Price:</b> ₹1,400 per share\n- <b>Total Consideration:</b> Up to ₹200 crore\n- <b>Route:</b> Tender offer\n\n📌 <b>What happened:</b>\n↳ The board of directors has approved the buyback of 3% of the company's total paid-up equity capital. The record date for the buyback will be announced subsequently.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INDIGOPNTS_04122026114641_BM_Outcome_SD.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-04 14:10:56 IST"
-    },
-    {
-      "hash": "b37122e1fcca",
-      "symbol": "NBCC",
-      "company_name": "NBCC (India) Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "CONTRACT",
-      "broadcast_date": "04-Dec-2026 13:09:22",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/NBCC_04122026130910_IntimationMOU.pdf",
-      "headline": "NBCC signs MoU with Building Construction Department, Patna for Rs. 3,400 cr project",
-      "content_worthy": true,
-      "worthiness_reason": "Major memorandum of understanding signed for land development project worth Rs. 3,400 crore.",
-      "telegram_post": "📜 <b>#CONTRACT</b> | <b>NBCC (India) Limited (NSE: NBCC)</b>\n\n<b>NBCC signs MoU with Building Construction Department, Patna for Rs. 3,400 cr project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Building Construction Department, Patna, Bihar\n- <b>Project:</b> Development of Land Parcels at Nehru Path and Mangles Road\n- <b>Tentative Project Cost:</b> Rs. 3,400 crore (approx. inclusive of GST)\n- <b>PMC Fee:</b> 6% of estimated/approved or actual project cost (whichever is lower)\n- <b>Project Marketing Fee:</b> 1.25% of actual sale proceeds\n\n📌 <b>What happened:</b>\n↳ NBCC has signed an MoU with the Building Construction Department, Patna, Bihar, for the development of land parcels at Nehru Path and Mangles Road, valued at approximately Rs. 3,400 crore.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NBCC_04122026130910_IntimationMOU.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-04 14:10:34 IST"
     }
   ],
   "skipped_archive": [
+    {
+      "hash": "fb0009cb8539",
+      "symbol": "SUKHJITS",
+      "company_name": "Sukhjit Starch & Chemicals Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "04-Dec-2026 11:12:10",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_04122026111049_PUBLIC_ANNOUNCMENT-_BUYBACK04122026.pdf",
+      "headline": "Public Announcement - Buyback of Shares",
+      "content_worthy": false,
+      "worthiness_reason": "This is a procedural post-event notice regarding the publication of a public announcement for a previously disclosed buyback.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-06 00:22:31 IST"
+    },
+    {
+      "hash": "0af67ac423d4",
+      "symbol": "FDC",
+      "company_name": "FDC Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "04-Dec-2026 11:52:31",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/FDC_04122026114852_SE_Intimation_Newspaper_Publication_04122026_Signed.pdf",
+      "headline": "Post Buyback Public Announcement",
+      "content_worthy": false,
+      "worthiness_reason": "Post-buyback advertisement is a routine procedural disclosure for a completed event.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-06 00:22:09 IST"
+    },
     {
       "hash": "bb35a4e761ac",
       "symbol": "GODAVARIB",
@@ -256,34 +284,6 @@
       "worthiness_reason": "The filing mentions the approval of financial results but does not disclose the actual numeric revenue or profit figures in the provided text.",
       "telegram_post": "",
       "analyzed_at": "2026-12-05 00:48:55 IST"
-    },
-    {
-      "hash": "fb0009cb8539",
-      "symbol": "SUKHJITS",
-      "company_name": "Sukhjit Starch & Chemicals Limited",
-      "category": "BUYBACK",
-      "event_type": "OTHER",
-      "broadcast_date": "04-Dec-2026 11:12:10",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_04122026111049_PUBLIC_ANNOUNCMENT-_BUYBACK04122026.pdf",
-      "headline": "Public Announcement - Buyback of Shares",
-      "content_worthy": false,
-      "worthiness_reason": "This is a procedural post-event notice regarding the publication of a public announcement for a previously disclosed buyback.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-04 14:10:56 IST"
-    },
-    {
-      "hash": "0af67ac423d4",
-      "symbol": "FDC",
-      "company_name": "FDC Limited",
-      "category": "BUYBACK",
-      "event_type": "OTHER",
-      "broadcast_date": "04-Dec-2026 11:52:31",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/FDC_04122026114852_SE_Intimation_Newspaper_Publication_04122026_Signed.pdf",
-      "headline": "Post Buyback Public Announcement",
-      "content_worthy": false,
-      "worthiness_reason": "Post-buyback newspaper advertisement notice which is a routine procedural disclosure after the buyback process.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-04 14:10:34 IST"
     }
   ]
 }
