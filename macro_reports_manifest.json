@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 02:44:45 IST",
+  "timestamp": "2026-12-07 02:38:12 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": null,
@@ -23,15 +23,9 @@
     },
     "netc_fastag": {
       "title": "NETC FASTag Monthly Product Statistics",
-      "csv_path": "netc_fastag_monthly_3years.csv",
-      "total_records": 8,
-      "latest_monthly_metrics": {
-        "month": "November-2026",
-        "volume_million": 3734.18,
-        "volume_crore": 373.42,
-        "amount_inr_crore": 233.39,
-        "ticket_size_inr": 0.63
-      }
+      "csv_path": null,
+      "total_records": 0,
+      "latest_monthly_metrics": {}
     }
   }
 }
