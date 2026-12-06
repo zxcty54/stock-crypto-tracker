@@ -102,7 +102,7 @@
     "telegraph_url": "https://telegra.ph/Milestone-Gears-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30"
+    "last_updated": "2026-12-07T03:14:05.398539+05:30"
   },
   {
     "id": "mehta-hitech-industries",
@@ -206,7 +206,7 @@
     "telegraph_url": "https://telegra.ph/Mehta-Hitech-Industries-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30"
+    "last_updated": "2026-12-07T03:14:05.398539+05:30"
   },
   {
     "id": "gujarat-victory-forgings",
@@ -278,7 +278,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "face_value": "Re. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -305,11 +305,12 @@
     "cut_off_price": 152,
     "created_at": "2026-12-04T20:08:14.978551+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Gujarat-Victory-Forgings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "demat_credit_date": "2026-12-11",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "last_posted_gmp": ""
   },
   {
@@ -426,7 +427,7 @@
     "telegraph_url": "https://telegra.ph/Travelstack-Tech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-02",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-10",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30"
+    "last_updated": "2026-12-07T03:14:05.398539+05:30"
   },
   {
     "id": "tmc-transformers",
@@ -516,7 +517,7 @@
     "telegraph_url": "https://telegra.ph/Tmc-Transformers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-30",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-10",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "demand_graph": {
       "total_issue_size": "4969258",
       "total_bids": "417795",
@@ -627,7 +628,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹35.00",
     "posted_events": [
@@ -741,12 +742,13 @@
     "created_at": "2026-11-26T04:30:29.509583+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
-      "IPO_OPENS_TODAY"
+      "IPO_OPENS_TODAY",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Encube-Ethicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-25",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-09",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "demand_graph": {
       "total_issue_size": "31747742",
       "total_bids": "51425308",
@@ -858,7 +860,7 @@
     "telegraph_url": "https://telegra.ph/Swara-Baby-Products-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-26",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "demand_graph": {
       "total_issue_size": "53381578",
       "total_bids": "20551860",
@@ -969,7 +971,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "telegraph_url": "https://telegra.ph/Monomark-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹22.00",
     "demand_graph": {
@@ -1086,7 +1088,7 @@
     "telegraph_url": "https://telegra.ph/Matangi-Rubber-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-12-06T17:09:54.032617+05:30",
+    "last_updated": "2026-12-07T03:14:05.398539+05:30",
     "demand_graph": {
       "total_issue_size": "5093891",
       "total_bids": "125424246",
