@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-05T18:52:55.118289+00:00",
+    "generated_timestamp": "2026-12-06T01:51:13.763014+00:00",
     "last_updated": "December 2026 / Automated Telemetry Sync",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
     "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
-    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.02%) and King Dollar (DXY 104.94) create emerging market currency friction (USD/INR \u20b993.07), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
+    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.02%) and King Dollar (DXY 104.94) create emerging market currency friction (USD/INR \u20b993.1), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 51.0,
@@ -112,22 +112,13 @@
   },
   "upcoming_macro_triggers": [
     {
-      "id": "rbi_mpc",
-      "name": "RBI Monetary Policy Meeting",
-      "category": "MONETARY_POLICY",
-      "impact": "CRITICAL",
-      "focus": "Repo Rate & Domestic Liquidity",
-      "event_date": "06 Dec 2026",
-      "days_remaining": 1
-    },
-    {
       "id": "india_cpi",
       "name": "MoSPI India CPI Inflation",
       "category": "INFLATION",
       "impact": "HIGH",
       "focus": "Food Basket & Core CPI Print",
       "event_date": "12 Dec 2026",
-      "days_remaining": 7
+      "days_remaining": 6
     },
     {
       "id": "fed_fomc",
@@ -136,7 +127,7 @@
       "impact": "CRITICAL",
       "focus": "Fed Funds Rate & Dot Plot Guidance",
       "event_date": "18 Dec 2026",
-      "days_remaining": 13
+      "days_remaining": 12
     },
     {
       "id": "eight_core",
@@ -145,7 +136,7 @@
       "impact": "HIGH",
       "focus": "Steel, Cement & Electricity Growth",
       "event_date": "31 Dec 2026",
-      "days_remaining": 26
+      "days_remaining": 25
     },
     {
       "id": "opec_review",
@@ -154,7 +145,16 @@
       "impact": "HIGH",
       "focus": "Crude Production Quotas & Supply Cuts",
       "event_date": "01 Jan 2027",
-      "days_remaining": 27
+      "days_remaining": 26
+    },
+    {
+      "id": "rbi_mpc",
+      "name": "RBI Monetary Policy Meeting",
+      "category": "MONETARY_POLICY",
+      "impact": "CRITICAL",
+      "focus": "Repo Rate & Domestic Liquidity",
+      "event_date": "06 Feb 2027",
+      "days_remaining": 62
     }
   ],
   "market_internals": {
@@ -531,7 +531,7 @@
     ]
   },
   "currency_and_trade_telemetry": {
-    "usd_inr_current": 93.07,
+    "usd_inr_current": 93.1,
     "stress_level": "CRITICAL SQUEEZE",
     "rbi_forex_warchest": "$675.0 Billion (Massive Shield)",
     "net_trade_impact_score": "-1.8% Drag",
@@ -577,7 +577,7 @@
         "trigger": "US-Iran military friction and maritime risk along Strait of Hormuz tanker routes. Brent trading at $83.15/bbl.",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$27.2B; emergency crude diversification to Russian and African grades.",
-        "currency_impact": "USD/INR trading at \u20b993.07; RBI defending currency with foreign exchange market interventions.",
+        "currency_impact": "USD/INR trading at \u20b993.1; RBI defending currency with foreign exchange market interventions.",
         "margin_winners": [
           "Upstream Oil & Gas (E&P)",
           "Domestic Gas Producers",
@@ -597,7 +597,7 @@
         "trigger": "US 10Y yields at 5.02% and DXY at 104.94 driven by resilient US growth (54.9 PMI).",
         "supply_demand_choke": "Dollar liquidity contraction across emerging market banks; foreign institutional capital re-allocating to US T-Bills.",
         "import_export_shift": "Imported energy and electronics become costlier in Rupee terms; dollar export billing gains realization cushion.",
-        "currency_impact": "Rupee tests \u20b993.07 band; supported by RBI's $675.0B protective warchest.",
+        "currency_impact": "Rupee tests \u20b993.1 band; supported by RBI's $675.0B protective warchest.",
         "margin_winners": [
           "IT Services Exporters",
           "Generic Pharma Exporters",
@@ -991,7 +991,7 @@
       "bar_ratio": 0.58,
       "flow_direction": "EXPANSION",
       "historical_range": "100.5 - 107.0",
-      "market_impact": "A strong DXY (104.94) drains emerging market liquidity, pressures the Indian Rupee toward 93.07, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
+      "market_impact": "A strong DXY (104.94) drains emerging market liquidity, pressures the Indian Rupee toward 93.1, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
     },
     {
       "id": "us10y",
