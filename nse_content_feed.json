@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-07 02:17:44 IST",
-  "worthy_count": 10,
-  "skipped_count": 6,
+  "worthy_count": 3,
+  "skipped_count": 2,
   "content_feed": [
     {
       "hash": "e281d7d8df8f",
@@ -44,104 +44,6 @@
       "worthiness_reason": "Major MOU and infrastructure project win valued at Rs. 3,400 crores.",
       "telegram_post": "📜 <b>#CONTRACT</b> | <b>NBCC (India) Limited (NSE: NBCC)</b>\n\n<b>NBCC signs MOU for land parcel development in Patna worth Rs. 3,400 crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Building Construction Department, Patna, Bihar\n- <b>Project:</b> Development of Land Parcels at Nehru Path and Mangles Road\n- <b>Tentative Project Cost:</b> Rs. 3,400 crore (inclusive of GST)\n- <b>PMC Fee:</b> 6% of estimated/approved or actual project cost (whichever is lower)\n- <b>Project Marketing Fee:</b> 1.25% of actual sale proceeds\n\n📌 <b>What happened:</b>\n↳ NBCC has signed an MOU with the Building Construction Department, Patna, Bihar, for the development of land parcels at Nehru Path and Mangles Road with an estimated project cost of Rs. 3,400 crore.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NBCC_04122026130910_IntimationMOU.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-07 02:17:01 IST"
-    },
-    {
-      "hash": "52eef9eb3119",
-      "symbol": "SAIPARENT",
-      "company_name": "Sai Parenterals Limited",
-      "category": "ACQUISITION",
-      "event_type": "ACQUISITION",
-      "broadcast_date": "03-Dec-2026 08:29:09",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_03122026082849_InvestorRelease.pdf",
-      "headline": "Sai Parenterals Subsidiary Completes 82.35% Stake Acquisition in Bion Therapeutics",
-      "content_worthy": true,
-      "worthiness_reason": "Acquisition of an 82.35% stake in Bion Therapeutics' branded prescription business by subsidiary SP Analytics.",
-      "telegram_post": "🤝 <b>#ACQUISITION</b> | <b>Sai Parenterals Limited (NSE: SAIPARENT)</b>\n\n<b>Sai Parenterals Subsidiary Completes 82.35% Stake Acquisition in Bion Therapeutics</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Acquirer:</b> SP Analytics Private Limited (Subsidiary)\n- <b>Target:</b> Bion Therapeutics India Private Limited\n- <b>Stake Acquired:</b> 82.35%\n- <b>Enterprise Value:</b> ₹950 million\n- <b>Transaction Type:</b> All-cash transaction\n\n📌 <b>What happened:</b>\n↳ Sai Parenterals announced that its subsidiary has completed the acquisition of an 82.35% stake in Bion Therapeutics' branded prescription business for an enterprise value of ₹950 million, making Bion a step-down subsidiary.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SAIPARENTERALS_03122026082849_InvestorRelease.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:21:12 IST"
-    },
-    {
-      "hash": "8d1e55d5c00e",
-      "symbol": "CRAFTSMAN",
-      "company_name": "Craftsman Automation Limited",
-      "category": "COMMERCIAL_PRODUCTION",
-      "event_type": "COMMERCIAL_PRODUCTION",
-      "broadcast_date": "03-Dec-2026 09:14:05",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_03122026091217_SEIntimationCommencementofOperationsKothavadiPhase.pdf",
-      "headline": "Craftsman Automation Commences Commercial Operations of Phase II at Kothavadi Facility",
-      "content_worthy": true,
-      "worthiness_reason": "Commencement of commercial operations for Phase II of the Kothavadi manufacturing facility represents a significant commercial milestone.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Craftsman Automation Limited (NSE: CRAFTSMAN)</b>\n\n<b>Craftsman Automation Commences Commercial Operations of Phase II at Kothavadi Facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Kothavadi, Coimbatore, Tamil Nadu\n- <b>Effective Date:</b> December 3, 2026\n- <b>Project Scope:</b> Phase II commercial operations of 48-acre greenfield facility\n- <b>Target Products:</b> Iron foundry, machined products, cylinder blocks, and cylinder heads\n\n📌 <b>What happened:</b>\n↳ Craftsman Automation announced the commencement of commercial operations for Phase II of its manufacturing facility at Kothavadi, Coimbatore, following Phase I which started in April 2025.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/CRAFTSMAN_03122026091217_SEIntimationCommencementofOperationsKothavadiPhase.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:20:51 IST"
-    },
-    {
-      "hash": "84f87052ed80",
-      "symbol": "SETL",
-      "company_name": "Standard Engineering Technology Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "03-Dec-2026 11:11:15",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SGLTPL_03122026111051_2_SETL_Reg30_Intimation_Announcement_GScale_SchneiderF.pdf",
-      "headline": "Subsidiary GScale Energy signs MoU with Schneider Electric for AI datacenter power systems",
-      "content_worthy": true,
-      "worthiness_reason": "Subsidiary signed a strategic partnership MoU for manufacturing advanced power systems for AI datacenters.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Standard Engineering Technology Limited (NSE: SETL)</b>\n\n<b>Subsidiary GScale Energy signs MoU with Schneider Electric for AI datacenter power systems</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> Schneider Electric India Private Limited\n- <b>Entity:</b> GScale Energy Private Limited (Subsidiary)\n- <b>Date of MoU:</b> December 2, 2026\n- <b>Facility Location:</b> Hyderabad factory\n\n📌 <b>What happened:</b>\n↳ Standard Engineering Technology announced that its subsidiary GScale Energy has signed an MoU with Schneider Electric India to manufacture advanced power systems and modular solutions for India’s AI datacenters at its upcoming Hyderabad facility.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SGLTPL_03122026111051_2_SETL_Reg30_Intimation_Announcement_GScale_SchneiderF.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:20:30 IST"
-    },
-    {
-      "hash": "b06e2ceabd77",
-      "symbol": "PPLPHARMA",
-      "company_name": "Piramal Pharma Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "REGULATORY_APPROVAL",
-      "broadcast_date": "03-Dec-2026 13:59:10",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/PIRAMALPHARMA_03122026135803_SEIntimationmorpethclosure.pdf",
-      "headline": "Piramal Pharma receives EIR with VAI from USFDA for Morpeth facility",
-      "content_worthy": true,
-      "worthiness_reason": "Successful USFDA inspection closure with Voluntary Action Indicated (VAI) for manufacturing facility.",
-      "telegram_post": "✅ <b>#REGULATORY_APPROVAL</b> | <b>Piramal Pharma Limited (NSE: PPLPHARMA)</b>\n\n<b>Successful closure of USFDA inspection at Morpeth (UK) facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Morpeth, United Kingdom\n- <b>Regulatory Body:</b> US FDA\n- <b>Outcome:</b> Establishment Inspection Report (EIR) issued with Voluntary Action Indicated (VAI)\n\n📌 <b>What happened:</b>\n↳ The US FDA has successfully closed its inspection at Piramal Pharma's manufacturing facility located in Morpeth, UK, by issuing an Establishment Inspection Report with Voluntary Action Indicated.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/PIRAMALPHARMA_03122026135803_SEIntimationmorpethclosure.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:20:08 IST"
-    },
-    {
-      "hash": "4be7e401eb4f",
-      "symbol": "SUPREMEENG",
-      "company_name": "Supreme Engineering Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "ASSET_SALE",
-      "broadcast_date": "03-Dec-2026 15:45:52",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUPREMEENG_03122026154411_Initimation_-_MOU.pdf",
-      "headline": "Supreme Engineering enters MOU to sell Navi Mumbai land and building for Rs. 28 Crore",
-      "content_worthy": true,
-      "worthiness_reason": "Material asset sale agreement for a significant consideration of Rs. 28 crores.",
-      "telegram_post": "🤝 <b>#ASSET_SALE</b> | <b>Supreme Engineering Limited (NSE: SUPREMEENG)</b>\n\n<b>Supreme Engineering executes MOU for property sale worth Rs. 28 Cr</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Asset:</b> Land and building at R-222 and R-223, MIDC TTC Industrial Area, Navi Mumbai\n- <b>Consideration:</b> Rs. 28 crores in one or more tranches\n- <b>Related Party:</b> Buyer does not belong to the promoter group (Not a RPT)\n- <b>Approvals:</b> Subject to shareholder approval, definitive agreements, and statutory clearances\n\n📌 <b>What happened:</b>\n↳ The company has executed a Memorandum of Understanding for the sale of its land and building assets located in Navi Mumbai for an aggregate consideration of Rs. 28 crores.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SUPREMEENG_03122026154411_Initimation_-_MOU.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:20:08 IST"
-    },
-    {
-      "hash": "11493165c23a",
-      "symbol": "PARAS",
-      "company_name": "Paras Defence and Space Technologies Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "03-Dec-2026 16:57:27",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/PARAS_03122026165450_Reg30AirbusTeamingAgreement.pdf",
-      "headline": "Paras Defence signs teaming agreement with Airbus for unmanned aerial systems",
-      "content_worthy": true,
-      "worthiness_reason": "Strategic partnership and teaming agreement with Airbus for defense manufacturing and unmanned aerial systems.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Paras Defence and Space Technologies Limited (NSE: PARAS)</b>\n\n<b>Paras Defence signs teaming agreement with Airbus for unmanned aerial systems</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> Aerovel Corporation, Airbus Helicopters and Airbus India Private Limited\n- <b>Scope:</b> Manufacturing and integration of U030 Flexrotor, Capa X, Aliaca, VSR700 and U145 in India\n- <b>Role:</b> Exclusive partner and prime contractor for Airbus UAS/Drones portfolio for MoD and MHA\n- <b>Term:</b> 36 months\n\n📌 <b>What happened:</b>\n↳ Paras Defence entered into a strategic teaming agreement with Airbus to address uncrewed aerial requirements of the Indian Armed Forces and paramilitary as an exclusive partner.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/PARAS_03122026165450_Reg30AirbusTeamingAgreement.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:19:46 IST"
-    },
-    {
-      "hash": "bf7c514178ab",
-      "symbol": "OMAXE",
-      "company_name": "Omaxe Limited",
-      "category": "NEW_PRODUCT",
-      "event_type": "NEW_PRODUCT",
-      "broadcast_date": "03-Dec-2026 17:32:24",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/OMAXE_03122026172934_Intimation_RERA_031226_sd.pdf",
-      "headline": "Omaxe Limited Subsidiary Secures RERA Registration for Project Launch",
-      "content_worthy": true,
-      "worthiness_reason": "Wholly owned subsidiary of Omaxe Limited received RERA registration and announced launch for project Omaxe City in Ujjain, Madhya Pradesh.",
-      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Omaxe Limited (NSE: OMAXE)</b>\n\n<b>Omaxe Subsidiary Registers 'Omaxe City' Project with M.P. RERA</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project Name:</b> Omaxe City\n- <b>Subsidiary:</b> Secure Properties Private Limited\n- <b>Location:</b> Village Lalpur Tehsil Kothi Mahal, District Ujjain, Madhya Pradesh\n- <b>RERA Registration No.:</b> P-OTH-26-6779\n- <b>Category:</b> Plotted (Mixed Use)\n- <b>Date of Launch:</b> December 04, 2026\n\n📌 <b>What happened:</b>\n↳ Secure Properties Private Limited, a wholly owned subsidiary of Omaxe Limited, has registered its project 'Omaxe City' with the Madhya Pradesh Real Estate Regulatory Authority (M.P. RERA), enabling the company to sell, transfer, or advertise the project.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/OMAXE_03122026172934_Intimation_RERA_031226_sd.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-06 07:19:24 IST"
     }
   ],
   "skipped_archive": [
@@ -172,62 +74,6 @@
       "worthiness_reason": "Post-buyback newspaper advertisement notice, which is a procedural compliance filing.",
       "telegram_post": "",
       "analyzed_at": "2026-12-07 02:17:01 IST"
-    },
-    {
-      "hash": "c400c5b17f31",
-      "symbol": "CRAFTSMAN",
-      "company_name": "Craftsman Automation Limited",
-      "category": "COMMERCIAL_PRODUCTION",
-      "event_type": "OTHER",
-      "broadcast_date": "03-Dec-2026 09:10:02",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_03122026090933_SEIntimationCommencementofOperationsKothavadiPhase.pdf",
-      "headline": "General Updates",
-      "content_worthy": false,
-      "worthiness_reason": "Duplicate filing providing identical information as input_id 1 regarding the commencement of commercial operations.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-06 07:20:51 IST"
-    },
-    {
-      "hash": "5cf025b4768c",
-      "symbol": "SETL",
-      "company_name": "Standard Engineering Technology Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "OTHER",
-      "broadcast_date": "03-Dec-2026 11:04:21",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SGLTPL_03122026110405_1_SETL_Reg30_30A_Intimation_MoU_GScale_Schneider_with_Annexure_A_F.pdf",
-      "headline": "General Updates",
-      "content_worthy": false,
-      "worthiness_reason": "Duplicate filing detailing the same MoU between the subsidiary and Schneider Electric.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-06 07:20:30 IST"
-    },
-    {
-      "hash": "b066a143713a",
-      "symbol": "NITYAS",
-      "company_name": "Nityas Gems and Jewellery Limited",
-      "category": "RESULT",
-      "event_type": "OTHER",
-      "broadcast_date": "03-Dec-2026 15:46:14",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/NITYAS2026_03122026153927_Outcome_of_Board_Meeting_-_Revised.pdf",
-      "headline": "Outcome of Board Meeting",
-      "content_worthy": false,
-      "worthiness_reason": "Resubmission of financial results under a different filing category without numeric revenue and PAT details provided in the text.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-06 07:19:46 IST"
-    },
-    {
-      "hash": "80e49db0e483",
-      "symbol": "JKSHAH",
-      "company_name": "J.K.Shah Commerce Education Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "03-Dec-2026 17:54:17",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/JKSHAH_03122026175314_JKSCELFinancialResultsSep2026.pdf",
-      "headline": "Outcome of Board Meeting",
-      "content_worthy": false,
-      "worthiness_reason": "Financial results filing does not contain numeric Revenue and PAT figures in the provided text.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-06 07:19:24 IST"
     }
   ]
 }
