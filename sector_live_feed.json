@@ -1,20 +1,20 @@
 {
-  "last_updated": "05-Dec-2026 01:56 IST",
+  "last_updated": "07-Dec-2026 17:35 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_717075",
+      "id": "rss_034678",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Karnataka plans third-party fuel testing to address concerns over ethanol blending",
-      "summary": "Bengaluru: Karnataka is preparing a new fuel quality monitoring framework that will require third-party certification at petrol pumps and oil supply terminals, replacing the existing system of self-certification by oil marketing companies (OMCs). The proposed measures follow complaints about irregular ethanol blending and concerns over fuel quality, The Indian Express reported. The state government’s decision [&#8230",
-      "published_at": "Fri, 04 Dec 2026 11:35:58",
+      "title": "Government cuts sugar diversion for ethanol production to boost domestic supply: Sitharaman",
+      "summary": "The Centre has reduced the diversion of sugar towards ethanol production to ensure adequate availability of the sweetener in the domestic market and contain food inflation, Finance Minister Nirmala Sitharaman has said. In a interview with Rahul Joshi, Network18 Group Editor-in-Chief, Sitharaman said the government was taking several supply-side measures to improve the availability of [&#8230;] ChiniMandi",
+      "published_at": "Sat, 05 Dec 2026 11:33:34",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/karnataka-plans-third-party-fuel-testing-to-address-concerns-over-ethanol-blending/",
+      "source_url": "https://www.chinimandi.com/government-cuts-sugar-diversion-for-ethanol-production-to-boost-domestic-supply-sitharaman/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_537614",
+      "id": "rss_199171",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_361314",
+      "id": "rss_884263",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_439509",
+      "id": "rss_000868",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Teknovace Remmers ramps up India UV coatings push with new R&D centre & plans 12,000-tonne plant",
-      "summary": "The new R&D centre at the company's Pune headquarters marks a key milestone in its strategy to localise German coating technologies",
-      "published_at": "Fri, 04 Dec 2026 00:00:00",
+      "title": "Deepak Chem Tech deploys world’s first integrated dividing wall column network",
+      "summary": "This is world’s first deployment of multiple dividing wall columns to replace an entire conventional distillation sequence within a single chemical process",
+      "published_at": "Mon, 07 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/teknovace-remmers-ramps-up-india-uv-coatings-push-with-new-rd-centre-plans-12000-tonne-plant-32898",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/technology/deepak-chem-tech-deploys-worlds-first-integrated-dividing-wall-column-network-32932",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_460595",
+      "id": "rss_996970",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_254412",
+      "id": "rss_966621",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_088718",
+      "id": "rss_495572",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_513630",
+      "id": "rss_729682",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_513630",
+      "id": "rss_729682",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_439509",
+      "id": "rss_000868",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Teknovace Remmers ramps up India UV coatings push with new R&D centre & plans 12,000-tonne plant",
-      "summary": "The new R&D centre at the company's Pune headquarters marks a key milestone in its strategy to localise German coating technologies",
-      "published_at": "Fri, 04 Dec 2026 00:00:00",
+      "title": "Deepak Chem Tech deploys world’s first integrated dividing wall column network",
+      "summary": "This is world’s first deployment of multiple dividing wall columns to replace an entire conventional distillation sequence within a single chemical process",
+      "published_at": "Mon, 07 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/teknovace-remmers-ramps-up-india-uv-coatings-push-with-new-rd-centre-plans-12000-tonne-plant-32898",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/technology/deepak-chem-tech-deploys-worlds-first-integrated-dividing-wall-column-network-32932",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,18 +254,18 @@
       ]
     },
     {
-      "id": "rss_229074",
+      "id": "rss_509409",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Polymer & Pipes Wire",
       "source_type": "NEWS_PRICING",
-      "title": "Polymerupdate Asian resin pricing, June 22-26: LDPE, LLDPE, and PVC ri - PlasticsToday",
-      "summary": "Polymerupdate Asian resin pricing, June 22-26: LDPE, LLDPE, and PVC ri &nbsp;&nbsp; PlasticsToday",
-      "published_at": "Fri, 01 Dec 2023 14:37:22",
+      "title": "Petrochemical News - Reliance Industries plans to set up a 1.5 MTPA PVC and CPVC facilities by FY 2026-27 - Polymerupdate",
+      "summary": "Petrochemical News - Reliance Industries plans to set up a 1.5 MTPA PVC and CPVC facilities by FY 2026-27 &nbsp;&nbsp; Polymerupdate",
+      "published_at": "Thu, 29 Aug 2024 07:00:00",
       "kya_dekhna_hai": "Domestic PVC resin prices, anti-dumping investigations, Jal Jeevan pipe off-take.",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZTNjVTdMZDZHbkRONkxld1FValFWbENFTTEyYmlsQnF2NFIyMnVuRl9KYWtJSWpLSHAxVFFuaE5mOVhfRWx4U1I2Q1pnMDdhelJ1cmRnSHdSd1k5U3RCbFlHNkxmaXVvU2ZZWnlkRm90bVJtMVcwcVJlOGNNTnhBT3Z2a0RISi1LTjREMkFRdVUyUXhCVUF0QzNmNGszRnYwUG1MZEhTdUJUUDdNYUYxMGQzMmtoZTU5V1lUSTJn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NcFVveUk2RXVvSGdIX2twSVJYSjUyakxXWktDVHFFdTJOamZoTV9ROElsQUg4Mi1QYXJjU0M2NjFicndCa19iekNraldlWjhhRzZRV21PZlR4emoyMEZV?oc=5",
       "key_tickers": [
         "ASTRAL",
         "FINPIPE",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_455607",
+      "id": "rss_483108",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Lineomatic Installs Crown RB200 Square Bottom Paper Bag Machine in Turkey",
-      "summary": "Lineomatic has successfully installed its Crown RB200 square bottom paper bag machine in Turkey, strengthening its presence in the Turkish market and expanding its international footprint in paper packaging machinery. Dec 2, 2026 Lineomatic India Private Limited has completed the installation of its Crown RB200 square bottom paper bag machine...",
-      "published_at": "Thu, 03 Dec 2026 03:39:42",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/lineomatic-installs-2/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_601376",
+      "id": "rss_361088",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_653085",
+      "id": "rss_358583",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Extended Infrared Detection Improves Optical Sensing",
-      "summary": "New photodiodes provide an improved infrared detection range and allow more sensitive devices to detect low level optical signals. These can be applied within a number of sectors such as spectroscopy, life sciences and industry. Marktech Optoelectronics and Optrans have developed a new generation of Indium Gallium Arsenide (InGaAs) PIN photodiodes. Alongside providing an increased [&#8230;]",
-      "published_at": "Thu, 03 Dec 2026 06:58:06",
+      "title": "European Nintendo Switch 2 Gets A User Replaceable Battery",
+      "summary": "The revised console raises iFixit’s repairability score from 3 to 5 out of 10, with redesigned batteries in the console and its controllers. Swapping out the battery in the original Nintendo Switch 2 is a difficult task. The process involves removing adhesive and working through several disassembly steps, with iFixit’s guide covering around 36 steps [&#8230;]",
+      "published_at": "Fri, 04 Dec 2026 07:09:58",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/extended-infrared-detection-improves-optical-sensing",
+      "source_url": "https://www.electronicsforu.com/news/european-nintendo-switch-2-gets-a-user-replaceable-battery",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_420162",
+      "id": "rss_647675",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_420162",
+      "id": "rss_647675",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_420162",
+      "id": "rss_647675",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_420162",
+      "id": "rss_647675",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_292791",
+      "id": "rss_243051",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_209562",
+      "id": "rss_914736",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Product Expertise: GDR Mektek’s Innovative Slack Adjuster-Less Dual-Action Brake System for freight wagon",
-      "summary": "A freight wagon brake design that compensates for shoe wear automatically, with a preset 5 mm radial clearance.&#8230; The post Product Expertise: GDR Mektek’s Innovative Slack Adjuster-Less Dual-Action Brake System for freight wagon appeared first on Rail Analysis India .",
-      "published_at": "Fri, 04 Dec 2026 08:51:26",
+      "title": "Product Expertise: Enabling Energy Efficiency and Power Quality in Railway Electrical Infrastructure",
+      "summary": "Author: Shri Mahendra Kumar Pandey, Vice President- Business Development, Cospower Engineering Limited India’s railway network is undergoing signiﬁcant&#8230; The post Product Expertise: Enabling Energy Efficiency and Power Quality in Railway Electrical Infrastructure appeared first on Rail Analysis India .",
+      "published_at": "Mon, 07 Dec 2026 08:38:37",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/product-expertise/product-expertise-gdr-mekteks-innovative-slack-adjuster-less-dual-action-brake-system-for-freight-wagon/",
+      "source_url": "https://railanalysis.in/product-expertise/product-expertise-enabling-energy-efficiency-and-power-quality-in-railway-electrical-infrastructure/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_431529",
+      "id": "rss_372078",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_756880",
+      "id": "rss_865517",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_469591",
+      "id": "rss_088411",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hapag-Lloyd shifts MIAX service port call from Mundra to Kandla",
-      "summary": "Hapag-Lloyd will replace Mundra with Kandla as its port of call in India on the Middle East India Africa Express (MIAX) service, effective January 11, 2027. The change will be introduced with the deployment of MV Kartika V.2702W, marking the transition from the carrier's existing Mundra call to Kandla. The vessel Yokohama Star will make the last call at Mundra, while Kartika will make the first call at Kandla. Accord",
-      "published_at": "Fri, 04 Dec 2026 19:03:13",
+      "title": "KICT terminal moves 150,000 MT of cargo in 45 rail rakes in three days",
+      "summary": "Kalinga International Coal Terminal Paradip Private Limited (KICTPPL), operating at Paradip Port, has loaded 45 railway rakes carrying approximately 150,000 metric tonnes of cargo over three consecutive days. The terminal achieved a loading rate of 15 rakes per day, demonstrating its capacity to evacuate large volumes of bulk cargo through rail transportation. The volume is equivalent to the cargo carried by a fully ",
+      "published_at": "Mon, 07 Dec 2026 16:09:08",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/shipping/hapag-lloyd-shifts-miax-service-port-call-from-mundra-to-kandla-12866862",
+      "source_url": "https://www.itln.in/logistics/kict-terminal-moves-150000-mt-of-cargo-in-45-rail-rakes-in-three-days-12873947",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_469591",
+      "id": "rss_088411",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hapag-Lloyd shifts MIAX service port call from Mundra to Kandla",
-      "summary": "Hapag-Lloyd will replace Mundra with Kandla as its port of call in India on the Middle East India Africa Express (MIAX) service, effective January 11, 2027. The change will be introduced with the deployment of MV Kartika V.2702W, marking the transition from the carrier's existing Mundra call to Kandla. The vessel Yokohama Star will make the last call at Mundra, while Kartika will make the first call at Kandla. Accord",
-      "published_at": "Fri, 04 Dec 2026 19:03:13",
+      "title": "KICT terminal moves 150,000 MT of cargo in 45 rail rakes in three days",
+      "summary": "Kalinga International Coal Terminal Paradip Private Limited (KICTPPL), operating at Paradip Port, has loaded 45 railway rakes carrying approximately 150,000 metric tonnes of cargo over three consecutive days. The terminal achieved a loading rate of 15 rakes per day, demonstrating its capacity to evacuate large volumes of bulk cargo through rail transportation. The volume is equivalent to the cargo carried by a fully ",
+      "published_at": "Mon, 07 Dec 2026 16:09:08",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/shipping/hapag-lloyd-shifts-miax-service-port-call-from-mundra-to-kandla-12866862",
+      "source_url": "https://www.itln.in/logistics/kict-terminal-moves-150000-mt-of-cargo-in-45-rail-rakes-in-three-days-12873947",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_238977",
+      "id": "rss_272057",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India investigates alleged irregularities in engineering contracts, procurement",
-      "summary": "The investigation comes as the loss-making airline pursues a ₹6,000 crore cost-reduction target as part of its efforts to restore profitability.",
-      "published_at": "Fri, 04 Dec 2026 17:39:46",
+      "title": "SpiceJet&#039;s external auditor resigns citing lack of sufficient audit evidence",
+      "summary": "&quot;Our principal reason for resignation is the persistent inability to obtain sufficient appropriate audit evidence in respect of significant matters, and the resulting inability to complete the audit without a pervasive scope limitation,&quot; the auditor said in its resignation letter.",
+      "published_at": "Mon, 07 Dec 2026 16:09:38",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/air-india-investigates-alleged-irregularities-in-engineering-contracts-procurement/136452992",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejets-external-auditor-resigns-citing-lack-of-sufficient-audit-evidence/136524873",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_169459",
+      "id": "rss_696903",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
       "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_072080",
+      "id": "rss_118316",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
-      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
-      "published_at": "Mon, 15 Jun 2026 07:00:00",
+      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
+      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
+      "published_at": "Tue, 21 Jul 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_169459",
+      "id": "rss_696903",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
       "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_169459",
+      "id": "rss_696903",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
       "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_169459",
+      "id": "rss_696903",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
       "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_169459",
+      "id": "rss_696903",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the",
-      "summary": "Initiation of prosecution and cognizance of offence punishable under Section 24(2) of the SEBI Act, 1992 by the Special Court, Mumbai in the matter of SEBI v. Avadhut Sathe Trading Academy Pvt. Ltd. & Anr. (Special Case 1376/2026)",
+      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
       "published_at": "04 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_789751",
+      "id": "rss_429003",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
-      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
-      "published_at": "Mon, 02 Feb 2026 08:00:00",
+      "title": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News - Kotak Neo",
+      "summary": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News &nbsp;&nbsp; Kotak Neo",
+      "published_at": "Fri, 09 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdVc5VW9YYnh1enphWXNaNlR0MXUteUhmZmprNmx0Y0pqUC0zYzAydU1CVlVJdmoyT05wRkdEMzMtQVRpNC1qSmMyQngwQzE4NGdlclduWEpEbUNTNmdHUlRxd0Q?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_718020",
+      "id": "rss_970731",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_048422",
+      "id": "rss_366899",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Over-priced medicines: Maharashtra FDA orders pharmacy to stop drug purchase and sale",
-      "summary": "The Maharashtra Food and Drug Administration has taken strict action against a Malad pharmacy for violating pricing rules by selling medicines far above the Maximum Retail Price. Inspections uncovered alarming irregularities, such as sales bills being tampered with and the distribution of scheduled medicines without proper prescriptions. To add to the concern, expired medicines were mixed with current inventory, jeop",
-      "published_at": "Fri, 04 Dec 2026 21:16:22",
+      "title": "Venus Remedies&#039; novel antibiotic for superbugs selected for PRIP support",
+      "summary": "The novel antibiotic formulation of polymyxin B, currently undergoing Phase 1 trials, has been selected in the Later-Stage Category as a Strategic Priority Innovation in antimicrobial resistance (AMR) and will receive, milestone-linked support to advance clinical development and subsequent regulatory submissions.",
+      "published_at": "Mon, 07 Dec 2026 12:51:40",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/over-priced-medicines-maharashtra-fda-orders-pharmacy-to-stop-drug-purchase-and-sale/136459291",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/venus-remedies-novel-antibiotic-for-superbugs-selected-for-prip-support/136518356",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_406227",
+      "id": "rss_783625",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Integris plans expansion beyond cardiovascular devices and lab solutions, eyes acquisitions",
-      "summary": "As Everstone-backed Integris Medtech heads for its IPO launch on December 4, Probir Das, CEO and executive director and Prashant Desai, Managing Director, Everstone explain the company&#039;s expansion plans beyond cardiovascular devices and lab solutuons, its acquisition strategy, and the opportunities in India&#039;s medical devices market.",
-      "published_at": "Thu, 03 Dec 2026 07:19:16",
+      "title": "Maharashtra government signs MoU with Medtronic to strengthen stroke care",
+      "summary": "The hub-and-spoke initiative will connect government medical colleges and hospitals to improve referrals, build clinical capabilities and facilitate timely access to advanced stroke treatments, including mechanical thrombectomy.",
+      "published_at": "Mon, 07 Dec 2026 13:01:29",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/integris-plans-expansion-beyond-cardiovascular-devices-and-lab-solutions-eyes-acquisitions/136375116",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/maharashtra-government-signs-mou-with-medtronic-to-strengthen-stroke-care/136518907",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_986400",
+      "id": "rss_679224",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple stores face shortage of replacement screens for $2,000 foldable iPhone Duo: Report",
-      "summary": "Apple retail stores are facing shortages of replacement parts, including screens, for the company&#039;s first foldable iPhone Duo, Bloomberg News reported. The constraints come as customers report cracked displays on the roughly $2,000 device, which launched globally in late October and sold out online within hours.",
-      "published_at": "Thu, 03 Dec 2026 07:57:55",
+      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
+      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
+      "published_at": "Thu, 03 Dec 2026 15:41:27",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-stores-face-shortage-of-replacement-screens-for-2000-foldable-iphone-duo-report/136397852",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_986400",
+      "id": "rss_679224",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple stores face shortage of replacement screens for $2,000 foldable iPhone Duo: Report",
-      "summary": "Apple retail stores are facing shortages of replacement parts, including screens, for the company&#039;s first foldable iPhone Duo, Bloomberg News reported. The constraints come as customers report cracked displays on the roughly $2,000 device, which launched globally in late October and sold out online within hours.",
-      "published_at": "Thu, 03 Dec 2026 07:57:55",
+      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
+      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
+      "published_at": "Thu, 03 Dec 2026 15:41:27",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-stores-face-shortage-of-replacement-screens-for-2000-foldable-iphone-duo-report/136397852",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_986400",
+      "id": "rss_679224",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple stores face shortage of replacement screens for $2,000 foldable iPhone Duo: Report",
-      "summary": "Apple retail stores are facing shortages of replacement parts, including screens, for the company&#039;s first foldable iPhone Duo, Bloomberg News reported. The constraints come as customers report cracked displays on the roughly $2,000 device, which launched globally in late October and sold out online within hours.",
-      "published_at": "Thu, 03 Dec 2026 07:57:55",
+      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
+      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
+      "published_at": "Thu, 03 Dec 2026 15:41:27",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-stores-face-shortage-of-replacement-screens-for-2000-foldable-iphone-duo-report/136397852",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_288489",
+      "id": "rss_128667",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B - Rediff MoneyWiz",
-      "summary": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B &nbsp;&nbsp; Rediff MoneyWiz",
-      "published_at": "Fri, 13 Nov 2026 08:00:00",
+      "title": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC - Moneycontrol.com",
+      "summary": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC &nbsp;&nbsp; Moneycontrol.com",
+      "published_at": "Sat, 12 Sep 2026 07:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjJHekxDQXBKdzNhYWQ5Mm94UG51OFhmTVN6S01lUGt3QU10bndJMUNEZ2ZheXI0V3ZZbWxQN0ZTLXpHa01sUml0azBhdWxmdkZTdmlwbF9GaHp0aTFhOW1HSUJiUWFEcC1nU1B6RmRwSnpKTlNoZ3FLcVlqZy11VlVvMERoUDhMdWh4RTlpN0E0c09NVU5UTExVT1MzREF2UHhPQVhyd9IBrAFBVV95cUxORzI4NGJoeEFGTnZXLUNTNHlrb1VSem54cmN6TmhoOEJkQUtJZFRCeFJZQUxQVE5qZlFWVXgxMy1yMTVVUDhEY2R4TUZXZGtQQkg3bkE1UExLQjFxejVPZm5RZ0tyM1o4MEVVMVQxejhqTkZaWXo5MUNOUU42R2lITmc4eDhTcHBnYnJqRDQ0VWozR2s4X0lKX1pUYkpyaVNsUUhhRnNtUm5iVHBn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGQ1RUtuY0JiWnFBaWFYcmUwSVNmelRPNUlhMWlaaG9OV1VOYkdCOGp3cllqUURDRy1PZ0RZVEVlTF90NUNmaThadU4zdi1Sa1NYMnVVSjZUWHkzeV9sdjRNSlc1a2o0V0FiLW1SNUpFb2J1M21VTmpTZEZNdkhnM0pSQlFEUlBlWGE2bXlDS2EtbkdYcVBOWmd5MnhsZ2VWMzZfeE5wVU9HcjJwdG55YlNqSXpkRmJRVWFYMWVQWTZKYWxNRlNqcU1rTkU3aHRmVnRrT25UX3loYTUwWVHSAeMBQVVfeXFMTWFtWHFOTFVacVltNGg5SHRRN0lrV1kzNm4zVXlUajBzYV9vSC01YWVJZEFLOWd5Vks2aEItY202bGVWU0ZDQkg0Z2FwM25LOTRvUjZTS3kxZjA3SHNJOUFhLUV5ZXFmMUlQRm5GWUVLVTJlNUtzNWEySk82OHc0TXgxdjVCbURHV3BmQ0VwVjFzOTAtdEdoMTNoN3NaVGhiS3hxLWZzOXpiWkNZbU9LM0tZZmptNUVGdEV1Yl9FY2FGcF9JZUFIYWRTRExFYWszTGs2RDJtTU80b3NlZ2dtczZIVFU?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_895321",
+      "id": "rss_166295",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_612502",
+      "id": "rss_491303",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Sula Vineyards bets on ready-to-drink wine to crack younger Indian market",
-      "summary": "India’s largest winemaker is launching a 15 per cent alcohol-by-volume (ABV) carbonated drink in single-serve bottles, testing whether casual convenience can overcome a recent industry slowdown and wine’s sub-1 per cent share of alcohol consumption.",
-      "published_at": "Fri, 04 Dec 2026 05:57:26",
+      "title": "CX Symposium 26: Assam to simplify citizen services, automate PRC issuance",
+      "summary": "Assam is moving towards using artificial intelligence to streamline government services, particularly in the issuance of permanent residence certificates, aiming to reduce redundancies in documentation. The state plans to integrate AI into public administration, enhancing efficiency while ensuring human accountability remains central to service delivery. Over the next three years, the government seeks to re-engineer ",
+      "published_at": "Mon, 07 Dec 2026 08:44:38",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/sula-vineyards-bets-on-ready-to-drink-wine-to-crack-younger-indian-market/136436998",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/cx-symposium-26-assam-to-simplify-citizen-services-automate-prc-issuance/136512966",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_394747",
+      "id": "rss_191952",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_551446",
+      "id": "rss_928958",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Centre launches Skill Instructor Registry (SIR) to create national database of trainers",
-      "summary": "The Centre has launched the Skill Instructor Registry, a national digital platform to connect trainers across India&#039;s skilling ecosystem. It will create unified trainer profiles, improve access to qualified professionals and help identify capacity gaps and training needs.",
-      "published_at": "Fri, 04 Dec 2026 20:09:58",
+      "title": "Centre sets up committee to review UGC equity rules; SC seeks report in two months",
+      "summary": "The Centre has formed a committee to review the UGC’s 2026 equity regulations, informing the Supreme Court that the panel has begun work. The court has sought its report within eight weeks and suggested an online portal for stakeholder feedback.",
+      "published_at": "Mon, 07 Dec 2026 17:02:33",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/centre-launches-skill-instructor-registry-sir-to-create-national-database-of-trainers/136457579",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/centre-sets-up-committee-to-review-ugc-equity-rules-sc-seeks-report-in-two-months/136527267",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
