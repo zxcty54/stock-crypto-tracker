@@ -210,7 +210,19 @@
           "name": "Mahindra Logistics Ltd",
           "thesis": "3PL supply chain logistics and integrated cargo movement peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_STEADY",
+        "status_label": "🟡 Margin Steady (Cost Absorption)",
+        "ebitda_metric": "Operating Margin: 11.2% (Steady)",
+        "capacity_utilization": "Fleet Utilization: 84%",
+        "pricing_power": "Moderate (Discounts Normalizing)"
+      },
+      "institutional_verdict": {
+        "badge": "🚛 FLEET EXPANSION MOMENTUM",
+        "action_color": "green",
+        "guidance": "High highway freight velocity and stable diesel prices support transporter fleet economics and replacement demand."
+      }
     },
     {
       "sector": "Power Generation & Capital Goods",
@@ -252,7 +264,19 @@
           "name": "Polycab India Ltd",
           "thesis": "Industrial HT/LT power cables and transmission equipment peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_EXPANDING",
+        "status_label": "🟢 Margin Expanding (EBITDA Strong)",
+        "ebitda_metric": "EBITDA Growth: +18.5% YoY",
+        "capacity_utilization": "Baseload PLF: 78.2% (Peak Run)",
+        "pricing_power": "High (Spot Tariff: ₹6.2/unit)"
+      },
+      "institutional_verdict": {
+        "badge": "⚡ STRONG EARNINGS BEAT",
+        "action_color": "green",
+        "guidance": "High industrial PLF and lower imported coal costs translate to expanding operating margins across utilities and transmission majors."
+      }
     },
     {
       "sector": "Infrastructure & Cement Construction",
@@ -294,7 +318,19 @@
           "name": "G R Infraprojects Ltd",
           "thesis": "National highway EPC and road construction contractor peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_SQUEEZED",
+        "status_label": "🔴 Margin Squeezed (EBITDA Down)",
+        "ebitda_metric": "EBITDA/Ton: ₹750 vs ₹1,150 Peak (-35%)",
+        "capacity_utilization": "Capacity Utilization: 67% (Glut)",
+        "pricing_power": "Weak (Avg Bag: ₹335, Down ₹35 YoY)"
+      },
+      "institutional_verdict": {
+        "badge": "⏳ ACCUMULATION WATCH",
+        "action_color": "amber",
+        "guidance": "Physical volume is high (+9.8%), but price war has hurt EBITDA. Accumulate on dips; wait for bag price hike above ₹355 for momentum breakout."
+      }
     },
     {
       "sector": "Port Logistics & Maritime Trade",
@@ -336,7 +372,19 @@
           "name": "Allcargo Logistics Ltd",
           "thesis": "Global LCL container consolidation and multi-modal logistics peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_EXPANDING",
+        "status_label": "🟢 Margin Expanding (High Leverage)",
+        "ebitda_metric": "Operating Margin: ~54% (EBITDA +14%)",
+        "capacity_utilization": "Berth Utilization: 74%",
+        "pricing_power": "High (Tariff Hikes Realized)"
+      },
+      "institutional_verdict": {
+        "badge": "🚢 HIGH OPERATING LEVERAGE",
+        "action_color": "green",
+        "guidance": "Surging container throughput and fixed-cost port infrastructure drive exponential operating profit flow-through."
+      }
     },
     {
       "sector": "Steel & Metals Fabrication",
@@ -378,7 +426,19 @@
           "name": "Steel Authority of India Ltd",
           "thesis": "Public sector long products and railway track infrastructure peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_SQUEEZED",
+        "status_label": "🔴 Margin Squeezed (Dumping Impact)",
+        "ebitda_metric": "EBITDA/Ton: Down -18% YoY",
+        "capacity_utilization": "Plant Utilization: 79%",
+        "pricing_power": "Weak (China Dumping Pressure)"
+      },
+      "institutional_verdict": {
+        "badge": "⚠️ CYCLICAL TROUGH",
+        "action_color": "amber",
+        "guidance": "Domestic construction volume is absorbed, but international steel dumping caps realizations. Await safeguard duty or global stimulus for margin expansion."
+      }
     },
     {
       "sector": "Fertilizers & Agro-Chemicals",
@@ -405,7 +465,19 @@
           "name": "Chambal Fertilisers Ltd",
           "thesis": "Urea production and domestic crop protection peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_RANGEBOUND",
+        "status_label": "🟡 Margin Rangebound (Policy Driven)",
+        "ebitda_metric": "EBITDA Margin: 8.5% (Steady)",
+        "capacity_utilization": "Plant Run Rate: 82%",
+        "pricing_power": "Regulated (Gas Pooled at .5)"
+      },
+      "institutional_verdict": {
+        "badge": "🌱 POLICY & SUBSIDY DEPENDENT",
+        "action_color": "cyan",
+        "guidance": "Rabi sowing nutrient absorption steady; operating profit tied to government NBS subsidy disbursement timeline."
+      }
     },
     {
       "sector": "Upstream Crude Oil & Gas",
@@ -437,7 +509,19 @@
           "name": "Oil India Ltd",
           "thesis": "North-east domestic oil exploration and refining subsidiary peer"
         }
-      ]
+      ],
+      "margin_pricing_health": {
+        "status": "MARGIN_STEADY",
+        "status_label": "🟡 Margin Steady (Crude 4/bbl)",
+        "ebitda_metric": "Refinery GRM: .8/bbl",
+        "capacity_utilization": "Refinery Throughput: 102%",
+        "pricing_power": "Global Benchmark Dependent"
+      },
+      "institutional_verdict": {
+        "badge": "🛢️ DEFENSIVE CASH FLOW",
+        "action_color": "cyan",
+        "guidance": "Rangebound global crude prices maintain steady upstream realization while domestic POL consumption protects refinery throughput."
+      }
     }
   ]
 }

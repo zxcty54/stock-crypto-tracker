@@ -968,7 +968,143 @@ class _EconomyDemandRadarScreenState extends State<EconomyDemandRadarScreen>
             ),
           ],
 
-          // Row 5: Actionable Stock Tickers
+          // Row 5: PRICING POWER & EBITDA HEALTH (Margin Reality)
+          if (s['margin_pricing_health'] is Map) ...[
+            Builder(builder: (context) {
+              final mh = Map<String, dynamic>.from(s['margin_pricing_health']);
+              final status = (mh['status'] ?? '').toString();
+              final isSqueezed = status == 'MARGIN_SQUEEZED';
+              final isExpanding = status == 'MARGIN_EXPANDING';
+              final color = isSqueezed ? accentRed : (isExpanding ? accentGreen : accentAmber);
+
+              return Container(
+                margin: const EdgeInsets.only(top: 8),
+                padding: const EdgeInsets.all(9),
+                decoration: BoxDecoration(
+                  color: const Color(0xFF080D18),
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: color.withOpacity(0.35)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Row(
+                          children: [
+                            Icon(Icons.monetization_on_outlined, size: 13, color: color),
+                            const SizedBox(width: 5),
+                            Text(
+                              "PRICING POWER & EBITDA HEALTH",
+                              style: GoogleFonts.plusJakartaSans(
+                                color: Colors.white70,
+                                fontSize: 9,
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: 0.5,
+                              ),
+                            ),
+                          ],
+                        ),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: color.withOpacity(0.18),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text(
+                            mh['status_label'] ?? '',
+                            style: TextStyle(
+                              color: color,
+                              fontSize: 8.5,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Row(
+                      children: [
+                        if (mh['ebitda_metric'] != null)
+                          Expanded(
+                            child: Text(
+                              "• ${mh['ebitda_metric']}",
+                              style: const TextStyle(color: Colors.white70, fontSize: 9.5, fontWeight: FontWeight.w600),
+                            ),
+                          ),
+                        if (mh['capacity_utilization'] != null)
+                          Expanded(
+                            child: Text(
+                              "• ${mh['capacity_utilization']}",
+                              style: const TextStyle(color: Color(0xFF94A3B8), fontSize: 9.5),
+                            ),
+                          ),
+                      ],
+                    ),
+                    if (mh['pricing_power'] != null) ...[
+                      const SizedBox(height: 3),
+                      Text(
+                        "• Pricing Power: ${mh['pricing_power']}",
+                        style: const TextStyle(color: Color(0xFF94A3B8), fontSize: 9),
+                      ),
+                    ],
+                  ],
+                ),
+              );
+            }),
+          ],
+
+          // Row 6: INSTITUTIONAL ACTION VERDICT (Smart Money Stance)
+          if (s['institutional_verdict'] is Map) ...[
+            Builder(builder: (context) {
+              final iv = Map<String, dynamic>.from(s['institutional_verdict']);
+              final actionColor = iv['action_color'] == 'green'
+                  ? accentGreen
+                  : (iv['action_color'] == 'amber' ? accentAmber : accentCyan);
+
+              return Container(
+                margin: const EdgeInsets.only(top: 7),
+                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 7),
+                decoration: BoxDecoration(
+                  color: const Color(0xFF0D1424),
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: actionColor.withOpacity(0.4)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Icon(Icons.insights_rounded, size: 13, color: actionColor),
+                        const SizedBox(width: 5),
+                        Text(
+                          iv['badge'] ?? 'SMART MONEY STANCE',
+                          style: TextStyle(
+                            color: actionColor,
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.w900,
+                            letterSpacing: 0.4,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      iv['guidance'] ?? '',
+                      style: GoogleFonts.plusJakartaSans(
+                        color: const Color(0xFFCBD5E1),
+                        fontSize: 10,
+                        height: 1.35,
+                      ),
+                    ),
+                  ],
+                ),
+              );
+            }),
+          ],
+
+          // Row 7: Actionable Stock Tickers
           if (stocks.isNotEmpty) ...[
             const SizedBox(height: 7),
             Wrap(
