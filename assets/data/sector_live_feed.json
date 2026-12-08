@@ -1,20 +1,20 @@
 {
-  "last_updated": "08-Dec-2026 06:57 IST",
+  "last_updated": "08-Dec-2026 19:10 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_701488",
+      "id": "rss_372619",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Beyond the headline: Connecting the dots in sugar and bioenergy, month after month with ChiniMandi Magazine",
-      "summary": "What changed in the sugar and bioenergy industry this month? What drove those changes? Which developments could affect sugar mills, cane growers, traders, distilleries and other stakeholders? And what should the industry watch next? These are the questions ChiniMandi Magazine seeks to answer. Rather than simply recounting the month&#8217;s news, the magazine connects developments across [&#8230;] Jose Kottanani",
-      "published_at": "Mon, 07 Dec 2026 09:26:29",
+      "title": "Nigeria launches pilot E10 petrol programme, begins sale at N1,080 per litre",
+      "summary": "Nigeria has introduced a pilot programme for petrol blended with 10% ethanol, with the fuel being sold at N1,080 per litre at a Nigerian National Petroleum Company (NNPC) retail outlet in Abuja. The initiative marks a renewed effort to develop the country&#8217;s biofuel sector nearly two decades after its first ethanol-blending policy failed to take [&#8230;] ChiniMandi",
+      "published_at": "Tue, 08 Dec 2026 03:00:03",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/beyond-the-headline-connecting-the-dots-in-sugar-and-bioenergy-month-after-month-with-chinimandi-magazine/",
+      "source_url": "https://www.chinimandi.com/nigeria-launches-pilot-e10-petrol-programme-begins-sale-at-n1080-per-litre/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_227117",
+      "id": "rss_390573",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "The Woolmark Company and Bombay Shirt Company redefine Merino dressing",
-      "summary": "A considered edit of contemporary cool-weather essentials, bringing together the versatility of Merino wool and Bombay Shirt Company&#8217;s approach to modern dressing. Bombay Shirt Company (BSC) has partnered with The Woolmark Company to introduce a capsule collection of versatile wearables crafted using Merino wool. Bringing together BSC&#8217;s design-led approach to everyday dressing and Woolmark&#8217;s global ",
-      "published_at": "Tue, 01 Dec 2026 06:32:53",
+      "title": "Epson unveils next-gen digital textile printers at India ITME 2026",
+      "summary": "Live demonstrations highlight how digital printing is expanding creative possibilities and production flexibility in the textile industry. Epson is showcasing three advanced digital textile printing solutions at the 12th India International Textile Machinery Exhibition (India ITME) 2026, being held from December 4 to 9 at the India Expo Centre &#38; Mart, Greater Noida. Through live [...] The post Epson unveils next-",
+      "published_at": "Tue, 08 Dec 2026 10:20:28",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/the-woolmark-company-and-bombay-shirt-company-redefine-merino-dressing/",
+      "source_url": "https://indiantextilejournal.com/epson-unveils-next-gen-digital-textile-printers-at-india-itme-2026/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_310515",
+      "id": "rss_386302",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_838421",
+      "id": "rss_504242",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Deepak Chem Tech deploys world’s first integrated dividing wall column network",
-      "summary": "This is world’s first deployment of multiple dividing wall columns to replace an entire conventional distillation sequence within a single chemical process",
-      "published_at": "Mon, 07 Dec 2026 00:00:00",
+      "title": "MAIRE partners with Kazakhstan University to develop future engineers & boost industrial innovation",
+      "summary": "The agreement was signed by Prof. Tolegen Mukhtar Adilbekuly, Rector of M. Auezov South Kazakhstan Research University, and Niccolò Heilpern, Anatolic and Central Asia Region Vice President of MAIRE",
+      "published_at": "Tue, 08 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/technology/deepak-chem-tech-deploys-worlds-first-integrated-dividing-wall-column-network-32932",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/maire-partners-with-kazakhstan-university-to-develop-future-engineers-boost-industrial-innovation-32944",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_763082",
+      "id": "rss_124091",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_910859",
+      "id": "rss_011798",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_114080",
+      "id": "rss_920791",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_521181",
+      "id": "rss_798110",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_521181",
+      "id": "rss_798110",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_838421",
+      "id": "rss_504242",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Deepak Chem Tech deploys world’s first integrated dividing wall column network",
-      "summary": "This is world’s first deployment of multiple dividing wall columns to replace an entire conventional distillation sequence within a single chemical process",
-      "published_at": "Mon, 07 Dec 2026 00:00:00",
+      "title": "MAIRE partners with Kazakhstan University to develop future engineers & boost industrial innovation",
+      "summary": "The agreement was signed by Prof. Tolegen Mukhtar Adilbekuly, Rector of M. Auezov South Kazakhstan Research University, and Niccolò Heilpern, Anatolic and Central Asia Region Vice President of MAIRE",
+      "published_at": "Tue, 08 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/technology/deepak-chem-tech-deploys-worlds-first-integrated-dividing-wall-column-network-32932",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/maire-partners-with-kazakhstan-university-to-develop-future-engineers-boost-industrial-innovation-32944",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_720090",
+      "id": "rss_602040",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_473472",
+      "id": "rss_293582",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,18 +294,18 @@
       ]
     },
     {
-      "id": "rss_957995",
+      "id": "rss_006973",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Cement Review - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Montra Electric becomes First Indian Brand to roll out 1,000 electric heavy-duty trucks",
-      "summary": "Driven by customer’s trust and repeat buys 1000 Rhino trucks have covered over 36 million km; removing an estimated 30.4 million kgs of tailpipe CO₂ emissions; and saved customers more than Rs 700 million. First OEM to receive PM E-DRIVE certificate for a heavy-duty electric truck New Delhi Montra Electric, India&#8217;s full-spectrum electric commercial vehicle [&#8230;] The post Montra Electric becomes First Indian",
-      "published_at": "Thu, 26 Nov 2026 08:52:10",
+      "title": "We always stay at our customer’s side",
+      "summary": "Justus von Wedel, Managing Director, IKN GmbH, discusses long-term service commitments and sustained performance the company has delivered over 25 years. Twenty-five years after its first Indian cooler started up at Arasmeta, IKN counts more than 80 coolers across the country. Justus von Wedel, Managing Director, IKN GmbH, explains how a single-product specialist earned that [&#8230;] The post We always stay at our c",
+      "published_at": "Thu, 26 Nov 2026 09:00:12",
       "kya_dekhna_hai": "Regional 50kg bag prices (East/South/North/West), delivered petcoke fuel costs.",
-      "source_url": "https://indiancementreview.com/2026/11/montra-electric-becomes-first-indian-brand-to-roll-out-1000-electric-heavy-duty-trucks/",
+      "source_url": "https://indiancementreview.com/2026/11/we-always-stay-at-our-customers-side/",
       "key_tickers": [
         "ULTRACEMCO",
         "AMBUJACEM",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_766042",
+      "id": "rss_869040",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "European Nintendo Switch 2 Gets A User Replaceable Battery",
-      "summary": "The revised console raises iFixit’s repairability score from 3 to 5 out of 10, with redesigned batteries in the console and its controllers. Swapping out the battery in the original Nintendo Switch 2 is a difficult task. The process involves removing adhesive and working through several disassembly steps, with iFixit’s guide covering around 36 steps [&#8230;]",
-      "published_at": "Fri, 04 Dec 2026 07:09:58",
+      "title": "Keeping Video Surveillance Alive Beyond The Line Of Sight",
+      "summary": "Can field operations team with remote monitoring even when obstacles disrupt wireless communication? The system can offer an approach to video transmission in adverse environments. FORCECOM TECHNOLOGY LLP has developed a wireless video transmission system, which utilises indigenous COFDM technology. It can be used for both static and mobile applications, and can provide LOS and/or [&#8230;]",
+      "published_at": "Tue, 08 Dec 2026 07:56:42",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/european-nintendo-switch-2-gets-a-user-replaceable-battery",
+      "source_url": "https://www.electronicsforu.com/news/keeping-video-surveillance-alive-beyond-the-line-of-sight",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_708266",
+      "id": "rss_917392",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_708266",
+      "id": "rss_917392",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_708266",
+      "id": "rss_917392",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_708266",
+      "id": "rss_917392",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_975298",
+      "id": "rss_919013",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_230822",
+      "id": "rss_741355",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Product Expertise: Enabling Energy Efficiency and Power Quality in Railway Electrical Infrastructure",
-      "summary": "Author: Shri Mahendra Kumar Pandey, Vice President- Business Development, Cospower Engineering Limited India’s railway network is undergoing signiﬁcant&#8230; The post Product Expertise: Enabling Energy Efficiency and Power Quality in Railway Electrical Infrastructure appeared first on Rail Analysis India .",
-      "published_at": "Mon, 07 Dec 2026 08:38:37",
+      "title": "Unlocking Trapped Capital: How AI & SaaS Are Transforming Railway EPC Receivables",
+      "summary": "About the Author: In business, revenue often gets the attention. Cash flow determines resilience. For Yugesh S Mutha,&#8230; The post Unlocking Trapped Capital: How AI &#038; SaaS Are Transforming Railway EPC Receivables appeared first on Rail Analysis India .",
+      "published_at": "Tue, 08 Dec 2026 08:39:36",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/product-expertise/product-expertise-enabling-energy-efficiency-and-power-quality-in-railway-electrical-infrastructure/",
+      "source_url": "https://railanalysis.in/articles/unlocking-trapped-capital-how-ai-saas-are-transforming-railway-epc-receivables/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_093782",
+      "id": "rss_938019",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_081200",
+      "id": "rss_786945",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_857793",
+      "id": "rss_495256",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "KICT terminal moves 150,000 MT of cargo in 45 rail rakes in three days",
-      "summary": "Kalinga International Coal Terminal Paradip Private Limited (KICTPPL), operating at Paradip Port, has loaded 45 railway rakes carrying approximately 150,000 metric tonnes of cargo over three consecutive days. The terminal achieved a loading rate of 15 rakes per day, demonstrating its capacity to evacuate large volumes of bulk cargo through rail transportation. The volume is equivalent to the cargo carried by a fully ",
-      "published_at": "Mon, 07 Dec 2026 16:09:08",
+      "title": "Hughes Services hits ₹1 billion run rate, targets ₹3 billion",
+      "summary": "Indian logistics firm Hughes Services Private Limited has achieved an annualised revenue run rate (ARR) of ₹1 billion within 15 months of commencing operations, according to a press release from New Delhi dated 7 December 2026. The company targets an ARR of ₹3 billion by December 2027. Hughes Services commenced operations in May 2025 with a fleet of electric vehicle (EV) two-wheelers, serving quick-commerce businesse",
+      "published_at": "Tue, 08 Dec 2026 17:29:59",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/kict-terminal-moves-150000-mt-of-cargo-in-45-rail-rakes-in-three-days-12873947",
+      "source_url": "https://www.itln.in/technology/hughes-services-hits-1-billion-run-rate-targets-3-billion-12877453",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_857793",
+      "id": "rss_495256",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "KICT terminal moves 150,000 MT of cargo in 45 rail rakes in three days",
-      "summary": "Kalinga International Coal Terminal Paradip Private Limited (KICTPPL), operating at Paradip Port, has loaded 45 railway rakes carrying approximately 150,000 metric tonnes of cargo over three consecutive days. The terminal achieved a loading rate of 15 rakes per day, demonstrating its capacity to evacuate large volumes of bulk cargo through rail transportation. The volume is equivalent to the cargo carried by a fully ",
-      "published_at": "Mon, 07 Dec 2026 16:09:08",
+      "title": "Hughes Services hits ₹1 billion run rate, targets ₹3 billion",
+      "summary": "Indian logistics firm Hughes Services Private Limited has achieved an annualised revenue run rate (ARR) of ₹1 billion within 15 months of commencing operations, according to a press release from New Delhi dated 7 December 2026. The company targets an ARR of ₹3 billion by December 2027. Hughes Services commenced operations in May 2025 with a fleet of electric vehicle (EV) two-wheelers, serving quick-commerce businesse",
+      "published_at": "Tue, 08 Dec 2026 17:29:59",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/kict-terminal-moves-150000-mt-of-cargo-in-45-rail-rakes-in-three-days-12873947",
+      "source_url": "https://www.itln.in/technology/hughes-services-hits-1-billion-run-rate-targets-3-billion-12877453",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_924789",
+      "id": "rss_487352",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Doloo airport construction to begin in April: Assam CM",
-      "summary": "Assam&#039;s Chief Minister Himanta Biswa Sarma has announced that construction for the new Doloo greenfield airport will begin in April next year, with plans for Prime Minister Narendra Modi to lay the foundation stone.",
-      "published_at": "Mon, 07 Dec 2026 16:18:13",
+      "title": "GMR Group to double Hyderabad airport&#039;s capacity to 75 million passengers by 2030-32",
+      "summary": "The expansion comes as GMR seeks to build on the growth of Hyderabad&#039;s airport, which has evolved from a relatively small aviation facility into one of India&#039;s major international gateways since commencing operations.",
+      "published_at": "Tue, 08 Dec 2026 17:33:03",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/doloo-airport-construction-to-begin-in-april-assam-cm/136525545",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/gmr-group-to-double-hyderabad-airports-capacity-to-75-million-passengers-by-2030-32/136559834",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_550637",
+      "id": "rss_594912",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
-      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
+      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
       "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_577949",
+      "id": "rss_842110",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_550637",
+      "id": "rss_594912",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
-      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
+      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
       "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_550637",
+      "id": "rss_594912",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
-      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
+      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
       "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_550637",
+      "id": "rss_594912",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
-      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
+      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
       "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_550637",
+      "id": "rss_594912",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
-      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
+      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
       "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_185724",
+      "id": "rss_013519",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_447018",
+      "id": "rss_164299",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Deoria (Uttar Pradesh) by Vodafone Idea Limited",
-      "summary": "Consumer Education Workshop at Deoria (Uttar Pradesh) by Vodafone Idea Limited nitinkumar Mon, 12/07/2026 - 18:02 Date Fri, 12/18/2026 - 12:00 District Deoria Division Consumer Affairs Date &amp; Time Fri, 12/18/2026 - 11:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Shri Amit Anand Contact person Email amit.anand1@vodafoneidea.com Event Category COP By TRAI Venue Details WIP Event F",
-      "published_at": "Mon, 07 Dec 2026 12:32:31",
+      "title": "Consumer Education Workshop at Belagavi (Karnataka) by Reliance Jio Infocomm Ltd",
+      "summary": "Consumer Education Workshop at Belagavi (Karnataka) by Reliance Jio Infocomm Ltd nitinkumar Tue, 12/08/2026 - 18:31 Date Fri, 01/22/2027 - 12:00 District Belagavi Division Consumer Affairs Date &amp; Time Fri, 01/22/2027 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name RAMA SUBBAREDDY Contact person Email ramasubba.reddy@ril.com Event Category COP By TRAI Venue Details Jio Center, ",
+      "published_at": "Tue, 08 Dec 2026 13:01:33",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-deoria-uttar-pradesh-vodafone-idea-limited",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-belagavi-karnataka-reliance-jio-infocomm-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_859506",
+      "id": "rss_648521",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Ex-Sun Pharma executive takes charge of Dr Reddy’s API business",
-      "summary": "Damodharan, will succeed Deepak Sapra, who left Dr. Reddy’s after a 23-year long stint to take over as CEO of contract drug manufacturer, Gland Pharma.",
-      "published_at": "Tue, 08 Dec 2026 03:35:31",
+      "title": "AZ-Daiichi breast cancer ADC Datverzo wins first-line approval in India",
+      "summary": "The novel biologic is approved as first-line therapy for the treatment of patients who are not candidates for PD-1/PD-L1 inhibitor therapy.",
+      "published_at": "Tue, 08 Dec 2026 14:32:14",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/ex-sun-pharma-executive-takes-charge-of-dr-reddys-api-business/136542145",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/az-daiichi-breast-cancer-adc-datverzo-wins-first-line-approval-in-india/136554559",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_992676",
+      "id": "rss_070813",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_962855",
+      "id": "rss_899516",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
-      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
-      "published_at": "Thu, 03 Dec 2026 15:41:27",
+      "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+      "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale component to 71.2 million shares from 76.5 million shares. The funds raised will be allocated for brand building, research and development, and debt repayment.",
+      "published_at": "Mon, 07 Dec 2026 09:26:45",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/136514208",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_962855",
+      "id": "rss_899516",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
-      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
-      "published_at": "Thu, 03 Dec 2026 15:41:27",
+      "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+      "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale component to 71.2 million shares from 76.5 million shares. The funds raised will be allocated for brand building, research and development, and debt repayment.",
+      "published_at": "Mon, 07 Dec 2026 09:26:45",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/136514208",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_962855",
+      "id": "rss_899516",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Panasonic to invest Rs 470 cr in India to expand wiring devices manufacturing capacity by 2030",
-      "summary": "With ambitions to produce over 700 million wiring devices each year by then, this move underscores the company&#039;s faith in India&#039;s market growth. Alongside this investment, Panasonic unveiled its LINEO series of wiring devices tailored for Indian homes, showcasing a trend towards premium fittings and a strong commitment to localised manufacturing.",
-      "published_at": "Thu, 03 Dec 2026 15:41:27",
+      "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+      "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale component to 71.2 million shares from 76.5 million shares. The funds raised will be allocated for brand building, research and development, and debt repayment.",
+      "published_at": "Mon, 07 Dec 2026 09:26:45",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/panasonic-to-invest-rs-470-cr-in-india-to-expand-wiring-devices-manufacturing-capacity-by-2030/136412942",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/136514208",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_751725",
+      "id": "rss_946905",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC - Moneycontrol.com",
-      "summary": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC &nbsp;&nbsp; Moneycontrol.com",
-      "published_at": "Sat, 12 Sep 2026 07:00:00",
+      "title": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B - Rediff MoneyWiz",
+      "summary": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B &nbsp;&nbsp; Rediff MoneyWiz",
+      "published_at": "Fri, 13 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGQ1RUtuY0JiWnFBaWFYcmUwSVNmelRPNUlhMWlaaG9OV1VOYkdCOGp3cllqUURDRy1PZ0RZVEVlTF90NUNmaThadU4zdi1Sa1NYMnVVSjZUWHkzeV9sdjRNSlc1a2o0V0FiLW1SNUpFb2J1M21VTmpTZEZNdkhnM0pSQlFEUlBlWGE2bXlDS2EtbkdYcVBOWmd5MnhsZ2VWMzZfeE5wVU9HcjJwdG55YlNqSXpkRmJRVWFYMWVQWTZKYWxNRlNqcU1rTkU3aHRmVnRrT25UX3loYTUwWVHSAeMBQVVfeXFMTWFtWHFOTFVacVltNGg5SHRRN0lrV1kzNm4zVXlUajBzYV9vSC01YWVJZEFLOWd5Vks2aEItY202bGVWU0ZDQkg0Z2FwM25LOTRvUjZTS3kxZjA3SHNJOUFhLUV5ZXFmMUlQRm5GWUVLVTJlNUtzNWEySk82OHc0TXgxdjVCbURHV3BmQ0VwVjFzOTAtdEdoMTNoN3NaVGhiS3hxLWZzOXpiWkNZbU9LM0tZZmptNUVGdEV1Yl9FY2FGcF9JZUFIYWRTRExFYWszTGs2RDJtTU80b3NlZ2dtczZIVFU?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjJHekxDQXBKdzNhYWQ5Mm94UG51OFhmTVN6S01lUGt3QU10bndJMUNEZ2ZheXI0V3ZZbWxQN0ZTLXpHa01sUml0azBhdWxmdkZTdmlwbF9GaHp0aTFhOW1HSUJiUWFEcC1nU1B6RmRwSnpKTlNoZ3FLcVlqZy11VlVvMERoUDhMdWh4RTlpN0E0c09NVU5UTExVT1MzREF2UHhPQVhyd9IBrAFBVV95cUxORzI4NGJoeEFGTnZXLUNTNHlrb1VSem54cmN6TmhoOEJkQUtJZFRCeFJZQUxQVE5qZlFWVXgxMy1yMTVVUDhEY2R4TUZXZGtQQkg3bkE1UExLQjFxejVPZm5RZ0tyM1o4MEVVMVQxejhqTkZaWXo5MUNOUU42R2lITmc4eDhTcHBnYnJqRDQ0VWozR2s4X0lKX1pUYkpyaVNsUUhhRnNtUm5iVHBn?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_835908",
+      "id": "rss_793557",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Accor takes over management of four Adani Realty hotels, adds 695 keys in India",
-      "summary": "Accor and Adani Realty have signed a strategic management agreement covering four hotels across Delhi, Agra and Mussoorie, adding more than 695 rooms to Accor&#039;s portfolio. Effective November 30, 2026, the properties will undergo brand transitions and integration, supporting Accor&#039;s target of operating 300 hotels in India by 2030.",
-      "published_at": "Tue, 01 Dec 2026 15:04:50",
+      "title": "Seychelles Tourism Board targets Indian travellers with new market initiative for 2027",
+      "summary": "Seychelles Tourism Board CEO Vesna Rakić visited Mumbai and New Delhi to engage with airlines, online travel agencies, travel trade partners and media, exploring opportunities to expand the destination&#039;s appeal in India. The discussions focused on connectivity, premium holidays, multigenerational travel, weddings and experience-led tourism, ahead of a new India Market Initiative for 2027.",
+      "published_at": "Thu, 03 Dec 2026 16:42:28",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/hospitality/accor-takes-over-management-of-four-adani-realty-hotels-adds-695-keys-in-india/136323271",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/events/domestic/seychelles-tourism-board-targets-indian-travellers-with-new-market-initiative-for-2027/136414987",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_389696",
+      "id": "rss_997567",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "CX Symposium 26: Assam to simplify citizen services, automate PRC issuance",
-      "summary": "Assam is moving towards using artificial intelligence to streamline government services, particularly in the issuance of permanent residence certificates, aiming to reduce redundancies in documentation. The state plans to integrate AI into public administration, enhancing efficiency while ensuring human accountability remains central to service delivery. Over the next three years, the government seeks to re-engineer ",
-      "published_at": "Mon, 07 Dec 2026 08:44:38",
+      "title": "Snapdeal’s pivot, repivot and the business it is trying to save",
+      "summary": "Snapdeal CEO Achint Setia says staying focused and resisting the temptation to chase every opportunity has been key to navigating a market dominated by deep-pocketed ecommerce players. As the company moves away from its earlier playbook of expanding across categories, Setia explains why knowing what to say no to has become just as important as deciding what to pursue.",
+      "published_at": "Tue, 08 Dec 2026 09:36:27",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/cx-symposium-26-assam-to-simplify-citizen-services-automate-prc-issuance/136512966",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/snapdeals-pivot-repivot-and-the-business-it-is-trying-to-save/136547323",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_764327",
+      "id": "rss_999776",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_613441",
+      "id": "rss_510045",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "&#039;Take a policy decision on vacant NEET MBBS seats&#039;: Supreme Court to Centre",
-      "summary": "The Supreme Court has asked the Centre to take a policy decision on vacant MBBS seats after NEET-UG 2026 counselling. The bench said any move to lower qualifying percentiles must balance seat utilisation with maintaining medical education standards.",
-      "published_at": "Mon, 07 Dec 2026 18:47:17",
+      "title": "Odisha to set up biotech finishing schools; students to get Rs 20,000 monthly stipend",
+      "summary": "Odisha plans to set up five biotechnology finishing schools to provide industry-oriented training and internships to students. Selected trainees will receive a monthly stipend of Rs 20,000 during the six-month programme covering emerging biotechnology and allied fields.",
+      "published_at": "Tue, 08 Dec 2026 16:55:31",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/take-a-policy-decision-on-vacant-neet-mbbs-seats-supreme-court-to-centre/136530721",
+      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/odisha-to-set-up-biotech-finishing-schools-students-to-get-rs-20000-monthly-stipend/136558703",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
