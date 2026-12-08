@@ -1,20 +1,20 @@
 {
-  "last_updated": "07-Dec-2026 17:35 IST",
+  "last_updated": "08-Dec-2026 06:57 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_034678",
+      "id": "rss_701488",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Government cuts sugar diversion for ethanol production to boost domestic supply: Sitharaman",
-      "summary": "The Centre has reduced the diversion of sugar towards ethanol production to ensure adequate availability of the sweetener in the domestic market and contain food inflation, Finance Minister Nirmala Sitharaman has said. In a interview with Rahul Joshi, Network18 Group Editor-in-Chief, Sitharaman said the government was taking several supply-side measures to improve the availability of [&#8230;] ChiniMandi",
-      "published_at": "Sat, 05 Dec 2026 11:33:34",
+      "title": "Beyond the headline: Connecting the dots in sugar and bioenergy, month after month with ChiniMandi Magazine",
+      "summary": "What changed in the sugar and bioenergy industry this month? What drove those changes? Which developments could affect sugar mills, cane growers, traders, distilleries and other stakeholders? And what should the industry watch next? These are the questions ChiniMandi Magazine seeks to answer. Rather than simply recounting the month&#8217;s news, the magazine connects developments across [&#8230;] Jose Kottanani",
+      "published_at": "Mon, 07 Dec 2026 09:26:29",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/government-cuts-sugar-diversion-for-ethanol-production-to-boost-domestic-supply-sitharaman/",
+      "source_url": "https://www.chinimandi.com/beyond-the-headline-connecting-the-dots-in-sugar-and-bioenergy-month-after-month-with-chinimandi-magazine/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_199171",
+      "id": "rss_227117",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_884263",
+      "id": "rss_310515",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_000868",
+      "id": "rss_838421",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_996970",
+      "id": "rss_763082",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_966621",
+      "id": "rss_910859",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_495572",
+      "id": "rss_114080",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_729682",
+      "id": "rss_521181",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_729682",
+      "id": "rss_521181",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_000868",
+      "id": "rss_838421",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_509409",
+      "id": "rss_720090",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_483108",
+      "id": "rss_473472",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_361088",
+      "id": "rss_957995",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_358583",
+      "id": "rss_766042",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_647675",
+      "id": "rss_708266",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_647675",
+      "id": "rss_708266",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_647675",
+      "id": "rss_708266",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_647675",
+      "id": "rss_708266",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_243051",
+      "id": "rss_975298",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Tamil Nadu government approves ₹1,075 crore for revamping 33 water supply schemes across 20 districts",
-      "summary": "The Tamil Nadu government has approved the revamping of 33 water supply schemes across 20 districts. An estimated expenditure of ₹1,075.94 crore has been allocated to upgrade these combined schemes.",
-      "published_at": "Tue, 01 Dec 2026 16:11:58",
+      "title": "NGT directs Odisha to protect all wetlands, water bodies regardless of size",
+      "summary": "The tribunal also ordered divisional monitoring committees under revenue commissioners, groundwater conservation measures, and strict action against dumping of solid waste and discharge of untreated sewage into ponds.",
+      "published_at": "Wed, 02 Dec 2026 13:55:34",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/tamil-nadu-government-approves-1075-crore-for-revamping-33-water-supply-schemes-across-20-districts/136325100",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/ngt-directs-odisha-to-protect-all-wetlands-water-bodies-regardless-of-size/136364592",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_914736",
+      "id": "rss_230822",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_372078",
+      "id": "rss_093782",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MoD Signs RS 767-Crore Deal With BEML for Indigenous Mine-Burying Systems for Army",
-      "summary": "The Ministry of Defence (MoD) on Thursday, December 3, signed a Rs 767.54-crore contract with Bharat Earth Movers Limited (BEML) for the procurement of Self-Propelled Mine Buriers (SPMB) for the Indian Army. The contract was signed in New Delhi in the presence of Additional Secretary and Director General (Acquisition) A Anbarasu. The procurement marks a [&#8230;] The post MoD Signs RS 767-Crore Deal With BEML for Ind",
-      "published_at": "Thu, 03 Dec 2026 11:43:43",
+      "title": "Rajnath Singh Inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad",
+      "summary": "Defence Minister Rajnath Singh inaugurated ‘SRIJAN’ (Missile Technology Start-up Village) on December 7 at DRDO’s Dr APJ Abdul Kalam Missile Complex in Hyderabad, marking a major push towards self-reliance in critical and futuristic missile technologies. The initiative aims to deepen indigenous innovation and expand start-up and private-sector participation in defence research, technology development, and manufacturi",
+      "published_at": "Mon, 07 Dec 2026 17:51:43",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/mod-signs-rs-767-crore-deal-with-beml-for-indigenous-mine-burying-systems-for-army/",
+      "source_url": "https://bharatshakti.in/rajnath-singh-inaugurates-missile-technology-start-up-village-srijan-in-hyderabad/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_865517",
+      "id": "rss_081200",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_088411",
+      "id": "rss_857793",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_088411",
+      "id": "rss_857793",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_272057",
+      "id": "rss_924789",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SpiceJet&#039;s external auditor resigns citing lack of sufficient audit evidence",
-      "summary": "&quot;Our principal reason for resignation is the persistent inability to obtain sufficient appropriate audit evidence in respect of significant matters, and the resulting inability to complete the audit without a pervasive scope limitation,&quot; the auditor said in its resignation letter.",
-      "published_at": "Mon, 07 Dec 2026 16:09:38",
+      "title": "Doloo airport construction to begin in April: Assam CM",
+      "summary": "Assam&#039;s Chief Minister Himanta Biswa Sarma has announced that construction for the new Doloo greenfield airport will begin in April next year, with plans for Prime Minister Narendra Modi to lay the foundation stone.",
+      "published_at": "Mon, 07 Dec 2026 16:18:13",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejets-external-auditor-resigns-citing-lack-of-sufficient-audit-evidence/136524873",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/doloo-airport-construction-to-begin-in-april-assam-cm/136525545",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_696903",
+      "id": "rss_550637",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "published_at": "04 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
+      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_118316",
+      "id": "rss_577949",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_696903",
+      "id": "rss_550637",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "published_at": "04 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
+      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_696903",
+      "id": "rss_550637",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "published_at": "04 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
+      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_696903",
+      "id": "rss_550637",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "published_at": "04 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
+      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_696903",
+      "id": "rss_550637",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7173 of 2026 filed by Amit Jain",
-      "published_at": "04 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire In",
+      "summary": "General Remittance Advice against: Alka Jain [Defaulter] PAN: ASJPJ4155A in the matter of front running by Alka Jain (Big Client-Sapphire Intrex Limited): under Recovery Certificate No. 8966 of 2025.",
+      "published_at": "07 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207173%20of%202026_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_429003",
+      "id": "rss_185724",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_970731",
+      "id": "rss_447018",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society",
-      "summary": "Consumer Awareness Program at Paschim Medinipur (West Bengal) by Islampur Ramkrishnapally Rural Welfare Society nitinkumar Fri, 12/04/2026 - 15:54 Date Thu, 12/17/2026 - 12:00 District Paschim Medinipur Division Consumer Affairs Date &amp; Time Thu, 12/17/2026 - 13:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Mokter Hossain Contact person Email irrwsngo@gmail.com Event Category COP ",
-      "published_at": "Fri, 04 Dec 2026 10:24:17",
+      "title": "Consumer Education Workshop at Deoria (Uttar Pradesh) by Vodafone Idea Limited",
+      "summary": "Consumer Education Workshop at Deoria (Uttar Pradesh) by Vodafone Idea Limited nitinkumar Mon, 12/07/2026 - 18:02 Date Fri, 12/18/2026 - 12:00 District Deoria Division Consumer Affairs Date &amp; Time Fri, 12/18/2026 - 11:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Shri Amit Anand Contact person Email amit.anand1@vodafoneidea.com Event Category COP By TRAI Venue Details WIP Event F",
+      "published_at": "Mon, 07 Dec 2026 12:32:31",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-paschim-medinipur-west-bengal-islampur-ramkrishnapally",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-deoria-uttar-pradesh-vodafone-idea-limited",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_366899",
+      "id": "rss_859506",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Venus Remedies&#039; novel antibiotic for superbugs selected for PRIP support",
-      "summary": "The novel antibiotic formulation of polymyxin B, currently undergoing Phase 1 trials, has been selected in the Later-Stage Category as a Strategic Priority Innovation in antimicrobial resistance (AMR) and will receive, milestone-linked support to advance clinical development and subsequent regulatory submissions.",
-      "published_at": "Mon, 07 Dec 2026 12:51:40",
+      "title": "Ex-Sun Pharma executive takes charge of Dr Reddy’s API business",
+      "summary": "Damodharan, will succeed Deepak Sapra, who left Dr. Reddy’s after a 23-year long stint to take over as CEO of contract drug manufacturer, Gland Pharma.",
+      "published_at": "Tue, 08 Dec 2026 03:35:31",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/venus-remedies-novel-antibiotic-for-superbugs-selected-for-prip-support/136518356",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/ex-sun-pharma-executive-takes-charge-of-dr-reddys-api-business/136542145",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_783625",
+      "id": "rss_992676",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Maharashtra government signs MoU with Medtronic to strengthen stroke care",
-      "summary": "The hub-and-spoke initiative will connect government medical colleges and hospitals to improve referrals, build clinical capabilities and facilitate timely access to advanced stroke treatments, including mechanical thrombectomy.",
-      "published_at": "Mon, 07 Dec 2026 13:01:29",
+      "title": "HealthQuad invests ₹105 crore in cancer diagnostic firm PathnSitu Biotech",
+      "summary": "The investment will be channelled through HealthQuad Fund III to support the company&#039;s expansion into international markets, particularly Canada.",
+      "published_at": "Mon, 07 Dec 2026 13:37:55",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/maharashtra-government-signs-mou-with-medtronic-to-strengthen-stroke-care/136518907",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthquad-invests-105-crore-in-cancer-diagnostic-firm-pathnsitu-biotech/136519675",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_679224",
+      "id": "rss_962855",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_679224",
+      "id": "rss_962855",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_679224",
+      "id": "rss_962855",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_128667",
+      "id": "rss_751725",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_166295",
+      "id": "rss_835908",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_491303",
+      "id": "rss_389696",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_191952",
+      "id": "rss_764327",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_928958",
+      "id": "rss_613441",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Centre sets up committee to review UGC equity rules; SC seeks report in two months",
-      "summary": "The Centre has formed a committee to review the UGC’s 2026 equity regulations, informing the Supreme Court that the panel has begun work. The court has sought its report within eight weeks and suggested an online portal for stakeholder feedback.",
-      "published_at": "Mon, 07 Dec 2026 17:02:33",
+      "title": "&#039;Take a policy decision on vacant NEET MBBS seats&#039;: Supreme Court to Centre",
+      "summary": "The Supreme Court has asked the Centre to take a policy decision on vacant MBBS seats after NEET-UG 2026 counselling. The bench said any move to lower qualifying percentiles must balance seat utilisation with maintaining medical education standards.",
+      "published_at": "Mon, 07 Dec 2026 18:47:17",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/centre-sets-up-committee-to-review-ugc-equity-rules-sc-seeks-report-in-two-months/136527267",
+      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/take-a-policy-decision-on-vacant-neet-mbbs-seats-supreme-court-to-centre/136530721",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
