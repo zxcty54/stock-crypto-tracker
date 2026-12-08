@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-07 02:41:43 IST",
+  "timestamp": "2026-12-08 08:19:56 IST",
   "reports": {
     "ipa_ports_traffic": {
-      "title": null,
-      "file_url": null,
-      "local_path": null
+      "title": "Major Ports Traffic from November 2026",
+      "file_url": "https://ipa.org.in/upload/media/media-2026120710195252847257.xlsx",
+      "local_path": "downloaded_macro_pdfs/IPA_Traffic_Latest.xlsx"
     },
     "dpiit_eight_core": {
       "title": "Press Release",
@@ -27,10 +27,10 @@
       "total_records": 9,
       "latest_monthly_metrics": {
         "month": "December-2026",
-        "volume_million": 780.51,
-        "volume_crore": 78.05,
-        "amount_inr_crore": 260.17,
-        "ticket_size_inr": 3.33
+        "volume_million": 1585.05,
+        "volume_crore": 158.5,
+        "amount_inr_crore": 264.18,
+        "ticket_size_inr": 1.67
       }
     }
   }
