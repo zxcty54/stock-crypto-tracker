@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 08:23:58 IST",
+  "timestamp": "2026-12-09 05:27:35 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": "Major Ports Traffic from November 2026",
@@ -27,10 +27,10 @@
       "total_records": 9,
       "latest_monthly_metrics": {
         "month": "December-2026",
-        "volume_million": 1585.05,
-        "volume_crore": 158.5,
-        "amount_inr_crore": 264.18,
-        "ticket_size_inr": 1.67
+        "volume_million": 1828.08,
+        "volume_crore": 182.81,
+        "amount_inr_crore": 261.15,
+        "ticket_size_inr": 1.43
       }
     }
   }
