@@ -1,5 +1,5 @@
 {
-  "last_updated": "08-Dec-2026 19:10 IST",
+  "last_updated": "09-Dec-2026 04:43 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_390573",
+      "id": "rss_285083",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_386302",
+      "id": "rss_241985",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_504242",
+      "id": "rss_958051",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_124091",
+      "id": "rss_891188",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_011798",
+      "id": "rss_040224",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_920791",
+      "id": "rss_558176",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_798110",
+      "id": "rss_898531",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_798110",
+      "id": "rss_898531",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_504242",
+      "id": "rss_958051",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_602040",
+      "id": "rss_871902",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_293582",
+      "id": "rss_708611",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_006973",
+      "id": "rss_743198",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_869040",
+      "id": "rss_501080",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_917392",
+      "id": "rss_467326",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_917392",
+      "id": "rss_467326",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_917392",
+      "id": "rss_467326",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_917392",
+      "id": "rss_467326",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_919013",
+      "id": "rss_043078",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_741355",
+      "id": "rss_767393",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_938019",
+      "id": "rss_716840",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Rajnath Singh Inaugurates Missile Technology Start-up Village ‘SRIJAN’ in Hyderabad",
-      "summary": "Defence Minister Rajnath Singh inaugurated ‘SRIJAN’ (Missile Technology Start-up Village) on December 7 at DRDO’s Dr APJ Abdul Kalam Missile Complex in Hyderabad, marking a major push towards self-reliance in critical and futuristic missile technologies. The initiative aims to deepen indigenous innovation and expand start-up and private-sector participation in defence research, technology development, and manufacturi",
-      "published_at": "Mon, 07 Dec 2026 17:51:43",
+      "title": "Rajnath Singh Woos Global Investors to Make India Defence Manufacturing Hub at Raksha Expo in Hyderabad",
+      "summary": "Defence Minister Rajnath Singh has called on global investors and defence manufacturers to partner with India in its ambition to emerge as a global defence manufacturing hub, emphasising co-creation, co-development, technology sharing and long-term industrial partnerships. Addressing the Invest Telangana Global Summit 2026 and the maiden Raksha Expo at Future City, Hyderabad, on Monday, Singh [&#8230;] The post Rajna",
+      "published_at": "Mon, 07 Dec 2026 18:06:09",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/rajnath-singh-inaugurates-missile-technology-start-up-village-srijan-in-hyderabad/",
+      "source_url": "https://bharatshakti.in/rajnath-singh-woos-global-investors-to-make-india-defence-manufacturing-hub-at-raksha-expo-in-hyderabad/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_786945",
+      "id": "rss_455301",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_495256",
+      "id": "rss_338459",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_495256",
+      "id": "rss_338459",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_487352",
+      "id": "rss_004358",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "GMR Group to double Hyderabad airport&#039;s capacity to 75 million passengers by 2030-32",
-      "summary": "The expansion comes as GMR seeks to build on the growth of Hyderabad&#039;s airport, which has evolved from a relatively small aviation facility into one of India&#039;s major international gateways since commencing operations.",
-      "published_at": "Tue, 08 Dec 2026 17:33:03",
+      "title": "Nashik airport expansion advances ahead of 2027 Kumbh Mela",
+      "summary": "Two parking areas have been completed, while work on other parking spaces and approach roads is underway. The new terminal will have parking facilities for around 690 cars, 10 buses and two-wheelers, along with dedicated lanes for passenger pick-up and drop-off.",
+      "published_at": "Tue, 08 Dec 2026 18:12:34",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/gmr-group-to-double-hyderabad-airports-capacity-to-75-million-passengers-by-2030-32/136559834",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/nashik-airport-expansion-advances-ahead-of-2027-kumbh-mela/136561254",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_594912",
+      "id": "rss_973874",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
-      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published_at": "07 Dec, 2026 +0530",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published_at": "08 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_842110",
+      "id": "rss_056970",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_594912",
+      "id": "rss_973874",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
-      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published_at": "07 Dec, 2026 +0530",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published_at": "08 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_594912",
+      "id": "rss_973874",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
-      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published_at": "07 Dec, 2026 +0530",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published_at": "08 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_594912",
+      "id": "rss_973874",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
-      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published_at": "07 Dec, 2026 +0530",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published_at": "08 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_594912",
+      "id": "rss_973874",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK",
-      "summary": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
-      "published_at": "07 Dec, 2026 +0530",
+      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
+      "published_at": "08 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_013519",
+      "id": "rss_339751",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_164299",
+      "id": "rss_334324",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_648521",
+      "id": "rss_280763",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_070813",
+      "id": "rss_749100",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_899516",
+      "id": "rss_238831",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_899516",
+      "id": "rss_238831",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_899516",
+      "id": "rss_238831",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_946905",
+      "id": "rss_888512",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_793557",
+      "id": "rss_736952",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_997567",
+      "id": "rss_468023",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_999776",
+      "id": "rss_592301",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
-      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
-      "published_at": "Wed, 10 Jun 2026 07:00:00",
+      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
+      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
+      "published_at": "Wed, 25 Nov 2026 10:38:06",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_510045",
+      "id": "rss_553532",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Odisha to set up biotech finishing schools; students to get Rs 20,000 monthly stipend",
-      "summary": "Odisha plans to set up five biotechnology finishing schools to provide industry-oriented training and internships to students. Selected trainees will receive a monthly stipend of Rs 20,000 during the six-month programme covering emerging biotechnology and allied fields.",
-      "published_at": "Tue, 08 Dec 2026 16:55:31",
+      "title": "Delhi DoE sets up Academic support centres, invites application for 29 subjects",
+      "summary": "The Delhi Directorate of Education is going to establish an Academic Support Kendra to strengthen examination and assessment practices in government schools. It has invited applications for 29 teaching posts, with experienced teachers to serve as subject matter experts.",
+      "published_at": "Tue, 08 Dec 2026 22:09:32",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/odisha-to-set-up-biotech-finishing-schools-students-to-get-rs-20000-monthly-stipend/136558703",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/delhi-doe-sets-up-academic-support-centres-invites-application-for-29-subjects/136567956",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
