@@ -2,11 +2,11 @@
   "metadata": {
     "title": "US Market Live Terminal & Screener",
     "provider": "Yahoo Finance (Free Public Endpoint)",
-    "last_updated": "05 Dec 2026 \u2022 03:28 AM UTC",
-    "timestamp_iso": "2026-12-05T03:28:45.561954+00:00",
+    "last_updated": "08 Dec 2026 \u2022 03:42 AM UTC",
+    "timestamp_iso": "2026-12-08T03:42:51.904168+00:00",
     "market_state": "CLOSED",
-    "market_state_label": "Weekend Closed",
-    "market_state_desc": "US Markets open Monday 9:30 AM EST (8:00 PM IST)",
+    "market_state_label": "Market Closed",
+    "market_state_desc": "Overnight Session (Pre-Market resumes 4:00 AM EST)",
     "exchange_timezone": "America/New_York (EST)"
   },
   "key_indices": [
