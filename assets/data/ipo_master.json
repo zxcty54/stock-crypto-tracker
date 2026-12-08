@@ -1,5 +1,321 @@
 [
   {
+    "id": "oravel-stays",
+    "company_name": "Oravel Stays Limited",
+    "symbol": "PRISMOYO",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-11",
+    "close_date": "2026-12-15",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs 12 to Rs.13",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "2791742423",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India\"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"Axis Capital Limited",
+      "Citigroup Global Markets India Private Limited",
+      "Goldman Sachs (India) Securities Private Limited",
+      "ICICI Securities Limited",
+      "InCred Capital Financial Services Limited",
+      "Intensive Fiscal Services Private Limited",
+      "JM Financial Limited and SBI Capital Markets Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Re. 1 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "2791742423",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 13,
+    "created_at": "2026-12-08T23:30:30.215659+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Oravel-Stays-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
+    "last_posted_gmp": ""
+  },
+  {
+    "id": "social-worth-technologies",
+    "company_name": "Social Worth Technologies Limited",
+    "symbol": "FIBE",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-10",
+    "close_date": "2026-12-14",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.170 to Rs.179",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "81484189",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C 101, Embassy 247, L B S Marg, Vikhroli (West), Mumbai 400 083, Maharashtra, India\"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"Kotak Mahindra Capital Company Limited",
+      "Axis Capital Limited",
+      "DAM Capital Advisors Limited and JM Financial Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs. 5 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "81484189",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 179,
+    "created_at": "2026-12-08T23:30:30.215659+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Social-Worth-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
+    "last_posted_gmp": ""
+  },
+  {
+    "id": "lalbaba-engineering",
+    "company_name": "Lalbaba Engineering Limited",
+    "symbol": "LALBABA",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-10",
+    "close_date": "2026-12-14",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.400 to Rs.422",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "24175000",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C 101, 1st Floor, Embassy 247, LBS Marg, Vikhroli (West), Mumbai 400 083, Maharashtra, India \"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"IIFL Capital Services Limited",
+      "Motilal Oswal Investment Advisors Limited",
+      "Nuvama Wealth Management Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs. 5 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "24175000",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 422,
+    "created_at": "2026-12-08T23:30:30.215659+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Lalbaba-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
+    "last_posted_gmp": ""
+  },
+  {
     "id": "veritas-finance",
     "company_name": "Veritas Finance Limited",
     "symbol": "VERITASFIN",
@@ -26,7 +342,7 @@
       "shares_offered": "0",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "35105993",
+        "total_issue_size": "24443185",
         "total_bids": null,
         "cut_off_bids": null,
         "no_of_times": null,
@@ -75,7 +391,7 @@
     "face_value": "Rs. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
-      "total_issue_size": "35105993",
+      "total_issue_size": "24443185",
       "total_bids": null,
       "cut_off_bids": null,
       "no_of_times": null,
@@ -103,7 +419,7 @@
     "telegraph_url": "https://telegra.ph/Veritas-Finance-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-07",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30"
+    "last_updated": "2026-12-08T23:30:30.215659+05:30"
   },
   {
     "id": "incred-holdings",
@@ -132,7 +448,7 @@
       "shares_offered": "0",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "118298064",
+        "total_issue_size": "82101740",
         "total_bids": null,
         "cut_off_bids": null,
         "no_of_times": null,
@@ -182,7 +498,7 @@
     "face_value": "Rs. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
-      "total_issue_size": "118298064",
+      "total_issue_size": "82101740",
       "total_bids": null,
       "cut_off_bids": null,
       "no_of_times": null,
@@ -208,6 +524,110 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/InCred-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-14",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30"
+  },
+  {
+    "id": "adani-enterprises",
+    "company_name": "Adani Enterprises Limited",
+    "symbol": "AELNCD4",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-09",
+    "close_date": "2026-12-22",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.1000",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "0",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C 101, Embassy 247, L B S Marg, Vikhroli (West), Mumbai 400 083,Maharashtra, India \"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"Nuvama Wealth Management Limited",
+      "Trust Investment Advisors Private Limited and Tipsons Consultancy Services Private Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs 1000",
+    "demand_graph": {
+      "total_issue_size": "0",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 1000,
+    "created_at": "2026-12-08T23:30:30.215659+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Adani-Enterprises-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": ""
   },
   {
@@ -234,13 +654,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "32345969",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "32345969",
-        "total_bids": null,
+        "total_bids": "275973",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "0.01x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -257,9 +677,18 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "0.16x",
+      "total_bids": "5323284",
+      "updated_at": "Updated as on 08-Dec-2026 17:03:00",
+      "qib": "0.51x",
+      "qib_bids": "4708425",
+      "qib_offered": "9241705",
+      "nii": "0.01x",
+      "nii_bids": "30887",
+      "nii_offered": "2310426",
+      "retail_bids": "583972",
+      "retail": "0.04x",
+      "retail_offered": "16172985"
     },
     "registrar": {
       "name": "\"Selenium, Tower B, Plot No. 31 and 32, Gachibowli, Financial District, Nanakramguda, Serilingampally, Hyderabad 500 032, Telangana, India\"",
@@ -286,9 +715,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "32345969",
-      "total_bids": null,
+      "total_bids": "275973",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "0.01x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -314,7 +743,7 @@
     "telegraph_url": "https://telegra.ph/Milestone-Gears-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30"
+    "last_updated": "2026-12-08T23:30:30.215659+05:30"
   },
   {
     "id": "mehta-hitech-industries",
@@ -340,13 +769,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "4513200",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "4513200",
-        "total_bids": null,
+        "total_bids": "4012680",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "0.89x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -363,9 +792,21 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "1.28x",
+      "total_bids": "5772420",
+      "updated_at": "Updated as on 08-Dec-2026 17:03:00",
+      "qib": "1.52x",
+      "qib_bids": "1908960",
+      "qib_offered": "1255200",
+      "nii": "1.71x",
+      "nii_bids": "537480",
+      "nii_offered": "313800",
+      "retail_bids": "2278680",
+      "retail": "1.04x",
+      "retail_offered": "2196600",
+      "employee": "1.21x",
+      "employee_bids": "145440",
+      "employee_offered": "120000"
     },
     "registrar": {
       "name": "\"301, The Centrium, 3rd Floor 57, Lal Bahadur Shastri Road, Nav Pada, Kurla (West), Mumbai 400070, Maharashtra, India\"",
@@ -391,9 +832,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "4513200",
-      "total_bids": null,
+      "total_bids": "4012680",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "0.89x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -419,7 +860,7 @@
     "telegraph_url": "https://telegra.ph/Mehta-Hitech-Industries-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30"
+    "last_updated": "2026-12-08T23:30:30.215659+05:30"
   },
   {
     "id": "gujarat-victory-forgings",
@@ -449,9 +890,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "12950000",
-        "total_bids": "5804540",
+        "total_bids": "9321270",
         "cut_off_bids": null,
-        "no_of_times": "0.45x",
+        "no_of_times": "0.72x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -468,17 +909,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.68x",
-      "total_bids": "8792168",
-      "updated_at": "Updated as on 07-Dec-2026 17:00:00",
-      "qib": "0.72x",
-      "qib_bids": "2672852",
+      "total": "1.25x",
+      "total_bids": "16197734",
+      "updated_at": "Updated as on 08-Dec-2026 17:03:00",
+      "qib": "0.74x",
+      "qib_bids": "2755172",
       "qib_offered": "3700000",
-      "nii": "0.91x",
-      "nii_bids": "845446",
+      "nii": "1.68x",
+      "nii_bids": "1558592",
       "nii_offered": "925000",
-      "retail_bids": "3167948",
-      "retail": "0.49x",
+      "retail_bids": "6748182",
+      "retail": "1.04x",
       "retail_offered": "6475000"
     },
     "registrar": {
@@ -505,9 +946,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "12950000",
-      "total_bids": "5804540",
+      "total_bids": "9321270",
       "cut_off_bids": null,
-      "no_of_times": "0.45x",
+      "no_of_times": "0.72x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -532,7 +973,7 @@
     ],
     "telegraph_url": "https://telegra.ph/Gujarat-Victory-Forgings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "demat_credit_date": "2026-12-11",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "last_posted_gmp": ""
   },
   {
@@ -563,9 +1004,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "20826194",
-        "total_bids": "1798855",
+        "total_bids": "12513360",
         "cut_off_bids": null,
-        "no_of_times": "0.09x",
+        "no_of_times": "0.60x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -582,17 +1023,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.26x",
-      "total_bids": "5509700",
-      "updated_at": "Updated as on 07-Dec-2026 17:00:00",
-      "qib": "0.39x",
-      "qib_bids": "4485365",
+      "total": "0.96x",
+      "total_bids": "19969560",
+      "updated_at": "Updated as on 08-Dec-2026 19:00:00",
+      "qib": "1.42x",
+      "qib_bids": "16180855",
       "qib_offered": "11359743",
-      "nii": "0.04x",
-      "nii_bids": "80665",
+      "nii": "0.17x",
+      "nii_bids": "328610",
       "nii_offered": "1893290",
-      "retail_bids": "914430",
-      "retail": "0.24x",
+      "retail_bids": "3109130",
+      "retail": "0.82x",
       "retail_offered": "3786580"
     },
     "registrar": {
@@ -621,9 +1062,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "20826194",
-      "total_bids": "1798855",
+      "total_bids": "12513360",
       "cut_off_bids": null,
-      "no_of_times": "0.09x",
+      "no_of_times": "0.60x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -650,7 +1091,7 @@
     "telegraph_url": "https://telegra.ph/Travelstack-Tech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-02",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-10",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30"
+    "last_updated": "2026-12-08T23:30:30.215659+05:30"
   },
   {
     "id": "tmc-transformers",
@@ -678,9 +1119,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "4969258",
-        "total_bids": "1584516",
+        "total_bids": "9189535",
         "cut_off_bids": null,
-        "no_of_times": "0.32x",
+        "no_of_times": "1.85x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -697,20 +1138,20 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.52x",
-      "total_bids": "2580508",
-      "updated_at": "Updated as on 07-Dec-2026 17:00:00",
-      "qib": "0.00x",
-      "qib_bids": "1610",
+      "total": "3.32x",
+      "total_bids": "16503167",
+      "updated_at": "Updated as on 08-Dec-2026 19:00:00",
+      "qib": "1.88x",
+      "qib_bids": "5061587",
       "qib_offered": "2690670",
-      "nii": "0.84x",
-      "nii_bids": "376349",
+      "nii": "4.63x",
+      "nii_bids": "2076900",
       "nii_offered": "448445",
-      "retail_bids": "1633207",
-      "retail": "1.82x",
+      "retail_bids": "4529988",
+      "retail": "5.05x",
       "retail_offered": "896890",
-      "employee": "1.59x",
-      "employee_bids": "57684",
+      "employee": "2.37x",
+      "employee_bids": "86158",
       "employee_offered": "36363"
     },
     "registrar": {
@@ -741,12 +1182,12 @@
     "telegraph_url": "https://telegra.ph/Tmc-Transformers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-30",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-10",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "demand_graph": {
       "total_issue_size": "4969258",
-      "total_bids": "1584516",
+      "total_bids": "9189535",
       "cut_off_bids": null,
-      "no_of_times": "0.32x",
+      "no_of_times": "1.85x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -797,9 +1238,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "13044572",
-        "total_bids": "2179021",
+        "total_bids": "18718327",
         "cut_off_bids": null,
-        "no_of_times": "0.17x",
+        "no_of_times": "1.43x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -816,17 +1257,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.22x",
-      "total_bids": "2921099",
-      "updated_at": "Updated as on 07-Dec-2026 17:00:00",
-      "qib": "0.01x",
-      "qib_bids": "44795",
+      "total": "1.95x",
+      "total_bids": "25491269",
+      "updated_at": "Updated as on 08-Dec-2026 19:00:00",
+      "qib": "1.53x",
+      "qib_bids": "10702068",
       "qib_offered": "7001924",
-      "nii": "0.36x",
-      "nii_bids": "439301",
+      "nii": "3.04x",
+      "nii_bids": "3674182",
       "nii_offered": "1208529",
-      "retail_bids": "1836533",
-      "retail": "0.76x",
+      "retail_bids": "4716061",
+      "retail": "1.95x",
       "retail_offered": "2417059"
     },
     "reservation": {
@@ -852,7 +1293,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹35.00",
     "posted_events": [
@@ -863,9 +1304,9 @@
     ],
     "demand_graph": {
       "total_issue_size": "13044572",
-      "total_bids": "2179021",
+      "total_bids": "18718327",
       "cut_off_bids": null,
-      "no_of_times": "0.17x",
+      "no_of_times": "1.43x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -972,7 +1413,7 @@
     "telegraph_url": "https://telegra.ph/Encube-Ethicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-25",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-09",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "demand_graph": {
       "total_issue_size": "31747742",
       "total_bids": "1573381304",
@@ -1084,7 +1525,7 @@
     "telegraph_url": "https://telegra.ph/Swara-Baby-Products-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-26",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-07",
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "demand_graph": {
       "total_issue_size": "53381578",
       "total_bids": "20551860",
@@ -1195,7 +1636,7 @@
       "nse_official",
       "ipowatch"
     ],
-    "last_updated": "2026-12-08T08:57:05.957167+05:30",
+    "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "telegraph_url": "https://telegra.ph/Monomark-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
     "last_posted_gmp": "+₹22.00",
     "demand_graph": {
