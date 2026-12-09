@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp": "2026-12-08 08:24:38 IST",
+    "timestamp": "2026-12-09 05:30:13 IST",
     "total_files_extracted": 6,
     "file_names": [
       "DPIIT_Eight_Core_Latest.pdf",
@@ -15610,10 +15610,10 @@
       "records": [
         {
           "month": "December-2026",
-          "volume_million": 1585.05,
-          "volume_crore": 158.5,
-          "amount_inr_crore": 264.18,
-          "ticket_size_inr": 1.67
+          "volume_million": 1828.08,
+          "volume_crore": 182.81,
+          "amount_inr_crore": 261.15,
+          "ticket_size_inr": 1.43
         },
         {
           "month": "November-2026",
