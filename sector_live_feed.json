@@ -1,20 +1,20 @@
 {
-  "last_updated": "09-Dec-2026 04:43 IST",
+  "last_updated": "09-Dec-2026 20:59 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_372619",
+      "id": "rss_007387",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Nigeria launches pilot E10 petrol programme, begins sale at N1,080 per litre",
-      "summary": "Nigeria has introduced a pilot programme for petrol blended with 10% ethanol, with the fuel being sold at N1,080 per litre at a Nigerian National Petroleum Company (NNPC) retail outlet in Abuja. The initiative marks a renewed effort to develop the country&#8217;s biofuel sector nearly two decades after its first ethanol-blending policy failed to take [&#8230;] ChiniMandi",
-      "published_at": "Tue, 08 Dec 2026 03:00:03",
+      "title": "US farm and ethanol groups urge Congress to approve year-round E15 sales before year-end",
+      "summary": "A coalition of 66 agricultural organisations, ethanol producers and fuel retailers in the US has urged congressional leaders to pass legislation allowing permanent, nationwide year-round sales of E15 fuel. In a letter dated December 8 and accessed by ChiniMandi, the coalition urged Senate Majority Leader John Thune, Senate Minority Leader Chuck Schumer, House Speaker Mike [&#8230;] Jose Kottanani",
+      "published_at": "Wed, 09 Dec 2026 12:09:15",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/nigeria-launches-pilot-e10-petrol-programme-begins-sale-at-n1080-per-litre/",
+      "source_url": "https://www.chinimandi.com/us-farm-and-ethanol-groups-urge-congress-to-approve-year-round-e15-sales-before-year-end/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_285083",
+      "id": "rss_289804",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_241985",
+      "id": "rss_181491",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_958051",
+      "id": "rss_585774",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MAIRE partners with Kazakhstan University to develop future engineers & boost industrial innovation",
-      "summary": "The agreement was signed by Prof. Tolegen Mukhtar Adilbekuly, Rector of M. Auezov South Kazakhstan Research University, and Niccolò Heilpern, Anatolic and Central Asia Region Vice President of MAIRE",
-      "published_at": "Tue, 08 Dec 2026 00:00:00",
+      "title": "INEOS warns EU carbon rules threaten European manufacturing",
+      "summary": "Nearly 200 chemical plant closures announced between 2022 and 2026, wiping out 38 million tonnes of annual production capacity",
+      "published_at": "Wed, 09 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/maire-partners-with-kazakhstan-university-to-develop-future-engineers-boost-industrial-innovation-32944",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/ineos-warns-eu-carbon-rules-threaten-european-manufacturing-32958",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_891188",
+      "id": "rss_996621",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 2.12.2026",
+      "title": "Press Clips 9.12.2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Wed, 02 Dec 2026 05:30:08",
+      "published_at": "Wed, 09 Dec 2026 05:59:11",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-2-12-2026/",
+      "source_url": "https://seaofindia.com/press-clips-9-12-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_040224",
+      "id": "rss_419182",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_558176",
+      "id": "rss_825801",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_898531",
+      "id": "rss_955046",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_898531",
+      "id": "rss_955046",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_958051",
+      "id": "rss_585774",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MAIRE partners with Kazakhstan University to develop future engineers & boost industrial innovation",
-      "summary": "The agreement was signed by Prof. Tolegen Mukhtar Adilbekuly, Rector of M. Auezov South Kazakhstan Research University, and Niccolò Heilpern, Anatolic and Central Asia Region Vice President of MAIRE",
-      "published_at": "Tue, 08 Dec 2026 00:00:00",
+      "title": "INEOS warns EU carbon rules threaten European manufacturing",
+      "summary": "Nearly 200 chemical plant closures announced between 2022 and 2026, wiping out 38 million tonnes of annual production capacity",
+      "published_at": "Wed, 09 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/rd/maire-partners-with-kazakhstan-university-to-develop-future-engineers-boost-industrial-innovation-32944",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/ineos-warns-eu-carbon-rules-threaten-european-manufacturing-32958",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_871902",
+      "id": "rss_751990",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_708611",
+      "id": "rss_172760",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_743198",
+      "id": "rss_538046",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_501080",
+      "id": "rss_887280",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Keeping Video Surveillance Alive Beyond The Line Of Sight",
-      "summary": "Can field operations team with remote monitoring even when obstacles disrupt wireless communication? The system can offer an approach to video transmission in adverse environments. FORCECOM TECHNOLOGY LLP has developed a wireless video transmission system, which utilises indigenous COFDM technology. It can be used for both static and mobile applications, and can provide LOS and/or [&#8230;]",
-      "published_at": "Tue, 08 Dec 2026 07:56:42",
+      "title": "How Far Can Copper Extend To Go Into AI Data Centres?",
+      "summary": "Can copper cables support faster AI data centre connections over longer distances without adding cable bulk? A new design extends reach and simplifies deployment. Marvell Technology has developed a range of active electrical cables (AECs) designed to support high-speed connections in AI data centres and hyperscale infrastructure. The 800G and 1.6T cables combine the company’s [&#8230;]",
+      "published_at": "Wed, 09 Dec 2026 08:17:52",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/keeping-video-surveillance-alive-beyond-the-line-of-sight",
+      "source_url": "https://www.electronicsforu.com/news/how-far-can-copper-extend-to-go-into-ai-data-centres",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_467326",
+      "id": "rss_319661",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
+      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
+      "published_at": "Thu, 03 Dec 2026 12:01:36",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_467326",
+      "id": "rss_319661",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
+      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
+      "published_at": "Thu, 03 Dec 2026 12:01:36",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_467326",
+      "id": "rss_319661",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
+      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
+      "published_at": "Thu, 03 Dec 2026 12:01:36",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_467326",
+      "id": "rss_319661",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
+      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
+      "published_at": "Thu, 03 Dec 2026 12:01:36",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_043078",
+      "id": "rss_408196",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_767393",
+      "id": "rss_511791",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Unlocking Trapped Capital: How AI & SaaS Are Transforming Railway EPC Receivables",
-      "summary": "About the Author: In business, revenue often gets the attention. Cash flow determines resilience. For Yugesh S Mutha,&#8230; The post Unlocking Trapped Capital: How AI &#038; SaaS Are Transforming Railway EPC Receivables appeared first on Rail Analysis India .",
-      "published_at": "Tue, 08 Dec 2026 08:39:36",
+      "title": "SYSTRA secures Detailed Design Consultancy contract from GMRC for the 15.24 km Ahmedabad Metro Phase-3C1 corridor",
+      "summary": "SYSTRA has secured the Detailed Design Consultancy (DDC) contract from Gujarat Metro Rail Corporation (GMRC) Limited for Ahmedabad&#8230; The post SYSTRA secures Detailed Design Consultancy contract from GMRC for the 15.24 km Ahmedabad Metro Phase-3C1 corridor appeared first on Rail Analysis India .",
+      "published_at": "Tue, 08 Dec 2026 10:56:20",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/articles/unlocking-trapped-capital-how-ai-saas-are-transforming-railway-epc-receivables/",
+      "source_url": "https://railanalysis.in/metro/systra-secures-detailed-design-consultancy-contract-from-gmrc-for-the-15-24-km-ahmedabad-metro-phase-3c1-corridor/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_716840",
+      "id": "rss_590291",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_455301",
+      "id": "rss_600000",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_338459",
+      "id": "rss_077984",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hughes Services hits ₹1 billion run rate, targets ₹3 billion",
-      "summary": "Indian logistics firm Hughes Services Private Limited has achieved an annualised revenue run rate (ARR) of ₹1 billion within 15 months of commencing operations, according to a press release from New Delhi dated 7 December 2026. The company targets an ARR of ₹3 billion by December 2027. Hughes Services commenced operations in May 2025 with a fleet of electric vehicle (EV) two-wheelers, serving quick-commerce businesse",
-      "published_at": "Tue, 08 Dec 2026 17:29:59",
+      "title": "ICD Malur handles first unaccompanied baggage customs clearance",
+      "summary": "In a first for Karnataka's Inland Container Depot (ICD) Malur, an unaccompanied baggage consignment comprising household goods completed customs clearance on 3 December 2026, facilitated by international relocation company Globe Moving. The milestone involved coordination between Globe Moving, Customs authorities and Adani Ports. The company said the consignment presented procedural and operational challenges as it w",
+      "published_at": "Wed, 09 Dec 2026 16:37:36",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/technology/hughes-services-hits-1-billion-run-rate-targets-3-billion-12877453",
+      "source_url": "https://www.itln.in/logistics/icd-malur-handles-first-unaccompanied-baggage-customs-clearance-12880743",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_338459",
+      "id": "rss_077984",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hughes Services hits ₹1 billion run rate, targets ₹3 billion",
-      "summary": "Indian logistics firm Hughes Services Private Limited has achieved an annualised revenue run rate (ARR) of ₹1 billion within 15 months of commencing operations, according to a press release from New Delhi dated 7 December 2026. The company targets an ARR of ₹3 billion by December 2027. Hughes Services commenced operations in May 2025 with a fleet of electric vehicle (EV) two-wheelers, serving quick-commerce businesse",
-      "published_at": "Tue, 08 Dec 2026 17:29:59",
+      "title": "ICD Malur handles first unaccompanied baggage customs clearance",
+      "summary": "In a first for Karnataka's Inland Container Depot (ICD) Malur, an unaccompanied baggage consignment comprising household goods completed customs clearance on 3 December 2026, facilitated by international relocation company Globe Moving. The milestone involved coordination between Globe Moving, Customs authorities and Adani Ports. The company said the consignment presented procedural and operational challenges as it w",
+      "published_at": "Wed, 09 Dec 2026 16:37:36",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/technology/hughes-services-hits-1-billion-run-rate-targets-3-billion-12877453",
+      "source_url": "https://www.itln.in/logistics/icd-malur-handles-first-unaccompanied-baggage-customs-clearance-12880743",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_004358",
+      "id": "rss_088264",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Nashik airport expansion advances ahead of 2027 Kumbh Mela",
-      "summary": "Two parking areas have been completed, while work on other parking spaces and approach roads is underway. The new terminal will have parking facilities for around 690 cars, 10 buses and two-wheelers, along with dedicated lanes for passenger pick-up and drop-off.",
-      "published_at": "Tue, 08 Dec 2026 18:12:34",
+      "title": "More airports, fewer wings: Inside India’s aviation squeeze amid SpiceJet crisis",
+      "summary": "Even as India more than doubled its airports to 166 since 2014, most of the domestic flyers are now left with just IndiGo and Tata Group-run airlines.",
+      "published_at": "Wed, 09 Dec 2026 15:47:26",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/nashik-airport-expansion-advances-ahead-of-2027-kumbh-mela/136561254",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/more-airports-fewer-wings-inside-indias-aviation-squeeze-amid-spicejet-crisis/freeform/136554315/",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_973874",
+      "id": "rss_451668",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published_at": "08 Dec, 2026 +0530",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published_at": "09 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_056970",
+      "id": "rss_419916",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_973874",
+      "id": "rss_451668",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published_at": "08 Dec, 2026 +0530",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published_at": "09 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_973874",
+      "id": "rss_451668",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published_at": "08 Dec, 2026 +0530",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published_at": "09 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_973874",
+      "id": "rss_451668",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published_at": "08 Dec, 2026 +0530",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published_at": "09 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_973874",
+      "id": "rss_451668",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "summary": "SEBI holds interaction with CSR Heads to promote participation in the SSE Framework",
-      "published_at": "08 Dec, 2026 +0530",
+      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
+      "published_at": "09 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_339751",
+      "id": "rss_357560",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_334324",
+      "id": "rss_252416",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Belagavi (Karnataka) by Reliance Jio Infocomm Ltd",
-      "summary": "Consumer Education Workshop at Belagavi (Karnataka) by Reliance Jio Infocomm Ltd nitinkumar Tue, 12/08/2026 - 18:31 Date Fri, 01/22/2027 - 12:00 District Belagavi Division Consumer Affairs Date &amp; Time Fri, 01/22/2027 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name RAMA SUBBAREDDY Contact person Email ramasubba.reddy@ril.com Event Category COP By TRAI Venue Details Jio Center, ",
-      "published_at": "Tue, 08 Dec 2026 13:01:33",
+      "title": "Consumer Awareness Program at Mehsana (Gujarat) by Bhavnagar Grahak Suraksha Mandal",
+      "summary": "Consumer Awareness Program at Mehsana (Gujarat) by Bhavnagar Grahak Suraksha Mandal nitinkumar Wed, 12/09/2026 - 14:51 Date Wed, 12/23/2026 - 12:00 District Mehsana Division Consumer Affairs Date &amp; Time Wed, 12/23/2026 - 10:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Mrs. Minu Choksi Contact person Email bgsms82@gmail.com Event Category COP By TRAI Venue Details V.N.S.B. Ltd. (",
+      "published_at": "Wed, 09 Dec 2026 09:21:45",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-belagavi-karnataka-reliance-jio-infocomm-ltd",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mehsana-gujarat-bhavnagar-grahak-suraksha-mandal-0",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_280763",
+      "id": "rss_132691",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AZ-Daiichi breast cancer ADC Datverzo wins first-line approval in India",
-      "summary": "The novel biologic is approved as first-line therapy for the treatment of patients who are not candidates for PD-1/PD-L1 inhibitor therapy.",
-      "published_at": "Tue, 08 Dec 2026 14:32:14",
+      "title": "Big Pharma warns of impact from proposed US curbs on China biotech deals",
+      "summary": "The US Treasury in October proposed making biotechnology subject to national-security-based investment curbs, with final rules due by March.",
+      "published_at": "Wed, 09 Dec 2026 12:09:05",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/az-daiichi-breast-cancer-adc-datverzo-wins-first-line-approval-in-india/136554559",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/big-pharma-warns-of-impact-from-proposed-us-curbs-on-china-biotech-deals/136582933",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_749100",
+      "id": "rss_674500",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "HealthQuad invests ₹105 crore in cancer diagnostic firm PathnSitu Biotech",
-      "summary": "The investment will be channelled through HealthQuad Fund III to support the company&#039;s expansion into international markets, particularly Canada.",
-      "published_at": "Mon, 07 Dec 2026 13:37:55",
+      "title": "Meril launches Made-in-India Mizzo Orion robotic surgery system, targets wider hospital adoption",
+      "summary": "Updated On Dec 07, 2026 at 05:24 PM IST Set ETHealthworld as your preferred source on Google Share Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook",
+      "published_at": "Mon, 07 Dec 2026 17:23:43",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthquad-invests-105-crore-in-cancer-diagnostic-firm-pathnsitu-biotech/136519675",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-made-in-india-mizzo-orion-robotic-surgery-system-targets-wider-hospital-adoption/136528190",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_238831",
+      "id": "rss_088295",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_238831",
+      "id": "rss_088295",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_238831",
+      "id": "rss_088295",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_888512",
+      "id": "rss_018133",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B - Rediff MoneyWiz",
-      "summary": "India Gem & Jewellery Exports Surge 34% in Oct to $2.92B &nbsp;&nbsp; Rediff MoneyWiz",
-      "published_at": "Fri, 13 Nov 2026 08:00:00",
+      "title": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC - ANI News",
+      "summary": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC &nbsp;&nbsp; ANI News",
+      "published_at": "Wed, 22 Jul 2026 07:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjJHekxDQXBKdzNhYWQ5Mm94UG51OFhmTVN6S01lUGt3QU10bndJMUNEZ2ZheXI0V3ZZbWxQN0ZTLXpHa01sUml0azBhdWxmdkZTdmlwbF9GaHp0aTFhOW1HSUJiUWFEcC1nU1B6RmRwSnpKTlNoZ3FLcVlqZy11VlVvMERoUDhMdWh4RTlpN0E0c09NVU5UTExVT1MzREF2UHhPQVhyd9IBrAFBVV95cUxORzI4NGJoeEFGTnZXLUNTNHlrb1VSem54cmN6TmhoOEJkQUtJZFRCeFJZQUxQVE5qZlFWVXgxMy1yMTVVUDhEY2R4TUZXZGtQQkg3bkE1UExLQjFxejVPZm5RZ0tyM1o4MEVVMVQxejhqTkZaWXo5MUNOUU42R2lITmc4eDhTcHBnYnJqRDQ0VWozR2s4X0lKX1pUYkpyaVNsUUhhRnNtUm5iVHBn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVBrR3lWdVhlNWtKMUJ0TFB3SDNpRWc3dGxIenpLQXZZQjV2d1FNSXdNeVlxNzdSVWE1OTN3dFNGYUN6Q09WbkNMUFN0SUFZSktqU09sbWYzRklXLWl1ejg2YmYzSFJDTG9QdHRzeEdaMHRULUI3dVJVbGdIYTJPTmR6Q0lEdngyZjliVWdTeGJoSHhCc3hhZkd5WFI3YjM1RHRjNGItOGlWd080Qml6MENkbi10OFI3dlVxeTZnLXhyV25OUjdWRnZB0gHQAUFVX3lxTE93eU81SHluRTBKQUdhY0lBN2MwMldJWHZEcGxhSTUyZ3JBZV85c3F4NDM2eXNicjBDNUR5MUotMm1wbDlDZWt0WEVLclVmZTdlb3NQZ0RNTmZ4RVVVZE85UVAzWG9uLXNWRDlZYVBLbnVSWXN3ZXZYTno3SXhKbmY1NVdzb3VCR2pHaDJTNGF2ZUYtVDdpQWs2eG12b1IyVFhvUFJVX2JTX2tsYzhRTElaamVGVDhGaFRTNGNsQ19wN1Q5Qlpxa1Zhb0VaR3BsOGM?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_736952",
+      "id": "rss_750051",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_468023",
+      "id": "rss_651903",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Snapdeal’s pivot, repivot and the business it is trying to save",
-      "summary": "Snapdeal CEO Achint Setia says staying focused and resisting the temptation to chase every opportunity has been key to navigating a market dominated by deep-pocketed ecommerce players. As the company moves away from its earlier playbook of expanding across categories, Setia explains why knowing what to say no to has become just as important as deciding what to pursue.",
-      "published_at": "Tue, 08 Dec 2026 09:36:27",
+      "title": "H&amp;M’s India Bet: Can ‘Fashion for the Many’ Become a Global Advantage?",
+      "summary": "BE Interview with John Ehrnst, Global CMO, H&amp;M.",
+      "published_at": "Wed, 09 Dec 2026 08:31:02",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/snapdeals-pivot-repivot-and-the-business-it-is-trying-to-save/136547323",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/hms-india-bet-can-fashion-for-the-many-become-a-global-advantage/136578211",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_592301",
+      "id": "rss_804790",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
-      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
-      "published_at": "Wed, 25 Nov 2026 10:38:06",
+      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
+      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
+      "published_at": "Wed, 10 Jun 2026 07:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_553532",
+      "id": "rss_635260",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Delhi DoE sets up Academic support centres, invites application for 29 subjects",
-      "summary": "The Delhi Directorate of Education is going to establish an Academic Support Kendra to strengthen examination and assessment practices in government schools. It has invited applications for 29 teaching posts, with experienced teachers to serve as subject matter experts.",
-      "published_at": "Tue, 08 Dec 2026 22:09:32",
+      "title": "Mehta Foundation launches Ireland-India PhD scholarship for medical research",
+      "summary": "The Bhupat and Jyoti Mehta Family Foundation, in partnership with Rinn Medical Devices, has launched a three-year Ireland-India doctoral scholarship programme. It will offer Indian PhD scholars international research placements and mentorship in medical-device innovation and healthcare technologies.",
+      "published_at": "Wed, 09 Dec 2026 15:44:38",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/delhi-doe-sets-up-academic-support-centres-invites-application-for-29-subjects/136567956",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/mehta-foundation-launches-ireland-india-phd-scholarship-for-medical-research/136588429",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
