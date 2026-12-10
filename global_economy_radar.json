@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-10T04:21:34.835122+00:00",
+    "generated_timestamp": "2026-12-10T05:21:02.802532+00:00",
     "last_updated": "December 2026 / Automated Telemetry Sync",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary US 10Y 4.94% & DXY 104.64; Brent $81.9/bbl Drives Divergent Global PMI Divergence",
-    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~4.94%) and King Dollar (DXY 104.64) create emerging market currency friction (USD/INR \u20b992.64), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
+    "regime_headline": "Stagflationary US Yields at 4.94% amid DXY 104.62, Brent $81.98, and Indian Composite PMI 58.6",
+    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~4.94%) and King Dollar (DXY 104.62) create emerging market currency friction (USD/INR \u20b992.64), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 51.3,
     "global_health_label": "MODERATE FRAGMENTED EXPANSION",
-    "health_verdict": "Global growth bifurcated: US Services 54.9 vs Eurozone Mfg 46.0; India Composite 58.6 leads EM resilience",
+    "health_verdict": "US Services 54.9 vs Mfg 48.5 divergence; Eurozone manufacturing recession at 46.0; China property deflation -10.3%",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -91,7 +91,7 @@
     "trade_date": "09-Dec-2026",
     "data_source": "NSE_OFFICIAL_PROVISIONAL",
     "regime_verdict": "FII Inflow / DII Booking",
-    "dxy_correlation_note": "DXY at 104.64 & US 10Y at 4.94% create FII outflow pressure, absorbed by domestic SIP liquidity."
+    "dxy_correlation_note": "DXY at 104.62 & US 10Y at 4.94% create FII outflow pressure, absorbed by domestic SIP liquidity."
   },
   "fii_dii_derivatives": {
     "fii_long_ratio": 24.9,
@@ -158,15 +158,15 @@
     }
   ],
   "market_internals": {
-    "total_stocks_screened": 1634,
-    "advances_count": 797,
-    "declines_count": 833,
-    "unchanged_count": 4,
-    "breadth_thrust_pct": 48.9,
+    "total_stocks_screened": 1637,
+    "advances_count": 734,
+    "declines_count": 895,
+    "unchanged_count": 8,
+    "breadth_thrust_pct": 45.1,
     "market_regime": "SELECTIVE_STOCK_PICKING",
     "regime_label": "Bifurcated Mixed Breadth",
     "regime_truth": "Select pockets of strength; stock-specific delivery accumulation required.",
-    "india_vix": 14.29,
+    "india_vix": 14.38,
     "vix_zone": "HEALTHY_STEADY",
     "vix_label": "Healthy Structural Trend (12.0 - 15.5)",
     "vix_truth": "Balanced volatility; sustainable trend conditions with low speculative drag.",
@@ -210,40 +210,40 @@
     ],
     "top_churn_distribution_traps": [
       {
-        "symbol": "SHALPAINTS",
-        "change_pct": -0.72,
-        "delivery_pct": 11.35,
-        "volume": 17963448
+        "symbol": "SHUKRAMED",
+        "change_pct": -0.14,
+        "delivery_pct": 21.06,
+        "volume": 15169738
       },
       {
-        "symbol": "SAKSOFT",
-        "change_pct": -3.68,
-        "delivery_pct": 7.66,
-        "volume": 11523222
+        "symbol": "VIKRAMSOLR",
+        "change_pct": -2.59,
+        "delivery_pct": 26.81,
+        "volume": 13816331
       },
       {
-        "symbol": "ANTHEM",
-        "change_pct": -6.17,
-        "delivery_pct": 28.51,
-        "volume": 10127856
+        "symbol": "ANGELONE",
+        "change_pct": -0.13,
+        "delivery_pct": 27.57,
+        "volume": 11029297
       },
       {
-        "symbol": "APOLLO",
-        "change_pct": -0.62,
-        "delivery_pct": 17.78,
-        "volume": 9646318
+        "symbol": "AURIONPRO",
+        "change_pct": -2.74,
+        "delivery_pct": 8.75,
+        "volume": 10368171
       },
       {
-        "symbol": "KITEX",
-        "change_pct": -1.74,
-        "delivery_pct": 15.34,
-        "volume": 7469135
+        "symbol": "HUDCO",
+        "change_pct": -0.66,
+        "delivery_pct": 19.47,
+        "volume": 8294269
       },
       {
-        "symbol": "SHANKESH",
-        "change_pct": -0.02,
-        "delivery_pct": 21.11,
-        "volume": 4942482
+        "symbol": "UPL",
+        "change_pct": -2.65,
+        "delivery_pct": 24.86,
+        "volume": 5784757
       }
     ]
   },
@@ -380,7 +380,7 @@
         "name": "1. The Hydrocarbon Energy Valve (OPEC+ & US Shale)",
         "icon": "\ud83d\udee2\ufe0f",
         "controller": "Saudi Arabia (OPEC+ Quotas) & US (Permian Shale 13.5M bpd)",
-        "how_they_control": "OPEC+ restricts supply by 2.2M bpd to defend a $70 floor, while US shale drillers maintain record production (13.5M bpd). Current Brent: $81.9/bbl.",
+        "how_they_control": "OPEC+ restricts supply by 2.2M bpd to defend a $70 floor, while US shale drillers maintain record production (13.5M bpd). Current Brent: $81.98/bbl.",
         "shock_scenario": "Middle East / Iran escalation or Strait of Hormuz tanker blockage shuts off 20% of maritime crude transit, causing an immediate +$15-20/bbl risk premium spike.",
         "india_transmission": "India imports >85% of crude. Every $10/bbl oil increase expands India's annual trade deficit by ~$13B, depreciates INR by 25-35 paise, and crushes margins for Paints, Tyres, and OMCs."
       },
@@ -389,7 +389,7 @@
         "name": "2. The Dollar Liquidity & Yield Tap (US Fed & Treasury)",
         "icon": "\ud83d\udcb5",
         "controller": "US Federal Reserve & US Treasury Auction Desk",
-        "how_they_control": "By maintaining higher policy rates and massive Treasury debt issuance, US 10Y yields (~4.94%) stay elevated, sucking capital out of emerging markets into US dollar assets (DXY 104.64).",
+        "how_they_control": "By maintaining higher policy rates and massive Treasury debt issuance, US 10Y yields (~4.94%) stay elevated, sucking capital out of emerging markets into US dollar assets (DXY 104.62).",
         "shock_scenario": "Sticky US services inflation delays Fed cuts, keeping King Dollar elevated and creating a persistent foreign exchange squeeze on emerging currencies.",
         "india_transmission": "FII equity outflows; RBI actively utilizes its $675.0B forex buffer to prevent disorderly Rupee depreciation past 84.50."
       },
@@ -415,7 +415,7 @@
   },
   "sector_margin_demand_matrix": {
     "headline": "SECTOR MARGIN PRESSURE vs EXPANSION RADAR",
-    "description": "Quantifies which domestic and global sectors gain operating leverage versus which face margin compression under current global macro flows (Crude $81.9, DXY 104.64, China PPI -2.9%).",
+    "description": "Quantifies which domestic and global sectors gain operating leverage versus which face margin compression under current global macro flows (Crude $81.98, DXY 104.62, China PPI -2.9%).",
     "margin_expansion_sectors": [
       {
         "sector": "Power Grid & Transformers",
@@ -467,10 +467,10 @@
       },
       {
         "sector": "Paints & Specialty Adhesives",
-        "margin_delta_bps": 17,
+        "margin_delta_bps": 16,
         "demand_score": 74,
         "trend": "RAW MATERIAL RELIEF",
-        "driver": "Brent crude at $81.9/bbl keeps titanium dioxide and solvent raw material costs contained.",
+        "driver": "Brent crude at $81.98/bbl keeps titanium dioxide and solvent raw material costs contained.",
         "key_stocks": [
           "ASIANPAINT",
           "BERGEPAINT",
@@ -537,16 +537,16 @@
     "net_trade_impact_score": "-1.8% Drag",
     "crude_sensitivity_rule": {
       "rule_title": "The $10 Crude Oil Multiplier Rule",
-      "stat_trade_deficit": "+$25.4 Billion Annual Trade Deficit",
+      "stat_trade_deficit": "+$25.5 Billion Annual Trade Deficit",
       "stat_currency_impact": "-54 to -64 Paise Rupee Depreciation",
-      "stat_inflation_impact": "+92 bps Domestic Retail CPI Spike",
+      "stat_inflation_impact": "+93 bps Domestic Retail CPI Spike",
       "stat_gdp_impact": "-30 bps Net GDP Drag"
     },
     "import_export_dynamics": [
       {
         "flow": "IMPORTS",
         "status": "DEFICIT PRESSURE",
-        "details": "High crude oil ($81.9/bbl) and electronics components create foreign currency demand; offset by cheap steel imports.",
+        "details": "High crude oil ($81.98/bbl) and electronics components create foreign currency demand; offset by cheap steel imports.",
         "vulnerable_segments": [
           "Crude Oil (85% Imported)",
           "Electronics Chips",
@@ -567,16 +567,16 @@
   },
   "dynamic_shock_transmission_engine": {
     "headline": "LIVE GEOPOLITICAL & SUPPLY SHOCK DETECTOR",
-    "status_summary": "Surveillance of Middle East crude routes ($81.9/bbl), DXY dollar spikes (104.64), and Chinese dumping.",
+    "status_summary": "Surveillance of Middle East crude routes ($81.98/bbl), DXY dollar spikes (104.62), and Chinese dumping.",
     "shocks": [
       {
         "id": "crude_shortage_shock",
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "RANGEBOUND COMFORT",
-        "trigger": "Brent Crude at $81.9/bbl maintains moderate input pressure below the $90/bbl macroeconomic stress threshold",
+        "trigger": "Brent Crude at $81.98/bbl maintaining stable energy cost inputs for manufacturing",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
-        "import_export_shift": "India's annual crude import deficit impact: ~+$25.4B; emergency crude diversification to Russian and African grades.",
+        "import_export_shift": "India's annual crude import deficit impact: ~+$25.5B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b992.64; RBI defending currency with foreign exchange market interventions.",
         "margin_winners": [
           "Upstream Oil & Gas (E&P)",
@@ -594,7 +594,7 @@
         "shock_name": "King Dollar & US 10Y Yield Gravity Spike",
         "is_active": true,
         "severity": "ELEVATED DOLLAR SQUEEZE",
-        "trigger": "US 10Y yields at 4.94% and DXY at 104.64 driven by resilient US growth (54.9 PMI).",
+        "trigger": "US 10Y yields at 4.94% and DXY at 104.62 driven by resilient US growth (54.9 PMI).",
         "supply_demand_choke": "Dollar liquidity contraction across emerging market banks; foreign institutional capital re-allocating to US T-Bills.",
         "import_export_shift": "Imported energy and electronics become costlier in Rupee terms; dollar export billing gains realization cushion.",
         "currency_impact": "Rupee tests \u20b992.64 band; supported by RBI's $675.0B protective warchest.",
@@ -900,7 +900,7 @@
       },
       "pressure_points": [
         {
-          "title": "Strong US Dollar (DXY 104.64) & FII Outflows",
+          "title": "Strong US Dollar (DXY 104.62) & FII Outflows",
           "description": "Elevated US bond yields (4.94%) and dollar strength triggered tactical foreign portfolio rebalancing out of emerging markets into US assets.",
           "severity": "HIGH"
         },
@@ -952,8 +952,8 @@
         "id": "currency_debt",
         "title": "3. King Dollar Dominance vs Sovereign Gold Accumulation",
         "icon": "\ud83d\udcb5",
-        "us_offensive": "King Dollar (DXY 104.64) powered by high US yields (~4.94%) drains global liquidity and asserts US Treasury sanctions enforcement.",
-        "china_retaliation": "PBOC continuous gold reserve accumulation (Gold $3808.2/oz), reducing US Treasury holdings below $750B, and expanding CIPS / local currency bilateral settlements.",
+        "us_offensive": "King Dollar (DXY 104.62) powered by high US yields (~4.94%) drains global liquidity and asserts US Treasury sanctions enforcement.",
+        "china_retaliation": "PBOC continuous gold reserve accumulation (Gold $3822.9/oz), reducing US Treasury holdings below $750B, and expanding CIPS / local currency bilateral settlements.",
         "macro_impact": "Gold hits all-time records ($2,650+/oz), emerging market central banks diversify reserve currencies, and cross-border payment systems fragment.",
         "impact_on_india": "NEUTRAL TO POSITIVE",
         "india_takeaway": "RBI expands gold reserves to record 854+ metric tonnes while settling bilateral trade in Rupee-Dirham with Middle East and Asian partners."
@@ -976,7 +976,7 @@
         "china_retaliation": "Controlling 85%+ of global solar wafers, polysilicon refining, and EV battery cell manufacturing, turning green transition into a Chinese hardware monopoly.",
         "macro_impact": "Traditional hydrocarbon energy security centers in the Americas, while renewable hardware relies entirely on Chinese supply chains.",
         "impact_on_india": "POSITIVE ARBITRAGE",
-        "india_takeaway": "India benefits from discounted Russian/Middle East crude oil (~$81.9/bbl) while deploying cheap imported solar cells to accelerate renewable capacity."
+        "india_takeaway": "India benefits from discounted Russian/Middle East crude oil (~$81.98/bbl) while deploying cheap imported solar cells to accelerate renewable capacity."
       }
     ]
   },
@@ -984,14 +984,14 @@
     {
       "id": "dxy",
       "name": "US Dollar Index (DXY)",
-      "current_value": 104.64,
+      "current_value": 104.62,
       "unit": "points",
       "stress_level": "BALANCED FLOAT",
       "status_label": "STABLE CURRENCY FLOAT",
       "bar_ratio": 0.55,
       "flow_direction": "EXPANSION",
       "historical_range": "100.5 - 107.0",
-      "market_impact": "A strong DXY (104.64) drains emerging market liquidity, pressures the Indian Rupee toward 92.64, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
+      "market_impact": "A strong DXY (104.62) drains emerging market liquidity, pressures the Indian Rupee toward 92.64, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
     },
     {
       "id": "us10y",
@@ -1008,26 +1008,26 @@
     {
       "id": "brent_crude",
       "name": "Brent Crude Oil",
-      "current_value": 81.9,
+      "current_value": 81.98,
       "unit": "USD/bbl",
       "stress_level": "ELEVATED DEFICIT PRESSURE",
       "status_label": "BALANCED COST FLOAT",
       "bar_ratio": 0.6,
       "flow_direction": "PRESSURE",
       "historical_range": "$68 - $92",
-      "market_impact": "Oil trading at $81.9 is an economic stabilizer for India, keeping the Current Account Deficit (CAD) manageable and protecting operating margins for paints, specialty chemicals, and transport sectors."
+      "market_impact": "Oil trading at $81.98 is an economic stabilizer for India, keeping the Current Account Deficit (CAD) manageable and protecting operating margins for paints, specialty chemicals, and transport sectors."
     },
     {
       "id": "gold_spot",
       "name": "Sovereign Gold (XAU/USD)",
-      "current_value": 3808.2,
+      "current_value": 3822.9,
       "unit": "USD/oz",
       "stress_level": "PEAK RESERVE DIVERSIFICATION",
       "status_label": "DE-DOLLARIZATION HEDGE",
       "bar_ratio": 1.0,
       "flow_direction": "EXPANSION",
       "historical_range": "$1,980 - $2,790",
-      "market_impact": "Gold trading at $3808.2/oz confirms aggressive reserve diversification by global central banks (PBOC, RBI, Middle East) seeking neutral reserves immune to US dollar sanctions."
+      "market_impact": "Gold trading at $3822.9/oz confirms aggressive reserve diversification by global central banks (PBOC, RBI, Middle East) seeking neutral reserves immune to US dollar sanctions."
     },
     {
       "id": "semicon_utilization",
@@ -1117,7 +1117,7 @@
           "FMCG Packaging",
           "Tyres"
         ],
-        "reason": "Crude oil remaining rangebound ($81.9/bbl) prevents gross margin contraction and keeps national current account deficits in comfortable zones."
+        "reason": "Crude oil remaining rangebound ($81.98/bbl) prevents gross margin contraction and keeps national current account deficits in comfortable zones."
       },
       {
         "title": "Global Central Bank Rate-Easing Liquidity Wave",
@@ -1143,58 +1143,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Manufacturing & Capex Cyclicals",
+      "theme": "Domestic Manufacturing & Capital Goods",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Low raw material input cost volatility with strong pricing power at 58.6 PMI",
-      "transmission_channel": "Robust domestic demand transmission via capital formation and infrastructure outlays",
+      "cost_sensitivity": "Raw material input costs stable; India Composite PMI at 58.6 driving output pricing power",
+      "transmission_channel": "Robust domestic demand absorption offsets global export weakness (Eurozone Mfg PMI 46.0)",
       "exposed_segments": [
-        "Heavy Machinery",
-        "Industrial Automation",
-        "Capital Goods EPC"
+        "Capital Goods",
+        "Industrial Machinery",
+        "Defense Electronics"
       ],
       "stocks": []
     },
     {
-      "theme": "Crude Derivative & Aviation Logistics",
-      "benchmark_index": "Nifty Consumption / FMCG",
+      "theme": "Consumer Discretionary & FMCG",
+      "benchmark_index": "Nifty Consumption",
       "impact_direction": "BENEFICIARY",
       "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "Direct petro-chemical and ATF derivative input cost stabilization at $81.9/bbl Brent",
-      "transmission_channel": "Lower feedstock cost pass-through driving gross margin expansion of 150-250 bps",
+      "cost_sensitivity": "Crude at $81.98/bbl lowers petrochemical derivative and packaging input costs by 300-450 bps",
+      "transmission_channel": "Urban and rural consumption expansion supported by high domestic PMI metrics",
       "exposed_segments": [
-        "Specialty Chemicals",
-        "Aviation Passenger Logistics",
-        "Surface Coating Resins"
+        "FMCG",
+        "Quick Service Restaurants",
+        "Apparel Retail"
       ],
       "stocks": []
     },
     {
-      "theme": "Export-Oriented Tech Services",
+      "theme": "Tier-1 IT & Enterprise Digital Services",
       "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "High wage inflation offset by DXY 104.64 currency tailwinds",
-      "transmission_channel": "US 10Y Treasury Yield at 4.94% compresses tech asset valuation multiples and client discretionary spend",
+      "cost_sensitivity": "Wage inflation pressure against US 10Y Treasury Yield at 4.94% compressing valuation multiples",
+      "transmission_channel": "US Services PMI at 54.9 sustains discretionary tech spending, but high DXY at 104.62 creates FX volatility",
       "exposed_segments": [
-        "Enterprise Software",
-        "BFSI IT Solutions",
-        "Digital Engineering"
+        "Application Development",
+        "Cloud Engineering",
+        "Enterprise BPO"
       ],
       "stocks": []
     },
     {
-      "theme": "Metals & Industrial Commodities",
-      "benchmark_index": "Nifty Metal / Commodities",
+      "theme": "Metals & Export-Oriented Commodities",
+      "benchmark_index": "Nifty Metal",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "High sensitivity to Chinese PPI at -2.9% and Property YoY down -10.3%",
-      "transmission_channel": "China excess capacity dumping depresses global realizations despite domestic volume growth",
+      "cost_sensitivity": "China PPI at -2.9% and Property YoY at -10.3% drives structural overcapacity and steel dumping",
+      "transmission_channel": "Weak global industrial demand depresses realization prices across non-ferrous and ferrous metals",
       "exposed_segments": [
-        "Primary Steel Producers",
-        "Non-Ferrous Smelters",
-        "Industrial Minerals"
+        "Primary Steel",
+        "Aluminum Smelting",
+        "Copper Refineries"
       ],
       "stocks": []
     }
