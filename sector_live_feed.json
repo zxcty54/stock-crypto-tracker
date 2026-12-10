@@ -1,9 +1,9 @@
 {
-  "last_updated": "09-Dec-2026 20:59 IST",
+  "last_updated": "10-Dec-2026 08:03 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_007387",
+      "id": "rss_271382",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_289804",
+      "id": "rss_888192",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_181491",
+      "id": "rss_596617",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_585774",
+      "id": "rss_644278",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "INEOS warns EU carbon rules threaten European manufacturing",
-      "summary": "Nearly 200 chemical plant closures announced between 2022 and 2026, wiping out 38 million tonnes of annual production capacity",
+      "title": "India recommends anti-dumping duties on Chinese rubber chemicals",
+      "summary": "The recommended levies stand at US$ 358 per tonne for Chinese imports",
       "published_at": "Wed, 09 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/ineos-warns-eu-carbon-rules-threaten-european-manufacturing-32958",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/regulatory/india-recommends-anti-dumping-duties-on-chinese-rubber-chemicals-32957",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_996621",
+      "id": "rss_213820",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_419182",
+      "id": "rss_444156",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_825801",
+      "id": "rss_016792",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_955046",
+      "id": "rss_189814",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_955046",
+      "id": "rss_189814",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_585774",
+      "id": "rss_644278",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "INEOS warns EU carbon rules threaten European manufacturing",
-      "summary": "Nearly 200 chemical plant closures announced between 2022 and 2026, wiping out 38 million tonnes of annual production capacity",
+      "title": "India recommends anti-dumping duties on Chinese rubber chemicals",
+      "summary": "The recommended levies stand at US$ 358 per tonne for Chinese imports",
       "published_at": "Wed, 09 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/ineos-warns-eu-carbon-rules-threaten-european-manufacturing-32958",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/regulatory/india-recommends-anti-dumping-duties-on-chinese-rubber-chemicals-32957",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_751990",
+      "id": "rss_768443",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_172760",
+      "id": "rss_021237",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Knack Packaging Performs Bhoomi Poojan for New Gujarat Manufacturing Facility",
+      "summary": "Knack Packaging Limited performed the Bhoomi Poojan ceremony for its proposed new manufacturing facility at Borisana, Kadi, Mehsana, Gujarat, on December 2, 2026, marking a key milestone in its expansion plans. Dec 4, 2026 Knack Packaging is undertaking the facility as part of its strategic growth initiative to expand manufacturing...",
+      "published_at": "Fri, 04 Dec 2026 07:55:10",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/knack-packaging-performs/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_538046",
+      "id": "rss_950010",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_887280",
+      "id": "rss_601804",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_319661",
+      "id": "rss_276363",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_319661",
+      "id": "rss_276363",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_319661",
+      "id": "rss_276363",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_319661",
+      "id": "rss_276363",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_408196",
+      "id": "rss_653094",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_511791",
+      "id": "rss_864553",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_590291",
+      "id": "rss_884672",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_600000",
+      "id": "rss_879287",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_077984",
+      "id": "rss_366307",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_077984",
+      "id": "rss_366307",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_088264",
+      "id": "rss_351520",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_451668",
+      "id": "rss_654732",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_419916",
+      "id": "rss_700380",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_451668",
+      "id": "rss_654732",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_451668",
+      "id": "rss_654732",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_451668",
+      "id": "rss_654732",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_451668",
+      "id": "rss_654732",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_357560",
+      "id": "rss_476425",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_252416",
+      "id": "rss_823966",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_132691",
+      "id": "rss_473858",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Big Pharma warns of impact from proposed US curbs on China biotech deals",
-      "summary": "The US Treasury in October proposed making biotechnology subject to national-security-based investment curbs, with final rules due by March.",
-      "published_at": "Wed, 09 Dec 2026 12:09:05",
+      "title": "Rising pollution lifts sales of respiratory medicines",
+      "summary": "According to the monthly sales tracker PharmaTrac, in November respiratory drug sales stood at Rs 1,956 crore, compared to Rs 1,864 crore a year earlier, and Rs 1,860 crore in October this year.",
+      "published_at": "Thu, 10 Dec 2026 07:31:54",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/big-pharma-warns-of-impact-from-proposed-us-curbs-on-china-biotech-deals/136582933",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/financial-performance/rising-pollution-lifts-sales-of-respiratory-medicines/136608825",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_674500",
+      "id": "rss_791840",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_088295",
+      "id": "rss_230530",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_088295",
+      "id": "rss_230530",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_088295",
+      "id": "rss_230530",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_018133",
+      "id": "rss_203378",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC - ANI News",
-      "summary": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC &nbsp;&nbsp; ANI News",
-      "published_at": "Wed, 22 Jul 2026 07:00:00",
+      "title": "India’s Jewelry Exports Surge 34% in October - JCK",
+      "summary": "India’s Jewelry Exports Surge 34% in October &nbsp;&nbsp; JCK",
+      "published_at": "Mon, 16 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVBrR3lWdVhlNWtKMUJ0TFB3SDNpRWc3dGxIenpLQXZZQjV2d1FNSXdNeVlxNzdSVWE1OTN3dFNGYUN6Q09WbkNMUFN0SUFZSktqU09sbWYzRklXLWl1ejg2YmYzSFJDTG9QdHRzeEdaMHRULUI3dVJVbGdIYTJPTmR6Q0lEdngyZjliVWdTeGJoSHhCc3hhZkd5WFI3YjM1RHRjNGItOGlWd080Qml6MENkbi10OFI3dlVxeTZnLXhyV25OUjdWRnZB0gHQAUFVX3lxTE93eU81SHluRTBKQUdhY0lBN2MwMldJWHZEcGxhSTUyZ3JBZV85c3F4NDM2eXNicjBDNUR5MUotMm1wbDlDZWt0WEVLclVmZTdlb3NQZ0RNTmZ4RVVVZE85UVAzWG9uLXNWRDlZYVBLbnVSWXN3ZXZYTno3SXhKbmY1NVdzb3VCR2pHaDJTNGF2ZUYtVDdpQWs2eG12b1IyVFhvUFJVX2JTX2tsYzhRTElaamVGVDhGaFRTNGNsQ19wN1Q5Qlpxa1Zhb0VaR3BsOGM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2cXFhNXhmMnNvZjdPZnM4bnpSREU0VGF3NTNxT2w5RzNVb2M1MUpRTHloTEZ2VVhDV3lFWHNsaHpicEFXcEUzUXFMVlJJem05TFBrVDNJQ2hma0pZYUtDVzhCSmR5SkNNREtFQjJNcEZQT3ZNWlJPdks3VFgzQQ?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_750051",
+      "id": "rss_087031",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_651903",
+      "id": "rss_889370",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_804790",
+      "id": "rss_215221",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_635260",
+      "id": "rss_174274",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Mehta Foundation launches Ireland-India PhD scholarship for medical research",
-      "summary": "The Bhupat and Jyoti Mehta Family Foundation, in partnership with Rinn Medical Devices, has launched a three-year Ireland-India doctoral scholarship programme. It will offer Indian PhD scholars international research placements and mentorship in medical-device innovation and healthcare technologies.",
-      "published_at": "Wed, 09 Dec 2026 15:44:38",
+      "title": "Telangana signs pact with New Zealand&#039;s Waikato University to explore Hyderabad campus",
+      "summary": "New Zealand&#039;s University of Waikato has signed a Letter of Intent with the Telangana government to explore an international branch campus in Hyderabad. The proposal could expand higher education and research partnerships, but will require further planning and regulatory approvals.",
+      "published_at": "Wed, 09 Dec 2026 16:31:53",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/mehta-foundation-launches-ireland-india-phd-scholarship-for-medical-research/136588429",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/telangana-signs-pact-with-new-zealands-waikato-university-to-explore-hyderabad-campus/136589641",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
