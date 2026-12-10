@@ -1,20 +1,20 @@
 {
-  "last_updated": "10-Dec-2026 08:03 IST",
+  "last_updated": "10-Dec-2026 22:47 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_271382",
+      "id": "rss_013526",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "US farm and ethanol groups urge Congress to approve year-round E15 sales before year-end",
-      "summary": "A coalition of 66 agricultural organisations, ethanol producers and fuel retailers in the US has urged congressional leaders to pass legislation allowing permanent, nationwide year-round sales of E15 fuel. In a letter dated December 8 and accessed by ChiniMandi, the coalition urged Senate Majority Leader John Thune, Senate Minority Leader Chuck Schumer, House Speaker Mike [&#8230;] Jose Kottanani",
-      "published_at": "Wed, 09 Dec 2026 12:09:15",
+      "title": "EIA weekly data: US ethanol production rises to 1.17 million b/d, but inventories fall 4.2%",
+      "summary": "US fuel ethanol production increased during the week ending December 4, 2026, while domestic inventories declined by 1.065 million barrels and exports rose, according to data released by the US Energy Information Administration (EIA) on December 9, accessed by ChiniMandi. Fuel ethanol production averaged 1.17 million barrels per day (b/d), up 28,000 b/d from 1.142 [&#8230;] Jose Kottanani",
+      "published_at": "Thu, 10 Dec 2026 06:24:40",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/us-farm-and-ethanol-groups-urge-congress-to-approve-year-round-e15-sales-before-year-end/",
+      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-ethanol-production-rises-to-1-17-million-b-d-but-inventories-fall-4-2/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_888192",
+      "id": "rss_786349",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Epson unveils next-gen digital textile printers at India ITME 2026",
-      "summary": "Live demonstrations highlight how digital printing is expanding creative possibilities and production flexibility in the textile industry. Epson is showcasing three advanced digital textile printing solutions at the 12th India International Textile Machinery Exhibition (India ITME) 2026, being held from December 4 to 9 at the India Expo Centre &#38; Mart, Greater Noida. Through live [...] The post Epson unveils next-",
-      "published_at": "Tue, 08 Dec 2026 10:20:28",
+      "title": "India targets global leadership in textile technology",
+      "summary": "Giriraj Singh urged global machinery manufacturers to invest in India at India ITME 2026. Union Textiles Minister Giriraj Singh recently visited the Bharat Tex 2027 pavilion at the India International Textile Machinery Exhibition (India ITME 2026), held at the India Expo Centre and Mart in Greater Noida. Addressing a CEO conclave, Singh highlighted India’s growing [...] The post India targets global leadership in tex",
+      "published_at": "Thu, 10 Dec 2026 07:10:16",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/epson-unveils-next-gen-digital-textile-printers-at-india-itme-2026/",
+      "source_url": "https://indiantextilejournal.com/india-targets-global-leadership-in-textile-technology/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_596617",
+      "id": "rss_690067",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_644278",
+      "id": "rss_351082",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India recommends anti-dumping duties on Chinese rubber chemicals",
-      "summary": "The recommended levies stand at US$ 358 per tonne for Chinese imports",
-      "published_at": "Wed, 09 Dec 2026 00:00:00",
+      "title": "BASF enters European cable tie market with new Ultramid A PA66 products",
+      "summary": "The company is positioning its new portfolio around reliable performance, processing efficiency and application-specific material solutions",
+      "published_at": "Thu, 10 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/regulatory/india-recommends-anti-dumping-duties-on-chinese-rubber-chemicals-32957",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/basf-enters-european-cable-tie-market-with-new-ultramid-a-pa66-products-32976",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_213820",
+      "id": "rss_609831",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 9.12.2026",
+      "title": "EXPORT OF CASTOR OIL 2023 to 2025 (JAN-DEC) AND JAN-NOV 2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Wed, 09 Dec 2026 05:59:11",
+      "published_at": "Thu, 10 Dec 2026 04:31:00",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-9-12-2026/",
+      "source_url": "https://seaofindia.com/export-of-castor-oil-2022-23-to-2024-25-april-march-and-april-2025/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_444156",
+      "id": "rss_162431",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_016792",
+      "id": "rss_408435",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_189814",
+      "id": "rss_829056",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_189814",
+      "id": "rss_829056",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_644278",
+      "id": "rss_351082",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India recommends anti-dumping duties on Chinese rubber chemicals",
-      "summary": "The recommended levies stand at US$ 358 per tonne for Chinese imports",
-      "published_at": "Wed, 09 Dec 2026 00:00:00",
+      "title": "BASF enters European cable tie market with new Ultramid A PA66 products",
+      "summary": "The company is positioning its new portfolio around reliable performance, processing efficiency and application-specific material solutions",
+      "published_at": "Thu, 10 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/regulatory/india-recommends-anti-dumping-duties-on-chinese-rubber-chemicals-32957",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/basf-enters-european-cable-tie-market-with-new-ultramid-a-pa66-products-32976",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_768443",
+      "id": "rss_356873",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_021237",
+      "id": "rss_263412",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Knack Packaging Performs Bhoomi Poojan for New Gujarat Manufacturing Facility",
-      "summary": "Knack Packaging Limited performed the Bhoomi Poojan ceremony for its proposed new manufacturing facility at Borisana, Kadi, Mehsana, Gujarat, on December 2, 2026, marking a key milestone in its expansion plans. Dec 4, 2026 Knack Packaging is undertaking the facility as part of its strategic growth initiative to expand manufacturing...",
-      "published_at": "Fri, 04 Dec 2026 07:55:10",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/knack-packaging-performs/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_950010",
+      "id": "rss_818447",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_601804",
+      "id": "rss_044784",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How Far Can Copper Extend To Go Into AI Data Centres?",
-      "summary": "Can copper cables support faster AI data centre connections over longer distances without adding cable bulk? A new design extends reach and simplifies deployment. Marvell Technology has developed a range of active electrical cables (AECs) designed to support high-speed connections in AI data centres and hyperscale infrastructure. The 800G and 1.6T cables combine the company’s [&#8230;]",
-      "published_at": "Wed, 09 Dec 2026 08:17:52",
+      "title": "Reducing Noise In Quantum Computers Without Measuring Qubits",
+      "summary": "A new approach uses multiple copies of a quantum state to reduce noise and improve the reliability of quantum computers. MIT researchers have developed a new technique, Quantum Processing Amplifier (QPA), which uses the common information across multiple copies to reduce noise and improve the quality of the quantum state. It is similar to overlaying [&#8230;]",
+      "published_at": "Thu, 10 Dec 2026 08:25:36",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/how-far-can-copper-extend-to-go-into-ai-data-centres",
+      "source_url": "https://www.electronicsforu.com/news/reducing-noise-in-quantum-computers-without-measuring-qubits",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_276363",
+      "id": "rss_186987",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_276363",
+      "id": "rss_186987",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_276363",
+      "id": "rss_186987",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_276363",
+      "id": "rss_186987",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_653094",
+      "id": "rss_375436",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "NGT directs Odisha to protect all wetlands, water bodies regardless of size",
-      "summary": "The tribunal also ordered divisional monitoring committees under revenue commissioners, groundwater conservation measures, and strict action against dumping of solid waste and discharge of untreated sewage into ponds.",
-      "published_at": "Wed, 02 Dec 2026 13:55:34",
+      "title": "33 Yadgir villages face drinking water shortage, 95 more at risk",
+      "summary": "To manage the crisis, officials are operating 44 borewells in the worst-hit villages and 118 in vulnerable villages on a rotational basis. They have also been directed to hire private borewells wherever required to ensure drinking water reaches residents.",
+      "published_at": "Mon, 07 Dec 2026 17:42:37",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/ngt-directs-odisha-to-protect-all-wetlands-water-bodies-regardless-of-size/136364592",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/33-yadgir-villages-face-drinking-water-shortage-95-more-at-risk/136521112",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_864553",
+      "id": "rss_082463",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SYSTRA secures Detailed Design Consultancy contract from GMRC for the 15.24 km Ahmedabad Metro Phase-3C1 corridor",
-      "summary": "SYSTRA has secured the Detailed Design Consultancy (DDC) contract from Gujarat Metro Rail Corporation (GMRC) Limited for Ahmedabad&#8230; The post SYSTRA secures Detailed Design Consultancy contract from GMRC for the 15.24 km Ahmedabad Metro Phase-3C1 corridor appeared first on Rail Analysis India .",
-      "published_at": "Tue, 08 Dec 2026 10:56:20",
+      "title": "Chennai Metro Phase-2: CMRL achieves major milestone as final I girder casting completed for Corridor-5",
+      "summary": "CMRL has achieved a significant construction milestone with the completion of the final I Girder casting for the&#8230; The post Chennai Metro Phase-2: CMRL achieves major milestone as final I girder casting completed for Corridor-5 appeared first on Rail Analysis India .",
+      "published_at": "Thu, 10 Dec 2026 06:12:41",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/systra-secures-detailed-design-consultancy-contract-from-gmrc-for-the-15-24-km-ahmedabad-metro-phase-3c1-corridor/",
+      "source_url": "https://railanalysis.in/metro/chennai-metro-phase-2-cmrl-achieves-major-milestone-as-final-i-girder-casting-completed-for-corridor-5/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_879287",
+      "id": "rss_299136",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_366307",
+      "id": "rss_505874",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ICD Malur handles first unaccompanied baggage customs clearance",
-      "summary": "In a first for Karnataka's Inland Container Depot (ICD) Malur, an unaccompanied baggage consignment comprising household goods completed customs clearance on 3 December 2026, facilitated by international relocation company Globe Moving. The milestone involved coordination between Globe Moving, Customs authorities and Adani Ports. The company said the consignment presented procedural and operational challenges as it w",
-      "published_at": "Wed, 09 Dec 2026 16:37:36",
+      "title": "Eric Lamare on Etihad Cargo’s network expansion, specialised cargo and AI-driven demand",
+      "summary": "How is Etihad Cargo strengthening its global network and positioning its business to capture emerging cargo opportunities across Europe and the Americas? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speaks with Eric Lamare, Regional General Manager, Europe &amp; Americas at Etihad Cargo. Lamare discusses how increased passenger fre",
+      "published_at": "Thu, 10 Dec 2026 17:39:54",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/icd-malur-handles-first-unaccompanied-baggage-customs-clearance-12880743",
+      "source_url": "https://www.itln.in/videos/eric-lamare-on-etihad-cargos-network-expansion-specialised-cargo-and-ai-driven-demand-12896034",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_366307",
+      "id": "rss_505874",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ICD Malur handles first unaccompanied baggage customs clearance",
-      "summary": "In a first for Karnataka's Inland Container Depot (ICD) Malur, an unaccompanied baggage consignment comprising household goods completed customs clearance on 3 December 2026, facilitated by international relocation company Globe Moving. The milestone involved coordination between Globe Moving, Customs authorities and Adani Ports. The company said the consignment presented procedural and operational challenges as it w",
-      "published_at": "Wed, 09 Dec 2026 16:37:36",
+      "title": "Eric Lamare on Etihad Cargo’s network expansion, specialised cargo and AI-driven demand",
+      "summary": "How is Etihad Cargo strengthening its global network and positioning its business to capture emerging cargo opportunities across Europe and the Americas? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speaks with Eric Lamare, Regional General Manager, Europe &amp; Americas at Etihad Cargo. Lamare discusses how increased passenger fre",
+      "published_at": "Thu, 10 Dec 2026 17:39:54",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/icd-malur-handles-first-unaccompanied-baggage-customs-clearance-12880743",
+      "source_url": "https://www.itln.in/videos/eric-lamare-on-etihad-cargos-network-expansion-specialised-cargo-and-ai-driven-demand-12896034",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_351520",
+      "id": "rss_272552",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "More airports, fewer wings: Inside India’s aviation squeeze amid SpiceJet crisis",
-      "summary": "Even as India more than doubled its airports to 166 since 2014, most of the domestic flyers are now left with just IndiGo and Tata Group-run airlines.",
-      "published_at": "Wed, 09 Dec 2026 15:47:26",
+      "title": "SpiceJet extends flight cancellations till December 17 amid deepening crisis: Sources",
+      "summary": "Crisis-hit SpiceJet has extended the cancellation of its scheduled flights until December 17. The airline previously suspended services from December 5 to 10 and is now only operating chartered flights.",
+      "published_at": "Thu, 10 Dec 2026 14:56:08",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/more-airports-fewer-wings-inside-indias-aviation-squeeze-amid-spicejet-crisis/freeform/136554315/",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-extends-flight-cancellations-till-december-17-amid-deepening-crisis-sources/136617399",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_654732",
+      "id": "rss_725306",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published_at": "09 Dec, 2026 +0530",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
+      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published_at": "10 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_700380",
+      "id": "rss_847530",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_654732",
+      "id": "rss_725306",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published_at": "09 Dec, 2026 +0530",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
+      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published_at": "10 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_654732",
+      "id": "rss_725306",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published_at": "09 Dec, 2026 +0530",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
+      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published_at": "10 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_654732",
+      "id": "rss_725306",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published_at": "09 Dec, 2026 +0530",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
+      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published_at": "10 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_654732",
+      "id": "rss_725306",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "summary": "Appeal No. 7176 of 2026 filed by Amit Jain",
-      "published_at": "09 Dec, 2026 +0530",
+      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
+      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
+      "published_at": "10 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_476425",
+      "id": "rss_298847",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_823966",
+      "id": "rss_104690",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Mehsana (Gujarat) by Bhavnagar Grahak Suraksha Mandal",
-      "summary": "Consumer Awareness Program at Mehsana (Gujarat) by Bhavnagar Grahak Suraksha Mandal nitinkumar Wed, 12/09/2026 - 14:51 Date Wed, 12/23/2026 - 12:00 District Mehsana Division Consumer Affairs Date &amp; Time Wed, 12/23/2026 - 10:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Mrs. Minu Choksi Contact person Email bgsms82@gmail.com Event Category COP By TRAI Venue Details V.N.S.B. Ltd. (",
-      "published_at": "Wed, 09 Dec 2026 09:21:45",
+      "title": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
+      "summary": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute nitinkumar Thu, 12/10/2026 - 17:00 Date Fri, 12/18/2026 - 12:00 District Kheri Division Consumer Affairs Date &amp; Time Fri, 12/18/2026 - 10:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Shalini Singh Contact person Email cdiupgov@gmail.com Event Category COP By TRAI Venue Details Block Nakha, Dist ",
+      "published_at": "Thu, 10 Dec 2026 11:30:36",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mehsana-gujarat-bhavnagar-grahak-suraksha-mandal-0",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_473858",
+      "id": "rss_677936",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Rising pollution lifts sales of respiratory medicines",
-      "summary": "According to the monthly sales tracker PharmaTrac, in November respiratory drug sales stood at Rs 1,956 crore, compared to Rs 1,864 crore a year earlier, and Rs 1,860 crore in October this year.",
-      "published_at": "Thu, 10 Dec 2026 07:31:54",
+      "title": "Biotech breakout and India’s quest for discovery dividends",
+      "summary": "With leading industry voices, apex regulator and policy experts, the second edition of ETPharma’s Biotech Leadership Symposium is set to explore ideas, opportunities and the key challenges that will shape the industry’s next chapter of leadership.",
+      "published_at": "Thu, 10 Dec 2026 18:38:05",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/financial-performance/rising-pollution-lifts-sales-of-respiratory-medicines/136608825",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/biotech-breakout-and-indias-quest-for-discovery-dividends/136608880",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_791840",
+      "id": "rss_507656",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_230530",
+      "id": "rss_889126",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_230530",
+      "id": "rss_889126",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_230530",
+      "id": "rss_889126",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_203378",
+      "id": "rss_773985",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India’s Jewelry Exports Surge 34% in October - JCK",
-      "summary": "India’s Jewelry Exports Surge 34% in October &nbsp;&nbsp; JCK",
-      "published_at": "Mon, 16 Nov 2026 08:00:00",
+      "title": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC - ANI News",
+      "summary": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC &nbsp;&nbsp; ANI News",
+      "published_at": "Wed, 22 Jul 2026 07:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2cXFhNXhmMnNvZjdPZnM4bnpSREU0VGF3NTNxT2w5RzNVb2M1MUpRTHloTEZ2VVhDV3lFWHNsaHpicEFXcEUzUXFMVlJJem05TFBrVDNJQ2hma0pZYUtDVzhCSmR5SkNNREtFQjJNcEZQT3ZNWlJPdks3VFgzQQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVBrR3lWdVhlNWtKMUJ0TFB3SDNpRWc3dGxIenpLQXZZQjV2d1FNSXdNeVlxNzdSVWE1OTN3dFNGYUN6Q09WbkNMUFN0SUFZSktqU09sbWYzRklXLWl1ejg2YmYzSFJDTG9QdHRzeEdaMHRULUI3dVJVbGdIYTJPTmR6Q0lEdngyZjliVWdTeGJoSHhCc3hhZkd5WFI3YjM1RHRjNGItOGlWd080Qml6MENkbi10OFI3dlVxeTZnLXhyV25OUjdWRnZB0gHQAUFVX3lxTE93eU81SHluRTBKQUdhY0lBN2MwMldJWHZEcGxhSTUyZ3JBZV85c3F4NDM2eXNicjBDNUR5MUotMm1wbDlDZWt0WEVLclVmZTdlb3NQZ0RNTmZ4RVVVZE85UVAzWG9uLXNWRDlZYVBLbnVSWXN3ZXZYTno3SXhKbmY1NVdzb3VCR2pHaDJTNGF2ZUYtVDdpQWs2eG12b1IyVFhvUFJVX2JTX2tsYzhRTElaamVGVDhGaFRTNGNsQ19wN1Q5Qlpxa1Zhb0VaR3BsOGM?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_087031",
+      "id": "rss_673529",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_889370",
+      "id": "rss_533859",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "H&amp;M’s India Bet: Can ‘Fashion for the Many’ Become a Global Advantage?",
-      "summary": "BE Interview with John Ehrnst, Global CMO, H&amp;M.",
-      "published_at": "Wed, 09 Dec 2026 08:31:02",
+      "title": "Prestige wants to move beyond its &#039;mom&#039;s brand&#039; image",
+      "summary": "The brand is going bolder on digital, which now takes more than half of its marketing spend, while staying measured on mass media to keep its loyalists. MD and CEO Venkatesh Vijayaraghavan tells ET BrandEquity how this mix, along with design-led launches, is meant to win over a younger generation and get growth back on track.",
+      "published_at": "Thu, 10 Dec 2026 08:41:07",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/hms-india-bet-can-fashion-for-the-many-become-a-global-advantage/136578211",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/prestige-wants-to-move-beyond-its-moms-brand-image/136602523",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_215221",
+      "id": "rss_535789",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_174274",
+      "id": "rss_960220",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Telangana signs pact with New Zealand&#039;s Waikato University to explore Hyderabad campus",
-      "summary": "New Zealand&#039;s University of Waikato has signed a Letter of Intent with the Telangana government to explore an international branch campus in Hyderabad. The proposal could expand higher education and research partnerships, but will require further planning and regulatory approvals.",
-      "published_at": "Wed, 09 Dec 2026 16:31:53",
+      "title": "IIM Bangalore&#039;s new centre to study healthcare economics; focus on affordability, access and quality",
+      "summary": "The Indian Institute of Management Bangalore has launched the Centre for Health Economics and Policy to inform and improve healthcare choices. By addressing issues such as affordability, accessibility, financing, and quality, this centre seeks to bring together healthcare providers and policymakers for collaborative research.",
+      "published_at": "Thu, 10 Dec 2026 20:04:46",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/telangana-signs-pact-with-new-zealands-waikato-university-to-explore-hyderabad-campus/136589641",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/iim-bangalores-new-centre-to-study-healthcare-economics-focus-on-affordability-access-and-quality/136627307",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
