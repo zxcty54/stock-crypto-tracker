@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 09:29:00 IST",
+  "timestamp": "2026-12-10 09:31:55 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": "Major Ports Traffic from November 2026",
@@ -19,13 +19,19 @@
     "ppac_petroleum_icr": {
       "title": " Industry Consumption Report",
       "pdf_url": "https://ppac.gov.in/download.php?file=menu/1795436709_ICR_Oct26.pdf",
-      "local_path": null
+      "local_path": "downloaded_macro_pdfs/PPAC_Petroleum_Consumption_Latest.pdf"
     },
     "netc_fastag": {
       "title": "NETC FASTag Monthly Product Statistics",
-      "csv_path": null,
-      "total_records": 0,
-      "latest_monthly_metrics": {}
+      "csv_path": "netc_fastag_monthly_3years.csv",
+      "total_records": 9,
+      "latest_monthly_metrics": {
+        "month": "December-2026",
+        "volume_million": 1828.08,
+        "volume_crore": 182.81,
+        "amount_inr_crore": 261.15,
+        "ticket_size_inr": 1.43
+      }
     }
   }
 }
