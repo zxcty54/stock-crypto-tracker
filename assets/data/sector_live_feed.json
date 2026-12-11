@@ -1,20 +1,20 @@
 {
-  "last_updated": "10-Dec-2026 22:47 IST",
+  "last_updated": "11-Dec-2026 10:57 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_013526",
+      "id": "rss_290106",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "EIA weekly data: US ethanol production rises to 1.17 million b/d, but inventories fall 4.2%",
-      "summary": "US fuel ethanol production increased during the week ending December 4, 2026, while domestic inventories declined by 1.065 million barrels and exports rose, according to data released by the US Energy Information Administration (EIA) on December 9, accessed by ChiniMandi. Fuel ethanol production averaged 1.17 million barrels per day (b/d), up 28,000 b/d from 1.142 [&#8230;] Jose Kottanani",
-      "published_at": "Thu, 10 Dec 2026 06:24:40",
+      "title": "Brazil explores ethanol supplies to European shipping market through Santos Port",
+      "summary": "Brazil is exploring opportunities to supply ethanol to the European shipping market, with the issue discussed at the Brazil–Norway Dialogue on Biofuels for Shipping held in Oslo, Norway, reported Ship And Bunker. Beto Mendes, Director of Operations at the Santos Port Authority (APS), represented the Port of Santos at the meeting, organised at the Brazilian [&#8230;] ChiniMandi",
+      "published_at": "Thu, 10 Dec 2026 07:49:38",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-ethanol-production-rises-to-1-17-million-b-d-but-inventories-fall-4-2/",
+      "source_url": "https://www.chinimandi.com/brazil-explores-ethanol-supplies-to-european-shipping-market-through-santos-port/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_786349",
+      "id": "rss_353133",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India targets global leadership in textile technology",
-      "summary": "Giriraj Singh urged global machinery manufacturers to invest in India at India ITME 2026. Union Textiles Minister Giriraj Singh recently visited the Bharat Tex 2027 pavilion at the India International Textile Machinery Exhibition (India ITME 2026), held at the India Expo Centre and Mart in Greater Noida. Addressing a CEO conclave, Singh highlighted India’s growing [...] The post India targets global leadership in tex",
-      "published_at": "Thu, 10 Dec 2026 07:10:16",
+      "title": "PM Modi inaugurates Welspun’s new home textile unit in Kutch",
+      "summary": "The manufacturing facility is expected to generate over 5,000 direct jobs. Prime Minister Narendra Modi recently inaugurated Welspun’s new home textile manufacturing unit in Kutch, Gujarat, through video conferencing. The project is expected to generate direct employment for over 5,000 people while supporting cotton farmers and allied industries. The expansion is expected to strengthen Welspun’s [...] The post PM Mod",
+      "published_at": "Thu, 10 Dec 2026 09:26:47",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/india-targets-global-leadership-in-textile-technology/",
+      "source_url": "https://indiantextilejournal.com/pm-modi-inaugurates-welspuns-new-home-textile-unit-in-kutch/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_690067",
+      "id": "rss_087253",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_351082",
+      "id": "rss_426899",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "BASF enters European cable tie market with new Ultramid A PA66 products",
-      "summary": "The company is positioning its new portfolio around reliable performance, processing efficiency and application-specific material solutions",
-      "published_at": "Thu, 10 Dec 2026 00:00:00",
+      "title": "Praj Industries & JK India eAgriTech join hands to set up 100-tonne-per-day compressed biogas plants",
+      "summary": "Praj will serve as the technology partner, providing its proprietary RenGas technology and undertaking engineering, procurement and construction (EPC) of the facilities",
+      "published_at": "Fri, 11 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/basf-enters-european-cable-tie-market-with-new-ultramid-a-pa66-products-32976",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/praj-industries-jk-india-eagritech-join-hands-to-set-up-100-tonne-per-day-compressed-biogas-plants-32991",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_609831",
+      "id": "rss_866304",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_162431",
+      "id": "rss_362652",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_408435",
+      "id": "rss_166150",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_829056",
+      "id": "rss_965662",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_351082",
+      "id": "rss_426899",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "BASF enters European cable tie market with new Ultramid A PA66 products",
-      "summary": "The company is positioning its new portfolio around reliable performance, processing efficiency and application-specific material solutions",
-      "published_at": "Thu, 10 Dec 2026 00:00:00",
+      "title": "Praj Industries & JK India eAgriTech join hands to set up 100-tonne-per-day compressed biogas plants",
+      "summary": "Praj will serve as the technology partner, providing its proprietary RenGas technology and undertaking engineering, procurement and construction (EPC) of the facilities",
+      "published_at": "Fri, 11 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/basf-enters-european-cable-tie-market-with-new-ultramid-a-pa66-products-32976",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/praj-industries-jk-india-eagritech-join-hands-to-set-up-100-tonne-per-day-compressed-biogas-plants-32991",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_356873",
+      "id": "rss_420125",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_263412",
+      "id": "rss_217948",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Knack Packaging Performs Bhoomi Poojan for New Gujarat Manufacturing Facility",
+      "summary": "Knack Packaging Limited performed the Bhoomi Poojan ceremony for its proposed new manufacturing facility at Borisana, Kadi, Mehsana, Gujarat, on December 2, 2026, marking a key milestone in its expansion plans. Dec 4, 2026 Knack Packaging is undertaking the facility as part of its strategic growth initiative to expand manufacturing...",
+      "published_at": "Fri, 04 Dec 2026 07:55:10",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/knack-packaging-performs/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_818447",
+      "id": "rss_165982",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_044784",
+      "id": "rss_713237",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_186987",
+      "id": "rss_347831",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_186987",
+      "id": "rss_347831",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_186987",
+      "id": "rss_347831",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_186987",
+      "id": "rss_347831",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_375436",
+      "id": "rss_138136",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_082463",
+      "id": "rss_513891",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_884672",
+      "id": "rss_842775",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Rajnath Singh Woos Global Investors to Make India Defence Manufacturing Hub at Raksha Expo in Hyderabad",
-      "summary": "Defence Minister Rajnath Singh has called on global investors and defence manufacturers to partner with India in its ambition to emerge as a global defence manufacturing hub, emphasising co-creation, co-development, technology sharing and long-term industrial partnerships. Addressing the Invest Telangana Global Summit 2026 and the maiden Raksha Expo at Future City, Hyderabad, on Monday, Singh [&#8230;] The post Rajna",
-      "published_at": "Mon, 07 Dec 2026 18:06:09",
+      "title": "India Trains 600 Nigerian Soldiers in Landmark Defence Engagement as New Delhi Expands Outreach to African Nations",
+      "summary": "India has taken another significant step in expanding its defence engagement with Africa, completing specialised mountain warfare training for 600 Nigerian Army personnel. This is the largest customised military training programme the Indian Army has conducted for the armed forces of a single foreign country. This reflects the growing strategic relationship between New Delhi and [&#8230;] The post India Trains 600 Ni",
+      "published_at": "Thu, 10 Dec 2026 09:33:00",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/rajnath-singh-woos-global-investors-to-make-india-defence-manufacturing-hub-at-raksha-expo-in-hyderabad/",
+      "source_url": "https://bharatshakti.in/india-trains-600-nigerian-soldiers-in-landmark-defence-engagement-as-new-delhi-expands-outreach-to-african-nations/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_299136",
+      "id": "rss_045052",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_505874",
+      "id": "rss_339191",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Eric Lamare on Etihad Cargo’s network expansion, specialised cargo and AI-driven demand",
-      "summary": "How is Etihad Cargo strengthening its global network and positioning its business to capture emerging cargo opportunities across Europe and the Americas? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speaks with Eric Lamare, Regional General Manager, Europe &amp; Americas at Etihad Cargo. Lamare discusses how increased passenger fre",
-      "published_at": "Thu, 10 Dec 2026 17:39:54",
+      "title": "Flipkart starts operations at Adani's Kochi logistics park",
+      "summary": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses and expand its capacity. The development is part of Adani's efforts to strengthen Kochi's logistics ecosystem through modern and scalable infrastructure, while ",
+      "published_at": "Thu, 10 Dec 2026 19:47:24",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/videos/eric-lamare-on-etihad-cargos-network-expansion-specialised-cargo-and-ai-driven-demand-12896034",
+      "source_url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_505874",
+      "id": "rss_339191",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Eric Lamare on Etihad Cargo’s network expansion, specialised cargo and AI-driven demand",
-      "summary": "How is Etihad Cargo strengthening its global network and positioning its business to capture emerging cargo opportunities across Europe and the Americas? In this episode of Conversations, recorded at the TIACA Air Cargo Forum 2026 in Miami, Rajarshi Chatterjee of STAT Publishing Group speaks with Eric Lamare, Regional General Manager, Europe &amp; Americas at Etihad Cargo. Lamare discusses how increased passenger fre",
-      "published_at": "Thu, 10 Dec 2026 17:39:54",
+      "title": "Flipkart starts operations at Adani's Kochi logistics park",
+      "summary": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses and expand its capacity. The development is part of Adani's efforts to strengthen Kochi's logistics ecosystem through modern and scalable infrastructure, while ",
+      "published_at": "Thu, 10 Dec 2026 19:47:24",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/videos/eric-lamare-on-etihad-cargos-network-expansion-specialised-cargo-and-ai-driven-demand-12896034",
+      "source_url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_272552",
+      "id": "rss_054416",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_725306",
+      "id": "rss_405269",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_847530",
+      "id": "rss_762337",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
-      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
-      "published_at": "Tue, 21 Jul 2026 07:00:00",
+      "title": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN - Business Standard",
+      "summary": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN &nbsp;&nbsp; Business Standard",
+      "published_at": "Tue, 01 Sep 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYXZXdGhPOGVtSHlMbkpKUldKOU1sX01MSHR0ZnVCdGZyN05PM29YWk9qbW82TlFGcmJHNUxha041M2FKN0Jmbm5KMjdEU1U0NzludnJweE9WVWlPczYzdEZJRGQ5ZDZYSjE0T1FHMUp2bE5YMWxWZm94aUpTWGZ3dGU3LTNPdWhBa0k5ZlZpNENGNzVhcFN2dUlCVHJvQTdWdFY5dGl3anYzRHZpRmE4LVRiWUdKb2JsajBvZXMtczRXOS1fcGcwSXBTLUtMLTlnNnVBbjJZWEnSAd4BQVVfeXFMTWVndTNmamcwOGZpVll4OExBUEtLOVJJRVd2Y0ZHWEhsM0tPTUU3UTRCaFlyM3Zub0huZGltXzA1TUh6bmVvWXYtcGxPT1lxQVUyWk1mQVphUXdFcTRYelJUT3Y1d0FrRU5hSml1dEUwblJtWUkyM1pXN2pNdGtsR0xkeDlUQlpTamZCV0pDcTlJU1A2OXBSanJmSnd2VGNDUHlBZThZSEtTLWQ4LWJsWlZtcGJiektrV09PU1FQQW5RRk92bi1vQ3dJM0tTQVJRMHZxYm5CMG12dERDVHR3?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_725306",
+      "id": "rss_405269",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_725306",
+      "id": "rss_405269",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_725306",
+      "id": "rss_405269",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_725306",
+      "id": "rss_405269",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_298847",
+      "id": "rss_020659",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_104690",
+      "id": "rss_977517",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_677936",
+      "id": "rss_022308",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Biotech breakout and India’s quest for discovery dividends",
-      "summary": "With leading industry voices, apex regulator and policy experts, the second edition of ETPharma’s Biotech Leadership Symposium is set to explore ideas, opportunities and the key challenges that will shape the industry’s next chapter of leadership.",
-      "published_at": "Thu, 10 Dec 2026 18:38:05",
+      "title": "Zydus sets sights on J&amp;J&#039;s psoriasis stronghold with Tremfya biosimilar",
+      "summary": "The Ahmedabad-based drugmaker has struck an exclusive in-licensing pact with Polpharma Biologics for a proposed biosimilar of Johnson &amp; Johnson’s blockbuster psoriasis therapy Tremfya, which racked over $6 billion over the last three quarters. The novel biologic’s compound patent will expire in 2031.",
+      "published_at": "Thu, 10 Dec 2026 19:46:35",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/biotech-breakout-and-indias-quest-for-discovery-dividends/136608880",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/zydus-sets-sights-on-jjs-psoriasis-stronghold-with-tremfya-biosimilar/136608879",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_507656",
+      "id": "rss_398056",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_889126",
+      "id": "rss_075976",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_889126",
+      "id": "rss_075976",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_889126",
+      "id": "rss_075976",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_773985",
+      "id": "rss_212455",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_673529",
+      "id": "rss_387826",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_533859",
+      "id": "rss_732475",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Prestige wants to move beyond its &#039;mom&#039;s brand&#039; image",
-      "summary": "The brand is going bolder on digital, which now takes more than half of its marketing spend, while staying measured on mass media to keep its loyalists. MD and CEO Venkatesh Vijayaraghavan tells ET BrandEquity how this mix, along with design-led launches, is meant to win over a younger generation and get growth back on track.",
-      "published_at": "Thu, 10 Dec 2026 08:41:07",
+      "title": "“Not just a power backup brand, we want to be a solar-first brand”: Luminous’ Vivek Abrol",
+      "summary": "As solar adoption gathers momentum in India, Luminous is looking to leverage its legacy in power backup and become the country’s leading residential solar brand in the next five years, banking on intelligent technology, an integrated distribution and service ecosystem, and stronger consumer engagement to scale its presence across markets. Vivek Abrol, managing director and CEO, Luminous Power Technologies, and Neelim",
+      "published_at": "Fri, 11 Dec 2026 08:22:41",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/prestige-wants-to-move-beyond-its-moms-brand-image/136602523",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/not-just-a-power-backup-brand-we-want-to-be-a-solar-first-brand-luminous-vivek-abrol/136641069",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_535789",
+      "id": "rss_693821",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
