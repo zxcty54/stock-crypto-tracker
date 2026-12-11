@@ -1,5 +1,5 @@
 {
-  "last_updated": "11-Dec-2026 10:57 IST",
+  "last_updated": "12-Dec-2026 00:10 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_353133",
+      "id": "rss_110883",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "PM Modi inaugurates Welspun’s new home textile unit in Kutch",
-      "summary": "The manufacturing facility is expected to generate over 5,000 direct jobs. Prime Minister Narendra Modi recently inaugurated Welspun’s new home textile manufacturing unit in Kutch, Gujarat, through video conferencing. The project is expected to generate direct employment for over 5,000 people while supporting cotton farmers and allied industries. The expansion is expected to strengthen Welspun’s [...] The post PM Mod",
-      "published_at": "Thu, 10 Dec 2026 09:26:47",
+      "title": "SGS backs EIM as a data source for textile life cycle assessments",
+      "summary": "SGS’s technical endorsement strengthens EIM’s position as a standard for environmental impact measurement across the textile industry. SGS has issued an independent technical opinion on Environmental Impact Measurement (EIM), the environmental intelligence solution developed by Jeanologia. The endorsement further strengthens EIM’s position as a global standard for environmental impact measurement in the textile indus",
+      "published_at": "Fri, 11 Dec 2026 08:54:10",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/pm-modi-inaugurates-welspuns-new-home-textile-unit-in-kutch/",
+      "source_url": "https://indiantextilejournal.com/sgs-backs-eim-as-a-data-source-for-textile-life-cycle-assessments/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_087253",
+      "id": "rss_780709",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_426899",
+      "id": "rss_376329",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_866304",
+      "id": "rss_241968",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "EXPORT OF CASTOR OIL 2023 to 2025 (JAN-DEC) AND JAN-NOV 2026",
+      "title": "EXPORT OF CASTOR OIL 2023-24 to 2025-26 (APRIL-MARCH) AND APRIL – NOV 2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Thu, 10 Dec 2026 04:31:00",
+      "published_at": "Thu, 10 Dec 2026 04:50:00",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/export-of-castor-oil-2022-23-to-2024-25-april-march-and-april-2025/",
+      "source_url": "https://seaofindia.com/export-of-castor-oil-2019-to-2021-jan-dec-and-2022-jan/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_362652",
+      "id": "rss_764253",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_166150",
+      "id": "rss_134483",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_965662",
+      "id": "rss_411545",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_829056",
+      "id": "rss_411545",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_426899",
+      "id": "rss_376329",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_420125",
+      "id": "rss_213122",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_217948",
+      "id": "rss_524375",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Knack Packaging Performs Bhoomi Poojan for New Gujarat Manufacturing Facility",
-      "summary": "Knack Packaging Limited performed the Bhoomi Poojan ceremony for its proposed new manufacturing facility at Borisana, Kadi, Mehsana, Gujarat, on December 2, 2026, marking a key milestone in its expansion plans. Dec 4, 2026 Knack Packaging is undertaking the facility as part of its strategic growth initiative to expand manufacturing...",
-      "published_at": "Fri, 04 Dec 2026 07:55:10",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/knack-packaging-performs/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_165982",
+      "id": "rss_808546",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_713237",
+      "id": "rss_711142",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Reducing Noise In Quantum Computers Without Measuring Qubits",
-      "summary": "A new approach uses multiple copies of a quantum state to reduce noise and improve the reliability of quantum computers. MIT researchers have developed a new technique, Quantum Processing Amplifier (QPA), which uses the common information across multiple copies to reduce noise and improve the quality of the quantum state. It is similar to overlaying [&#8230;]",
-      "published_at": "Thu, 10 Dec 2026 08:25:36",
+      "title": "High-Voltage LXI Switches Simplify Automated Testing",
+      "summary": "New modular switching plug-ins support up to 2.5 kV AC or DC peak, offering configurable multiplexers and individually controlled switches for electrical safety and automotive testing systems. Pickering Interfaces has introduced two families of high-voltage LXI switching modules rated for up to 2.5 kV AC or DC peak. The new 65-231-2xx-HI multiplexer and 65-233-2xx-HI single-pole, [&#8230;]",
+      "published_at": "Fri, 11 Dec 2026 07:35:42",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/reducing-noise-in-quantum-computers-without-measuring-qubits",
+      "source_url": "https://www.electronicsforu.com/news/high-voltage-lxi-switches-simplify-automated-testing",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_347831",
+      "id": "rss_322700",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
-      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:01:36",
+      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_347831",
+      "id": "rss_322700",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
-      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:01:36",
+      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_347831",
+      "id": "rss_322700",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
-      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:01:36",
+      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_347831",
+      "id": "rss_322700",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Declaration of Selected Applicant for Round III under Category- II & III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gas",
-      "summary": "Declaration of Selected Applicant for Round III under Category- II &amp; III of the Financial Incentive Scheme for Promotion of Coal/Lignite Gasification Projects- Reg. admin Thu, 12/03/2026 - 17:31 Attachment File 03-12-2026b.pdf (96.16 KB) Date Thu, 12/03/2026 - 12:00 - Mon, 12/03/2035 - 12:00 Is What's New On",
-      "published_at": "Thu, 03 Dec 2026 12:01:36",
+      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
+      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 04 Dec 2026 11:40:26",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/declaration-selected-applicant-round-iii-under-category-ii-iii-financial-incentive-scheme-promotion",
+      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_138136",
+      "id": "rss_044233",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_842775",
+      "id": "rss_170962",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India Trains 600 Nigerian Soldiers in Landmark Defence Engagement as New Delhi Expands Outreach to African Nations",
-      "summary": "India has taken another significant step in expanding its defence engagement with Africa, completing specialised mountain warfare training for 600 Nigerian Army personnel. This is the largest customised military training programme the Indian Army has conducted for the armed forces of a single foreign country. This reflects the growing strategic relationship between New Delhi and [&#8230;] The post India Trains 600 Ni",
-      "published_at": "Thu, 10 Dec 2026 09:33:00",
+      "title": "India at the Centre of General Atomics’ Global Unmanned Systems Ambitions",
+      "summary": "India is emerging as an important strategic and industrial partner for General Atomics as the global defence landscape undergoes a major transformation. The US-based aerospace and defence company is expanding its engagement with Indian industry through partnerships in advanced manufacturing, artificial intelligence, semiconductors and unmanned systems. Its collaboration with Larsen &#38; Toubro for the 87 [&#8230;] T",
+      "published_at": "Fri, 11 Dec 2026 02:21:08",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/india-trains-600-nigerian-soldiers-in-landmark-defence-engagement-as-new-delhi-expands-outreach-to-african-nations/",
+      "source_url": "https://bharatshakti.in/india-at-the-centre-of-general-atomics-global-unmanned-systems-ambitions/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_045052",
+      "id": "rss_180782",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_339191",
+      "id": "rss_172443",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Flipkart starts operations at Adani's Kochi logistics park",
-      "summary": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses and expand its capacity. The development is part of Adani's efforts to strengthen Kochi's logistics ecosystem through modern and scalable infrastructure, while ",
-      "published_at": "Thu, 10 Dec 2026 19:47:24",
+      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
+      "summary": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Announced on 11 December 2026, the facility will become operational after receiving the required regulatory approvals. It adds 4,300 sq m to the existing domestic c",
+      "published_at": "Fri, 11 Dec 2026 16:44:23",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
+      "source_url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_339191",
+      "id": "rss_172443",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Flipkart starts operations at Adani's Kochi logistics park",
-      "summary": "Flipkart has commenced operations at Adani's Industrial and Logistics Park in Kochi, occupying approximately 200 thousand sq. ft. of logistics infrastructure. Another 1 million sq. ft. is currently under construction at the park to accommodate more businesses and expand its capacity. The development is part of Adani's efforts to strengthen Kochi's logistics ecosystem through modern and scalable infrastructure, while ",
-      "published_at": "Thu, 10 Dec 2026 19:47:24",
+      "title": "Hyderabad Airport expands domestic cargo capacity to 100,000 MT",
+      "summary": "GMR Hyderabad International Airport Limited (GHIAL) has completed a new dedicated domestic cargo terminal at Rajiv Gandhi International Airport (RGIA), increasing the airport's annual domestic cargo handling capacity by 150% to 100,000 metric tonnes (MT). Announced on 11 December 2026, the facility will become operational after receiving the required regulatory approvals. It adds 4,300 sq m to the existing domestic c",
+      "published_at": "Fri, 11 Dec 2026 16:44:23",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/flipkart-starts-operations-at-adanis-kochi-logistics-park-12896599",
+      "source_url": "https://www.itln.in/aviation/hyderabad-airport-expands-domestic-cargo-capacity-to-100000-mt-12899596",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_054416",
+      "id": "rss_010063",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SpiceJet extends flight cancellations till December 17 amid deepening crisis: Sources",
-      "summary": "Crisis-hit SpiceJet has extended the cancellation of its scheduled flights until December 17. The airline previously suspended services from December 5 to 10 and is now only operating chartered flights.",
-      "published_at": "Thu, 10 Dec 2026 14:56:08",
+      "title": "Air India Express steps up winter fog preparedness with operational measures",
+      "summary": "The airline has strengthened flight planning, weather monitoring and guest assistance measures to minimise disruptions during the winter fog season.",
+      "published_at": "Fri, 11 Dec 2026 16:29:08",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-extends-flight-cancellations-till-december-17-amid-deepening-crisis-sources/136617399",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/air-india-express-steps-up-winter-fog-preparedness-with-operational-measures/136652183",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_405269",
+      "id": "rss_219421",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
-      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
-      "published_at": "10 Dec, 2026 +0530",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "summary": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published_at": "11 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_762337",
+      "id": "rss_183403",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN - Business Standard",
-      "summary": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN &nbsp;&nbsp; Business Standard",
-      "published_at": "Tue, 01 Sep 2026 07:00:00",
+      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
+      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
+      "published_at": "Tue, 21 Jul 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYXZXdGhPOGVtSHlMbkpKUldKOU1sX01MSHR0ZnVCdGZyN05PM29YWk9qbW82TlFGcmJHNUxha041M2FKN0Jmbm5KMjdEU1U0NzludnJweE9WVWlPczYzdEZJRGQ5ZDZYSjE0T1FHMUp2bE5YMWxWZm94aUpTWGZ3dGU3LTNPdWhBa0k5ZlZpNENGNzVhcFN2dUlCVHJvQTdWdFY5dGl3anYzRHZpRmE4LVRiWUdKb2JsajBvZXMtczRXOS1fcGcwSXBTLUtMLTlnNnVBbjJZWEnSAd4BQVVfeXFMTWVndTNmamcwOGZpVll4OExBUEtLOVJJRVd2Y0ZHWEhsM0tPTUU3UTRCaFlyM3Zub0huZGltXzA1TUh6bmVvWXYtcGxPT1lxQVUyWk1mQVphUXdFcTRYelJUT3Y1d0FrRU5hSml1dEUwblJtWUkyM1pXN2pNdGtsR0xkeDlUQlpTamZCV0pDcTlJU1A2OXBSanJmSnd2VGNDUHlBZThZSEtTLWQ4LWJsWlZtcGJiektrV09PU1FQQW5RRk92bi1vQ3dJM0tTQVJRMHZxYm5CMG12dERDVHR3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_405269",
+      "id": "rss_219421",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
-      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
-      "published_at": "10 Dec, 2026 +0530",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "summary": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published_at": "11 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_405269",
+      "id": "rss_219421",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
-      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
-      "published_at": "10 Dec, 2026 +0530",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "summary": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published_at": "11 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_405269",
+      "id": "rss_219421",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
-      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
-      "published_at": "10 Dec, 2026 +0530",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "summary": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published_at": "11 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_405269",
+      "id": "rss_219421",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matte",
-      "summary": "Completion of Recovery Certificate No. 9318 of 2026 dated November 05, 2026 issued to Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.).",
-      "published_at": "10 Dec, 2026 +0530",
+      "title": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "summary": "Appeal No. 7184 of 2026 filed by Sahundala",
+      "published_at": "11 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_020659",
+      "id": "rss_211661",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_977517",
+      "id": "rss_641365",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
-      "summary": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute nitinkumar Thu, 12/10/2026 - 17:00 Date Fri, 12/18/2026 - 12:00 District Kheri Division Consumer Affairs Date &amp; Time Fri, 12/18/2026 - 10:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Shalini Singh Contact person Email cdiupgov@gmail.com Event Category COP By TRAI Venue Details Block Nakha, Dist ",
-      "published_at": "Thu, 10 Dec 2026 11:30:36",
+      "title": "Consumer Awareness Program at Nandyal (Andhra Pradesh) by P.S.S. Educational Development Society",
+      "summary": "Consumer Awareness Program at Nandyal (Andhra Pradesh) by P.S.S. Educational Development Society nitinkumar Fri, 12/11/2026 - 18:23 Date Sat, 12/26/2026 - 12:00 District Nandyal Division Consumer Affairs Date &amp; Time Sat, 12/26/2026 - 11:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Dr. Bathula sanjeevarayudupsseds123@gmail.com Contact person Email psseds123@gmail.com Event Catego",
+      "published_at": "Fri, 11 Dec 2026 12:53:34",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-nandyal-andhra-pradesh-pss-educational-development",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_022308",
+      "id": "rss_657438",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Zydus sets sights on J&amp;J&#039;s psoriasis stronghold with Tremfya biosimilar",
-      "summary": "The Ahmedabad-based drugmaker has struck an exclusive in-licensing pact with Polpharma Biologics for a proposed biosimilar of Johnson &amp; Johnson’s blockbuster psoriasis therapy Tremfya, which racked over $6 billion over the last three quarters. The novel biologic’s compound patent will expire in 2031.",
-      "published_at": "Thu, 10 Dec 2026 19:46:35",
+      "title": "Regulatory predictability key to India&#039;s biotech innovation ambitions: Industry leaders",
+      "summary": "Speaking at the ETPharma Biotech Leadership Symposium 2026, biotechnology and pharmaceutical leaders called for greater regulatory clarity, scientific capabilities, globally harmonised standards and proactive engagement between regulators and industry to accelerate India&#039;s transition from biosimilars to original innovation.",
+      "published_at": "Fri, 11 Dec 2026 23:35:50",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/zydus-sets-sights-on-jjs-psoriasis-stronghold-with-tremfya-biosimilar/136608879",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/regulatory-predictability-key-to-indias-biotech-innovation-ambitions-industry-leaders/136664688",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_398056",
+      "id": "rss_774264",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Meril launches Made-in-India Mizzo Orion robotic surgery system, targets wider hospital adoption",
-      "summary": "Updated On Dec 07, 2026 at 05:24 PM IST Set ETHealthworld as your preferred source on Google Share Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook",
-      "published_at": "Mon, 07 Dec 2026 17:23:43",
+      "title": "Healthium signs MoU with Manipal Institutions for medtech research and training",
+      "summary": "According to the medtech company, the partnership aims to bring together industry expertise and academic capabilities across research and development, education, training and skill development, to develop future talent pool.",
+      "published_at": "Fri, 11 Dec 2026 17:17:19",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-made-in-india-mizzo-orion-robotic-surgery-system-targets-wider-hospital-adoption/136528190",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthium-signs-mou-with-manipal-institutions-for-medtech-research-and-training/136654013",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_075976",
+      "id": "rss_662437",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_075976",
+      "id": "rss_662437",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_075976",
+      "id": "rss_662437",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_212455",
+      "id": "rss_530688",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC - ANI News",
-      "summary": "India's gem, jewellery exports rebound 26.5% in June on strong global demand: GJEPC &nbsp;&nbsp; ANI News",
-      "published_at": "Wed, 22 Jul 2026 07:00:00",
+      "title": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC - Moneycontrol.com",
+      "summary": "Gems, jewellery exports up 3.14% at $2.30 bn in August, driven by value-added products: GJEPC &nbsp;&nbsp; Moneycontrol.com",
+      "published_at": "Sat, 12 Sep 2026 07:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVBrR3lWdVhlNWtKMUJ0TFB3SDNpRWc3dGxIenpLQXZZQjV2d1FNSXdNeVlxNzdSVWE1OTN3dFNGYUN6Q09WbkNMUFN0SUFZSktqU09sbWYzRklXLWl1ejg2YmYzSFJDTG9QdHRzeEdaMHRULUI3dVJVbGdIYTJPTmR6Q0lEdngyZjliVWdTeGJoSHhCc3hhZkd5WFI3YjM1RHRjNGItOGlWd080Qml6MENkbi10OFI3dlVxeTZnLXhyV25OUjdWRnZB0gHQAUFVX3lxTE93eU81SHluRTBKQUdhY0lBN2MwMldJWHZEcGxhSTUyZ3JBZV85c3F4NDM2eXNicjBDNUR5MUotMm1wbDlDZWt0WEVLclVmZTdlb3NQZ0RNTmZ4RVVVZE85UVAzWG9uLXNWRDlZYVBLbnVSWXN3ZXZYTno3SXhKbmY1NVdzb3VCR2pHaDJTNGF2ZUYtVDdpQWs2eG12b1IyVFhvUFJVX2JTX2tsYzhRTElaamVGVDhGaFRTNGNsQ19wN1Q5Qlpxa1Zhb0VaR3BsOGM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGQ1RUtuY0JiWnFBaWFYcmUwSVNmelRPNUlhMWlaaG9OV1VOYkdCOGp3cllqUURDRy1PZ0RZVEVlTF90NUNmaThadU4zdi1Sa1NYMnVVSjZUWHkzeV9sdjRNSlc1a2o0V0FiLW1SNUpFb2J1M21VTmpTZEZNdkhnM0pSQlFEUlBlWGE2bXlDS2EtbkdYcVBOWmd5MnhsZ2VWMzZfeE5wVU9HcjJwdG55YlNqSXpkRmJRVWFYMWVQWTZKYWxNRlNqcU1rTkU3aHRmVnRrT25UX3loYTUwWVHSAeMBQVVfeXFMTWFtWHFOTFVacVltNGg5SHRRN0lrV1kzNm4zVXlUajBzYV9vSC01YWVJZEFLOWd5Vks2aEItY202bGVWU0ZDQkg0Z2FwM25LOTRvUjZTS3kxZjA3SHNJOUFhLUV5ZXFmMUlQRm5GWUVLVTJlNUtzNWEySk82OHc0TXgxdjVCbURHV3BmQ0VwVjFzOTAtdEdoMTNoN3NaVGhiS3hxLWZzOXpiWkNZbU9LM0tZZmptNUVGdEV1Yl9FY2FGcF9JZUFIYWRTRExFYWszTGs2RDJtTU80b3NlZ2dtczZIVFU?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_387826",
+      "id": "rss_743428",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_732475",
+      "id": "rss_247492",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "“Not just a power backup brand, we want to be a solar-first brand”: Luminous’ Vivek Abrol",
-      "summary": "As solar adoption gathers momentum in India, Luminous is looking to leverage its legacy in power backup and become the country’s leading residential solar brand in the next five years, banking on intelligent technology, an integrated distribution and service ecosystem, and stronger consumer engagement to scale its presence across markets. Vivek Abrol, managing director and CEO, Luminous Power Technologies, and Neelim",
-      "published_at": "Fri, 11 Dec 2026 08:22:41",
+      "title": "HUL looks to rewire its value chain with AI, sees 10% better marketing returns: Priya Nair",
+      "summary": "Hindustan Unilever is revolutionizing its operations by integrating artificial intelligence to enhance consumer understanding and service. The company’s strategy focuses on boosting marketing effectiveness and innovating faster through cutting-edge AI technologies. In addition, AI is streamlining their manufacturing, allowing for a more nimble production process. Yet, HUL recognizes the importance of human touch in m",
+      "published_at": "Fri, 11 Dec 2026 08:28:28",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/not-just-a-power-backup-brand-we-want-to-be-a-solar-first-brand-luminous-vivek-abrol/136641069",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/hul-looks-to-rewire-its-value-chain-with-ai-sees-10-better-marketing-returns-priya-nair/136641127",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_693821",
+      "id": "rss_517740",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_960220",
+      "id": "rss_436183",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IIM Bangalore&#039;s new centre to study healthcare economics; focus on affordability, access and quality",
-      "summary": "The Indian Institute of Management Bangalore has launched the Centre for Health Economics and Policy to inform and improve healthcare choices. By addressing issues such as affordability, accessibility, financing, and quality, this centre seeks to bring together healthcare providers and policymakers for collaborative research.",
-      "published_at": "Thu, 10 Dec 2026 20:04:46",
+      "title": "Agentic AI Campus opportunity: Why universities may want to revisit Digital Campus on Google Cloud plans before 2027?",
+      "summary": "As universities accelerate their transition towards agentic AI, rising demand for enterprise-grade infrastructure could reshape the cost and eligibility landscape for AI adoption. With potential revisions to Gemini Enterprise licensing from January 2027 and growing interest in Google Cloud&#039;s Digital Campus programme, institutions may need to reassess their investment timelines. This article examines why acting b",
+      "published_at": "Fri, 11 Dec 2026 16:23:45",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/iim-bangalores-new-centre-to-study-healthcare-economics-focus-on-affordability-access-and-quality/136627307",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/agentic-ai-campus-opportunity-why-universities-may-want-to-revisit-digital-campus-on-google-cloud-plans-before-2027/136652227",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
