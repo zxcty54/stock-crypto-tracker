@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-09 17:28:03 IST",
-  "worthy_count": 14,
-  "skipped_count": 15,
+  "generated_at": "2026-12-11 09:18:00 IST",
+  "worthy_count": 11,
+  "skipped_count": 18,
   "content_feed": [
-    {
-      "hash": "bdcd3cb19fdc",
-      "symbol": "KCP",
-      "company_name": "KCP Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "08-Dec-2026 09:19:04",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/radhika_08122026091822_SEOutcome61126.pdf",
-      "headline": "Updates",
-      "content_worthy": true,
-      "worthiness_reason": "KCP: Financial Results for the quarter ended 30th september 2026 - Machine Readable format'.is enclosed as per your email dat",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>KCP Limited (NSE: KCP)</b>\n\n<b>Updates</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Filing Subject:</b> Updates\n\n📌 <b>What happened:</b>\n↳ Financial Results for the quarter ended 30th september 2026 - Machine Readable format'.is enclosed as per your email dated 07-12-2026\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/radhika_08122026091822_SEOutcome61126.pdf\">Official NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:28:03 IST"
-    },
     {
       "hash": "2b0da8e9dbae",
       "symbol": "GKENERGY",
@@ -25,11 +11,11 @@
       "event_type": "ORDER_WIN",
       "broadcast_date": "08-Dec-2026 10:09:46",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/GKENERGY_08122026100935_Intimation_sd.pdf",
-      "headline": "GK Energy Limited bags order worth Rs 38.84 Cr from Jaipur Vidyut Vitran Nigam",
+      "headline": "GK Energy secures order worth Rs 38.84 Cr from Jaipur Vidyut Vitran Nigam",
       "content_worthy": true,
       "worthiness_reason": "Material order win for the company.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>GK Energy Limited (NSE: GKENERGY)</b>\n\n<b>GK Energy receives Letter of Intent for BESS project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> Jaipur Vidyut Vitran Nigam Limited\n- <b>Project:</b> Standalone Decentralized Battery Energy Storage Systems (BESS)\n- <b>Order Value:</b> Rs 38.84 Crore (inclusive of GST)\n- <b>Execution Period:</b> 9 Months\n- <b>Model:</b> Build-Own-Operate (BOO)\n\n📌 <b>What happened:</b>\n↳ The company has secured a contract for the procurement of BESS projects in Rajasthan through a tariff-based competitive bidding process. The revenue is expected to be realized over a period of 15 years.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GKENERGY_08122026100935_Intimation_sd.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:26:57 IST"
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>GK Energy Limited (NSE: GKENERGY)</b>\n\n<b>GK Energy secures order from Jaipur Vidyut Vitran Nigam Limited</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> Jaipur Vidyut Vitran Nigam Limited\n- <b>Project:</b> Procurement of Standalone Decentralized Battery Energy Storage Systems (BESS)\n- <b>Order Value:</b> Rs 38.84 Crore (inclusive of GST)\n- <b>Execution Period:</b> 9 Months\n- <b>Model:</b> Build-Own-Operate (BOO)\n\n📌 <b>What happened:</b>\n↳ The company received a Letter of Intent for the BESS project in Rajasthan, to be executed over a 15-year revenue period.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GKENERGY_08122026100935_Intimation_sd.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:16:58 IST"
     },
     {
       "hash": "b33dcddcae42",
@@ -39,11 +25,11 @@
       "event_type": "STOCK_SPLIT",
       "broadcast_date": "08-Dec-2026 11:54:12",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KAPSTON_08122026115209_KSLISINACTIVATION_FINAL.pdf",
-      "headline": "Kapston Services Announces New ISIN for Stock Split",
+      "headline": "Kapston Services Announces Record Date for Stock Split",
       "content_worthy": true,
       "worthiness_reason": "Confirmation of new ISIN and record date for stock split.",
-      "telegram_post": "✂️ <b>#STOCK_SPLIT</b> | <b>Kapston Services (NSE: KAPSTON)</b>\n\n<b>Kapston Services Announces New ISIN for Stock Split</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Old Face Value:</b> Rs. 5 per share\n- <b>New Face Value:</b> Rs. 1 per share\n- <b>Record Date:</b> December 10, 2026\n- <b>New ISIN:</b> INE542Z01036\n\n📌 <b>What happened:</b>\n↳ The company has received confirmation from NSDL and CDSL regarding the activation of a new ISIN following the sub-division of its equity shares, effective from the record date of December 10, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/KAPSTON_08122026115209_KSLISINACTIVATION_FINAL.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:26:12 IST"
+      "telegram_post": "✂️ <b>#STOCK_SPLIT</b> | <b>Kapston Services (NSE: KAPSTON)</b>\n\n<b>Kapston Services Announces Record Date for Stock Split</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Current Face Value:</b> Rs. 5 per share\n- <b>New Face Value:</b> Rs. 1 per share\n- <b>Record Date:</b> December 10, 2026\n- <b>New ISIN:</b> INE542Z01036\n\n📌 <b>What happened:</b>\n↳ The company has received confirmation from NSDL and CDSL regarding the activation of the new ISIN following the sub-division of equity shares, effective from the record date of December 10, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/KAPSTON_08122026115209_KSLISINACTIVATION_FINAL.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:16:36 IST"
     },
     {
       "hash": "e5822c69fda2",
@@ -56,22 +42,8 @@
       "headline": "Juniper Green Energy Commissions 120 MW Wind Solar Hybrid Project",
       "content_worthy": true,
       "worthiness_reason": "Company has fully commissioned a 120 MW Wind Solar Hybrid Power Project.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Juniper Green Energy (NSE: JNPR)</b>\n\n<b>Juniper Green Energy Commissions 120 MW Wind Solar Hybrid Project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project Capacity:</b> 120 MW\n- <b>Component Commissioned:</b> ~28 MWp solar\n- <b>Aggregate Operational Capacity:</b> ~3,022 MWp and ~698 MWh BESS\n- <b>Subsidiary:</b> Juniper Green Spark Four Private Limited\n\n📌 <b>What happened:</b>\n↳ The company has fully commissioned its 120 MW Wind Solar Hybrid Power Project following the operationalization of the final 28 MWp solar component on December 6, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JGEL2025_08122026125201_2026_12_08_JGEL_Reg_30_Spark_Four_Comm_.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:26:12 IST"
-    },
-    {
-      "hash": "0e24b2647ae2",
-      "symbol": "TORNTPOWER",
-      "company_name": "Torrent Power Limited",
-      "category": "JV",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "08-Dec-2026 13:26:38",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_08122026131545_SE_Disclosure.pdf",
-      "headline": "Torrent Power enters JV with L&T for Green Hydrogen project",
-      "content_worthy": true,
-      "worthiness_reason": "Material joint venture agreement for a green hydrogen project.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Torrent Power (NSE: TORNTPOWER)</b>\n\n<b>Torrent Power enters JV with L&T for Green Hydrogen project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>JV Entity:</b> Panipat Green Hydrogen Private Limited (PGHPL)\n- <b>Equity Split:</b> Torrent Power (49%) | L&T Energy Green Tech (51%)\n- <b>Investment:</b> ₹129.72 crore by Torrent Power\n- <b>Project Scope:</b> 10 KTPA Green Hydrogen facility at Panipat, Haryana\n- <b>Governance:</b> Co-control framework with equal board representation\n\n📌 <b>What happened:</b>\n↳ Torrent Power has signed a JV agreement with L&T Energy Green Tech to implement and operate a 10 KTPA Green Hydrogen project. The company will hold a 49% stake and contribute to the development of associated hybrid renewable energy plants.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TORNTPOWER_08122026131545_SE_Disclosure.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:25:47 IST"
+      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Juniper Green Energy (NSE: JNPR)</b>\n\n<b>Juniper Green Energy Commissions 120 MW Wind Solar Hybrid Project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project Capacity:</b> 120 MW\n- <b>Component Commissioned:</b> ~28 MWp solar\n- <b>Total Operational Capacity:</b> ~3,022 MWp and ~698 MWh BESS\n- <b>Subsidiary:</b> Juniper Green Spark Four Private Limited\n\n📌 <b>What happened:</b>\n↳ The company has fully commissioned its 120 MW Wind Solar Hybrid Power Project following the completion of the final 28 MWp solar component on December 6, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JGEL2025_08122026125201_2026_12_08_JGEL_Reg_30_Spark_Four_Comm_.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:16:36 IST"
     },
     {
       "hash": "7e861fb85da4",
@@ -84,8 +56,8 @@
       "headline": "L&T and Torrent Power form JV for Green Hydrogen project",
       "content_worthy": true,
       "worthiness_reason": "Material joint venture agreement for a green hydrogen project.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Larsen & Toubro (NSE: LT)</b>\n\n<b>L&T and Torrent Power partner for Green Hydrogen project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>JV Entity:</b> Panipat Green Hydrogen Private Limited (PGHPL)\n- <b>Equity Split:</b> L&T Energy Green Tech (51%) | Torrent Power (49%)\n- <b>Investment:</b> Torrent Power to invest ₹129.72 crore\n- <b>Project Scope:</b> 10 KTPA Green Hydrogen facility at Panipat, Haryana\n- <b>Objective:</b> Development of Green Hydrogen, Green Ammonia, and hybrid RE plants\n\n📌 <b>What happened:</b>\n↳ L&T Energy Green Tech and Torrent Power have entered a JV to execute a 10 KTPA Green Hydrogen project awarded under the SIGHT Scheme. Torrent Power will hold a 49% stake and participate in the governance and funding of the project.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:25:47 IST"
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Larsen & Toubro (NSE: LT)</b>\n\n<b>L&T and Torrent Power partner for Green Hydrogen project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>JV Entity:</b> Panipat Green Hydrogen Private Limited (PGHPL)\n- <b>Equity Split:</b> L&T Energy Green Tech (51%) | Torrent Power (49%)\n- <b>Investment:</b> Torrent Power to invest ₹129.72 crore\n- <b>Project Scope:</b> 10 KTPA Green Hydrogen facility at Panipat, Haryana\n- <b>Objective:</b> Development of Green Hydrogen/Ammonia and hybrid RE plants\n\n📌 <b>What happened:</b>\n↳ L&T Energy Green Tech and Torrent Power have entered a JV to execute a 10 KTPA Green Hydrogen project awarded under the SIGHT Scheme. Torrent Power will hold a 49% stake and participate in the governance and funding of the project.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:16:14 IST"
     },
     {
       "hash": "f1a4c02972c0",
@@ -95,11 +67,11 @@
       "event_type": "ORDER_WIN",
       "broadcast_date": "09-Dec-2026 09:13:15",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/MCLOUD_09122026091204_Intimation__4_.pdf",
-      "headline": "Magellanic Cloud secures purchase order worth Rs 3.39 crore from Webfil Limited",
+      "headline": "Magellanic Cloud Secures ₹3.39 Crore Order from Webfil Limited",
       "content_worthy": true,
-      "worthiness_reason": "Company secured a material purchase order worth Rs 3.39 crore.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Magellanic Cloud Limited (NSE: MCLOUD)</b>\n\n<b>Magellanic Cloud secures purchase order worth Rs 3.39 crore from Webfil Limited</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> Rs 3,38,54,809.35 (inclusive of GST)\n- <b>Client:</b> Webfil Limited\n- <b>Scope of Work:</b> Supply, installation, testing, and commissioning of CCTV surveillance and associated infrastructure\n- <b>Project:</b> M-CCTV Project for Metro Railway Kolkata\n\n📌 <b>What happened:</b>\n↳ Magellanic Cloud Limited received a purchase order for deploying integrated surveillance and video management data centre solutions at point crossings and critical locations in Metro Railway Kolkata.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MCLOUD_09122026091204_Intimation__4_.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:25:02 IST"
+      "worthiness_reason": "Material order win for the company.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Magellanic Cloud Limited (NSE: MCLOUD)</b>\n\n<b>Magellanic Cloud Secures ₹3.39 Crore Order from Webfil Limited</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> ₹3.39 Crore (inclusive of GST)\n- <b>Client:</b> Webfil Limited\n- <b>Project:</b> M-CCTV Project (Metro Railway Kolkata)\n- <b>Scope:</b> Supply, installation, testing, and commissioning of CCTV surveillance and associated infrastructure\n\n📌 <b>What happened:</b>\n↳ Magellanic Cloud has been awarded a contract for the installation of surveillance systems and video management data centers at critical locations in Metro Railway Kolkata.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MCLOUD_09122026091204_Intimation__4_.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:15:31 IST"
     },
     {
       "hash": "7db24e2047fc",
@@ -109,25 +81,25 @@
       "event_type": "ORDER_WIN",
       "broadcast_date": "09-Dec-2026 09:28:07",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/MCLOUD_09122026092748_MCL_Press_Release_-_Webfil_Metro_Railway_Kolkata_NSE-BSE__2_.pdf",
-      "headline": "Magellanic Cloud Secures Rs 3.39 Crore Order from Webfil for Kolkata Metro Surveillance",
+      "headline": "Magellanic Cloud Secures ₹3.39 Crore Order from Webfil Limited",
       "content_worthy": true,
-      "worthiness_reason": "Material order win valued at Rs 3.39 crore from Webfil Limited.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Magellanic Cloud Limited (NSE: MCLOUD)</b>\n\n<b>Magellanic Cloud Bags Rs 3.39 Crore Purchase Order for Metro Railway, Kolkata</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> Rs 3,38,54,809.35 (inclusive of GST)\n- <b>Client:</b> Webfil Limited\n- <b>Scope:</b> Supply, installation, testing, and commissioning of CCTV surveillance, associated infrastructure, and Video Management Data Centre\n- <b>Project:</b> M-CCTV Project for Metro Railway, Kolkata\n\n📌 <b>What happened:</b>\n↳ Magellanic Cloud Limited received a purchase order from Webfil Limited for CCTV surveillance and a Video Management Data Centre covering point crossings and critical locations of Metro Railway, Kolkata.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MCLOUD_09122026092748_MCL_Press_Release_-_Webfil_Metro_Railway_Kolkata_NSE-BSE__2_.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:24:40 IST"
+      "worthiness_reason": "Company secured a specific commercial order for infrastructure surveillance.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Magellanic Cloud Limited (NSE: MCLOUD)</b>\n\n<b>Magellanic Cloud Secures ₹3.39 Crore Order from Webfil Limited</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> ₹3.39 Crore (inclusive of GST)\n- <b>Client:</b> Webfil Limited\n- <b>Project:</b> M-CCTV Project for Metro Railway, Kolkata\n- <b>Scope:</b> Supply, installation, testing, and commissioning of CCTV surveillance and Video Management Data Centre\n\n📌 <b>What happened:</b>\n↳ Magellanic Cloud has been contracted to deploy integrated surveillance solutions at point crossings and critical locations for the Kolkata Metro rail network. The project includes setting up a dedicated Video Management Data Centre to support rail security operations.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MCLOUD_09122026092748_MCL_Press_Release_-_Webfil_Metro_Railway_Kolkata_NSE-BSE__2_.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:15:10 IST"
     },
     {
       "hash": "5b1ea2ffa1bd",
       "symbol": "KELLTONTEC",
       "company_name": "Kellton Tech Solutions Limited",
       "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "STRATEGIC_PARTNERSHIP",
+      "event_type": "NEW_PRODUCT",
       "broadcast_date": "09-Dec-2026 09:54:06",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KELLTONTEC_09122026095351_KTSL_Covering_Letter_Press_Release.pdf",
-      "headline": "Kellton Tech Partners with ESDS for Dedicated GPU Investment and Launches AI Inference Offering",
+      "headline": "Kellton Tech Enters AI Infrastructure Market via ESDS Partnership",
       "content_worthy": true,
-      "worthiness_reason": "Strategic partnership and launch of a new AI infrastructure product offering.",
-      "telegram_post": "🤝 <b>#STRATEGIC_PARTNERSHIP</b> | <b>Kellton Tech Solutions Limited (NSE: KELLTONTEC)</b>\n\n<b>Kellton Tech Enters AI Infrastructure via ESDS Partnership and Launches Private AI Inference</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> ESDS Software Solution Limited\n- <b>Infrastructure:</b> Dedicated GPU capacity hosted in ESDS sovereign cloud\n- <b>New Offering:</b> Kellton Private AI Inference for regulated enterprises\n- <b>Target Sectors:</b> Banking, insurance, healthcare, and other regulated entities\n\n📌 <b>What happened:</b>\n↳ Kellton Tech Solutions announced a strategic partnership with ESDS Software Solution to invest in dedicated GPU capacity and launch Kellton Private AI Inference, allowing regulated enterprises to run AI workloads on private infrastructure.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/KELLTONTEC_09122026095351_KTSL_Covering_Letter_Press_Release.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:24:40 IST"
+      "worthiness_reason": "Company is entering a new business segment (AI infrastructure) through a strategic partnership.",
+      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Kellton Tech Solutions Limited (NSE: KELLTONTEC)</b>\n\n<b>Kellton Tech Enters AI Infrastructure Market via ESDS Partnership</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Strategic Partner:</b> ESDS Software Solution Limited\n- <b>Focus Area:</b> AI Infrastructure & Private AI Inference\n- <b>Infrastructure:</b> Dedicated GPU capacity hosted on ESDS sovereign cloud\n- <b>Target Segment:</b> Regulated enterprises (Banking, Insurance, Healthcare)\n\n📌 <b>What happened:</b>\n↳ Kellton Tech has partnered with ESDS to launch 'Kellton Private AI Inference', a managed service allowing enterprises to run AI models on private infrastructure. The move aims to provide secure, compliant AI processing for sensitive data without relying on external third-party platforms.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/KELLTONTEC_09122026095351_KTSL_Covering_Letter_Press_Release.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:15:10 IST"
     },
     {
       "hash": "c5986e106bb3",
@@ -137,39 +109,25 @@
       "event_type": "CAPEX",
       "broadcast_date": "09-Dec-2026 11:30:11",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_09122026112953_Press_release.pdf",
-      "headline": "Manika Plastech Announces ₹24 Crore Capex for New Facility and Paint Shop Expansion",
+      "headline": "Manika Plastech Announces ₹24 Crore Capacity Expansion Plan",
       "content_worthy": true,
-      "worthiness_reason": "Company announced a capacity expansion program involving a capital investment of up to ₹24 crore across new manufacturing and painting facilities.",
-      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Manika Plastech Limited (NSE: MANIKA)</b>\n\n<b>Manika Plastech Announces ₹24 Crore Capex for New Facility and Paint Shop Expansion</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Total Investment:</b> Up to ₹24 crore\n- <b>New Facility (Unit III):</b> ~₹13 crore at Hosur for high-value thin-wall products (~1,500 metric tonnes annual capacity)\n- <b>Commissioning Timeline:</b> Q1 FY28\n- <b>Paint Shop Expansion:</b> ~₹11 crore, scaling monthly component capacity from ~1.5 lakh to 5 lakh components\n- <b>Backing:</b> Supported by a Letter of Intent (LOI) from a major two-wheeler manufacturer\n\n📌 <b>What happened:</b>\n↳ Manika Plastech announced a strategic capital expenditure program of up to ₹24 crore to establish a new manufacturing unit in Hosur and significantly scale up its existing automotive painting capabilities.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_09122026112953_Press_release.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:24:16 IST"
+      "worthiness_reason": "Company announced a material capital expenditure plan of ₹24 crore for capacity expansion.",
+      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Manika Plastech Limited (NSE: MANIKA)</b>\n\n<b>Manika Plastech Announces ₹24 Crore Capacity Expansion Plan</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Total Investment:</b> Up to ₹24 crore\n- <b>New Facility (Unit III):</b> ₹13 crore investment at Hosur\n- <b>New Capacity:</b> ~1,500 metric tonnes (thin-wall products)\n- <b>Painting Facility Expansion:</b> ₹11 crore investment\n- <b>Painting Capacity:</b> Increasing from 1.5 lakh to 5 lakh components/month\n- <b>Commissioning:</b> Q1 FY28 (New facility)\n\n📌 <b>What happened:</b>\n↳ The company is investing ₹24 crore to establish a new manufacturing unit for high-value thin-wall products and to triple its painting capacity. The painting expansion is backed by a Letter of Intent from a major two-wheeler manufacturer.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_09122026112953_Press_release.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:14:47 IST"
     },
     {
       "hash": "42c785ca3190",
       "symbol": "SHUKRAMED",
       "company_name": "Shukra Medtech Limited",
       "category": "JV",
-      "event_type": "JV",
+      "event_type": "JOINT_VENTURE",
       "broadcast_date": "09-Dec-2026 11:31:20",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/SHUKRA_09122026113103_Shukra_MedTech_EOFlow_JV_Reg30_and_Media_Release.pdf",
-      "headline": "Press Release",
+      "headline": "Shukra Medtech to form JV with EOFlow Co. Ltd for wearable insulin patch pumps",
       "content_worthy": true,
-      "worthiness_reason": "SHUKRAMED: Execution of Joint Venture Agreement with EOFlow Co. Ltd, Republic of Korea\".",
-      "telegram_post": "🤝 <b>#JV</b> | <b>Shukra Medtech Limited (NSE: SHUKRAMED)</b>\n\n<b>Press Release</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> EOFlow Co. Ltd\n- <b>Filing Subject:</b> Press Release\n\n📌 <b>What happened:</b>\n↳ Execution of Joint Venture Agreement with EOFlow Co. Ltd, Republic of Korea\".\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SHUKRA_09122026113103_Shukra_MedTech_EOFlow_JV_Reg30_and_Media_Release.pdf\">Official NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:23:52 IST"
-    },
-    {
-      "hash": "9840ba4a64f9",
-      "symbol": "GLOBAL",
-      "company_name": "Global Education Limited",
-      "category": "BUYBACK",
-      "event_type": "BUYBACK",
-      "broadcast_date": "09-Dec-2026 11:51:00",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/GLOBAL_09122026115018_GELPublicAnnouncement_09122026.pdf",
-      "headline": "Post Buyback Public Announcement",
-      "content_worthy": true,
-      "worthiness_reason": "GLOBAL: Post Buyback Public Announcement",
-      "telegram_post": "💰 <b>#BUYBACK</b> | <b>Global Education Limited (NSE: GLOBAL)</b>\n\n<b>Post Buyback Public Announcement</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Filing Subject:</b> Post Buyback Public Announcement\n\n📌 <b>What happened:</b>\n↳ Post Buyback Public Announcement\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GLOBAL_09122026115018_GELPublicAnnouncement_09122026.pdf\">Official NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:23:52 IST"
+      "worthiness_reason": "Material joint venture agreement for local manufacturing and commercialization of medical devices.",
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Shukra Medtech Limited (NSE: SHUKRAMED)</b>\n\n<b>Shukra Medtech to form JV with EOFlow Co. Ltd for wearable insulin patch pumps</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>JV Entity:</b> ShukraFlow Private Limited (Proposed)\n- <b>Shareholding:</b> Shukra Medtech (60%), EOFlow Co. (40%)\n- <b>Scope:</b> Local manufacturing, marketing, and distribution of EOPatch2 system\n- <b>Territory:</b> India, Bangladesh, Nepal, Sri Lanka, and the Maldives\n\n📌 <b>What happened:</b>\n↳ Shukra Medtech has executed a joint venture agreement with South Korea-based EOFlow Co. Ltd to manufacture and commercialize wearable insulin patch pump systems in India and select South Asian markets.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SHUKRA_09122026113103_Shukra_MedTech_EOFlow_JV_Reg30_and_Media_Release.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:14:25 IST"
     },
     {
       "hash": "6f3d6500acac",
@@ -179,11 +137,11 @@
       "event_type": "RESULT",
       "broadcast_date": "09-Dec-2026 12:26:26",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/APEX_09122026122552_outcomeq2mr.pdf",
-      "headline": "Apex Frozen Foods Limited Reports Q2 FY27 Financial Results",
+      "headline": "Apex Frozen Foods Q2 FY27 Financial Results",
       "content_worthy": true,
-      "worthiness_reason": "Financial results with actual numeric Revenue and PAT disclosed for the quarter ended September 30, 2026.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>Apex Frozen Foods Limited (NSE: APEX)</b>\n\n<b>Apex Frozen Foods Reports Q2 FY27 Results</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> ₹27,371.16 Lakhs\n- <b>Total Income:</b> ₹27,808.57 Lakhs\n- <b>Profit Before Tax (PBT):</b> ₹375.27 Lakhs\n- <b>Quarter Ended:</b> September 30, 2026\n\n📌 <b>What happened:</b>\n↳ Apex Frozen Foods Limited announced its financial results for the second quarter ended September 30, 2026, reporting a revenue from operations of ₹27,371.16 Lakhs and a total income of ₹27,808.57 Lakhs.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/APEX_09122026122552_outcomeq2mr.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:22:19 IST"
+      "worthiness_reason": "Company reported financial results for the quarter ended September 30, 2026.",
+      "telegram_post": "📊 <b>#RESULT</b> | <b>Apex Frozen Foods Limited (NSE: APEX)</b>\n\n<b>Apex Frozen Foods reports Q2 FY27 financial results</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details (Q2 FY27):</b>\n- <b>Revenue from Operations:</b> ₹27,371.16 Lakhs\n- <b>Profit Before Tax:</b> ₹375.27 Lakhs\n- <b>Total Tax Expenses:</b> ₹163.68 Lakhs\n\n📌 <b>What happened:</b>\n↳ The company reported its unaudited financial results for the quarter and half-year ended September 30, 2026. The board meeting concluded at 5:00 P.M. on November 12, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/APEX_09122026122552_outcomeq2mr.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:13:38 IST"
     },
     {
       "hash": "1204eb88df18",
@@ -193,14 +151,28 @@
       "event_type": "ORDER_WIN",
       "broadcast_date": "09-Dec-2026 17:07:44",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/NPST_09122026170721_SE_intimation_for_RRB_order_signed.pdf",
-      "headline": "Network People Services Technologies bags order worth ~₹109.26 Cr",
+      "headline": "NPST bags Rs 109.26 Cr order for payment switching platform",
       "content_worthy": true,
-      "worthiness_reason": "Material purchase order win worth approximately Rs 109.26 Crore.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Network People Services Technologies Limited (NSE: NPST)</b>\n\n<b>Network People Services Technologies secures purchase order of ~₹109.26 Cr</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> Sahakar Sarathi Private Limited (SSPL)\n- <b>Order Value:</b> Approximately ₹109.26 Crore\n- <b>Scope:</b> Procurement, Implementation, Operation and Maintenance of the Centralized Payment Switching Platform\n- <b>Tenure:</b> 5 (five) years from the effective date, extendable by up to an additional 5 years\n\n📌 <b>What happened:</b>\n↳ The company received a purchase order from Sahakar Sarathi Private Limited on December 8, 2026, for centralized payment switching infrastructure.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NPST_09122026170721_SE_intimation_for_RRB_order_signed.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-09 17:20:50 IST"
+      "worthiness_reason": "Material purchase order win valued at approximately Rs 109.26 Crore for centralized payment switching platform.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Network People Services Technologies Limited (NSE: NPST)</b>\n\n<b>NPST receives purchase order worth ~Rs 109.26 Crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> Approximately Rs 109.26 Crore\n- <b>Client:</b> Sahakar Sarathi Private Limited (SSPL)\n- <b>Scope:</b> Procurement, Implementation, Operation and Maintenance of Centralized Payment Switching Platform\n- <b>Tenure:</b> 5 years from execution date (extendable by up to additional 5 years)\n- <b>Related Party:</b> No (arm's length basis)\n\n📌 <b>What happened:</b>\n↳ NPST secured a purchase order from Sahakar Sarathi Private Limited valued at approximately Rs 109.26 Crore for a centralized payment switching platform.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NPST_09122026170721_SE_intimation_for_RRB_order_signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-11 09:12:02 IST"
     }
   ],
   "skipped_archive": [
+    {
+      "hash": "bdcd3cb19fdc",
+      "symbol": "KCP",
+      "company_name": "KCP Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "08-Dec-2026 09:19:04",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/radhika_08122026091822_SEOutcome61126.pdf",
+      "headline": "Updates",
+      "content_worthy": false,
+      "worthiness_reason": "The filing mentions financial results were approved but does not provide the actual numeric Revenue and PAT figures required for a material result update.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-11 09:18:00 IST"
+    },
     {
       "hash": "adef3f2c78a7",
       "symbol": "PANAMAPET",
@@ -211,37 +183,51 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/PANAMAPET_08122026110954_intimationsh.pdf",
       "headline": "Buyback",
       "content_worthy": false,
-      "worthiness_reason": "This is a procedural notification regarding a previously approved buyback, not a new material event.",
+      "worthiness_reason": "This is a procedural notice regarding a previously approved buyback, not a new material event.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:26:57 IST"
+      "analyzed_at": "2026-12-11 09:16:58 IST"
+    },
+    {
+      "hash": "0e24b2647ae2",
+      "symbol": "TORNTPOWER",
+      "company_name": "Torrent Power Limited",
+      "category": "JV",
+      "event_type": "OTHER",
+      "broadcast_date": "08-Dec-2026 13:26:38",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_08122026131545_SE_Disclosure.pdf",
+      "headline": "Agreements",
+      "content_worthy": false,
+      "worthiness_reason": "Duplicate filing regarding the same joint venture already covered in input_id 1.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-11 09:16:14 IST"
     },
     {
       "hash": "fe1c1dfea49c",
       "symbol": "KAMOPAINTS",
       "company_name": "Kamdhenu Ventures Limited",
       "category": "RESULT",
-      "event_type": "RESULT",
+      "event_type": "OTHER",
       "broadcast_date": "08-Dec-2026 14:42:10",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KVENTURES_08122026144155_NSE_Reply.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Filing is a procedural resubmission of financial results in machine-readable format following an exchange query, with no numeric Revenue and PAT figures disclosed in the text.",
+      "worthiness_reason": "This is a procedural re-submission of documents to comply with exchange formatting requirements; no new financial data is provided.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:25:23 IST"
+      "analyzed_at": "2026-12-11 09:15:53 IST"
     },
     {
       "hash": "97c9d7b44c70",
       "symbol": "KISSHT",
       "company_name": "OnEMI Technology Solutions Limited",
       "category": "RESULT",
-      "event_type": "RESULT",
+      "event_type": "OTHER",
       "broadcast_date": "08-Dec-2026 15:29:50",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/ONEMI_08122026152919_Update.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Financial results filing does not explicitly state numeric Revenue and PAT values in the provided summary/details text.",
+      "worthiness_reason": "The filing provides the document in machine-readable format but does not contain the actual numeric financial results (Revenue/PAT) in the text provided.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:25:23 IST"
+      "analyzed_at": "2026-12-11 09:15:53 IST"
     },
     {
       "hash": "a0e741ce42cb",
@@ -253,9 +239,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/SPENTEX_BVR_08122026160728_FinancialresultSept2026MRF.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "The filing contains only the auditor review report without explicit numeric Revenue and PAT figures in the text.",
+      "worthiness_reason": "The filing contains an auditor's review report but lacks the actual numeric Revenue and PAT figures required for a result update.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:25:02 IST"
+      "analyzed_at": "2026-12-11 09:15:31 IST"
     },
     {
       "hash": "9cee09bcfc15",
@@ -267,9 +253,23 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/DPABHUSHAN_09122026105603_Outcome_06112026_OCR.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Financial results disclosure is incomplete in the provided source text (missing the PAT/bottom line figures and complete expense breakdown for the quarter).",
+      "worthiness_reason": "The provided financial results data is incomplete and truncated, lacking the Profit After Tax (PAT) figure required for a meaningful update.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:24:16 IST"
+      "analyzed_at": "2026-12-11 09:14:47 IST"
+    },
+    {
+      "hash": "9840ba4a64f9",
+      "symbol": "GLOBAL",
+      "company_name": "Global Education Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "09-Dec-2026 11:51:00",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/GLOBAL_09122026115018_GELPublicAnnouncement_09122026.pdf",
+      "headline": "Post Buyback Public Announcement",
+      "content_worthy": false,
+      "worthiness_reason": "Post-buyback public announcement is a procedural disclosure for a completed event.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-11 09:14:25 IST"
     },
     {
       "hash": "d3b49dc90c5c",
@@ -281,9 +281,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/HYTECH_09122026114246_Outcome_04Nov2026_.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Financial results filing lacks the explicit numeric figures for Revenue and PAT in the text provided.",
+      "worthiness_reason": "The filing does not contain the required numeric Revenue and PAT figures for the financial results.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:22:43 IST"
+      "analyzed_at": "2026-12-11 09:14:04 IST"
     },
     {
       "hash": "3f8310013fb4",
@@ -295,9 +295,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/LASERPOWER_09122026122259_Outcome_of_Board_Meeting_12-11-2026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Financial results filing does not explicitly state the actual numeric Revenue and PAT values in the provided text.",
+      "worthiness_reason": "The filing does not contain the required numeric Revenue and PAT figures for the financial results.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:22:43 IST"
+      "analyzed_at": "2026-12-11 09:14:04 IST"
     },
     {
       "hash": "63173f7fed63",
@@ -309,9 +309,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/BAGFILMS_09122026123157_BAGFILMSRUFR3009202609122026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Routine submission of machine-readable financial results following exchange compliance request without numeric details provided in the text snippet.",
+      "worthiness_reason": "Routine administrative filing for submission of a legible copy of previously disclosed results.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:22:19 IST"
+      "analyzed_at": "2026-12-11 09:13:38 IST"
     },
     {
       "hash": "c79f92138227",
@@ -323,23 +323,23 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/JMA_09122026144637_JMA_PostBuybackPublicAnnouncement.pdf",
       "headline": "Post Buyback Public Announcement",
       "content_worthy": false,
-      "worthiness_reason": "Post-buyback public announcement is a routine procedural notice for a previously approved and executed buyback event.",
+      "worthiness_reason": "Post-buyback public announcement is a routine procedural compliance disclosure after the buyback has already been executed/advertised.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:58 IST"
+      "analyzed_at": "2026-12-11 09:13:05 IST"
     },
     {
       "hash": "b3434a98b5e8",
       "symbol": "BURNPUR",
       "company_name": "Burnpur Cement Limited",
       "category": "RESULT",
-      "event_type": "OTHER",
+      "event_type": "RESULT",
       "broadcast_date": "09-Dec-2026 15:30:45",
       "pdf_link": "https://nsearchives.nseindia.in/corporate/BURNPURCEMENT_09122026152834_Un-audited_Financial_Results-_30-09-2026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Financial results payload lacks complete numeric data in the provided extract, and the debt reassignment is a routine administrative/creditor change.",
+      "worthiness_reason": "Financial results table lacks full numeric details and the filing is a procedural intimation of debt reassignment rather than a material commercial event.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:58 IST"
+      "analyzed_at": "2026-12-11 09:13:05 IST"
     },
     {
       "hash": "6e07071bf35a",
@@ -351,9 +351,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/GKWLIMITED_09122026160913_Update_ClarificationonMachineReadableForm_Result_30092026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "The filing is a procedural clarification submission for machine-readable financial results without explicit numeric revenue and PAT figures provided in the text.",
+      "worthiness_reason": "The filing is a routine procedural clarification submitting a machine-readable format of financial results, lacking explicit numeric revenue and PAT figures in the provided text.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:37 IST"
+      "analyzed_at": "2026-12-11 09:12:44 IST"
     },
     {
       "hash": "6a07f64467f8",
@@ -365,9 +365,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KRITI_09122026161345_KIIL_LTR_09122026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "The filing is a routine administrative clarification submitting machine-readable financial results as requested by the exchange, lacking actual financial numeric values in the text payload.",
+      "worthiness_reason": "The filing is a routine procedural submission providing machine-readable format copies of previously announced financial results and does not contain numeric revenue or PAT details within the text snippet.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:37 IST"
+      "analyzed_at": "2026-12-11 09:12:44 IST"
     },
     {
       "hash": "1f90aff609ed",
@@ -379,9 +379,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KRITINUTRIENTS_09122026162711_KNL_LTR_09122026.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Routine procedural re-submission of previously disclosed financial results in machine-readable format without numeric results in the text.",
+      "worthiness_reason": "Routine compliance filing providing previously disclosed financial results in a machine-readable format.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:11 IST"
+      "analyzed_at": "2026-12-11 09:12:23 IST"
     },
     {
       "hash": "94860eb792a6",
@@ -393,9 +393,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/KITEX_09122026165924_KGL_Clarification_on_FR_readable_format_09122026s.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Routine procedural re-submission of previously declared financial results in machine-readable format.",
+      "worthiness_reason": "Routine compliance filing submitting a machine-readable format of previously disclosed financial results.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:21:11 IST"
+      "analyzed_at": "2026-12-11 09:12:23 IST"
     },
     {
       "hash": "79dfc376efa6",
@@ -407,9 +407,9 @@
       "pdf_link": "https://nsearchives.nseindia.in/corporate/MANAKSTEEL_09122026170759_MANAKSTEEL_14112026145921_MSLOUTCOMEFINALsigned_mrf.pdf",
       "headline": "Updates",
       "content_worthy": false,
-      "worthiness_reason": "Routine compliance filing regarding re-submission of financial results in machine-readable format.",
+      "worthiness_reason": "Administrative re-submission notice requested by the exchange regarding machine-readable format for previously filed financial results.",
       "telegram_post": "",
-      "analyzed_at": "2026-12-09 17:20:50 IST"
+      "analyzed_at": "2026-12-11 09:12:02 IST"
     }
   ]
 }
