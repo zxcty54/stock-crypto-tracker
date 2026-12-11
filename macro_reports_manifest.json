@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 09:31:55 IST",
+  "timestamp": "2026-12-11 11:57:22 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": "Major Ports Traffic from November 2026",
@@ -23,15 +23,9 @@
     },
     "netc_fastag": {
       "title": "NETC FASTag Monthly Product Statistics",
-      "csv_path": "netc_fastag_monthly_3years.csv",
-      "total_records": 9,
-      "latest_monthly_metrics": {
-        "month": "December-2026",
-        "volume_million": 1828.08,
-        "volume_crore": 182.81,
-        "amount_inr_crore": 261.15,
-        "ticket_size_inr": 1.43
-      }
+      "csv_path": null,
+      "total_records": 0,
+      "latest_monthly_metrics": {}
     }
   }
 }
