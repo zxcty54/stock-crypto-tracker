@@ -45,7 +45,9 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/NDR-InvIT-Trust-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
-    "last_posted_gmp": ""
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-24",
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "anjali-labtech",
@@ -93,6 +95,56 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Anjali-Labtech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-24",
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
+  },
+  {
+    "id": "ujin-pharma",
+    "company_name": "Ujin Pharma",
+    "symbol": "",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-17",
+    "close_date": "2026-12-21",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "₹0",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {},
+    "registrar": {
+      "name": "",
+      "url": ""
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "/ujin-pharma-ipo-details/",
+    "sources": [
+      "ipowatch"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "cut_off_price": 0,
+    "created_at": "2026-12-12T23:26:46.580715+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Ujin-Pharma-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-12",
     "last_posted_gmp": ""
   },
   {
@@ -141,7 +193,9 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Hotel-Polo-Towers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
-    "last_posted_gmp": ""
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-23",
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "appl-containers",
@@ -311,7 +365,7 @@
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "oravel-stays-oyo",
@@ -359,7 +413,9 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Oyo-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
-    "last_posted_gmp": "+₹0"
+    "last_posted_gmp": "+₹0",
+    "demat_credit_date": "2026-12-17",
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "atomberg-technologies",
@@ -476,7 +532,7 @@
     "telegraph_url": "https://telegra.ph/Atomberg-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-09",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "social-worth-technologies",
@@ -595,7 +651,7 @@
     "telegraph_url": "https://telegra.ph/Social-Worth-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-16",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "lalbaba-engineering",
@@ -711,7 +767,7 @@
     "telegraph_url": "https://telegra.ph/Lalbaba-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-16",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "veritas-finance",
@@ -827,7 +883,7 @@
     "telegraph_url": "https://telegra.ph/Veritas-Finance-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-07",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "incred-holdings",
@@ -844,7 +900,7 @@
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "",
+    "gmp": "+₹0",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -947,7 +1003,7 @@
     "telegraph_url": "https://telegra.ph/InCred-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "adani-enterprises",
@@ -1068,7 +1124,7 @@
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "",
+    "gmp": "+₹0",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -1167,7 +1223,7 @@
     "telegraph_url": "https://telegra.ph/Milestone-Gears-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "mehta-hitech-industries",
@@ -1336,7 +1392,7 @@
     "telegraph_url": "https://telegra.ph/Mehta-Hitech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-10",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30"
+    "last_updated": "2026-12-12T23:26:46.580715+05:30"
   },
   {
     "id": "gujarat-victory-forgings",
@@ -1450,7 +1506,7 @@
     ],
     "telegraph_url": "https://telegra.ph/Gujarat-Victory-Forgings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "demat_credit_date": "2026-12-11",
-    "last_updated": "2026-12-12T00:46:38.169632+05:30",
+    "last_updated": "2026-12-12T23:26:46.580715+05:30",
     "last_posted_gmp": ""
   },
   {
