@@ -1,5 +1,5 @@
 {
-  "last_updated": "12-Dec-2026 00:10 IST",
+  "last_updated": "12-Dec-2026 10:49 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_110883",
+      "id": "rss_862955",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_780709",
+      "id": "rss_030767",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_376329",
+      "id": "rss_360112",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Praj Industries & JK India eAgriTech join hands to set up 100-tonne-per-day compressed biogas plants",
-      "summary": "Praj will serve as the technology partner, providing its proprietary RenGas technology and undertaking engineering, procurement and construction (EPC) of the facilities",
-      "published_at": "Fri, 11 Dec 2026 00:00:00",
+      "title": "Fineotex Group’s US arm CrudeChem expands Baker Hughes partnership into new specialty chemical segments",
+      "summary": "CrudeChem has invested in specialised manufacturing equipment, additional reactors, PLC-based automation systems",
+      "published_at": "Sat, 12 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/praj-industries-jk-india-eagritech-join-hands-to-set-up-100-tonne-per-day-compressed-biogas-plants-32991",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/fineotex-groups-us-arm-crudechem-expands-baker-hughes-partnership-into-new-specialty-chemical-segments-33005",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_241968",
+      "id": "rss_394201",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_764253",
+      "id": "rss_390600",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_134483",
+      "id": "rss_191261",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_411545",
+      "id": "rss_683737",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_376329",
+      "id": "rss_360112",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Praj Industries & JK India eAgriTech join hands to set up 100-tonne-per-day compressed biogas plants",
-      "summary": "Praj will serve as the technology partner, providing its proprietary RenGas technology and undertaking engineering, procurement and construction (EPC) of the facilities",
-      "published_at": "Fri, 11 Dec 2026 00:00:00",
+      "title": "Fineotex Group’s US arm CrudeChem expands Baker Hughes partnership into new specialty chemical segments",
+      "summary": "CrudeChem has invested in specialised manufacturing equipment, additional reactors, PLC-based automation systems",
+      "published_at": "Sat, 12 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/praj-industries-jk-india-eagritech-join-hands-to-set-up-100-tonne-per-day-compressed-biogas-plants-32991",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/fineotex-groups-us-arm-crudechem-expands-baker-hughes-partnership-into-new-specialty-chemical-segments-33005",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_213122",
+      "id": "rss_083342",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_524375",
+      "id": "rss_187977",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "ABB and ANDRITZ Partner on Quality Control and Vision Systems for Paper Industry",
+      "summary": "ABB and ANDRITZ have signed a Memorandum of Understanding (MoU) to collaborate on quality control and web inspection solutions for the pulp, paper and nonwovens industries, combining ABB’s Quality Control Systems (QCS) with ANDRITZ’s Procemex vision technology. Dec 7, 2026 ABB and ANDRITZ have entered into a collaboration to promote,...",
+      "published_at": "Wed, 09 Dec 2026 09:55:54",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/abb-and-andritz-partner/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_808546",
+      "id": "rss_372345",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_711142",
+      "id": "rss_860904",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_322700",
+      "id": "rss_207384",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_322700",
+      "id": "rss_207384",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_322700",
+      "id": "rss_207384",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_322700",
+      "id": "rss_207384",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_044233",
+      "id": "rss_594333",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_170962",
+      "id": "rss_083554",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_180782",
+      "id": "rss_117035",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_172443",
+      "id": "rss_510196",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_172443",
+      "id": "rss_510196",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_010063",
+      "id": "rss_255403",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_219421",
+      "id": "rss_072836",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_183403",
+      "id": "rss_655693",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_219421",
+      "id": "rss_072836",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_219421",
+      "id": "rss_072836",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_219421",
+      "id": "rss_072836",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_219421",
+      "id": "rss_072836",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_211661",
+      "id": "rss_638786",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_641365",
+      "id": "rss_983946",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_657438",
+      "id": "rss_243598",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Regulatory predictability key to India&#039;s biotech innovation ambitions: Industry leaders",
-      "summary": "Speaking at the ETPharma Biotech Leadership Symposium 2026, biotechnology and pharmaceutical leaders called for greater regulatory clarity, scientific capabilities, globally harmonised standards and proactive engagement between regulators and industry to accelerate India&#039;s transition from biosimilars to original innovation.",
-      "published_at": "Fri, 11 Dec 2026 23:35:50",
+      "title": "Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years",
+      "summary": "With combined revenues of around $12.4 billion, the deal is expected to elevate Sun Pharma into the ranks of the world’s top 25 drugmakers, while also breaking into the biosimilars space and positioning it among the top 10 biosimilars players globally.",
+      "published_at": "Sat, 12 Dec 2026 00:52:53",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/regulatory-predictability-key-to-indias-biotech-innovation-ambitions-industry-leaders/136664688",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/mergers-and-acquisitions/sun-pharma-closes-11-75-bn-organon-buyout-eyes-350-mn-in-synergies-over-4-years/136666287",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_774264",
+      "id": "rss_514433",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Healthium signs MoU with Manipal Institutions for medtech research and training",
-      "summary": "According to the medtech company, the partnership aims to bring together industry expertise and academic capabilities across research and development, education, training and skill development, to develop future talent pool.",
-      "published_at": "Fri, 11 Dec 2026 17:17:19",
+      "title": "Polymed ties up with Healthcare Sector Skill Council to upskill healthcare professionals",
+      "summary": "The partnership aims to create an ecosystem for healthcare skill development and expand access to industry-relevant training, clinical competencies, as well as prepare healthcare professionals to meet the evolving demands of the healthcare sector, the two parties said.",
+      "published_at": "Fri, 11 Dec 2026 17:36:24",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthium-signs-mou-with-manipal-institutions-for-medtech-research-and-training/136654013",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/polymed-ties-up-with-healthcare-sector-skill-council-to-upskill-healthcare-professionals/136654578",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_662437",
+      "id": "rss_462096",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_662437",
+      "id": "rss_462096",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_662437",
+      "id": "rss_462096",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_530688",
+      "id": "rss_957575",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_743428",
+      "id": "rss_890944",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_247492",
+      "id": "rss_144334",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "HUL looks to rewire its value chain with AI, sees 10% better marketing returns: Priya Nair",
-      "summary": "Hindustan Unilever is revolutionizing its operations by integrating artificial intelligence to enhance consumer understanding and service. The company’s strategy focuses on boosting marketing effectiveness and innovating faster through cutting-edge AI technologies. In addition, AI is streamlining their manufacturing, allowing for a more nimble production process. Yet, HUL recognizes the importance of human touch in m",
-      "published_at": "Fri, 11 Dec 2026 08:28:28",
+      "title": "CTV advertising revenue to reach Rs 17,538 crore by 2028: EY report",
+      "summary": "India&#039;s connected TV advertising market is projected to grow at a CAGR of 21 per cent through 2028, driven by increasing adoption, live sports consumption and household co-viewing, according to an EY report. Non-metro markets and regional-language audiences are emerging as key growth drivers.",
+      "published_at": "Sat, 12 Dec 2026 08:42:03",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/hul-looks-to-rewire-its-value-chain-with-ai-sees-10-better-marketing-returns-priya-nair/136641127",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/ctv-advertising-revenue-to-reach-rs-17538-crore-by-2028-ey-report/136671387",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_517740",
+      "id": "rss_612445",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,7 +963,7 @@
       ]
     },
     {
-      "id": "rss_436183",
+      "id": "rss_535286",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
