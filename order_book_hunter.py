@@ -565,6 +565,14 @@ def run():
                 pledge_val = stock.get("promoter_pledge_pct", 0.0)
                 icr_val = stock.get("interest_coverage_ratio")
 
+                velocity_pct = round((sales_val / order_val * 100), 1) if order_val > 0 else 0.0
+                if velocity_pct >= 40.0:
+                    velocity_label = "🔥 RAPID CONVERSION (High P&L Flow)"
+                elif velocity_pct >= 20.0:
+                    velocity_label = "🟢 STEADY MILESTONE BILLING (3-5 Yr EPC)"
+                else:
+                    velocity_label = "🔴 SLUGGISH / FROZEN (Paper Risk)"
+
                 record = {
                     "symbol": s_sym,
                     "company_name": stock["company_name"],
@@ -577,6 +585,8 @@ def run():
                     "book_to_bill_ratio": book_to_bill,
                     "execution_runway_years": f"{book_to_bill} Years" if book_to_bill > 0 else "N/A",
                     "execution_timeline_months": metrics.get("timeline_months", 24),
+                    "conversion_velocity_pct": velocity_pct,
+                    "conversion_velocity_label": velocity_label,
                     "cfo_cr": cfo_val,
                     "cfo_positive": cfo_positive,
                     "promoter_pledge_pct": pledge_val,

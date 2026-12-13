@@ -35,7 +35,9 @@
       "promoter_pledge_pct": 3.2,
       "interest_coverage_ratio": 2.85,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)"
+      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)",
+      "conversion_velocity_pct": 21.1,
+      "conversion_velocity_label": "\ud83d\udfe2 STEADY MILESTONE BILLING (3-5 Yr EPC)"
     },
     {
       "symbol": "PACEDIGITK",
@@ -57,7 +59,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 4.1,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)"
+      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)",
+      "conversion_velocity_pct": 28.9,
+      "conversion_velocity_label": "\ud83d\udfe2 STEADY MILESTONE BILLING (3-5 Yr EPC)"
     },
     {
       "symbol": "BCPL",
@@ -79,7 +83,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.5,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet"
+      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet",
+      "conversion_velocity_pct": 82.8,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "SWSOLAR",
@@ -101,7 +107,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 2.2,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows"
+      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows",
+      "conversion_velocity_pct": 77.0,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "HECPROJECT",
@@ -123,7 +131,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.1,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital"
+      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital",
+      "conversion_velocity_pct": 69.3,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "SOUTHWEST",
@@ -145,7 +155,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 4.8,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt"
+      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt",
+      "conversion_velocity_pct": 44.8,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     }
   ],
   "paper_backlog_traps": [
@@ -170,7 +182,9 @@
       "promoter_pledge_pct": 22.5,
       "interest_coverage_ratio": 0.85,
       "forensic_score": "HIGH_RISK_PAPER_TRAP",
-      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog"
+      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog",
+      "conversion_velocity_pct": 7.2,
+      "conversion_velocity_label": "\ud83d\udd34 SLUGGISH / FROZEN (Paper Risk)"
     }
   ],
   "all_tracked_orders": [
@@ -195,7 +209,9 @@
       "promoter_pledge_pct": 22.5,
       "interest_coverage_ratio": 0.85,
       "forensic_score": "HIGH_RISK_PAPER_TRAP",
-      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog"
+      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog",
+      "conversion_velocity_pct": 7.2,
+      "conversion_velocity_label": "\ud83d\udd34 SLUGGISH / FROZEN (Paper Risk)"
     },
     {
       "symbol": "CAPACITE",
@@ -217,7 +233,9 @@
       "promoter_pledge_pct": 3.2,
       "interest_coverage_ratio": 2.85,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)"
+      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)",
+      "conversion_velocity_pct": 21.1,
+      "conversion_velocity_label": "\ud83d\udfe2 STEADY MILESTONE BILLING (3-5 Yr EPC)"
     },
     {
       "symbol": "PACEDIGITK",
@@ -239,7 +257,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 4.1,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)"
+      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)",
+      "conversion_velocity_pct": 28.9,
+      "conversion_velocity_label": "\ud83d\udfe2 STEADY MILESTONE BILLING (3-5 Yr EPC)"
     },
     {
       "symbol": "BCPL",
@@ -261,7 +281,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.5,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet"
+      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet",
+      "conversion_velocity_pct": 82.8,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "SWSOLAR",
@@ -283,7 +305,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 2.2,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows"
+      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows",
+      "conversion_velocity_pct": 77.0,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "HECPROJECT",
@@ -305,7 +329,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.1,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital"
+      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital",
+      "conversion_velocity_pct": 69.3,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "SOUTHWEST",
@@ -327,7 +353,9 @@
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 4.8,
       "forensic_score": "VERIFIED_ALPHA",
-      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt"
+      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt",
+      "conversion_velocity_pct": 44.8,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "BAJAJST",
@@ -347,7 +375,9 @@
       "cfo_positive": true,
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.0,
-      "forensic_score": "VERIFIED_ALPHA"
+      "forensic_score": "VERIFIED_ALPHA",
+      "conversion_velocity_pct": 85.6,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     },
     {
       "symbol": "SAB",
@@ -367,7 +397,9 @@
       "cfo_positive": true,
       "promoter_pledge_pct": 0.0,
       "interest_coverage_ratio": 3.0,
-      "forensic_score": "VERIFIED_ALPHA"
+      "forensic_score": "VERIFIED_ALPHA",
+      "conversion_velocity_pct": 253.1,
+      "conversion_velocity_label": "\ud83d\udd25 RAPID CONVERSION (High P&L Flow)"
     }
   ],
   "turnaround_sales_gems": [

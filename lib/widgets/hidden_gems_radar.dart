@@ -265,6 +265,9 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
         final double pledgePct = (item['promoter_pledge_pct'] as num?)?.toDouble() ?? 0.0;
         final icr = (item['interest_coverage_ratio'] as num?)?.toDouble();
         final String? verdict = item['forensic_verdict']?.toString();
+        final sales = (item['annual_sales_cr'] as num?)?.toDouble() ?? 0.0;
+        final double velocityPct = (item['conversion_velocity_pct'] as num?)?.toDouble() ??
+            (orderBook > 0 ? (sales / orderBook * 100) : 0.0);
 
         return Container(
           margin: const EdgeInsets.only(bottom: 12),
@@ -299,22 +302,28 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
                                 color: Colors.white,
                               ),
                             ),
-                            if (runwayYears.isNotEmpty) ...[
+                            if (runwayYears.isNotEmpty || velocityPct > 0) ...[
                               const SizedBox(width: 8),
                               Container(
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                                 decoration: BoxDecoration(
                                   color: isPaperTrap
                                       ? Colors.redAccent.withOpacity(0.15)
-                                      : const Color(0xFF0284C7).withOpacity(0.2),
+                                      : (velocityPct >= 40.0
+                                          ? const Color(0xFF16A34A).withOpacity(0.2)
+                                          : const Color(0xFF0284C7).withOpacity(0.2)),
                                   borderRadius: BorderRadius.circular(4),
                                 ),
                                 child: Text(
-                                  isPaperTrap ? "⚠️ $runwayYears" : "⏳ $runwayYears Runway",
+                                  isPaperTrap
+                                      ? "⚠️ $runwayYears (Sluggish ${velocityPct.toStringAsFixed(1)}%/yr)"
+                                      : "⏳ $runwayYears • ${velocityPct.toStringAsFixed(0)}% Billed/Yr",
                                   style: TextStyle(
                                     fontSize: 10,
                                     fontWeight: FontWeight.bold,
-                                    color: isPaperTrap ? Colors.redAccent : const Color(0xFF38BDF8),
+                                    color: isPaperTrap
+                                        ? Colors.redAccent
+                                        : (velocityPct >= 40.0 ? const Color(0xFF4ADE80) : const Color(0xFF38BDF8)),
                                   ),
                                 ),
                               ),
@@ -363,7 +372,12 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
               Row(
                 children: [
                   _metricTile("Order Book", "₹${orderBook.toStringAsFixed(0)} Cr", Colors.amberAccent),
-                  _metricTile("Market Cap", "₹${mcap.toStringAsFixed(0)} Cr", Colors.white70),
+                  _metricTile("Annual Sales", "₹${sales.toStringAsFixed(0)} Cr", Colors.white70),
+                  _metricTile(
+                    "Burn Rate",
+                    "${velocityPct.toStringAsFixed(1)}%/yr",
+                    velocityPct >= 20.0 ? Colors.greenAccent : Colors.redAccent,
+                  ),
                   _metricTile(
                     "Debt/MCap",
                     "${debtToMcap}x",
