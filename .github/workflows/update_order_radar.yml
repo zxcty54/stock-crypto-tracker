@@ -43,6 +43,7 @@ jobs:
 
           # 1. Freshly generated JSON ko safe location (/tmp) par backup karein
           cp order_radar_report.json /tmp/order_radar_report.json
+          [ -f "assets/data/order_radar_report.json" ] && cp assets/data/order_radar_report.json /tmp/order_radar_assets.json
 
           # 2. Remote branch se latest state fetch karke runner ko align karein
           git fetch origin main
@@ -50,13 +51,15 @@ jobs:
 
           # 3. Fresh report wapas paste karein
           cp /tmp/order_radar_report.json order_radar_report.json
+          mkdir -p assets/data
+          [ -f "/tmp/order_radar_assets.json" ] && cp /tmp/order_radar_assets.json assets/data/order_radar_report.json
 
           # 4. Check karein agar actual changes hain
-          git add order_radar_report.json
+          git add order_radar_report.json assets/data/order_radar_report.json
           if git diff --staged --quiet; then
             echo "ℹ️ No changes detected in order_radar_report.json. Skipping commit."
           else
             git commit -m "🤖 Auto-Update: Order Book Hidden Gems Radar [skip ci]"
-            git push origin main
+            git push origin HEAD:main
             echo "✅ Successfully pushed updated order_radar_report.json to repository!"
           fi

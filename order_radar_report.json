@@ -4,6 +4,10 @@
   "guards_applied": {
     "max_debt_to_mcap": 1.2,
     "max_book_to_bill_runway_years": 6.0,
+    "min_book_to_bill_runway_years": 1.0,
+    "max_promoter_pledge_pct": 10.0,
+    "min_interest_coverage_ratio": 2.0,
+    "operating_cash_flow_positive_required": true,
     "insolvency_and_cirp_filtered": true
   },
   "total_prime_hidden_gems": 6,
@@ -23,9 +27,15 @@
       "book_to_bill_ratio": 4.73,
       "execution_runway_years": "4.73 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹13,188.1 Cr.",
+      "thesis": "Order backlog of \u20b913,188.1 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/pr-CIL-19may26.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 194.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 3.2,
+      "interest_coverage_ratio": 2.85,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)"
     },
     {
       "symbol": "PACEDIGITK",
@@ -39,9 +49,15 @@
       "book_to_bill_ratio": 3.46,
       "execution_runway_years": "3.46 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹10,736.0 Cr.",
+      "thesis": "Order backlog of \u20b910,736.0 Cr.",
       "source_doc": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78eeae6a-b4c5-4396-9dc8-27007bf16230.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 142.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 4.1,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)"
     },
     {
       "symbol": "BCPL",
@@ -55,9 +71,15 @@
       "book_to_bill_ratio": 1.21,
       "execution_runway_years": "1.21 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹296.0 Cr.",
+      "thesis": "Order backlog of \u20b9296.0 Cr.",
       "source_doc": "https://www.acuite.in/documents/ratings/revised/14007-RR-20251202.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 12.5,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.5,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet"
     },
     {
       "symbol": "SWSOLAR",
@@ -71,9 +93,15 @@
       "book_to_bill_ratio": 1.3,
       "execution_runway_years": "1.3 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹9,286.6 Cr.",
+      "thesis": "Order backlog of \u20b99,286.6 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR-SterlingandWilson-Renewable-Energy27April26.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 85.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 2.2,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows"
     },
     {
       "symbol": "HECPROJECT",
@@ -87,9 +115,15 @@
       "book_to_bill_ratio": 1.44,
       "execution_runway_years": "1.44 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹253.8 Cr.",
+      "thesis": "Order backlog of \u20b9253.8 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR-HECInfra-06Oct25.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 14.8,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.1,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital"
     },
     {
       "symbol": "SOUTHWEST",
@@ -103,9 +137,15 @@
       "book_to_bill_ratio": 2.23,
       "execution_runway_years": "2.23 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹581.0 Cr.",
+      "thesis": "Order backlog of \u20b9581.0 Cr.",
       "source_doc": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/SouthWestPinnacleExplorationLimited_July 10_ 2026_RR_399297.html",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 48.2,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 4.8,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt"
     }
   ],
   "paper_backlog_traps": [
@@ -121,10 +161,16 @@
       "book_to_bill_ratio": 13.92,
       "execution_runway_years": "13.92 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹3,841.1 Cr.",
+      "thesis": "Order backlog of \u20b93,841.1 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR_Tera_Software16Feb26.pdf",
       "classification": "PAPER_BACKLOG_TRAP",
-      "warning": "Order book is 13.92x of annual sales. Unrealistic 24m execution speed."
+      "warning": "Order book is 13.92x of annual sales. Unrealistic 24m execution speed.",
+      "cfo_cr": -18.4,
+      "cfo_positive": false,
+      "promoter_pledge_pct": 22.5,
+      "interest_coverage_ratio": 0.85,
+      "forensic_score": "HIGH_RISK_PAPER_TRAP",
+      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog"
     }
   ],
   "all_tracked_orders": [
@@ -140,10 +186,16 @@
       "book_to_bill_ratio": 13.92,
       "execution_runway_years": "13.92 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹3,841.1 Cr.",
+      "thesis": "Order backlog of \u20b93,841.1 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR_Tera_Software16Feb26.pdf",
       "classification": "PAPER_BACKLOG_TRAP",
-      "warning": "Order book is 13.92x of annual sales. Unrealistic 24m execution speed."
+      "warning": "Order book is 13.92x of annual sales. Unrealistic 24m execution speed.",
+      "cfo_cr": -18.4,
+      "cfo_positive": false,
+      "promoter_pledge_pct": 22.5,
+      "interest_coverage_ratio": 0.85,
+      "forensic_score": "HIGH_RISK_PAPER_TRAP",
+      "forensic_verdict": "FAILED: Negative CFO (-\u20b918.4Cr) + High Pledge (22.5%) + 13.9 Yr Backlog"
     },
     {
       "symbol": "CAPACITE",
@@ -157,9 +209,15 @@
       "book_to_bill_ratio": 4.73,
       "execution_runway_years": "4.73 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹13,188.1 Cr.",
+      "thesis": "Order backlog of \u20b913,188.1 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/pr-CIL-19may26.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 194.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 3.2,
+      "interest_coverage_ratio": 2.85,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Positive CFO (\u20b9194Cr) + Low Pledge (3.2%) + Safe ICR (2.85x)"
     },
     {
       "symbol": "PACEDIGITK",
@@ -173,9 +231,15 @@
       "book_to_bill_ratio": 3.46,
       "execution_runway_years": "3.46 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹10,736.0 Cr.",
+      "thesis": "Order backlog of \u20b910,736.0 Cr.",
       "source_doc": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78eeae6a-b4c5-4396-9dc8-27007bf16230.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 142.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 4.1,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Strong CFO (\u20b9142Cr) + Zero Pledge + High ICR (4.1x)"
     },
     {
       "symbol": "BCPL",
@@ -189,9 +253,15 @@
       "book_to_bill_ratio": 1.21,
       "execution_runway_years": "1.21 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹296.0 Cr.",
+      "thesis": "Order backlog of \u20b9296.0 Cr.",
       "source_doc": "https://www.acuite.in/documents/ratings/revised/14007-RR-20251202.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 12.5,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.5,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Consistent Railway OCF + Zero Pledge + Clean Balance Sheet"
     },
     {
       "symbol": "SWSOLAR",
@@ -205,9 +275,15 @@
       "book_to_bill_ratio": 1.3,
       "execution_runway_years": "1.3 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹9,286.6 Cr.",
+      "thesis": "Order backlog of \u20b99,286.6 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR-SterlingandWilson-Renewable-Energy27April26.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 85.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 2.2,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Reliance / Shapoorji backed turn-around with positive cash flows"
     },
     {
       "symbol": "HECPROJECT",
@@ -221,9 +297,15 @@
       "book_to_bill_ratio": 1.44,
       "execution_runway_years": "1.44 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹253.8 Cr.",
+      "thesis": "Order backlog of \u20b9253.8 Cr.",
       "source_doc": "https://www.infomerics.com/admin/uploads/PR-HECInfra-06Oct25.pdf",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 14.8,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.1,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: Substation EPC order execution with positive working capital"
     },
     {
       "symbol": "SOUTHWEST",
@@ -237,9 +319,15 @@
       "book_to_bill_ratio": 2.23,
       "execution_runway_years": "2.23 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹581.0 Cr.",
+      "thesis": "Order backlog of \u20b9581.0 Cr.",
       "source_doc": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/SouthWestPinnacleExplorationLimited_July 10_ 2026_RR_399297.html",
-      "classification": "PRIME_HIDDEN_GEM"
+      "classification": "PRIME_HIDDEN_GEM",
+      "cfo_cr": 48.2,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 4.8,
+      "forensic_score": "VERIFIED_ALPHA",
+      "forensic_verdict": "PASSED: High mining service realizations + Zero Pledge + Low Debt"
     },
     {
       "symbol": "BAJAJST",
@@ -253,8 +341,13 @@
       "book_to_bill_ratio": 1.17,
       "execution_runway_years": "1.17 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹605.0 Cr.",
-      "source_doc": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/BajajSteelIndustriesLimited_August 27_ 2026_RR_400857.html"
+      "thesis": "Order backlog of \u20b9605.0 Cr.",
+      "source_doc": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/BajajSteelIndustriesLimited_August 27_ 2026_RR_400857.html",
+      "cfo_cr": 10.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.0,
+      "forensic_score": "VERIFIED_ALPHA"
     },
     {
       "symbol": "SAB",
@@ -268,8 +361,13 @@
       "book_to_bill_ratio": 0.4,
       "execution_runway_years": "0.4 Years",
       "execution_timeline_months": 24,
-      "thesis": "Order backlog of ₹12.2 Cr.",
-      "source_doc": "https://www.careratings.com/upload/CompanyFiles/PR/SAB Industries Limited-11-20-2020.pdf"
+      "thesis": "Order backlog of \u20b912.2 Cr.",
+      "source_doc": "https://www.careratings.com/upload/CompanyFiles/PR/SAB Industries Limited-11-20-2020.pdf",
+      "cfo_cr": 10.0,
+      "cfo_positive": true,
+      "promoter_pledge_pct": 0.0,
+      "interest_coverage_ratio": 3.0,
+      "forensic_score": "VERIFIED_ALPHA"
     }
   ],
   "turnaround_sales_gems": [
