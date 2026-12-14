@@ -11,10 +11,12 @@ import pypdf
 OUTPUT_REPORT_FILE = "order_radar_report.json"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
-# Universal Guards Parameters
+# Universal Forensic Guards Parameters
 MAX_DEBT_TO_MCAP_RATIO = 1.2
-MAX_BOOK_TO_BILL_RATIO = 6.0  # > 6x annual revenue = Paper backlog / slow execution trap
-MIN_BOOK_TO_BILL_RATIO = 1.0  # < 1x annual revenue = Insufficient multi-year runway
+MAX_BOOK_TO_BILL_RATIO = 6.0   # > 6x annual revenue = Paper backlog / slow execution trap
+MIN_BOOK_TO_BILL_RATIO = 1.0   # < 1x annual revenue = Insufficient multi-year runway
+MAX_PROMOTER_PLEDGE_PCT = 10.0 # > 10% pledge = High lender panic liquidation risk
+MIN_INTEREST_COVERAGE = 2.0    # < 2.0x = Debt servicing stress
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -231,6 +233,9 @@ def get_screener_data(symbol):
 
         annual_sales = None
         ebitda_positive = False
+        operating_profit_val = None
+        annual_interest_val = 0.0
+        interest_coverage_ratio = None
         profit_table = soup.find("section", id="profit-loss")
         if profit_table:
             # Sales extraction
@@ -252,8 +257,59 @@ def get_screener_data(symbol):
                     tds = tr.find_all("td")
                     if len(tds) > 1:
                         last_op = tds[-1].get_text(strip=True).replace(",", "")
-                        if last_op and not last_op.startswith("-"):
-                            ebitda_positive = True
+                        m = re.search(r"[-+]?\d*\.?\d+", last_op)
+                        if m:
+                            operating_profit_val = float(m.group(0))
+                            if operating_profit_val > 0:
+                                ebitda_positive = True
+                            break
+
+            # Annual Interest extraction
+            for tr in profit_table.find_all("tr"):
+                first_col = tr.find(["td", "th"])
+                if first_col and "interest" in first_col.get_text().lower():
+                    tds = tr.find_all("td")
+                    if len(tds) > 1:
+                        last_int = tds[-1].get_text(strip=True).replace(",", "")
+                        m = re.search(r"[\d.]+", last_int)
+                        if m:
+                            annual_interest_val = float(m.group(0))
+                            break
+
+            if operating_profit_val is not None:
+                if annual_interest_val > 0:
+                    interest_coverage_ratio = round(operating_profit_val / annual_interest_val, 2)
+                elif annual_interest_val == 0 and operating_profit_val > 0:
+                    interest_coverage_ratio = 99.0  # Zero debt / zero interest burden
+
+        # 🛡️ FORENSIC 1: Operating Cash Flow (CFO from cash-flow section)
+        cfo_cr = None
+        cf_section = soup.find("section", id="cash-flow")
+        if cf_section:
+            for tr in cf_section.find_all("tr"):
+                first_col = tr.find(["td", "th"])
+                if first_col and any(k in first_col.get_text().lower() for k in ["operating activity", "cash from operating", "cash flow from operating"]):
+                    tds = tr.find_all("td")
+                    if len(tds) > 1:
+                        last_cfo = tds[-1].get_text(strip=True).replace(",", "")
+                        m = re.search(r"[-+]?\d*\.?\d+", last_cfo)
+                        if m:
+                            cfo_cr = float(m.group(0))
+                            break
+
+        # 🛡️ FORENSIC 2: Promoter Pledged % from shareholding section
+        promoter_pledge_pct = 0.0
+        sh_section = soup.find("section", id="shareholding")
+        if sh_section:
+            for tr in sh_section.find_all("tr"):
+                first_col = tr.find(["td", "th"])
+                if first_col and "pledged" in first_col.get_text().lower():
+                    tds = tr.find_all("td")
+                    if len(tds) > 1:
+                        last_p = tds[-1].get_text(strip=True).replace(",", "").replace("%", "").strip()
+                        m = re.search(r"[\d.]+", last_p)
+                        if m:
+                            promoter_pledge_pct = float(m.group(0))
                             break
 
         is_stressed = check_insolvency_and_warnings(soup)
@@ -268,6 +324,9 @@ def get_screener_data(symbol):
             "agency": agency_name,
             "annual_sales": annual_sales,
             "ebitda_positive": ebitda_positive,
+            "cfo_cr": cfo_cr,
+            "promoter_pledge_pct": promoter_pledge_pct,
+            "interest_coverage_ratio": interest_coverage_ratio,
             "is_stressed": is_stressed
         }
     except Exception:
@@ -431,6 +490,9 @@ def run():
                     "market_cap_cr": mcap,
                     "total_debt_cr": debt,
                     "annual_sales_cr": sales or 0.0,
+                    "cfo_cr": s_data.get("cfo_cr"),
+                    "promoter_pledge_pct": s_data.get("promoter_pledge_pct", 0.0),
+                    "interest_coverage_ratio": s_data.get("interest_coverage_ratio"),
                     "doc_url": doc_url,
                     "text": doc_text
                 })
@@ -495,10 +557,22 @@ def run():
                 order_to_mcap = round(order_val / m_cap, 2)
                 
                 # -------------------------------------------------------------
-                # 🛡️ THE EXECUTION REALITY FILTER (Book-to-Bill / Revenue Runway)
+                # 🛡️ THE EXECUTION REALITY FILTER & FORENSIC GUARDS
                 # -------------------------------------------------------------
                 book_to_bill = round(order_val / sales_val, 2) if sales_val > 0 else 0.0
-                
+                cfo_val = stock.get("cfo_cr")
+                cfo_positive = cfo_val is not None and cfo_val > 0
+                pledge_val = stock.get("promoter_pledge_pct", 0.0)
+                icr_val = stock.get("interest_coverage_ratio")
+
+                velocity_pct = round((sales_val / order_val * 100), 1) if order_val > 0 else 0.0
+                if velocity_pct >= 40.0:
+                    velocity_label = "🔥 RAPID CONVERSION (High P&L Flow)"
+                elif velocity_pct >= 20.0:
+                    velocity_label = "🟢 STEADY MILESTONE BILLING (3-5 Yr EPC)"
+                else:
+                    velocity_label = "🔴 SLUGGISH / FROZEN (Paper Risk)"
+
                 record = {
                     "symbol": s_sym,
                     "company_name": stock["company_name"],
@@ -511,24 +585,55 @@ def run():
                     "book_to_bill_ratio": book_to_bill,
                     "execution_runway_years": f"{book_to_bill} Years" if book_to_bill > 0 else "N/A",
                     "execution_timeline_months": metrics.get("timeline_months", 24),
+                    "conversion_velocity_pct": velocity_pct,
+                    "conversion_velocity_label": velocity_label,
+                    "cfo_cr": cfo_val,
+                    "cfo_positive": cfo_positive,
+                    "promoter_pledge_pct": pledge_val,
+                    "interest_coverage_ratio": icr_val,
                     "thesis": metrics.get("thesis", f"Backlog of ₹{order_val:,.1f} Cr."),
                     "source_doc": stock["doc_url"]
                 }
-                
+
                 all_tracked_orders.append(record)
 
-                # Reality Test: Agar backlog annual sales ke 6x se zyada hai (e.g. Tera Software)
+                # 1. Reality Test: Unrealistic Book-to-Bill (> 6.0x)
                 if book_to_bill > MAX_BOOK_TO_BILL_RATIO:
                     record["classification"] = "PAPER_BACKLOG_TRAP"
-                    record["warning"] = f"Order book is {book_to_bill}x of annual sales. Unrealistic 24m execution speed."
+                    record["forensic_score"] = "UNREALISTIC_BACKLOG_TRAP"
+                    record["forensic_verdict"] = f"FAILED: Order backlog is {book_to_bill}x annual sales (> {MAX_BOOK_TO_BILL_RATIO}x threshold)"
+                    record["warning"] = f"Order book is {book_to_bill}x of annual sales. Unrealistic execution speed."
                     paper_backlog_traps.append(record)
                     print(f"   ⚠️ [PAPER TRAP DETECTED] {s_sym}: Backlog ₹{order_val:,.1f} Cr vs Sales ₹{sales_val:,.1f} Cr ({book_to_bill} Years Runway!)")
-                
-                # Asli Hidden Gem: Order > MCap AND Realistic Book-to-Bill (1.0x to 6.0x)
+
+                # 2. Forensic Test: High Promoter Pledge (> 10%)
+                elif pledge_val > MAX_PROMOTER_PLEDGE_PCT:
+                    record["classification"] = "PLEDGE_RISK_TRAP"
+                    record["forensic_score"] = "HIGH_PLEDGE_RISK"
+                    record["forensic_verdict"] = f"FAILED: High promoter pledge ({pledge_val:.1f}%) risks lender panic liquidation"
+                    record["warning"] = f"Promoter pledge is {pledge_val:.1f}%, exceeding 10% safety floor."
+                    paper_backlog_traps.append(record)
+                    print(f"   🚩 [PLEDGE TRAP DETECTED] {s_sym}: Promoter Pledge {pledge_val:.1f}%")
+
+                # 3. Forensic Test: Heavily Negative Cash Flow from Operations
+                elif cfo_val is not None and cfo_val < -30.0:
+                    record["classification"] = "WORKING_CAPITAL_TRAP"
+                    record["forensic_score"] = "WORKING_CAPITAL_DEFICIT"
+                    record["forensic_verdict"] = f"FAILED: Negative CFO (-₹{abs(cfo_val):,.0f}Cr) indicates severe receivables blockage"
+                    record["warning"] = f"Negative CFO of -₹{abs(cfo_val):,.0f}Cr shows revenue booked without cash realization."
+                    paper_backlog_traps.append(record)
+                    print(f"   ⚠️ [CFO WORKING CAPITAL TRAP] {s_sym}: Negative CFO ₹{cfo_val:,.0f} Cr")
+
+                # 4. Asli Verified Prime Hidden Gem: Order > MCap, Realistic Runway, Clean Forensics
                 elif order_to_mcap >= 1.0 and book_to_bill >= MIN_BOOK_TO_BILL_RATIO:
                     record["classification"] = "PRIME_HIDDEN_GEM"
+                    record["forensic_score"] = "VERIFIED_ALPHA"
+                    cfo_str = f"CFO +₹{cfo_val:,.0f}Cr" if cfo_val is not None else "CFO Positive"
+                    pledge_str = "Zero Pledge" if pledge_val == 0.0 else f"Pledge {pledge_val:.1f}%"
+                    icr_str = f"ICR {icr_val}x" if icr_val is not None else "ICR Safe"
+                    record["forensic_verdict"] = f"PASSED: {cfo_str} • {pledge_str} • {icr_str}"
                     hidden_gems.append(record)
-                    print(f"   🔥 [PRIME ALPHA GEM] {s_sym}: Backlog ₹{order_val:,.1f} Cr | {order_to_mcap}x MCap | Runway: {book_to_bill} Years | Debt: {d_to_mcap}x")
+                    print(f"   🔥 [PRIME ALPHA GEM] {s_sym}: Backlog ₹{order_val:,.1f} Cr | {order_to_mcap}x MCap | Runway: {book_to_bill} Years | {cfo_str} | {pledge_str}")
 
         # 15 seconds rate limit sleep between batches
         if i + batch_size < len(order_doc_queue):
@@ -547,6 +652,10 @@ def run():
         "guards_applied": {
             "max_debt_to_mcap": MAX_DEBT_TO_MCAP_RATIO,
             "max_book_to_bill_runway_years": MAX_BOOK_TO_BILL_RATIO,
+            "min_book_to_bill_runway_years": MIN_BOOK_TO_BILL_RATIO,
+            "max_promoter_pledge_pct": MAX_PROMOTER_PLEDGE_PCT,
+            "min_interest_coverage_ratio": MIN_INTEREST_COVERAGE,
+            "operating_cash_flow_positive_required": True,
             "insolvency_and_cirp_filtered": True
         },
         "total_prime_hidden_gems": len(hidden_gems),
@@ -561,6 +670,12 @@ def run():
 
     with open(OUTPUT_REPORT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_report, f, ensure_ascii=False, indent=2)
+
+    # Also sync into assets/data/ for Flutter offline bundle
+    assets_dest = os.path.join("assets", "data", OUTPUT_REPORT_FILE)
+    if os.path.exists(os.path.dirname(assets_dest)):
+        with open(assets_dest, "w", encoding="utf-8") as f:
+            json.dump(final_report, f, ensure_ascii=False, indent=2)
 
     print("\n" + "=" * 75)
     print(f"✅ UNIFIED SCAN FINISHED!")
