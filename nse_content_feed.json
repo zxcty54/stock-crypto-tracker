@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-11 09:18:00 IST",
-  "worthy_count": 0,
+  "generated_at": "2026-12-14 12:07:08 IST",
+  "worthy_count": 1,
   "skipped_count": 0,
-  "content_feed": [],
+  "content_feed": [
+    {
+      "hash": "b2f59ba8a45b",
+      "symbol": "SUKHJITS",
+      "company_name": "Sukhjit Starch & Chemicals Limited",
+      "category": "BUYBACK",
+      "event_type": "BUYBACK",
+      "broadcast_date": "14-Dec-2026 09:55:09",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUKHJIT1944_14122026095356_INTIMATION_REGARDING_BUYBACK_TENDERING_PERIOD_14122026.pdf",
+      "headline": "Sukhjit Starch & Chemicals Announces Buyback Tendering Schedule",
+      "content_worthy": true,
+      "worthiness_reason": "Announcement regarding the opening and closing dates of the buyback tendering period.",
+      "telegram_post": "💰 <b>#BUYBACK</b> | <b>Sukhjit Starch & Chemicals Limited (NSE: SUKHJITS)</b>\n\n<b>Sukhjit Starch & Chemicals Announces Buyback Tendering Schedule</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Buyback Opens On:</b> Monday, December 14, 2026\n- <b>Buyback Closes On:</b> Friday, December 18, 2026\n- <b>Last Date for Tender Forms:</b> Friday, December 18, 2026 (5:00 P.M. IST)\n\n📌 <b>What happened:</b>\n↳ The company has announced the schedule for the tendering period of its equity shares buyback in accordance with the Letter of Offer and Public Announcement.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SUKHJIT1944_14122026095356_INTIMATION_REGARDING_BUYBACK_TENDERING_PERIOD_14122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-14 12:07:08 IST"
+    }
+  ],
   "skipped_archive": []
 }
