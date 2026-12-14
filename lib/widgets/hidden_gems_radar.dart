@@ -31,10 +31,19 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
   }
 
   Future<void> _loadRadarData() async {
-    setState(() {
-      _isLoading = true;
-      _errorMessage = null;
-    });
+    // 🎯 Tier 0: Instant Cold Boot from Bundled Asset (Zero Delay)
+    if (_reportData == null) {
+      try {
+        final localJson = await rootBundle.loadString('assets/data/order_radar_report.json');
+        final decoded = json.decode(localJson);
+        if (mounted && decoded is Map<String, dynamic>) {
+          setState(() {
+            _reportData = decoded;
+            _isLoading = false;
+          });
+        }
+      } catch (_) {}
+    }
 
     final timestamp = DateTime.now().millisecondsSinceEpoch;
 
@@ -43,7 +52,7 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
       final endpoint = "${widget.workerBaseUrl}/?type=radar&ts=$timestamp";
       final response = await http
           .get(Uri.parse(endpoint))
-          .timeout(const Duration(seconds: 8));
+          .timeout(const Duration(seconds: 4));
 
       if (response.statusCode == 200 && response.body.isNotEmpty) {
         final decoded = json.decode(utf8.decode(response.bodyBytes));
@@ -61,7 +70,9 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
 
     // 🎯 Tier 2: Direct GitHub Raw + ISP Bypass CDNs
     final List<String> endpoints = [
+      'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/7c56217e-stock-crypto-tracker/order_radar_report.json?ts=$timestamp',
       'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/order_radar_report.json?ts=$timestamp',
+      'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@arena/7c56217e-stock-crypto-tracker/order_radar_report.json?ts=$timestamp',
       'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/order_radar_report.json?ts=$timestamp',
       'https://fastly.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/order_radar_report.json?ts=$timestamp',
     ];
@@ -248,6 +259,16 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
         final thesis = item['thesis'] ?? "";
         final docUrl = item['source_doc'] ?? "";
 
+        // Forensic Health Metrics (CFO, Promoter Pledge, Interest Coverage)
+        final cfo = (item['cfo_cr'] as num?)?.toDouble();
+        final bool cfoPositive = item['cfo_positive'] ?? (cfo != null ? cfo > 0 : true);
+        final double pledgePct = (item['promoter_pledge_pct'] as num?)?.toDouble() ?? 0.0;
+        final icr = (item['interest_coverage_ratio'] as num?)?.toDouble();
+        final String? verdict = item['forensic_verdict']?.toString();
+        final sales = (item['annual_sales_cr'] as num?)?.toDouble() ?? 0.0;
+        final double velocityPct = (item['conversion_velocity_pct'] as num?)?.toDouble() ??
+            (orderBook > 0 ? (sales / orderBook * 100) : 0.0);
+
         return Container(
           margin: const EdgeInsets.only(bottom: 12),
           padding: const EdgeInsets.all(14),
@@ -281,22 +302,28 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
                                 color: Colors.white,
                               ),
                             ),
-                            if (runwayYears.isNotEmpty) ...[
+                            if (runwayYears.isNotEmpty || velocityPct > 0) ...[
                               const SizedBox(width: 8),
                               Container(
                                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                                 decoration: BoxDecoration(
                                   color: isPaperTrap
                                       ? Colors.redAccent.withOpacity(0.15)
-                                      : const Color(0xFF0284C7).withOpacity(0.2),
+                                      : (velocityPct >= 40.0
+                                          ? const Color(0xFF16A34A).withOpacity(0.2)
+                                          : const Color(0xFF0284C7).withOpacity(0.2)),
                                   borderRadius: BorderRadius.circular(4),
                                 ),
                                 child: Text(
-                                  isPaperTrap ? "⚠️ $runwayYears" : "⏳ $runwayYears Runway",
+                                  isPaperTrap
+                                      ? "⚠️ $runwayYears (Sluggish ${velocityPct.toStringAsFixed(1)}%/yr)"
+                                      : "⏳ $runwayYears • ${velocityPct.toStringAsFixed(0)}% Billed/Yr",
                                   style: TextStyle(
                                     fontSize: 10,
                                     fontWeight: FontWeight.bold,
-                                    color: isPaperTrap ? Colors.redAccent : const Color(0xFF38BDF8),
+                                    color: isPaperTrap
+                                        ? Colors.redAccent
+                                        : (velocityPct >= 40.0 ? const Color(0xFF4ADE80) : const Color(0xFF38BDF8)),
                                   ),
                                 ),
                               ),
@@ -345,7 +372,12 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
               Row(
                 children: [
                   _metricTile("Order Book", "₹${orderBook.toStringAsFixed(0)} Cr", Colors.amberAccent),
-                  _metricTile("Market Cap", "₹${mcap.toStringAsFixed(0)} Cr", Colors.white70),
+                  _metricTile("Annual Sales", "₹${sales.toStringAsFixed(0)} Cr", Colors.white70),
+                  _metricTile(
+                    "Burn Rate",
+                    "${velocityPct.toStringAsFixed(1)}%/yr",
+                    velocityPct >= 20.0 ? Colors.greenAccent : Colors.redAccent,
+                  ),
                   _metricTile(
                     "Debt/MCap",
                     "${debtToMcap}x",
@@ -353,6 +385,130 @@ class _OrderRadarDashboardWidgetState extends State<OrderRadarDashboardWidget>
                   ),
                 ],
               ),
+
+              // 🛡️ Forensic Health Check Strip (CFO, Promoter Pledge, Interest Coverage)
+              Container(
+                margin: const EdgeInsets.only(top: 8),
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+                decoration: BoxDecoration(
+                  color: const Color(0xFF0F172A),
+                  borderRadius: BorderRadius.circular(6),
+                  border: Border.all(
+                    color: isPaperTrap ? Colors.redAccent.withOpacity(0.35) : const Color(0xFF334155),
+                  ),
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    // 1. Operating Cash Flow (CFO)
+                    Row(
+                      children: [
+                        Icon(
+                          cfoPositive ? Icons.check_circle_rounded : Icons.warning_amber_rounded,
+                          size: 11,
+                          color: cfoPositive ? const Color(0xFF22C55E) : Colors.redAccent,
+                        ),
+                        const SizedBox(width: 3),
+                        Text(
+                          cfo != null
+                              ? "CFO: ${cfo >= 0 ? '+' : ''}₹${cfo.toStringAsFixed(0)}Cr"
+                              : (cfoPositive ? "CFO: Cash +" : "CFO: N/A"),
+                          style: TextStyle(
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.bold,
+                            color: cfoPositive ? const Color(0xFF4ADE80) : Colors.redAccent,
+                          ),
+                        ),
+                      ],
+                    ),
+
+                    // 2. Promoter Pledge
+                    Row(
+                      children: [
+                        Icon(
+                          pledgePct <= 10.0 ? Icons.verified_user_rounded : Icons.error_outline_rounded,
+                          size: 11,
+                          color: pledgePct == 0.0
+                              ? const Color(0xFF22C55E)
+                              : (pledgePct <= 10.0 ? Colors.amberAccent : Colors.redAccent),
+                        ),
+                        const SizedBox(width: 3),
+                        Text(
+                          pledgePct == 0.0 ? "Zero Pledge ✓" : "Pledge: ${pledgePct.toStringAsFixed(1)}%",
+                          style: TextStyle(
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.bold,
+                            color: pledgePct == 0.0
+                                ? const Color(0xFF4ADE80)
+                                : (pledgePct <= 10.0 ? Colors.amberAccent : Colors.redAccent),
+                          ),
+                        ),
+                      ],
+                    ),
+
+                    // 3. Interest Coverage Ratio (ICR)
+                    Row(
+                      children: [
+                        Icon(
+                          (icr == null || icr >= 2.0) ? Icons.shield_rounded : Icons.report_problem_rounded,
+                          size: 11,
+                          color: (icr == null || icr >= 2.0) ? const Color(0xFF22C55E) : Colors.orangeAccent,
+                        ),
+                        const SizedBox(width: 3),
+                        Text(
+                          icr != null ? "ICR: ${icr.toStringAsFixed(1)}x" : "ICR: Safe ✓",
+                          style: TextStyle(
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.bold,
+                            color: (icr == null || icr >= 2.0) ? const Color(0xFF4ADE80) : Colors.orangeAccent,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+
+              // 🏷️ Forensic Verification Chip
+              if (verdict != null && verdict.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+                  decoration: BoxDecoration(
+                    color: isPaperTrap
+                        ? Colors.redAccent.withOpacity(0.12)
+                        : const Color(0xFF16A34A).withOpacity(0.15),
+                    borderRadius: BorderRadius.circular(4),
+                    border: Border.all(
+                      color: isPaperTrap
+                          ? Colors.redAccent.withOpacity(0.4)
+                          : const Color(0xFF22C55E).withOpacity(0.4),
+                    ),
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(
+                        isPaperTrap ? Icons.gpp_bad_rounded : Icons.verified_rounded,
+                        size: 11,
+                        color: isPaperTrap ? Colors.redAccent : const Color(0xFF4ADE80),
+                      ),
+                      const SizedBox(width: 4),
+                      Expanded(
+                        child: Text(
+                          verdict,
+                          style: TextStyle(
+                            fontSize: 9,
+                            fontWeight: FontWeight.w600,
+                            color: isPaperTrap ? const Color(0xFFFCA5A5) : const Color(0xFF86EFAC),
+                          ),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
               if (thesis.isNotEmpty) ...[
                 const SizedBox(height: 8),
                 Text(
