@@ -47,7 +47,7 @@
     "telegraph_url": "https://telegra.ph/NDR-InvIT-Trust-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "anjali-labtech",
@@ -97,7 +97,7 @@
     "telegraph_url": "https://telegra.ph/Anjali-Labtech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "ujin-pharma",
@@ -109,7 +109,7 @@
     "close_date": "2026-12-21",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹0",
+    "price_band": "₹153",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -147,7 +147,7 @@
     "telegraph_url": "https://telegra.ph/Ujin-Pharma-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-12",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "hotel-polo-towers",
@@ -159,7 +159,7 @@
     "close_date": "2026-12-21",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹0",
+    "price_band": "₹268",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -197,7 +197,55 @@
     "telegraph_url": "https://telegra.ph/Hotel-Polo-Towers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
+  },
+  {
+    "id": "carlsberg",
+    "company_name": "Carlsberg India",
+    "symbol": "",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-17",
+    "close_date": "2026-12-21",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "₹425",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {},
+    "registrar": {
+      "name": "",
+      "url": ""
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "/carlsberg-india-ipo-details/",
+    "sources": [
+      "ipowatch"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "cut_off_price": 425,
+    "created_at": "2026-12-15T00:25:46.490461+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Carlsberg-India-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
+    "last_posted_gmp": ""
   },
   {
     "id": "appl-containers",
@@ -245,6 +293,216 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Appl-Containers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-23",
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
+  },
+  {
+    "id": "svatantra-microfin",
+    "company_name": "Svatantra Microfin Limited",
+    "symbol": "SVATANTRA",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-16",
+    "close_date": "2026-12-18",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.104 to Rs.110",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "203489154",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"C 101, Embassy 247, L B S Marg, Vikhroli West, Mumbai 400 083, Maharashtra, India\"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "\"Axis Capital Limited",
+      "Avendus Capital Private Limited",
+      "IIFL Capital Services Limited",
+      "Kotak Mahindra Capital Company Limited",
+      "SBI Capital Markets Limited\""
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs. 10 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "203489154",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 110,
+    "created_at": "2026-12-15T00:25:46.490461+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Svatantra-Microfin-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
+    "last_posted_gmp": ""
+  },
+  {
+    "id": "sillverton-industries",
+    "company_name": "Sillverton Industries Limited",
+    "symbol": "SILLVERTON",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-16",
+    "close_date": "2026-12-18",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "Rs.68 to Rs.72",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "listing_price": "",
+    "listing_gain": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "61117647",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
+    "registrar": {
+      "name": "\"S6 2, 6th Floor, Pinnacle Business Park, Mahakali Caves Road, next to Ahura Centre, Andheri East, Mumbai 400093, Maharashtra, India\"",
+      "url": "https://www.bseindia.com/investors/appli_check.aspx"
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [
+      "Pantomath Capital Advisors Private Limited"
+    ],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "",
+    "sources": [
+      "nse_official"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "face_value": "Rs. 5 per Equity Share",
+    "tick_size": "Re. 1",
+    "demand_graph": {
+      "total_issue_size": "61117647",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    },
+    "cut_off_price": 72,
+    "created_at": "2026-12-15T00:25:46.490461+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Sillverton-Industries-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": ""
   },
   {
@@ -275,9 +533,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "1535867422",
-        "total_bids": "513178393",
+        "total_bids": "850162244",
         "cut_off_bids": null,
-        "no_of_times": "0.33x",
+        "no_of_times": "0.55x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -294,20 +552,20 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.40x",
-      "total_bids": "615563640",
-      "updated_at": "Updated as on 11-Dec-2026 17:03:00",
-      "qib": "0.51x",
-      "qib_bids": "423804751",
+      "total": "0.80x",
+      "total_bids": "1230395125",
+      "updated_at": "Updated as on 14-Dec-2026 17:00:00",
+      "qib": "0.82x",
+      "qib_bids": "684145233",
       "qib_offered": "837250000",
-      "nii": "0.11x",
-      "nii_bids": "14980929",
+      "nii": "0.58x",
+      "nii_bids": "80299532",
       "nii_offered": "139541666",
-      "retail_bids": "131550382",
-      "retail": "0.47x",
+      "retail_bids": "370132601",
+      "retail": "1.33x",
       "retail_offered": "279083333",
-      "employee": "3.06x",
-      "employee_bids": "2777577",
+      "employee": "7.51x",
+      "employee_bids": "6828066",
       "employee_offered": "909090"
     },
     "registrar": {
@@ -340,9 +598,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "1535867422",
-      "total_bids": "513178393",
+      "total_bids": "850162244",
       "cut_off_bids": null,
-      "no_of_times": "0.33x",
+      "no_of_times": "0.55x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -362,12 +620,13 @@
     "cut_off_price": 13,
     "created_at": "2026-12-08T23:30:30.215659+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "oravel-stays-oyo",
@@ -412,12 +671,13 @@
     "cut_off_price": 13,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Oyo-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "+₹0",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "atomberg-technologies",
@@ -447,9 +707,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "57736392",
-        "total_bids": "73950482",
+        "total_bids": "646030766",
         "cut_off_bids": null,
-        "no_of_times": "1.28x",
+        "no_of_times": "11.19x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -466,20 +726,20 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "2.00x",
-      "total_bids": "115184992",
-      "updated_at": "Updated as on 11-Dec-2026 17:03:00",
-      "qib": "0.66x",
-      "qib_bids": "20636666",
+      "total": "16.79x",
+      "total_bids": "969249404",
+      "updated_at": "Updated as on 14-Dec-2026 17:00:00",
+      "qib": "1.08x",
+      "qib_bids": "33740566",
       "qib_offered": "31307679",
-      "nii": "3.89x",
-      "nii_bids": "20296826",
+      "nii": "38.83x",
+      "nii_bids": "202617800",
       "nii_offered": "5217946",
-      "retail_bids": "51306754",
-      "retail": "4.92x",
+      "retail_bids": "316851476",
+      "retail": "30.36x",
       "retail_offered": "10435892",
-      "employee": "1.05x",
-      "employee_bids": "356596",
+      "employee": "7.31x",
+      "employee_bids": "2477528",
       "employee_offered": "338983"
     },
     "registrar": {
@@ -507,9 +767,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "57736392",
-      "total_bids": "73950482",
+      "total_bids": "646030766",
       "cut_off_bids": null,
-      "no_of_times": "1.28x",
+      "no_of_times": "11.19x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -529,12 +789,13 @@
     "cut_off_price": 127,
     "created_at": "2026-12-09T21:48:54.272054+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Atomberg-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-09",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "social-worth-technologies",
@@ -546,7 +807,7 @@
     "close_date": "2026-12-14",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.170 to Rs.179",
+    "price_band": "₹179",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -620,7 +881,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs. 5 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -653,7 +914,7 @@
     "telegraph_url": "https://telegra.ph/Social-Worth-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-16",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "lalbaba-engineering",
@@ -665,7 +926,7 @@
     "close_date": "2026-12-14",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.400 to Rs.422",
+    "price_band": "₹422",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -736,7 +997,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs. 5 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -769,7 +1030,7 @@
     "telegraph_url": "https://telegra.ph/Lalbaba-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-16",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "veritas-finance",
@@ -885,7 +1146,7 @@
     "telegraph_url": "https://telegra.ph/Veritas-Finance-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-07",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "incred-holdings",
@@ -1005,7 +1266,7 @@
     "telegraph_url": "https://telegra.ph/InCred-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-08",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "adani-enterprises",
@@ -1225,7 +1486,7 @@
     "telegraph_url": "https://telegra.ph/Milestone-Gears-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-04",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "mehta-hitech-industries",
@@ -1394,7 +1655,7 @@
     "telegraph_url": "https://telegra.ph/Mehta-Hitech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-10",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-14",
-    "last_updated": "2026-12-13T22:50:31.433411+05:30"
+    "last_updated": "2026-12-15T00:25:46.490461+05:30"
   },
   {
     "id": "gujarat-victory-forgings",
