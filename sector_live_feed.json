@@ -1,20 +1,20 @@
 {
-  "last_updated": "15-Dec-2026 15:08 IST",
+  "last_updated": "16-Dec-2026 03:38 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_997382",
+      "id": "rss_658790",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "E85 bioethanol gains popularity in France as motorists seek lower fuel costs",
-      "summary": "Motorists in France are increasingly switching to E85 bioethanol to reduce fuel expenses, with lower pump prices driving demand for vehicle conversion kits, The Connexion reported. Superéthanol E85 was priced at €0.85–€0.95 per litre in autumn 2026, compared with petrol prices reaching €2.30 per litre. However, E85 use increases fuel consumption by around 20% because [&#8230;] ChiniMandi",
-      "published_at": "Tue, 15 Dec 2026 05:44:24",
+      "title": "Bihar announces subsidies of up to Rs 1 lakh to promote ethanol-powered cars, e-rickshaws and fuel pumps",
+      "summary": "Patna: The Bihar government is preparing to implement the Bihar Ethanol (E-85 or E-100) Vehicle Promotion Policy, 2026, to promote ethanol-powered vehicles, reduce dependence on petrol and diesel and address rising pollution. The policy, notified by the Transport Department, will remain in force for five years, Navbharat Times reported. Under the policy, buyers of ethanol-powered [&#8230;] ChiniMandi",
+      "published_at": "Tue, 15 Dec 2026 09:19:27",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/e85-bioethanol-gains-popularity-in-france-as-motorists-seek-lower-fuel-costs/",
+      "source_url": "https://www.chinimandi.com/bihar-announces-subsidies-of-up-to-rs-1-lakh-to-promote-ethanol-powered-cars-e-rickshaws-and-fuel-pumps/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_785563",
+      "id": "rss_881115",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_949248",
+      "id": "rss_353666",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_512846",
+      "id": "rss_688318",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_192824",
+      "id": "rss_497236",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,18 +107,18 @@
       ]
     },
     {
-      "id": "rss_917174",
+      "id": "rss_803638",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Rubber Board / Tea Board",
       "source_type": "ORIGINAL",
-      "title": "Lost in plantation - Down To Earth",
-      "summary": "Lost in plantation &nbsp;&nbsp; Down To Earth",
-      "published_at": "Fri, 30 Jan 2015 08:00:00",
+      "title": "Assam minister demands shifting of Tea Board headquarters of Tea board from Kolkata to Guwahati - The Economic Times",
+      "summary": "Assam minister demands shifting of Tea Board headquarters of Tea board from Kolkata to Guwahati &nbsp;&nbsp; The Economic Times",
+      "published_at": "Sat, 18 Nov 2017 08:00:00",
       "kya_dekhna_hai": "Kottayam RSS-4 spot rubber rates vs SICOM, tea auction realisations, coffee exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wWl9OQ2pFN1ljeXR4R3YwZURjMzMxbUp3YVlhV0VpampwNDlpYXZ1YndxaVd3WFBGZnhLSElfZzlOOEJpdXBOQmZmSXE4TlltQVBIVFVrQU44TFJhRWZvbWpKb0JDOUJyWFFzaDQtdVkwWFUzd3fSAYMBQVVfeXFMTUtnZ3l1V3hTeE45aVpCbjlLcnh5c041eEhKMW9VLTRydkprdGw3ZS1ic1k1LWhyU0ZfRk5WcjhUYUxVczRod0pxdm13Y2ladEFwMVlSazNWQTFHZHo4ZUJ4RVk2YUlBV3pqOGpvT3hMMHIySHpYV2lKaWNpTUtuNGd0YUk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOekdYYjRTVzI3OFp1dERUelNFNS1NZElwbTFmNXpJX1B6THJ2ZDRXU1BVMS00NWl0ZEZYVlF6ZmRVUkVoSkpkdFdzcmRxOTRQZ1V1bEpaOUotcVlicFg5RVlmcEVxU0oyR0hWWDFQNzdqblNUeXlHejlqNHdBcjVDT0xZSjRieWhrTmFXZTNXcGF2c2NWOFcyd1hibUVMYTQ4ejFpdDEwM0I5RHdjUUNIblF4OExRSFRsSW5MRVdqamtpVVNOOXp1dWhLcHZVcGNnZXY4b0x6cmE0d1BiYjNSMmtXdVVqXy0yMk0wZmxpdjJhZ1hkNUhrMlNSTFoyMjV1OU040gGIAkFVX3lxTE45QVR4SzRiZnROQVE0MGNMWWdGS0lvYmNYSm85YWdxRmpqUWx2Z2lvVV9KNzFDcm9TYmlDbWZsVFpOelUzZ0VPTGU0VlY3VW9DazIyVTl6OUN6dDA1endHWUR3empjZFRtbU0zMm13UVlrTEZ1Rjh1aXNMeGhuSUR1cDhGMEI3RzFNRmxWUnlveHYwNlpBS2tqZFNUWDdaQmFDZTdmSkNja3N1UjlMWmVsU1pNZldLMVNDTlN5cGVhbndINlZQaHZIdkgyUncwalpGVU1VbTVEV1hvcml1X3JZNEdBV0dnU2lJYjBOcVNBajFPNzk5YWRlWFFCUVlhWDkxZENQdlZYRA?oc=5",
       "key_tickers": [
         "APOLLOTYRE",
         "MRF",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_955117",
+      "id": "rss_340163",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_529120",
+      "id": "rss_232206",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_529120",
+      "id": "rss_232206",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_512846",
+      "id": "rss_688318",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_615337",
+      "id": "rss_304774",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_912652",
+      "id": "rss_093071",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Kushal Kochar Appointed Managing Director of Kochar Paperkraft",
-      "summary": "Kochar Paperkraft Pvt Ltd has appointed Kushal Kochar as its Managing Director, marking his latest leadership role within the paper industry. Dec 14, 2026 Kushal Kochar has taken over as Managing Director of Kochar Paperkraft Pvt Ltd, based in Hinganghat, Maharashtra. According to his LinkedIn profile, he assumed the position...",
-      "published_at": "Mon, 14 Dec 2026 08:50:39",
+      "title": "Suparma Starts Up ANDRITZ Coarse Reject Treatment System in Indonesia",
+      "summary": "Indonesian paper producer P.T. Suparma Tbk has successfully commissioned a coarse reject treatment system supplied by ANDRITZ at its recycled-fibre-based paper mill in Surabaya. Designed to process up to 210 tonnes of coarse rejects per day, the system aims to simplify waste handling and reduce the volume and weight of...",
+      "published_at": "Tue, 15 Dec 2026 12:00:43",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/kushal-kochar-appointed/",
+      "source_url": "https://papermart.in/suparma-starts-up-andritz/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_014864",
+      "id": "rss_098614",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_737981",
+      "id": "rss_560156",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_208140",
+      "id": "rss_502108",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_292535",
+      "id": "rss_981511",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_292535",
+      "id": "rss_981511",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_292535",
+      "id": "rss_981511",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_292535",
+      "id": "rss_981511",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_694323",
+      "id": "rss_351419",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_455369",
+      "id": "rss_331829",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SYSTRA India signs contract with NHSRCL for Feasibility Study on integrated high-speed rail network across Delhi NCR",
-      "summary": "SYSTRA India has signed a contract to undertake a feasibility study for developing an integrated High-Speed Rail (HSR)&#8230; The post SYSTRA India signs contract with NHSRCL for Feasibility Study on integrated high-speed rail network across Delhi NCR appeared first on Rail Analysis India .",
-      "published_at": "Tue, 15 Dec 2026 06:35:38",
+      "title": "Article: From Infrastructure to Intelligence, New Delhi Railway Station’S Journey for a Safer, Smoother and More Connected Diwali",
+      "summary": "Passenger holding facilities, access management, AI-enabled surveillance and redevelopment are shaping a more coordinated travel experience at New Delhi&#8230; The post Article: From Infrastructure to Intelligence, New Delhi Railway Station’S Journey for a Safer, Smoother and More Connected Diwali appeared first on Rail Analysis India .",
+      "published_at": "Tue, 15 Dec 2026 08:45:32",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/high-speed-rail/systra-india-signs-contract-with-nhsrcl-for-feasibility-study-on-integrated-high-speed-rail-network-across-delhi-ncr/",
+      "source_url": "https://railanalysis.in/articles/article-from-infrastructure-to-intelligence-new-delhi-railway-stations-journey-for-a-safer-smoother-and-more-connected-diwali/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_681972",
+      "id": "rss_035139",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_199693",
+      "id": "rss_828110",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_784930",
+      "id": "rss_294385",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
-      "summary": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone (FTWZ) operations. The long-term lease includes a scheduled handover in July 2027. Bismarck World will use the facility to expand its FTWZ operations and stren",
-      "published_at": "Tue, 15 Dec 2026 13:50:00",
+      "title": "DP World Chennai records highest monthly container throughput",
+      "summary": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in September 2026. The company said the consecutive high-volume months reflect the terminal's operational capabilities, commercial initiatives and growing customer par",
+      "published_at": "Tue, 15 Dec 2026 14:57:34",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
+      "source_url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_784930",
+      "id": "rss_294385",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
-      "summary": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone (FTWZ) operations. The long-term lease includes a scheduled handover in July 2027. Bismarck World will use the facility to expand its FTWZ operations and stren",
-      "published_at": "Tue, 15 Dec 2026 13:50:00",
+      "title": "DP World Chennai records highest monthly container throughput",
+      "summary": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in September 2026. The company said the consecutive high-volume months reflect the terminal's operational capabilities, commercial initiatives and growing customer par",
+      "published_at": "Tue, 15 Dec 2026 14:57:34",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
+      "source_url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_162388",
+      "id": "rss_337769",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian court rejects SpiceJet&#039;s appeal against share trading suspension",
-      "summary": "An Indian court on Tuesday dismissed cash-strapped airline SpiceJet&#039;s appeal against a suspension of trading in its shares, dealing a blow to the carrier&#039;s efforts to raise funds it says are crucial to its survival.",
-      "published_at": "Tue, 15 Dec 2026 12:04:11",
+      "title": "India&#039;s top court seeks confidential submission of Air India crash report",
+      "summary": "India’s Supreme Court ordered the government to submit the Air India crash report confidentially and said it would review the findings before deciding on public release.",
+      "published_at": "Tue, 15 Dec 2026 15:47:36",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indian-court-rejects-spicejets-appeal-against-share-trading-suspension/136748794",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indias-top-court-seeks-confidential-submission-of-air-india-crash-report/136754317",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_699021",
+      "id": "rss_460591",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7186 of 2026 filed by Keshav",
-      "summary": "Appeal No. 7186 of 2026 filed by Keshav",
-      "published_at": "14 Dec, 2026 +0530",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published_at": "15 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_674360",
+      "id": "rss_642870",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_699021",
+      "id": "rss_460591",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7186 of 2026 filed by Keshav",
-      "summary": "Appeal No. 7186 of 2026 filed by Keshav",
-      "published_at": "14 Dec, 2026 +0530",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published_at": "15 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_699021",
+      "id": "rss_460591",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7186 of 2026 filed by Keshav",
-      "summary": "Appeal No. 7186 of 2026 filed by Keshav",
-      "published_at": "14 Dec, 2026 +0530",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published_at": "15 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_699021",
+      "id": "rss_460591",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7186 of 2026 filed by Keshav",
-      "summary": "Appeal No. 7186 of 2026 filed by Keshav",
-      "published_at": "14 Dec, 2026 +0530",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published_at": "15 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_699021",
+      "id": "rss_460591",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7186 of 2026 filed by Keshav",
-      "summary": "Appeal No. 7186 of 2026 filed by Keshav",
-      "published_at": "14 Dec, 2026 +0530",
+      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
+      "published_at": "15 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_622630",
+      "id": "rss_766437",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_465309",
+      "id": "rss_836167",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Farrukhabad, Kannauj & Kanpur to Aligarh",
-      "summary": "Farrukhabad, Kannauj &amp; Kanpur to Aligarh nitinkumar Tue, 12/15/2026 - 11:10 File Download (15.27 MB) QoS Quarter October Qos Report Type IDT Report Date of Release Tue, 12/15/2026 - 12:00 Service area UP East Months October Year 2026",
-      "published_at": "Tue, 15 Dec 2026 05:40:15",
+      "title": "Consumer Awareness Program at Rajkot (Gujarat) by Shree Jagruti Grahak Suraksha Mahila Mandal",
+      "summary": "Consumer Awareness Program at Rajkot (Gujarat) by Shree Jagruti Grahak Suraksha Mahila Mandal nitinkumar Tue, 12/15/2026 - 18:31 Date Tue, 12/29/2026 - 12:00 District Rajkot Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 10:30 Programme Category CAP by CAG's Event Status In progress Contact Person Name Smt. Deepaben V. Korat Contact person Email shreegrahakjagruti@gmail.com Event Category COP By TRAI Ven",
+      "published_at": "Tue, 15 Dec 2026 13:01:31",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/node/19099",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-rajkot-gujarat-shree-jagruti-grahak-suraksha-mahila",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_442605",
+      "id": "rss_832172",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-Canada trade deal to open greater access for pharma cos",
-      "summary": "Between April and October, India&#039;s pharmaceutical exports to Canada stood at $409 million, up 14 per cent from $359 million last year.",
-      "published_at": "Tue, 15 Dec 2026 07:57:25",
+      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+      "summary": "Rhythm&#039;s therapies target rare forms of obesity, including those caused by impairments in a system regulating hunger, and by brain damage, rather than the broader weight-loss market dominated by Eli Lilly and Novo Nordisk.",
+      "published_at": "Tue, 15 Dec 2026 19:25:31",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/india-canada-trade-deal-to-open-greater-access-for-pharma-cos/136744642",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/mergers-and-acquisitions/astrazeneca-strikes-11-billion-deal-for-obesity-drugmaker-rhythm/136761104",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_786728",
+      "id": "rss_930978",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_460716",
+      "id": "rss_757831",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_460716",
+      "id": "rss_757831",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_460716",
+      "id": "rss_757831",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_290078",
+      "id": "rss_911923",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_570403",
+      "id": "rss_213751",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_802844",
+      "id": "rss_391908",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_942299",
+      "id": "rss_079007",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_480577",
+      "id": "rss_105955",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IIT Madras professor earns fellowship of US National Academy of Inventors",
-      "summary": "IIT Madras Professor Thalappil Pradeep has been elected a Fellow of the US National Academy of Inventors, becoming the third Indian to receive the recognition. His research has advanced nanotechnology and affordable solutions for access to safe drinking water.",
-      "published_at": "Tue, 15 Dec 2026 14:23:12",
+      "title": "Miranda House-Durham University to offer three-week public policy programme",
+      "summary": "Miranda House has launched a three-week public policy certificate programme with Durham University and Delhi University. Scheduled for January 11-29, 2027, the Rs 6,000 course will combine academic sessions, policy discussions and practical exposure.",
+      "published_at": "Tue, 15 Dec 2026 22:10:12",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/iit-madras-professor-earns-fellowship-of-us-national-academy-of-inventors/136751901",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/miranda-house-durham-university-to-offer-three-week-public-policy-programme/136765811",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
