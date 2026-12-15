@@ -1,20 +1,20 @@
 {
-  "last_updated": "14-Dec-2026 23:28 IST",
+  "last_updated": "15-Dec-2026 15:08 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_631311",
+      "id": "rss_997382",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Brazil’s Santos Port tightens regulations for ethanol bunkering operations",
-      "summary": "Brazil’s Santos Port Authority (APS), which operates the Port of Santos, a key global hub for ethanol exports, has introduced new regulations governing ethanol bunkering. The rules require suppliers to obtain accreditation and meet operational safety standards before providing the service, Ship &#38; Bunker reported. The regulation covers suppliers, vessels, terminals and other stakeholders involved [&#8230;] ChiniMa",
-      "published_at": "Mon, 14 Dec 2026 10:38:32",
+      "title": "E85 bioethanol gains popularity in France as motorists seek lower fuel costs",
+      "summary": "Motorists in France are increasingly switching to E85 bioethanol to reduce fuel expenses, with lower pump prices driving demand for vehicle conversion kits, The Connexion reported. Superéthanol E85 was priced at €0.85–€0.95 per litre in autumn 2026, compared with petrol prices reaching €2.30 per litre. However, E85 use increases fuel consumption by around 20% because [&#8230;] ChiniMandi",
+      "published_at": "Tue, 15 Dec 2026 05:44:24",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/brazils-santos-port-tightens-regulations-for-ethanol-bunkering-operations/",
+      "source_url": "https://www.chinimandi.com/e85-bioethanol-gains-popularity-in-france-as-motorists-seek-lower-fuel-costs/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_617841",
+      "id": "rss_785563",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "eVent Fabrics and WHITESPACE grow strategic partnership",
-      "summary": "Premium snowboard and apparel brand adds matching 3L Performance Shell Jacket to its alpineST collection. eVent® Fabrics, a leader in breathable waterproof, weatherproof, and windproof laminate technologies and WHITESPACE, the performance snow brand founded by Shaun White, are expanding their partnership with the addition of a new 3L eVent® Performance Shell Jacket to the WHITESPACE [...] The post eVent Fabrics and W",
-      "published_at": "Mon, 14 Dec 2026 05:37:56",
+      "title": "Indian textile exports to increase with the new United States-India trade deal",
+      "summary": "Prime Minister Modi stated that the trade deal provides opportunities for Indian farmers, SMEs and enables start-ups, informs Dr Seshadri Ramkumar. India and United States have signed $500 billion worth trade deal in the late afternoon on December 14, 2026. During the G-20 summit in Doral, Florida, United States signed trade deal with India after [...] The post Indian textile exports to increase with the new United S",
+      "published_at": "Tue, 15 Dec 2026 05:59:25",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/event-fabrics-and-whitespace-grow-strategic-partnership/",
+      "source_url": "https://indiantextilejournal.com/indian-textile-exports-to-increase-with-the-new-united-states-india-trade-deal/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_980046",
+      "id": "rss_949248",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_340400",
+      "id": "rss_512846",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Europe’s plastics industry faces historic decline as production falls below consumption",
-      "summary": "Total European plastics production has declined 13.5% since 2021",
-      "published_at": "Mon, 14 Dec 2026 00:00:00",
+      "title": "India–US interim trade deal delivers major boost to Indian chemical industry",
+      "summary": "Eligible Indian goods entering the United States will attract a predictable 17 per cent tariff",
+      "published_at": "Tue, 15 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/petro-chemical/europes-plastics-industry-faces-historic-decline-as-production-falls-below-consumption-33016",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/indiaus-interim-trade-deal-delivers-major-boost-to-indian-chemical-industry-33031",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_100465",
+      "id": "rss_192824",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "EXPORT OF CASTOR OIL 2023-24 to 2025-26 (APRIL-MARCH) AND APRIL – NOV 2026",
+      "title": "Weekly Comparative Rate as of 11th Dec 2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Thu, 10 Dec 2026 04:50:00",
+      "published_at": "Fri, 11 Dec 2026 11:47:45",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/export-of-castor-oil-2019-to-2021-jan-dec-and-2022-jan/",
+      "source_url": "https://seaofindia.com/weekly-comparative-rate-as-on-3rd-jan-2020/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_291963",
+      "id": "rss_917174",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_843151",
+      "id": "rss_955117",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_635511",
+      "id": "rss_529120",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_683737",
+      "id": "rss_529120",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_340400",
+      "id": "rss_512846",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Europe’s plastics industry faces historic decline as production falls below consumption",
-      "summary": "Total European plastics production has declined 13.5% since 2021",
-      "published_at": "Mon, 14 Dec 2026 00:00:00",
+      "title": "India–US interim trade deal delivers major boost to Indian chemical industry",
+      "summary": "Eligible Indian goods entering the United States will attract a predictable 17 per cent tariff",
+      "published_at": "Tue, 15 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/petro-chemical/europes-plastics-industry-faces-historic-decline-as-production-falls-below-consumption-33016",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/indiaus-interim-trade-deal-delivers-major-boost-to-indian-chemical-industry-33031",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_829675",
+      "id": "rss_615337",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_601490",
+      "id": "rss_912652",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Jingxing Paper Starts Up 600,000 TPA PM3 Packaging Paper Machine in Malaysia",
-      "summary": "Jingxing Paper has started up its PM3 packaging paper machine in Malaysia, adding finished paper production to its existing recovered-fibre processing operations. The machine has a designed annual capacity of 600,000 tonnes. Dec 11, 2026 Jingxing Paper has achieved the first roll on its PM3 packaging paper machine at its...",
-      "published_at": "Mon, 14 Dec 2026 08:45:32",
+      "title": "Kushal Kochar Appointed Managing Director of Kochar Paperkraft",
+      "summary": "Kochar Paperkraft Pvt Ltd has appointed Kushal Kochar as its Managing Director, marking his latest leadership role within the paper industry. Dec 14, 2026 Kushal Kochar has taken over as Managing Director of Kochar Paperkraft Pvt Ltd, based in Hinganghat, Maharashtra. According to his LinkedIn profile, he assumed the position...",
+      "published_at": "Mon, 14 Dec 2026 08:50:39",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/jingxing-paper-starts-up/",
+      "source_url": "https://papermart.in/kushal-kochar-appointed/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_829437",
+      "id": "rss_014864",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_738687",
+      "id": "rss_737981",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_805296",
+      "id": "rss_208140",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Precision Lasers Target Tandem Solar Manufacturing",
-      "summary": "Can precision laser processing help take high-efficiency solar cells into mass production? Lasers can now reduce material damage and improve manufacturing yields. Lithuanian laser manufacturer (LITILIT) is developing compact femtosecond laser systems for manufacturing perovskite-silicon tandem solar cells, where precision processing of sensitive material layers is critical to achieving consistent production yields. T",
-      "published_at": "Mon, 14 Dec 2026 08:24:06",
+      "title": "Surface-Mount MOVs Handle 12kA Surge Currents",
+      "summary": "Can surface-mount protection replace through-hole varistors in high-surge applications? An automotive-qualified series aims to simplify PCB assembly while handling repeated high-energy surge events. Littelfuse has introduced its NSM20 Series of AEC-Q200-compliant surface-mount metal oxide varistors (MOVs), designed to protect primary-side circuits against high-energy transients while enabling fully automated PCB asse",
+      "published_at": "Tue, 15 Dec 2026 08:26:14",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/precision-lasers-target-tandem-solar-manufacturing",
+      "source_url": "https://www.electronicsforu.com/news/surface-mount-movs-handle-12ka-surge-currents",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_018596",
+      "id": "rss_292535",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_018596",
+      "id": "rss_292535",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_018596",
+      "id": "rss_292535",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_018596",
+      "id": "rss_292535",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_627300",
+      "id": "rss_694323",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_660807",
+      "id": "rss_455369",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Asia AEC Forum 2026: Reshaping Asia’s Connected Infrastructure for Next-Gen Mobility",
-      "summary": "Co-located with GeoSmart India 2026 at Bharat Mandapam on 17–18 December 2026, Asia AEC forum will examine how&#8230; The post Asia AEC Forum 2026: Reshaping Asia’s Connected Infrastructure for Next-Gen Mobility appeared first on Rail Analysis India .",
-      "published_at": "Mon, 14 Dec 2026 09:40:46",
+      "title": "SYSTRA India signs contract with NHSRCL for Feasibility Study on integrated high-speed rail network across Delhi NCR",
+      "summary": "SYSTRA India has signed a contract to undertake a feasibility study for developing an integrated High-Speed Rail (HSR)&#8230; The post SYSTRA India signs contract with NHSRCL for Feasibility Study on integrated high-speed rail network across Delhi NCR appeared first on Rail Analysis India .",
+      "published_at": "Tue, 15 Dec 2026 06:35:38",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/events/asia-aec-forum-2026-reshaping-asias-connected-infrastructure-for-next-gen-mobility/",
+      "source_url": "https://railanalysis.in/high-speed-rail/systra-india-signs-contract-with-nhsrcl-for-feasibility-study-on-integrated-high-speed-rail-network-across-delhi-ncr/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_772761",
+      "id": "rss_681972",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Rajnath Singh Launches Rs 500-Crore Military Drone Technology Hub at IIT Kanpur",
-      "summary": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath on December 13 launched the National Military Drone Technology Hub (NMDTH) at IIT Kanpur, backed by an initial Ministry of Defence allocation of Rs 500 crore. The initiative aims to bring the Armed Forces, DRDO, defence agencies, industry, start-ups and academia together to accelerate [&#8230;] The post Rajnath Singh Launches Rs 500-Crore",
-      "published_at": "Sun, 13 Dec 2026 13:45:38",
+      "title": "The New Last Line of Defence: Counter-Drone Systems Become Essential Infantry Capability",
+      "summary": "The Russia-Ukraine conflict has fundamentally changed the economics of modern warfare. First Person View (FPV) drones have evolved from recreational platforms into inexpensive strike weapons capable of threatening armoured vehicles, disrupting logistics and targeting infantry positions. In June 2025, Ukraine mounted Operation Spider Web, and it was yet another demonstration of the threat that low-cost [&#8230;] The p",
+      "published_at": "Tue, 15 Dec 2026 04:16:53",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/rajnath-singh-launches-rs-500-crore-military-drone-technology-hub-at-iit-kanpur/",
+      "source_url": "https://bharatshakti.in/the-new-last-line-of-defence-counter-drone-systems-become-essential-infantry-capability/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_413890",
+      "id": "rss_199693",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_314595",
+      "id": "rss_784930",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Philippine Airlines to resume India operations",
-      "summary": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating additional trade opportunities with international markets. The airline plans to operate three weekly flights from Delhi and four weekly flights from Mumbai using A",
-      "published_at": "Mon, 14 Dec 2026 17:39:07",
+      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
+      "summary": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone (FTWZ) operations. The long-term lease includes a scheduled handover in July 2027. Bismarck World will use the facility to expand its FTWZ operations and stren",
+      "published_at": "Tue, 15 Dec 2026 13:50:00",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
+      "source_url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_314595",
+      "id": "rss_784930",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Philippine Airlines to resume India operations",
-      "summary": "Philippine Airlines (PAL) is set to resume flights to India after 13 years, launching nonstop services from Delhi and Mumbai to Manila in December 2026. The move is expected to expand air cargo connectivity between India and the Philippines, while creating additional trade opportunities with international markets. The airline plans to operate three weekly flights from Delhi and four weekly flights from Mumbai using A",
-      "published_at": "Mon, 14 Dec 2026 17:39:07",
+      "title": "Welspun One leases Nhava Sheva space to Bismarck World",
+      "summary": "Welspun One has leased 62,821 sq. ft. of space at Gateway, World Trade Center Nhava Sheva, located within the Jawaharlal Nehru Port Authority (JNPA) Special Economic Zone (SEZ), to integrated logistics company Bismarck World for its Free Trade Warehousing Zone (FTWZ) operations. The long-term lease includes a scheduled handover in July 2027. Bismarck World will use the facility to expand its FTWZ operations and stren",
+      "published_at": "Tue, 15 Dec 2026 13:50:00",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/aviation/philippine-airlines-to-resume-india-operations-12907630",
+      "source_url": "https://www.itln.in/shipping/welspun-one-leases-nhava-sheva-space-to-bismarck-world-12910984",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_129504",
+      "id": "rss_162388",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IndianOil, Akasa Air join hands to accelerate sustainable aviation fuel adoption in India",
-      "summary": "Under the agreement, the companies will explore commercial arrangements for supplying SAF to Akasa Air at select airports while jointly evaluating opportunities across the SAF value chain.",
-      "published_at": "Mon, 14 Dec 2026 15:12:15",
+      "title": "Indian court rejects SpiceJet&#039;s appeal against share trading suspension",
+      "summary": "An Indian court on Tuesday dismissed cash-strapped airline SpiceJet&#039;s appeal against a suspension of trading in its shares, dealing a blow to the carrier&#039;s efforts to raise funds it says are crucial to its survival.",
+      "published_at": "Tue, 15 Dec 2026 12:04:11",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indianoil-akasa-air-join-hands-to-accelerate-sustainable-aviation-fuel-adoption-in-india/136723182",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indian-court-rejects-spicejets-appeal-against-share-trading-suspension/136748794",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_341373",
+      "id": "rss_699021",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_187381",
+      "id": "rss_674360",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN - Business Standard",
-      "summary": "Banks' microfinance share falls as NBFC-MFIs drive sector recovery: MFIN &nbsp;&nbsp; Business Standard",
-      "published_at": "Tue, 01 Sep 2026 07:00:00",
+      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
+      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
+      "published_at": "Tue, 21 Jul 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYXZXdGhPOGVtSHlMbkpKUldKOU1sX01MSHR0ZnVCdGZyN05PM29YWk9qbW82TlFGcmJHNUxha041M2FKN0Jmbm5KMjdEU1U0NzludnJweE9WVWlPczYzdEZJRGQ5ZDZYSjE0T1FHMUp2bE5YMWxWZm94aUpTWGZ3dGU3LTNPdWhBa0k5ZlZpNENGNzVhcFN2dUlCVHJvQTdWdFY5dGl3anYzRHZpRmE4LVRiWUdKb2JsajBvZXMtczRXOS1fcGcwSXBTLUtMLTlnNnVBbjJZWEnSAd4BQVVfeXFMTWVndTNmamcwOGZpVll4OExBUEtLOVJJRVd2Y0ZHWEhsM0tPTUU3UTRCaFlyM3Zub0huZGltXzA1TUh6bmVvWXYtcGxPT1lxQVUyWk1mQVphUXdFcTRYelJUT3Y1d0FrRU5hSml1dEUwblJtWUkyM1pXN2pNdGtsR0xkeDlUQlpTamZCV0pDcTlJU1A2OXBSanJmSnd2VGNDUHlBZThZSEtTLWQ4LWJsWlZtcGJiektrV09PU1FQQW5RRk92bi1vQ3dJM0tTQVJRMHZxYm5CMG12dERDVHR3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_341373",
+      "id": "rss_699021",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_341373",
+      "id": "rss_699021",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_341373",
+      "id": "rss_699021",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_341373",
+      "id": "rss_699021",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_590522",
+      "id": "rss_622630",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_267648",
+      "id": "rss_465309",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Betul (Madhya Pradesh) by Reliance Jio Infocomm Ltd",
-      "summary": "Consumer Education Workshop at Betul (Madhya Pradesh) by Reliance Jio Infocomm Ltd nitinkumar Mon, 12/14/2026 - 18:52 Date Thu, 12/17/2026 - 12:00 District Betul Division Consumer Affairs Date &amp; Time Thu, 12/17/2026 - 14:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Shri Sandeep Gupta Contact person Email sandeep16.gupta@ril.com Event Category COP By TRAI Venue Details Vardhaman ",
-      "published_at": "Mon, 14 Dec 2026 13:22:19",
+      "title": "Farrukhabad, Kannauj & Kanpur to Aligarh",
+      "summary": "Farrukhabad, Kannauj &amp; Kanpur to Aligarh nitinkumar Tue, 12/15/2026 - 11:10 File Download (15.27 MB) QoS Quarter October Qos Report Type IDT Report Date of Release Tue, 12/15/2026 - 12:00 Service area UP East Months October Year 2026",
+      "published_at": "Tue, 15 Dec 2026 05:40:15",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-betul-madhya-pradesh-reliance-jio-infocomm-ltd",
+      "source_url": "http://www.trai.gov.in/node/19099",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_816821",
+      "id": "rss_442605",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Drug regulator to allow stockpiling of biologics before approval",
-      "summary": "The proposal, deliberated by the Drugs Consultative Committee last week, would allow manufacturers to produce and quarantine batches of biological products at their own risk before receiving the final manufacturing licence.",
-      "published_at": "Mon, 14 Dec 2026 15:36:52",
+      "title": "India-Canada trade deal to open greater access for pharma cos",
+      "summary": "Between April and October, India&#039;s pharmaceutical exports to Canada stood at $409 million, up 14 per cent from $359 million last year.",
+      "published_at": "Tue, 15 Dec 2026 07:57:25",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/regulatory-update/drug-regulator-to-allow-stockpiling-of-biologics-before-approval/136723491",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/india-canada-trade-deal-to-open-greater-access-for-pharma-cos/136744642",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_049339",
+      "id": "rss_786728",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Medtronic may exit lower-growth China segments amid pricing pressure",
-      "summary": "Medtronic is reassessing its business in China and could exit slower-growing segments as Beijing&#039;s centralized procurement policies and pricing pressures curb expansion in what was once a lucrative market, the medical device maker&#039;s top",
-      "published_at": "Sat, 12 Dec 2026 07:33:22",
+      "title": "SS Innovations to invest Rs 1,000 cr in UP medical robotics facility; may generate 2,000 jobs",
+      "summary": "The company has acquired 10 acres of land at the Medical Device Park in Sector 28, developed by the Yamuna Expressway Industrial Development Authority (YEIDA), according to a release.",
+      "published_at": "Tue, 15 Dec 2026 12:37:21",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/medtronic-may-exit-lower-growth-china-segments-amid-pricing-pressure/136670623",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/ss-innovations-to-invest-rs-1000-cr-in-up-medical-robotics-facility-may-generate-2000-jobs/136749552",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_961298",
+      "id": "rss_460716",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian consumer appliances maker Atomberg seeks up to $751.6 million valuation in IPO",
-      "summary": "Indian consumer appliances maker Atomberg Technologies has set a price band of 120-127 rupees per share for its initial public offering, seeking a valuation of up to 69.69 billion rupees ($751.6 million), a filing showed on Tuesday.",
-      "published_at": "Tue, 08 Dec 2026 09:30:18",
+      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
+      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
+      "published_at": "Mon, 14 Dec 2026 17:29:54",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-consumer-appliances-maker-atomberg-seeks-up-to-751-6-million-valuation-in-ipo/136547270",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_961298",
+      "id": "rss_460716",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian consumer appliances maker Atomberg seeks up to $751.6 million valuation in IPO",
-      "summary": "Indian consumer appliances maker Atomberg Technologies has set a price band of 120-127 rupees per share for its initial public offering, seeking a valuation of up to 69.69 billion rupees ($751.6 million), a filing showed on Tuesday.",
-      "published_at": "Tue, 08 Dec 2026 09:30:18",
+      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
+      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
+      "published_at": "Mon, 14 Dec 2026 17:29:54",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-consumer-appliances-maker-atomberg-seeks-up-to-751-6-million-valuation-in-ipo/136547270",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_961298",
+      "id": "rss_460716",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian consumer appliances maker Atomberg seeks up to $751.6 million valuation in IPO",
-      "summary": "Indian consumer appliances maker Atomberg Technologies has set a price band of 120-127 rupees per share for its initial public offering, seeking a valuation of up to 69.69 billion rupees ($751.6 million), a filing showed on Tuesday.",
-      "published_at": "Tue, 08 Dec 2026 09:30:18",
+      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
+      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
+      "published_at": "Mon, 14 Dec 2026 17:29:54",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/indian-consumer-appliances-maker-atomberg-seeks-up-to-751-6-million-valuation-in-ipo/136547270",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_983745",
+      "id": "rss_290078",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_201377",
+      "id": "rss_570403",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Africa leads global tourism growth with 4% rise in international arrivals in 2026: UN Tourism",
-      "summary": "Africa recorded a 4 per cent increase in international tourist arrivals during the first nine months of 2026, emerging as the world&#039;s fastest-growing tourism region, according to UN Tourism. African Collaborations Group (ACG) has highlighted the need for investment in hospitality, sports, entertainment and event infrastructure to convert rising visitor numbers into sustained economic benefits.",
-      "published_at": "Sat, 12 Dec 2026 14:20:00",
+      "title": "12% of IndiGo flights cancelled due to worldwide Microsoft Azure outage; systems back online: Civil Aviation Ministry",
+      "summary": "Following Microsoft&#039;s Azure outage, IndiGo cancelled about 12% of its scheduled flights across India on Monday. Authorities counted 334 cancellations: 90 in Delhi, 53 in Mumbai, 46 in Kolkata and 22 in Ahmedabad. Chennai operated manually and cancelled 38 flights; Lucknow cancelled 12. IndiGo restored its systems and notified passengers, while officials coordinated refunds and urged travellers to check flight st",
+      "published_at": "Mon, 14 Dec 2026 13:58:57",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/destination/global/africa-leads-global-tourism-growth-with-4-rise-in-international-arrivals-in-2026-un-tourism/136673862",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/12-of-indigo-flights-cancelled-due-to-worldwide-microsoft-azure-outage-systems-back-online-civil-aviation-ministry/136720910",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_394537",
+      "id": "rss_802844",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Generali Central Life Insurance bets on non-metro growth with OOH push across 100+ cities",
-      "summary": "With 65 per cent of its business coming from non-metros, Generali Central Life Insurance is expanding its distribution network, strengthening its child and retirement propositions and redirecting marketing investments towards smaller towns and cities. Geetanjali Chugh Kothari, chief marketing officer, discusses the strategy driving the insurer’s next phase of growth.",
-      "published_at": "Mon, 14 Dec 2026 08:39:51",
+      "title": "Your next customer may not call Customer-Care!",
+      "summary": "AI agents are becoming customers, changing how firms present products, prices, availability, terms and services. Firms need data and APIs so agents can compare offers, check terms, and complete purchases. Companies must set permissions, limits, trails and escalation routes to manage purchases and resolve issues. Agents will check evidence, certifications and claims before purchases involving healthcare, insurance, fi",
+      "published_at": "Tue, 15 Dec 2026 09:26:27",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/generali-central-life-insurance-bets-on-non-metro-growth-with-ooh-push-across-100-cities/136714355",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/your-next-customer-may-not-call-customer-care/136745786",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_364284",
+      "id": "rss_942299",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
-      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
-      "published_at": "Wed, 10 Jun 2026 07:00:00",
+      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
+      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
+      "published_at": "Wed, 25 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_422256",
+      "id": "rss_480577",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IIT Kharagpur to set up strategic outreach centre in Tripura; MoU signed with state govt",
-      "summary": "The Tripura government has signed an MoU with IIT Kharagpur to establish a strategic outreach centre in Agartala. The partnership will focus on AI, emerging technologies, bamboo and rubber wood, climate resilience, skill development and entrepreneurship.",
-      "published_at": "Mon, 14 Dec 2026 19:47:17",
+      "title": "IIT Madras professor earns fellowship of US National Academy of Inventors",
+      "summary": "IIT Madras Professor Thalappil Pradeep has been elected a Fellow of the US National Academy of Inventors, becoming the third Indian to receive the recognition. His research has advanced nanotechnology and affordable solutions for access to safe drinking water.",
+      "published_at": "Tue, 15 Dec 2026 14:23:12",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/iit-kharagpur-to-set-up-strategic-outreach-centre-in-tripura-mou-signed-with-state-govt/136731281",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/iit-madras-professor-earns-fellowship-of-us-national-academy-of-inventors/136751901",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
