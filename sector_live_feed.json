@@ -1,9 +1,9 @@
 {
-  "last_updated": "16-Dec-2026 19:14 IST",
+  "last_updated": "17-Dec-2026 02:21 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_014033",
+      "id": "rss_443058",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_094076",
+      "id": "rss_265854",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_115360",
+      "id": "rss_987046",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_550074",
+      "id": "rss_405356",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_594002",
+      "id": "rss_142941",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_375789",
+      "id": "rss_839849",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_363249",
+      "id": "rss_700680",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_511341",
+      "id": "rss_122913",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_511341",
+      "id": "rss_122913",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_550074",
+      "id": "rss_405356",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_722919",
+      "id": "rss_739222",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_299596",
+      "id": "rss_626582",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_031035",
+      "id": "rss_447882",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_000690",
+      "id": "rss_930798",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_349923",
+      "id": "rss_984682",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_204245",
+      "id": "rss_289777",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_204245",
+      "id": "rss_289777",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_204245",
+      "id": "rss_289777",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_204245",
+      "id": "rss_289777",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_056780",
+      "id": "rss_113072",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_053482",
+      "id": "rss_131458",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_564108",
+      "id": "rss_429943",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Building AMCA Prototype Is A National Project: Baba Kalyani",
-      "summary": "On Vijay Diwas, as the nation remembers the courage, valour and sacrifices of its armed forces, the focus also turns to a larger national aspiration: building the capabilities that will equip India&#8217;s armed forces for the challenges of the future. One of the most ambitious steps in that direction is the Advanced Medium Combat Aircraft [&#8230;] The post Building AMCA Prototype Is A National Project: Baba Kalyani",
-      "published_at": "Wed, 16 Dec 2026 08:29:14",
+      "title": "India-EU Naval Cooperation Set to Get a Boost as Modi Heads to Brussels for ‘Mother of All Deals’",
+      "summary": "The proposed India-European Union Free Trade Agreement (FTA), widely described as the ‘Mother of All Deals’, is expected to be the centrepiece of Prime Minister Narendra Modi’s December 16 meeting with European Commission President Ursula von der Leyen and European Council President António Costa in Brussels. Besides the major trade negotiations, the two sides are [&#8230;] The post India-EU Naval Cooperation Set to ",
+      "published_at": "Wed, 16 Dec 2026 11:09:10",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/building-amca-prototype-is-a-national-project-baba-kalyani/",
+      "source_url": "https://bharatshakti.in/india-eu-naval-cooperation-set-to-get-a-boost-as-modi-heads-to-brussels-for-mother-of-all-deals/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_054401",
+      "id": "rss_185273",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_153166",
+      "id": "rss_918159",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Allcargo opens logistics school with ₹150 million investment",
-      "summary": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech &amp; Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply chain sector. The initiative, supported through the group's philanthropic arm, Avashya Foundation, will provide scholarships to 100 deserving students for a",
-      "published_at": "Wed, 16 Dec 2026 18:40:37",
+      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
+      "summary": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers across South India. The port has recently operationalised a dedicated DPD examination facility within its premises to speed up the processing of import containers. T",
+      "published_at": "Wed, 16 Dec 2026 18:57:19",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
+      "source_url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_153166",
+      "id": "rss_918159",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Allcargo opens logistics school with ₹150 million investment",
-      "summary": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech &amp; Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply chain sector. The initiative, supported through the group's philanthropic arm, Avashya Foundation, will provide scholarships to 100 deserving students for a",
-      "published_at": "Wed, 16 Dec 2026 18:40:37",
+      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
+      "summary": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers across South India. The port has recently operationalised a dedicated DPD examination facility within its premises to speed up the processing of import containers. T",
+      "published_at": "Wed, 16 Dec 2026 18:57:19",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
+      "source_url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_832121",
+      "id": "rss_081687",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_018496",
+      "id": "rss_224655",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_237565",
+      "id": "rss_262611",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_018496",
+      "id": "rss_224655",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_018496",
+      "id": "rss_224655",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_018496",
+      "id": "rss_224655",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_018496",
+      "id": "rss_224655",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_610752",
+      "id": "rss_805008",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_947891",
+      "id": "rss_009913",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Pune (Maharashtra) by Tata Play Broadband Pvt Ltd (formerly Tata Sky Broadband Pvt Ltd)",
-      "summary": "Consumer Education Workshop at Pune (Maharashtra) by Tata Play Broadband Pvt Ltd (formerly Tata Sky Broadband Pvt Ltd) nitinkumar Wed, 12/16/2026 - 17:28 Date Sat, 12/19/2026 - 12:00 District Pune Division Consumer Affairs Date &amp; Time Sat, 12/19/2026 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name Preeti Sonthalia Contact person Email preeti.sonthalia@tataplayfiber.com Event C",
-      "published_at": "Wed, 16 Dec 2026 11:58:18",
+      "title": "Consumer Awareness Program at Junagadh (Gujarat) by Rajkot Saher Jilla Grahak Suraksha Mandal",
+      "summary": "Consumer Awareness Program at Junagadh (Gujarat) by Rajkot Saher Jilla Grahak Suraksha Mandal nitinkumar Wed, 12/16/2026 - 17:45 Date Mon, 12/28/2026 - 12:00 District Junagadh Division Consumer Affairs Date &amp; Time Mon, 12/28/2026 - 09:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Smt. Ramaben R. Mavani Contact person Email ramjibhaimavani@gmail.com Event Category COP By TRAI Venu",
+      "published_at": "Wed, 16 Dec 2026 12:15:03",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-pune-maharashtra-tata-play-broadband-pvt-ltd-formerly",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-junagadh-gujarat-rajkot-saher-jilla-grahak-suraksha",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_430613",
+      "id": "rss_328239",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_979815",
+      "id": "rss_899662",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_800364",
+      "id": "rss_320617",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_800364",
+      "id": "rss_320617",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_800364",
+      "id": "rss_320617",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_758502",
+      "id": "rss_393413",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_017821",
+      "id": "rss_326893",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_502664",
+      "id": "rss_323037",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_383292",
+      "id": "rss_375500",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
-      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
+      "title": "Flexi staffing's share of new jobs drops to 51% from 79% in 2025: Report - Business Standard",
+      "summary": "Flexi staffing's share of new jobs drops to 51% from 79% in 2025: Report &nbsp;&nbsp; Business Standard",
       "published_at": "Wed, 25 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT0toMG52ZEhocFFETHlKN0VTRWQwM0lVX1pYdHZfc1lIQ25nN1YwQjVCbDRzVjNVZDhUUmtVZlR3RkQ5WjhCdk93VTRrN2J1TE03V1J6bnVvMmF2cnlueVFoSHJHRGZuX000eUxMek4yaFBFc1lmdHN6UEdPUEtLdnNvU1lWamlNZ3RhZmRKeEt2a3o3U2wtUnB5VGVSVWdSTWJGdXlJWUpCOFFMNXZ5NFlwZFdGMGliUGUyRVpmb213RlNIcXZrVS1KTXMxcml5M3kw0gHYAUFVX3lxTE9EMnE3aERFTDhTWTBKN1NfcFdLb2RJS2Q5WjBqbmxZNkxkcjJISlJ5eE15WjR0ZXU5MWFUT3djeHZLR2xkRXdTbHRuSGJYdzhyZm5YTmw1TjQwWG5wS1V6ZzJobWdaWFhPR2F5UXdYckVMRF96anBpeGRORWQtQk5lQzhQS29VNHhIUzZncjhhZWhCU1ZIaDZsSWtNRzRqUV93Nm1yZzRnRFVXYmpUWVdNTlVkNGxMY3RFQ0IxZGp1ZzZqUGQ2SFd0NmJ3RGFGSnpXVF9hMXloUg?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_596836",
+      "id": "rss_860605",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Classrooms to Careers: Can Indian Schools Bridge the Gap Between Learning and Work?",
-      "summary": "On January 21, 2027, Hyderabad becomes a meeting point for school leaders at ETEducation’s third education summit. More than 50 speakers and 10 sessions will tackle evolving classroom needs, from artificial intelligence and assessment to employable skills. The programme will spotlight Telangana’s school, technology-centre, and vocational initiatives, while exploring how hands-on learning can better prepare students f",
-      "published_at": "Wed, 16 Dec 2026 16:40:40",
+      "title": "Bihar Governor orders weekly reports from universities on academic, exam calendar compliance",
+      "summary": "Bihar Governor Syed Ata Hasnain has directed state universities to submit weekly reports on academic and examination calendar compliance. He also called for timely grants, regular salary and pension payments, periodic affiliation reviews and digitisation of ancient manuscripts.",
+      "published_at": "Wed, 16 Dec 2026 21:17:10",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/classrooms-to-careers-can-indian-schools-bridge-the-gap-between-learning-and-work/136785074",
+      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/bihar-governor-orders-weekly-reports-from-universities-on-academic-exam-calendar-compliance/136796344",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
