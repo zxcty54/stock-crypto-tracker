@@ -45,6 +45,56 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Supreet-Chemicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-16",
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-28",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
+  },
+  {
+    "id": "sagar-defence-engineering",
+    "company_name": "Sagar Defence Engineering",
+    "symbol": "",
+    "issue_type": "Mainboard",
+    "exchange": "NSE & BSE",
+    "open_date": "2026-12-22",
+    "close_date": "2026-12-24",
+    "allotment_date": null,
+    "listing_date": null,
+    "price_band": "₹98",
+    "lot_size": null,
+    "issue_size_cr": "",
+    "fresh_issue_cr": "",
+    "ofs_cr": "",
+    "gmp": "",
+    "gmp_percent": "",
+    "gmp_unofficial": true,
+    "est_listing_price": "",
+    "kostak": "",
+    "sub2sauda": "",
+    "subscription": {},
+    "registrar": {
+      "name": "",
+      "url": ""
+    },
+    "drhp_objects": [],
+    "reservation": {},
+    "financials": {},
+    "kpis": {},
+    "promoter_holding": {},
+    "lead_managers": [],
+    "drhp_url": "",
+    "about": "",
+    "detail_url": "/sagar-defence-engineering-ipo-details/",
+    "sources": [
+      "ipowatch"
+    ],
+    "is_already_listed": false,
+    "status": "UPCOMING",
+    "cut_off_price": 98,
+    "created_at": "2026-12-17T04:04:16.988753+05:30",
+    "posted_events": [
+      "NEW_IPO_ANNOUNCED"
+    ],
+    "telegraph_url": "https://telegra.ph/Sagar-Defence-Engineering-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-16-2",
     "last_posted_gmp": ""
   },
   {
@@ -93,7 +143,9 @@
       "NEW_IPO_ANNOUNCED"
     ],
     "telegraph_url": "https://telegra.ph/Krishna-Buildspace-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-16",
-    "last_posted_gmp": ""
+    "last_posted_gmp": "",
+    "demat_credit_date": "2026-12-28",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "transline-technologies",
@@ -143,7 +195,7 @@
     "telegraph_url": "https://telegra.ph/Transline-Technologies-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-15",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-25",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "ndr-invit-trust",
@@ -220,7 +272,7 @@
     "telegraph_url": "https://telegra.ph/NDR-InvIT-Trust-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30",
     "demand_graph": {
       "total_issue_size": "0",
       "total_bids": null,
@@ -318,7 +370,7 @@
     "telegraph_url": "https://telegra.ph/Anjali-Labtech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30",
     "demand_graph": {
       "total_issue_size": "21484373",
       "total_bids": null,
@@ -407,16 +459,17 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 0,
     "created_at": "2026-12-12T23:26:46.580715+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Ujin-Pharma-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-12",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30",
     "demand_graph": {
       "total_issue_size": "13405980",
       "total_bids": null,
@@ -505,16 +558,17 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 0,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Hotel-Polo-Towers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30",
     "demand_graph": {
       "total_issue_size": "11154928",
       "total_bids": null,
@@ -562,7 +616,7 @@
       "shares_offered": "0",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
-        "total_issue_size": "86418887",
+        "total_issue_size": "60493222",
         "total_bids": null,
         "cut_off_bids": null,
         "no_of_times": null,
@@ -603,16 +657,17 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 425,
     "created_at": "2026-12-15T00:25:46.490461+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Carlsberg-India-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": "",
     "demand_graph": {
-      "total_issue_size": "86418887",
+      "total_issue_size": "60493222",
       "total_bids": null,
       "cut_off_bids": null,
       "no_of_times": null,
@@ -633,7 +688,7 @@
       "source": "NSE India Official Demand Graph (issue-information)"
     },
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "appl-containers",
@@ -701,16 +756,17 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 819,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Appl-Containers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30",
+    "last_updated": "2026-12-17T04:04:16.988753+05:30",
     "demand_graph": {
       "total_issue_size": "2621500",
       "total_bids": null,
@@ -852,7 +908,7 @@
     "telegraph_url": "https://telegra.ph/Svatantra-Microfin-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-21",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "sillverton-industries",
@@ -966,7 +1022,7 @@
     "telegraph_url": "https://telegra.ph/Sillverton-Industries-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-21",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "oravel-stays",
@@ -1140,7 +1196,7 @@
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Oyo-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "+₹0",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "atomberg-technologies",
@@ -1258,7 +1314,7 @@
     "telegraph_url": "https://telegra.ph/Atomberg-Technologies-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-09",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-17",
-    "last_updated": "2026-12-16T19:38:48.149214+05:30"
+    "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
   {
     "id": "social-worth-technologies",
