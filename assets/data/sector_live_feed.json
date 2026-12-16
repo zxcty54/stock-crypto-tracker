@@ -1,20 +1,20 @@
 {
-  "last_updated": "16-Dec-2026 03:38 IST",
+  "last_updated": "16-Dec-2026 11:09 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_658790",
+      "id": "rss_312635",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Bihar announces subsidies of up to Rs 1 lakh to promote ethanol-powered cars, e-rickshaws and fuel pumps",
-      "summary": "Patna: The Bihar government is preparing to implement the Bihar Ethanol (E-85 or E-100) Vehicle Promotion Policy, 2026, to promote ethanol-powered vehicles, reduce dependence on petrol and diesel and address rising pollution. The policy, notified by the Transport Department, will remain in force for five years, Navbharat Times reported. Under the policy, buyers of ethanol-powered [&#8230;] ChiniMandi",
-      "published_at": "Tue, 15 Dec 2026 09:19:27",
+      "title": "Brazil’s ethanol output rises 5.3% as hydrous sales hit record; Petrobras returns to biofuels: ISO",
+      "summary": "Brazil produced 31.84 billion litres of ethanol by November 15, 5.3 per cent more than a year earlier, the ISO said in its November market report, citing data from the Ministry of Agriculture (MAPA). The Centre-South produced 29.73 billion litres, up 3.7 per cent, of which 19.20 billion litres was hydrous ethanol and 10.53 billion [&#8230;] Vivek Waghmode",
+      "published_at": "Wed, 16 Dec 2026 03:00:13",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/bihar-announces-subsidies-of-up-to-rs-1-lakh-to-promote-ethanol-powered-cars-e-rickshaws-and-fuel-pumps/",
+      "source_url": "https://www.chinimandi.com/brazils-ethanol-output-rises-5-3-as-hydrous-sales-hit-record-petrobras-returns-to-biofuels-iso/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_881115",
+      "id": "rss_637298",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_353666",
+      "id": "rss_782222",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_688318",
+      "id": "rss_164923",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India–US interim trade deal delivers major boost to Indian chemical industry",
-      "summary": "Eligible Indian goods entering the United States will attract a predictable 17 per cent tariff",
-      "published_at": "Tue, 15 Dec 2026 00:00:00",
+      "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
+      "summary": "Three grades for candles, coatings and inks open the next phase of Gulbrandsen’s global functional polymers expansion",
+      "published_at": "Wed, 16 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/indiaus-interim-trade-deal-delivers-major-boost-to-indian-chemical-industry-33031",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-33033",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_497236",
+      "id": "rss_035131",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_803638",
+      "id": "rss_675683",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_340163",
+      "id": "rss_256395",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_232206",
+      "id": "rss_651963",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_232206",
+      "id": "rss_651963",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_688318",
+      "id": "rss_164923",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India–US interim trade deal delivers major boost to Indian chemical industry",
-      "summary": "Eligible Indian goods entering the United States will attract a predictable 17 per cent tariff",
-      "published_at": "Tue, 15 Dec 2026 00:00:00",
+      "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
+      "summary": "Three grades for candles, coatings and inks open the next phase of Gulbrandsen’s global functional polymers expansion",
+      "published_at": "Wed, 16 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/indiaus-interim-trade-deal-delivers-major-boost-to-indian-chemical-industry-33031",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-33033",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_093071",
+      "id": "rss_165439",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Suparma Starts Up ANDRITZ Coarse Reject Treatment System in Indonesia",
-      "summary": "Indonesian paper producer P.T. Suparma Tbk has successfully commissioned a coarse reject treatment system supplied by ANDRITZ at its recycled-fibre-based paper mill in Surabaya. Designed to process up to 210 tonnes of coarse rejects per day, the system aims to simplify waste handling and reduce the volume and weight of...",
-      "published_at": "Tue, 15 Dec 2026 12:00:43",
+      "title": "Valmet to Supply IQ Quality Control System to Zhejiang Outstanding Technology in China",
+      "summary": "Valmet will supply its IQ Quality Control System (QCS) to Zhejiang Outstanding Technology Co., Ltd., a Chinese producer of high-end corrugated board and boxes, to improve board quality, control warping and enhance production efficiency at high operating speeds and grammages. Dec 14, 2026 Valmet&#8217;s IQ QCS will be installed at...",
+      "published_at": "Tue, 15 Dec 2026 12:04:41",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/suparma-starts-up-andritz/",
+      "source_url": "https://papermart.in/valmet-to-supply-iq-quality-control-system-2/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_098614",
+      "id": "rss_475689",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_560156",
+      "id": "rss_053556",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_502108",
+      "id": "rss_017353",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Surface-Mount MOVs Handle 12kA Surge Currents",
-      "summary": "Can surface-mount protection replace through-hole varistors in high-surge applications? An automotive-qualified series aims to simplify PCB assembly while handling repeated high-energy surge events. Littelfuse has introduced its NSM20 Series of AEC-Q200-compliant surface-mount metal oxide varistors (MOVs), designed to protect primary-side circuits against high-energy transients while enabling fully automated PCB asse",
-      "published_at": "Tue, 15 Dec 2026 08:26:14",
+      "title": "ESP32 Board Combines Local Voice Control And Room Automation",
+      "summary": "The ESP32-based Project-HORUS combines local voice processing, presence detection and wireless device control for Home Assistant. Project-HORUS is an ESP32-S3-based board designed to combine local voice control and room automation through Home Assistant. Developed by Lemaro2211, the system integrates an XMOS XU316 audio processor, dual microphones, millimetre-wave radar, environmental sensing and infrared controls on",
+      "published_at": "Tue, 15 Dec 2026 12:08:38",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/surface-mount-movs-handle-12ka-surge-currents",
+      "source_url": "https://www.electronicsforu.com/news/esp32-board-combines-local-voice-control-and-room-automation",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_981511",
+      "id": "rss_621013",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_981511",
+      "id": "rss_621013",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_981511",
+      "id": "rss_621013",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_981511",
+      "id": "rss_621013",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_351419",
+      "id": "rss_653946",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_331829",
+      "id": "rss_452019",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_035139",
+      "id": "rss_088566",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_828110",
+      "id": "rss_700889",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_294385",
+      "id": "rss_240070",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_294385",
+      "id": "rss_240070",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_337769",
+      "id": "rss_395763",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India&#039;s top court seeks confidential submission of Air India crash report",
-      "summary": "India’s Supreme Court ordered the government to submit the Air India crash report confidentially and said it would review the findings before deciding on public release.",
-      "published_at": "Tue, 15 Dec 2026 15:47:36",
+      "title": "Microsoft outage triggers 8% drop in domestic flight and passenger traffic",
+      "summary": "A six-hour Microsoft outage disrupted IndiGo check-in and contributed to an 8 per cent drop in domestic traffic; international passenger figures were unchanged. Its on-time performance fell from 77.5 per cent to 34.9 per cent.",
+      "published_at": "Wed, 16 Dec 2026 08:01:57",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indias-top-court-seeks-confidential-submission-of-air-india-crash-report/136754317",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/microsoft-outage-triggers-8-drop-in-domestic-flight-and-passenger-traffic/136775714",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_460591",
+      "id": "rss_899951",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_642870",
+      "id": "rss_383555",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_460591",
+      "id": "rss_899951",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_460591",
+      "id": "rss_899951",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_460591",
+      "id": "rss_899951",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_460591",
+      "id": "rss_899951",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_766437",
+      "id": "rss_948060",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_836167",
+      "id": "rss_339816",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_832172",
+      "id": "rss_727190",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
-      "summary": "Rhythm&#039;s therapies target rare forms of obesity, including those caused by impairments in a system regulating hunger, and by brain damage, rather than the broader weight-loss market dominated by Eli Lilly and Novo Nordisk.",
-      "published_at": "Tue, 15 Dec 2026 19:25:31",
+      "title": "Pfizer forecasts downbeat 2027 as it faces steep patent cliff",
+      "summary": "Since the pandemic, the company has spent billions to acquire newer medicines to lessen dependence on aging blockbuster drugs. It completed a $43 billion takeover of cancer drugmaker Seagen, acquired migraine drugmaker Biohaven for $11.6 ​billion and obesity drugmaker Metsera in a $10 billion deal.",
+      "published_at": "Wed, 16 Dec 2026 08:23:29",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/mergers-and-acquisitions/astrazeneca-strikes-11-billion-deal-for-obesity-drugmaker-rhythm/136761104",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/financial-performance/pfizer-forecasts-downbeat-2027-as-it-faces-steep-patent-cliff/136775645",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_930978",
+      "id": "rss_949570",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SS Innovations to invest Rs 1,000 cr in UP medical robotics facility; may generate 2,000 jobs",
-      "summary": "The company has acquired 10 acres of land at the Medical Device Park in Sector 28, developed by the Yamuna Expressway Industrial Development Authority (YEIDA), according to a release.",
-      "published_at": "Tue, 15 Dec 2026 12:37:21",
+      "title": "Philips to partner with Tata Group arms to manufacture diagnostics imaging systems in India",
+      "summary": "The proposed collaboration will combine Philips’ medical imaging, AI and software expertise with Tata AutoComp’s engineering and manufacturing capabilities and Tata Elxsi’s medical technology design, R&amp;D and regulatory expertise.",
+      "published_at": "Tue, 15 Dec 2026 13:03:32",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/ss-innovations-to-invest-rs-1000-cr-in-up-medical-robotics-facility-may-generate-2000-jobs/136749552",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/philips-to-partner-with-tata-group-arms-to-manufacture-diagnostics-imaging-systems-in-india/136750219",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_757831",
+      "id": "rss_149149",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
-      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
-      "published_at": "Mon, 14 Dec 2026 17:29:54",
+      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
+      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
+      "published_at": "Tue, 15 Dec 2026 12:03:53",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_757831",
+      "id": "rss_149149",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
-      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
-      "published_at": "Mon, 14 Dec 2026 17:29:54",
+      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
+      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
+      "published_at": "Tue, 15 Dec 2026 12:03:53",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_757831",
+      "id": "rss_149149",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Global lifestyle-tech brand REMAX enters India with online-first approach",
-      "summary": "The initial portfolio includes magnetic power banks, fast chargers, wireless charging stations, charging cables, wireless earbuds, headphones, Bluetooth speakers, smartwatches, phone cases and automotive accessories. One of the featured products is the WATCH 32 Sports GPS smartwatch, which includes ChatGPT integration and multi-system positioning support.",
-      "published_at": "Mon, 14 Dec 2026 17:29:54",
+      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
+      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
+      "published_at": "Tue, 15 Dec 2026 12:03:53",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/global-lifestyle-tech-brand-remax-enters-india-with-online-first-approach/136727256",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_911923",
+      "id": "rss_667906",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_213751",
+      "id": "rss_294119",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_391908",
+      "id": "rss_321819",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Your next customer may not call Customer-Care!",
-      "summary": "AI agents are becoming customers, changing how firms present products, prices, availability, terms and services. Firms need data and APIs so agents can compare offers, check terms, and complete purchases. Companies must set permissions, limits, trails and escalation routes to manage purchases and resolve issues. Agents will check evidence, certifications and claims before purchases involving healthcare, insurance, fi",
-      "published_at": "Tue, 15 Dec 2026 09:26:27",
+      "title": "Kindle’s India Retreat",
+      "summary": "Amazon will close its Kindle Store and end Kindle Unlimited and Prime Reading in India from February 27, 2027, while continuing device, app and purchased-book support. The retreat follows limited adoption, falling dedicated e-reader sales, delayed hardware availability and criticism that Amazon underinvested in regional content, affordable pricing and local relevance, leaving smartphone-first services better suited t",
+      "published_at": "Wed, 16 Dec 2026 07:11:15",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/your-next-customer-may-not-call-customer-care/136745786",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/kindles-india-retreat/136771086",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_079007",
+      "id": "rss_972875",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
-      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
-      "published_at": "Wed, 25 Nov 2026 08:00:00",
+      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
+      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
+      "published_at": "Wed, 10 Jun 2026 07:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_105955",
+      "id": "rss_954436",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Miranda House-Durham University to offer three-week public policy programme",
-      "summary": "Miranda House has launched a three-week public policy certificate programme with Durham University and Delhi University. Scheduled for January 11-29, 2027, the Rs 6,000 course will combine academic sessions, policy discussions and practical exposure.",
-      "published_at": "Tue, 15 Dec 2026 22:10:12",
+      "title": "Lakshadweep schools join Keralam&#039;s AI-based Mukulam coaching programme",
+      "summary": "Keralam has extended its AI-enabled Mukulam entrance coaching platform to higher secondary schools in Lakshadweep. Implemented by KITE, the initiative will provide competitive examination preparation to 1,582 government school students across nine islands.",
+      "published_at": "Tue, 15 Dec 2026 22:29:21",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/miranda-house-durham-university-to-offer-three-week-public-policy-programme/136765811",
+      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/lakshadweep-schools-join-keralams-ai-based-mukulam-coaching-programme/136766241",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
