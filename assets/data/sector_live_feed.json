@@ -1,20 +1,20 @@
 {
-  "last_updated": "16-Dec-2026 11:09 IST",
+  "last_updated": "16-Dec-2026 19:14 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_312635",
+      "id": "rss_014033",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Brazil’s ethanol output rises 5.3% as hydrous sales hit record; Petrobras returns to biofuels: ISO",
-      "summary": "Brazil produced 31.84 billion litres of ethanol by November 15, 5.3 per cent more than a year earlier, the ISO said in its November market report, citing data from the Ministry of Agriculture (MAPA). The Centre-South produced 29.73 billion litres, up 3.7 per cent, of which 19.20 billion litres was hydrous ethanol and 10.53 billion [&#8230;] Vivek Waghmode",
-      "published_at": "Wed, 16 Dec 2026 03:00:13",
+      "title": "From E20 to E100: India’s ethanol journey strengthens energy security, farmer prosperity and cleaner mobility",
+      "summary": "New Delhi: India’s Ethanol Blended Petrol (EBP) programme-anchored by the nationwide rollout of E20 (20% ethanol blended with 80% petrol) &#8211; has moved from an ambitious biofuel goal to a core pillar of national energy security, climate action, and rural income growth. By building domestic distillation capacity and aligning fuel standards with evolving vehicle technology, [&#8230;] Vivek Waghmode",
+      "published_at": "Wed, 16 Dec 2026 09:13:46",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/brazils-ethanol-output-rises-5-3-as-hydrous-sales-hit-record-petrobras-returns-to-biofuels-iso/",
+      "source_url": "https://www.chinimandi.com/from-e20-to-e100-indias-ethanol-journey-strengthens-energy-security-farmer-prosperity-and-cleaner-mobility/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_637298",
+      "id": "rss_094076",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian textile exports to increase with the new United States-India trade deal",
-      "summary": "Prime Minister Modi stated that the trade deal provides opportunities for Indian farmers, SMEs and enables start-ups, informs Dr Seshadri Ramkumar. India and United States have signed $500 billion worth trade deal in the late afternoon on December 14, 2026. During the G-20 summit in Doral, Florida, United States signed trade deal with India after [...] The post Indian textile exports to increase with the new United S",
-      "published_at": "Tue, 15 Dec 2026 05:59:25",
+      "title": "ICT–SASMIRA technical workshop on sustainable textile processing in Bhiwandi",
+      "summary": "The workshop witnessed enthusiastic participation of about 50 industry professionals, providing an excellent platform for industry–academia interaction. The Department of Fibres and Textile Processing Technology, Institute of Chemical Technology (ICT), Mumbai, in collaboration with SASMIRA’s Centre of Excellence, organised a technical workshop on “Utility, Sustainability and Circularity in Textile Processing” on 15 D",
+      "published_at": "Wed, 16 Dec 2026 05:56:12",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/indian-textile-exports-to-increase-with-the-new-united-states-india-trade-deal/",
+      "source_url": "https://indiantextilejournal.com/ict-sasmira-technical-workshop-on-sustainable-textile-processing-in-bhiwandi/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_782222",
+      "id": "rss_115360",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_164923",
+      "id": "rss_550074",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_035131",
+      "id": "rss_594002",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Weekly Comparative Rate as of 11th Dec 2026",
+      "title": "Press Clips 16.12.2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Fri, 11 Dec 2026 11:47:45",
+      "published_at": "Wed, 16 Dec 2026 05:47:17",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/weekly-comparative-rate-as-on-3rd-jan-2020/",
+      "source_url": "https://seaofindia.com/press-clips-16-12-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_675683",
+      "id": "rss_375789",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_256395",
+      "id": "rss_363249",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_651963",
+      "id": "rss_511341",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_651963",
+      "id": "rss_511341",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_164923",
+      "id": "rss_550074",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_304774",
+      "id": "rss_722919",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_165439",
+      "id": "rss_299596",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Valmet to Supply IQ Quality Control System to Zhejiang Outstanding Technology in China",
-      "summary": "Valmet will supply its IQ Quality Control System (QCS) to Zhejiang Outstanding Technology Co., Ltd., a Chinese producer of high-end corrugated board and boxes, to improve board quality, control warping and enhance production efficiency at high operating speeds and grammages. Dec 14, 2026 Valmet&#8217;s IQ QCS will be installed at...",
-      "published_at": "Tue, 15 Dec 2026 12:04:41",
+      "title": "Valmet to Implement Mill-Wide Optimisation at Södra Cell Mörrum in Sweden",
+      "summary": "Valmet will deliver its MWO solution to Södra Cell Mörrum in Sweden, integrating Production Planning and Quality Tracking applications to improve mill-wide coordination, optimise pulp production, monitor product quality and enhance resource efficiency. Dec 15, 2026 Valmet&#8217;s Mill-Wide Optimisation (MWO) solution will provide Södra Cell Mörrum with a comprehensive view...",
+      "published_at": "Wed, 16 Dec 2026 09:25:28",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/valmet-to-supply-iq-quality-control-system-2/",
+      "source_url": "https://papermart.in/valmet-to-implement-mill-wide-optimisation/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_475689",
+      "id": "rss_031035",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_053556",
+      "id": "rss_000690",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_017353",
+      "id": "rss_349923",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_621013",
+      "id": "rss_204245",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
+      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
+      "published_at": "Wed, 16 Dec 2026 10:33:38",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_621013",
+      "id": "rss_204245",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
+      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
+      "published_at": "Wed, 16 Dec 2026 10:33:38",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_621013",
+      "id": "rss_204245",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
+      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
+      "published_at": "Wed, 16 Dec 2026 10:33:38",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_621013",
+      "id": "rss_204245",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026",
-      "summary": "Data Sharing Framework Including Inventory Register(Version 1.0) Ministry of Coal 2026 admin Fri, 12/04/2026 - 17:10 Attachment File 04-12-2026a-wn.pdf (738.33 KB) Date Fri, 12/04/2026 - 12:00 - Thu, 12/04/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 04 Dec 2026 11:40:26",
+      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
+      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
+      "published_at": "Wed, 16 Dec 2026 10:33:38",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/data-sharing-framework-including-inventory-registerversion-10-ministry-coal-2026",
+      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_653946",
+      "id": "rss_056780",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_452019",
+      "id": "rss_053482",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Article: From Infrastructure to Intelligence, New Delhi Railway Station’S Journey for a Safer, Smoother and More Connected Diwali",
-      "summary": "Passenger holding facilities, access management, AI-enabled surveillance and redevelopment are shaping a more coordinated travel experience at New Delhi&#8230; The post Article: From Infrastructure to Intelligence, New Delhi Railway Station’S Journey for a Safer, Smoother and More Connected Diwali appeared first on Rail Analysis India .",
-      "published_at": "Tue, 15 Dec 2026 08:45:32",
+      "title": "NHSRCL appoints Shri Uday Prasad Singh as Director (Works)",
+      "summary": "The National High Speed Rail Corporation Limited (NHSRCL) has appointed Shri Uday Prasad Singh as Director (Works). He&#8230; The post NHSRCL appoints Shri Uday Prasad Singh as Director (Works) appeared first on Rail Analysis India .",
+      "published_at": "Wed, 16 Dec 2026 06:04:46",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/articles/article-from-infrastructure-to-intelligence-new-delhi-railway-stations-journey-for-a-safer-smoother-and-more-connected-diwali/",
+      "source_url": "https://railanalysis.in/appointment/nhsrcl-appoints-shri-uday-prasad-singh-as-director-works/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_088566",
+      "id": "rss_564108",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "The New Last Line of Defence: Counter-Drone Systems Become Essential Infantry Capability",
-      "summary": "The Russia-Ukraine conflict has fundamentally changed the economics of modern warfare. First Person View (FPV) drones have evolved from recreational platforms into inexpensive strike weapons capable of threatening armoured vehicles, disrupting logistics and targeting infantry positions. In June 2025, Ukraine mounted Operation Spider Web, and it was yet another demonstration of the threat that low-cost [&#8230;] The p",
-      "published_at": "Tue, 15 Dec 2026 04:16:53",
+      "title": "Building AMCA Prototype Is A National Project: Baba Kalyani",
+      "summary": "On Vijay Diwas, as the nation remembers the courage, valour and sacrifices of its armed forces, the focus also turns to a larger national aspiration: building the capabilities that will equip India&#8217;s armed forces for the challenges of the future. One of the most ambitious steps in that direction is the Advanced Medium Combat Aircraft [&#8230;] The post Building AMCA Prototype Is A National Project: Baba Kalyani",
+      "published_at": "Wed, 16 Dec 2026 08:29:14",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/the-new-last-line-of-defence-counter-drone-systems-become-essential-infantry-capability/",
+      "source_url": "https://bharatshakti.in/building-amca-prototype-is-a-national-project-baba-kalyani/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_700889",
+      "id": "rss_054401",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_240070",
+      "id": "rss_153166",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "DP World Chennai records highest monthly container throughput",
-      "summary": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in September 2026. The company said the consecutive high-volume months reflect the terminal's operational capabilities, commercial initiatives and growing customer par",
-      "published_at": "Tue, 15 Dec 2026 14:57:34",
+      "title": "Allcargo opens logistics school with ₹150 million investment",
+      "summary": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech &amp; Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply chain sector. The initiative, supported through the group's philanthropic arm, Avashya Foundation, will provide scholarships to 100 deserving students for a",
+      "published_at": "Wed, 16 Dec 2026 18:40:37",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
+      "source_url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_240070",
+      "id": "rss_153166",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "DP World Chennai records highest monthly container throughput",
-      "summary": "DP World Chennai Container Terminal handled 93,804 twenty-foot equivalent units (TEUs) in October 2026, its highest-ever monthly container throughput. The figure represents a 4.5% month-on-month increase, or 4,061 TEUs more than the 89,743 TEUs handled in September 2026. The company said the consecutive high-volume months reflect the terminal's operational capabilities, commercial initiatives and growing customer par",
-      "published_at": "Tue, 15 Dec 2026 14:57:34",
+      "title": "Allcargo opens logistics school with ₹150 million investment",
+      "summary": "Allcargo Group has inaugurated the Allcargo School of Logistics at the FUEL SkillTech &amp; Entrepreneurship University (FSU) campus in Pune, with a ₹150 million philanthropic contribution aimed at developing industry-ready talent for India's logistics and supply chain sector. The initiative, supported through the group's philanthropic arm, Avashya Foundation, will provide scholarships to 100 deserving students for a",
+      "published_at": "Wed, 16 Dec 2026 18:40:37",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/shipping/dp-world-chennai-records-highest-monthly-container-throughput-12911231",
+      "source_url": "https://www.itln.in/logistics/allcargo-opens-logistics-school-with-150-million-investment-12915788",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_395763",
+      "id": "rss_832121",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Microsoft outage triggers 8% drop in domestic flight and passenger traffic",
-      "summary": "A six-hour Microsoft outage disrupted IndiGo check-in and contributed to an 8 per cent drop in domestic traffic; international passenger figures were unchanged. Its on-time performance fell from 77.5 per cent to 34.9 per cent.",
-      "published_at": "Wed, 16 Dec 2026 08:01:57",
+      "title": "IndiGo, Air India and Akasa get additional SpiceJet slots on Dubai route",
+      "summary": "India reassigned SpiceJet’s unused Dubai flight rights to IndiGo, Air India and Akasa, expanding capacity. IndiGo received 6,500 seats weekly, the Air India group more than 2,000, and Akasa 5,500.",
+      "published_at": "Wed, 16 Dec 2026 08:11:02",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/microsoft-outage-triggers-8-drop-in-domestic-flight-and-passenger-traffic/136775714",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-air-india-and-akasa-get-additional-spicejet-slots-on-dubai-route/136775894",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_899951",
+      "id": "rss_018496",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "published_at": "15 Dec, 2026 +0530",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
+      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published_at": "16 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_383555",
+      "id": "rss_237565",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_899951",
+      "id": "rss_018496",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "published_at": "15 Dec, 2026 +0530",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
+      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published_at": "16 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_899951",
+      "id": "rss_018496",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "published_at": "15 Dec, 2026 +0530",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
+      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published_at": "16 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_899951",
+      "id": "rss_018496",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "published_at": "15 Dec, 2026 +0530",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
+      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published_at": "16 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_899951",
+      "id": "rss_018496",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "summary": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-      "published_at": "15 Dec, 2026 +0530",
+      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
+      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
+      "published_at": "16 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_948060",
+      "id": "rss_610752",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_339816",
+      "id": "rss_947891",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Rajkot (Gujarat) by Shree Jagruti Grahak Suraksha Mahila Mandal",
-      "summary": "Consumer Awareness Program at Rajkot (Gujarat) by Shree Jagruti Grahak Suraksha Mahila Mandal nitinkumar Tue, 12/15/2026 - 18:31 Date Tue, 12/29/2026 - 12:00 District Rajkot Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 10:30 Programme Category CAP by CAG's Event Status In progress Contact Person Name Smt. Deepaben V. Korat Contact person Email shreegrahakjagruti@gmail.com Event Category COP By TRAI Ven",
-      "published_at": "Tue, 15 Dec 2026 13:01:31",
+      "title": "Consumer Education Workshop at Pune (Maharashtra) by Tata Play Broadband Pvt Ltd (formerly Tata Sky Broadband Pvt Ltd)",
+      "summary": "Consumer Education Workshop at Pune (Maharashtra) by Tata Play Broadband Pvt Ltd (formerly Tata Sky Broadband Pvt Ltd) nitinkumar Wed, 12/16/2026 - 17:28 Date Sat, 12/19/2026 - 12:00 District Pune Division Consumer Affairs Date &amp; Time Sat, 12/19/2026 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name Preeti Sonthalia Contact person Email preeti.sonthalia@tataplayfiber.com Event C",
+      "published_at": "Wed, 16 Dec 2026 11:58:18",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-rajkot-gujarat-shree-jagruti-grahak-suraksha-mahila",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-pune-maharashtra-tata-play-broadband-pvt-ltd-formerly",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_727190",
+      "id": "rss_430613",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Pfizer forecasts downbeat 2027 as it faces steep patent cliff",
-      "summary": "Since the pandemic, the company has spent billions to acquire newer medicines to lessen dependence on aging blockbuster drugs. It completed a $43 billion takeover of cancer drugmaker Seagen, acquired migraine drugmaker Biohaven for $11.6 ​billion and obesity drugmaker Metsera in a $10 billion deal.",
-      "published_at": "Wed, 16 Dec 2026 08:23:29",
+      "title": "Merck&#039;s experimental drug shows mixed results in bowel disease, arthritis trials",
+      "summary": "The drugmaker acquired tulisokibart through its $10.8 ⁠billion purchase of Prometheus Biosciences in 2023 to strengthen its presence in treatments ​for immune-related diseases.",
+      "published_at": "Wed, 16 Dec 2026 15:26:22",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/financial-performance/pfizer-forecasts-downbeat-2027-as-it-faces-steep-patent-cliff/136775645",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/research-and-development/mercks-experimental-drug-shows-mixed-results-in-bowel-disease-arthritis-trials/136785374",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_949570",
+      "id": "rss_979815",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_149149",
+      "id": "rss_800364",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_149149",
+      "id": "rss_800364",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_149149",
+      "id": "rss_800364",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_667906",
+      "id": "rss_758502",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_294119",
+      "id": "rss_017821",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_321819",
+      "id": "rss_502664",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_972875",
+      "id": "rss_383292",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation - The Hindu",
-      "summary": "Industry hired I.18 lakh flexi workers in last 12 months: Indian Staffing Federation &nbsp;&nbsp; The Hindu",
-      "published_at": "Wed, 10 Jun 2026 07:00:00",
+      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
+      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
+      "published_at": "Wed, 25 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVJzaURWMThrVTJwRjZJQjNRTThrU3VKdmd1TFVZMnNLZDYtaHI5eDhqY3dWVnFraVlUMzFYbDVKOU5lS1BhVjNVYlhVSXJXb2FzanFETGdaa0h6dDRDalVoRF96Mjh1MDEzSkxYOVd1djdvcXN0aG85cFFlWmxUekI3MHRuLWFXb2sxdVRld2c2SGt4bHowUFpmd09nRFVqb1JsZ0Q5em9UbENKT2k0TUJzWXpCcjBWTFVBMTRmYkFfRy1VTnVScS0yenhzNjJJY2JB0gHaAUFVX3lxTE51ZWtTS3V5TlJReFhxbFEtWTVuZDJweGNTVE5kdmFsaGNQenN0QTFOVDV5bGtkcnFtejV4ZldOSS1fM0UyR2dDeVZtX1dlc1NuWmtOTDFQcDJyRHVIcmZZOTZEcGNLRllVVW9ueXdCaXlCbTVVZjBpRUx2WXM5SUZIa05wQnRLeDdvaGxzVllXcXlQN2ZZeTBWUTF3WWRaUXJ1Ui1SaFFxVFJlNEpMU0tNRDJzVDN4M01TSk1QMWt1UUh1OFlQZjNyODF0M2F2eVM0U0pLU2ptY3Vn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_954436",
+      "id": "rss_596836",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Lakshadweep schools join Keralam&#039;s AI-based Mukulam coaching programme",
-      "summary": "Keralam has extended its AI-enabled Mukulam entrance coaching platform to higher secondary schools in Lakshadweep. Implemented by KITE, the initiative will provide competitive examination preparation to 1,582 government school students across nine islands.",
-      "published_at": "Tue, 15 Dec 2026 22:29:21",
+      "title": "Classrooms to Careers: Can Indian Schools Bridge the Gap Between Learning and Work?",
+      "summary": "On January 21, 2027, Hyderabad becomes a meeting point for school leaders at ETEducation’s third education summit. More than 50 speakers and 10 sessions will tackle evolving classroom needs, from artificial intelligence and assessment to employable skills. The programme will spotlight Telangana’s school, technology-centre, and vocational initiatives, while exploring how hands-on learning can better prepare students f",
+      "published_at": "Wed, 16 Dec 2026 16:40:40",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/lakshadweep-schools-join-keralams-ai-based-mukulam-coaching-programme/136766241",
+      "source_url": "https://education.economictimes.indiatimes.com/news/classrooms-to-careers-can-indian-schools-bridge-the-gap-between-learning-and-work/136785074",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
