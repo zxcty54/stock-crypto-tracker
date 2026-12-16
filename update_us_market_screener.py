@@ -15,23 +15,23 @@ def generate_us_market_screener_json():
     if ny_weekday in (5, 6):
         market_state = "CLOSED"
         market_state_label = "Weekend Closed"
-        market_state_desc = "US Markets open Monday 9:30 AM EST (8:00 PM IST)"
+        market_state_desc = "US Markets open Monday 9:30 AM EST (Pre-market 4:00 AM EST)"
     elif (ny_hour == 9 and ny_minute >= 30) or (10 <= ny_hour < 16):
         market_state = "REGULAR"
         market_state_label = "Market Open"
-        market_state_desc = "Regular Trading Hours (9:30 AM - 4:00 PM EST)"
+        market_state_desc = "Regular Trading Hours (9:30 AM - 4:00 PM EST / 8:00 PM - 2:30 AM IST)"
     elif (4 <= ny_hour < 9) or (ny_hour == 9 and ny_minute < 30):
         market_state = "PRE"
         market_state_label = "Pre-Market Active"
-        market_state_desc = "US Pre-Market Trading (4:00 AM - 9:30 AM EST)"
+        market_state_desc = "US Pre-Market Trading (4:00 AM - 9:30 AM EST / 2:30 PM - 8:00 PM IST)"
     elif 16 <= ny_hour < 20:
         market_state = "POST"
-        market_state_label = "After-Hours"
-        market_state_desc = "US After-Hours Trading (4:00 PM - 8:00 PM EST)"
+        market_state_label = "After-Hours Active"
+        market_state_desc = "US After-Hours Trading (4:00 PM - 8:00 PM EST / 2:30 AM - 6:30 AM IST)"
     else:
         market_state = "CLOSED"
-        market_state_label = "Market Closed"
-        market_state_desc = "Overnight Session (Pre-Market resumes 4:00 AM EST)"
+        market_state_label = "Overnight Closed"
+        market_state_desc = "Overnight Session (Pre-Market resumes 4:00 AM EST / 2:30 PM IST)"
 
     indices = [
         {

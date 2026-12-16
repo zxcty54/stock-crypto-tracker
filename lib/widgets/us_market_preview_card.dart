@@ -1,8 +1,10 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../screens/us_market_terminal_screen.dart';
+import '../services/us_quote_sync_service.dart';
 
 class UsMarketPreviewCard extends StatefulWidget {
   const UsMarketPreviewCard({super.key});
@@ -12,62 +14,125 @@ class UsMarketPreviewCard extends StatefulWidget {
 }
 
 class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
-  String _sp500Str = "S&P 500: 5,983 (+0.57%)";
-  String _nasdaqStr = "Nasdaq: 19,081 (+0.63%)";
-  String _topGainerStr = "PLTR: +6.4% Breakout";
-  String _marketStatus = "REGULAR OPEN";
-  Color _statusColor = const Color(0xFF00FF88);
+  final UsQuoteSyncService _quoteSync = UsQuoteSyncService();
+  String _sp500Str = "S&P 500: Syncing...";
+  String _nasdaqStr = "Nasdaq: Syncing...";
+  String _topGainerStr = "Market: Live";
+  bool _spIsBull = true;
+  bool _nqIsBull = true;
+  Timer? _statusTickerTimer;
 
   @override
   void initState() {
     super.initState();
+    _quoteSync.addListener(_onSyncUpdated);
     _loadPreviewStats();
+
+    // Re-check session state every 10 seconds to smoothly transition across market open / close
+    _statusTickerTimer = Timer.periodic(const Duration(seconds: 10), (_) {
+      if (mounted) {
+        setState(() {});
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _statusTickerTimer?.cancel();
+    _quoteSync.removeListener(_onSyncUpdated);
+    super.dispose();
+  }
+
+  void _onSyncUpdated() {
+    if (mounted) {
+      _applyLiveQuotes();
+    }
+  }
+
+  void _applyLiveQuotes() {
+    final sp = _quoteSync.getQuote('^GSPC');
+    final nq = _quoteSync.getQuote('^IXIC');
+
+    if (sp != null) {
+      _spIsBull = sp.changePct >= 0;
+      _sp500Str = "S&P: ${sp.price.toStringAsFixed(0)} (${_spIsBull ? '+' : ''}${sp.changePct.toStringAsFixed(2)}%)";
+    }
+
+    if (nq != null) {
+      _nqIsBull = nq.changePct >= 0;
+      _nasdaqStr = "Nasdaq: ${nq.price.toStringAsFixed(0)} (${_nqIsBull ? '+' : ''}${nq.changePct.toStringAsFixed(2)}%)";
+    }
+
+    // Find top gainer from quote cache
+    UsStockQuote? topGainer;
+    for (final q in _quoteSync.allQuotes.values) {
+      if (!q.symbol.startsWith('^') && q.changePct > 0) {
+        if (topGainer == null || q.changePct > topGainer.changePct) {
+          topGainer = q;
+        }
+      }
+    }
+
+    if (topGainer != null) {
+      _topGainerStr = "${topGainer.symbol}: +${topGainer.changePct.toStringAsFixed(1)}% 🚀";
+    }
+
+    if (mounted) setState(() {});
   }
 
   Future<void> _loadPreviewStats() async {
+    // 1. Check if quotes are already cached in sync service
+    _applyLiveQuotes();
+
+    // 2. Fetch live quotes for market index preview
     try {
-      final jsonStr = await rootBundle
-          .loadString('assets/data/us_market_screener.json');
-      final data = jsonDecode(jsonStr);
-      final indices = data['key_indices'] as List<dynamic>? ?? [];
-      final gainers = data['top_gainers'] as List<dynamic>? ?? [];
-      final meta = data['metadata'] as Map<String, dynamic>? ?? {};
-
-      if (mounted) {
-        setState(() {
-          if (indices.length >= 2) {
-            final sp = indices[0];
-            final nq = indices[1];
-            final double spChg = (sp['change_pct'] as num?)?.toDouble() ?? 0.0;
-            final double nqChg = (nq['change_pct'] as num?)?.toDouble() ?? 0.0;
-            final String spPrice = (sp['price'] as num?)?.toStringAsFixed(0) ?? '5,983';
-            final String nqPrice = (nq['price'] as num?)?.toStringAsFixed(0) ?? '19,081';
-
-            _sp500Str = "S&P 500: $spPrice (${spChg >= 0 ? '+' : ''}${spChg.toStringAsFixed(2)}%)";
-            _nasdaqStr = "Nasdaq: $nqPrice (${nqChg >= 0 ? '+' : ''}${nqChg.toStringAsFixed(2)}%)";
-          }
-          if (gainers.isNotEmpty) {
-            final top = gainers[0];
-            _topGainerStr = "${top['symbol'] ?? 'PLTR'}: +${(top['change_pct'] as num?)?.toStringAsFixed(1) ?? '6.4'}% 🚀";
-          }
-          final state = meta['market_state'] ?? 'REGULAR';
-          if (state == 'REGULAR') {
-            _marketStatus = "MARKET OPEN";
-            _statusColor = const Color(0xFF00FF88);
-          } else if (state == 'PRE' || state == 'POST') {
-            _marketStatus = "PRE/POST MKT";
-            _statusColor = const Color(0xFFFFB703);
-          } else {
-            _marketStatus = "MARKET CLOSED";
-            _statusColor = const Color(0xFFFF2A6D);
-          }
-        });
+      final quotes = await _quoteSync.fetchBatchQuotes(['^GSPC', '^IXIC', 'NVDA', 'TSLA', 'AAPL']);
+      if (mounted && quotes.isNotEmpty) {
+        _applyLiveQuotes();
       }
     } catch (_) {}
+
+    // 3. Fallback from local json if still empty
+    if (_quoteSync.getQuote('^GSPC') == null) {
+      try {
+        final jsonStr = await rootBundle.loadString('assets/data/us_market_screener.json');
+        final data = jsonDecode(jsonStr);
+        final indices = data['key_indices'] as List<dynamic>? ?? [];
+        final gainers = data['top_gainers'] as List<dynamic>? ?? [];
+
+        if (mounted) {
+          setState(() {
+            if (indices.length >= 2) {
+              final sp = indices[0];
+              final nq = indices[1];
+              final double spChg = (sp['change_pct'] as num?)?.toDouble() ?? 0.0;
+              final double nqChg = (nq['change_pct'] as num?)?.toDouble() ?? 0.0;
+              final String spPrice = (sp['price'] as num?)?.toStringAsFixed(0) ?? '5,983';
+              final String nqPrice = (nq['price'] as num?)?.toStringAsFixed(0) ?? '19,081';
+              _spIsBull = spChg >= 0;
+              _nqIsBull = nqChg >= 0;
+
+              _sp500Str = "S&P: $spPrice (${spChg >= 0 ? '+' : ''}${spChg.toStringAsFixed(2)}%)";
+              _nasdaqStr = "Nasdaq: $nqPrice (${nqChg >= 0 ? '+' : ''}${nqChg.toStringAsFixed(2)}%)";
+            }
+            if (gainers.isNotEmpty) {
+              final top = gainers[0];
+              _topGainerStr = "${top['symbol'] ?? 'NVDA'}: +${(top['change_pct'] as num?)?.toStringAsFixed(1) ?? '3.5'}% 🚀";
+            }
+          });
+        }
+      } catch (_) {}
+    }
   }
 
   @override
   Widget build(BuildContext context) {
+    // Dynamically evaluate authentic US market trading session
+    final session = _quoteSync.computeMarketSession();
+    final Color statusColor = session.statusColor;
+    final String statusLabel = session.label.toUpperCase();
+    final String statusDesc = session.description;
+
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 14.0, vertical: 5.0),
       child: Material(
@@ -111,80 +176,87 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Row(
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.all(6),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF00E5FF).withOpacity(0.15),
-                            borderRadius: BorderRadius.circular(8),
+                    Expanded(
+                      child: Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.all(6),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFF00E5FF).withOpacity(0.15),
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: const Icon(
+                              Icons.candlestick_chart_rounded,
+                              color: Color(0xFF00E5FF),
+                              size: 16,
+                            ),
                           ),
-                          child: const Icon(
-                            Icons.candlestick_chart_rounded,
-                            color: Color(0xFF00E5FF),
-                            size: 16,
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
-                                  "🇺🇸 US MARKET TERMINAL",
-                                  style: GoogleFonts.plusJakartaSans(
-                                    color: Colors.white,
-                                    fontSize: 11.5,
-                                    fontWeight: FontWeight.w900,
-                                    letterSpacing: 0.5,
-                                  ),
+                                Row(
+                                  children: [
+                                    Text(
+                                      "🇺🇸 US MARKET TERMINAL",
+                                      style: GoogleFonts.plusJakartaSans(
+                                        color: Colors.white,
+                                        fontSize: 11.5,
+                                        fontWeight: FontWeight.w900,
+                                        letterSpacing: 0.5,
+                                      ),
+                                    ),
+                                    const SizedBox(width: 6),
+                                    Container(
+                                      padding: const EdgeInsets.symmetric(
+                                          horizontal: 5, vertical: 1),
+                                      decoration: BoxDecoration(
+                                        color: statusColor.withOpacity(0.15),
+                                        borderRadius: BorderRadius.circular(4),
+                                        border: Border.all(
+                                            color: statusColor.withOpacity(0.4)),
+                                      ),
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          Container(
+                                            width: 5,
+                                            height: 5,
+                                            decoration: BoxDecoration(
+                                              color: statusColor,
+                                              shape: BoxShape.circle,
+                                            ),
+                                          ),
+                                          const SizedBox(width: 3),
+                                          Text(
+                                            statusLabel,
+                                            style: TextStyle(
+                                              color: statusColor,
+                                              fontSize: 7.5,
+                                              fontWeight: FontWeight.w900,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ],
                                 ),
-                                const SizedBox(width: 6),
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                      horizontal: 5, vertical: 1),
-                                  decoration: BoxDecoration(
-                                    color: _statusColor.withOpacity(0.15),
-                                    borderRadius: BorderRadius.circular(4),
-                                    border: Border.all(
-                                        color: _statusColor.withOpacity(0.4)),
-                                  ),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Container(
-                                        width: 5,
-                                        height: 5,
-                                        decoration: BoxDecoration(
-                                          color: _statusColor,
-                                          shape: BoxShape.circle,
-                                        ),
-                                      ),
-                                      const SizedBox(width: 3),
-                                      Text(
-                                        _marketStatus,
-                                        style: TextStyle(
-                                          color: _statusColor,
-                                          fontSize: 7.5,
-                                          fontWeight: FontWeight.w900,
-                                        ),
-                                      ),
-                                    ],
+                                const SizedBox(height: 1),
+                                Text(
+                                  statusDesc,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Color(0xFF8896AB),
+                                    fontSize: 8.5,
                                   ),
                                 ),
                               ],
                             ),
-                            const Text(
-                              "Real-time Screener • Top Gainers, Losers & Interactive OHLC Charts",
-                              style: TextStyle(
-                                color: Color(0xFF8896AB),
-                                fontSize: 8.5,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ],
+                          ),
+                        ],
+                      ),
                     ),
                     const Icon(
                       Icons.arrow_forward_ios_rounded,
@@ -201,14 +273,14 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
                     Expanded(
                       child: _buildCapsule(
                         label: _sp500Str,
-                        isBullish: true,
+                        isBullish: _spIsBull,
                       ),
                     ),
                     const SizedBox(width: 6),
                     Expanded(
                       child: _buildCapsule(
                         label: _nasdaqStr,
-                        isBullish: true,
+                        isBullish: _nqIsBull,
                       ),
                     ),
                     const SizedBox(width: 6),

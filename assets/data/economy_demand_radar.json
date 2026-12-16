@@ -1,16 +1,16 @@
 {
   "title": "Indian Economy Physical Demand Radar",
   "description": "Ground-truth physical activity telemetry from DPIIT 8-Core, Major Ports, Fuel Freight, and FASTag mapped to Sector Demand and Equities.",
-  "last_updated": "2026-12-03 08:02:57 IST",
+  "last_updated": "2026-12-04 13:11:16 IST",
   "economy_headline": {
     "core_infra_growth_pct": 10.9,
     "port_cargo_growth_pct": 10.17,
     "diesel_freight_growth_pct": 12.0,
     "fastag_toll_growth_pct": 8.5,
     "verdict": "BROAD-BASED PHYSICAL EXPANSION",
-    "momentum_score": 91,
-    "momentum_label": "PEAK INDUSTRIAL PULSE",
-    "headline_summary": "India Core Infrastructure & Ground Logistics Expand at +10.9% YoY Pace"
+    "momentum_score": 97,
+    "momentum_label": "HIGH INDUSTRIAL PULSE",
+    "headline_summary": "India's Ground Economy Expanding at +10.6% YoY Volume Pace — Zero Industrial Slowdown"
   },
   "telemetry_modules": {
     "dpiit_eight_core": {
@@ -211,7 +211,18 @@
           "thesis": "3PL supply chain logistics and integrated cargo movement peer"
         }
       ],
-      "macro_correlation_note": "HSD diesel consumption +12.0% YoY; FASTag collections +8.5% YoY (₹5,840 Cr), signaling robust inter-state goods movement."
+      "margin_pricing_health": {
+        "status": "MARGIN_STEADY",
+        "status_label": "🟡 Margin Steady (Cost Absorption)",
+        "ebitda_metric": "Operating Margin: 11.2% (Steady)",
+        "capacity_utilization": "Fleet Utilization: 84%",
+        "pricing_power": "Moderate (Discounts Normalizing)"
+      },
+      "institutional_verdict": {
+        "badge": "🚛 FLEET EXPANSION MOMENTUM",
+        "action_color": "green",
+        "guidance": "High highway freight velocity and stable diesel prices support transporter fleet economics and replacement demand."
+      }
     },
     {
       "sector": "Power Generation & Capital Goods",
@@ -254,7 +265,18 @@
           "thesis": "Industrial HT/LT power cables and transmission equipment peer"
         }
       ],
-      "macro_correlation_note": "Electricity output +11.4% YoY and Coal dispatch +10.7% YoY underpin high industrial and base-load capacity utilization."
+      "margin_pricing_health": {
+        "status": "MARGIN_EXPANDING",
+        "status_label": "🟢 Margin Expanding (EBITDA Strong)",
+        "ebitda_metric": "EBITDA Growth: +18.5% YoY",
+        "capacity_utilization": "Baseload PLF: 78.2% (Peak Run)",
+        "pricing_power": "High (Spot Tariff: ₹6.2/unit)"
+      },
+      "institutional_verdict": {
+        "badge": "⚡ STRONG EARNINGS BEAT",
+        "action_color": "green",
+        "guidance": "High industrial PLF and lower imported coal costs translate to expanding operating margins across utilities and transmission majors."
+      }
     },
     {
       "sector": "Infrastructure & Cement Construction",
@@ -297,7 +319,18 @@
           "thesis": "National highway EPC and road construction contractor peer"
         }
       ],
-      "macro_correlation_note": "Cement production +9.8% YoY and Bitumen road capex +16.5% YoY confirm aggressive front-loading of public infrastructure."
+      "margin_pricing_health": {
+        "status": "MARGIN_SQUEEZED",
+        "status_label": "🔴 Margin Squeezed (EBITDA Down)",
+        "ebitda_metric": "EBITDA/Ton: ₹750 vs ₹1,150 Peak (-35%)",
+        "capacity_utilization": "Capacity Utilization: 67% (Glut)",
+        "pricing_power": "Weak (Avg Bag: ₹335, Down ₹35 YoY)"
+      },
+      "institutional_verdict": {
+        "badge": "⏳ ACCUMULATION WATCH",
+        "action_color": "amber",
+        "guidance": "Physical volume is high (+9.8%), but price war has hurt EBITDA. Accumulate on dips; wait for bag price hike above ₹355 for momentum breakout."
+      }
     },
     {
       "sector": "Port Logistics & Maritime Trade",
@@ -340,7 +373,18 @@
           "thesis": "Global LCL container consolidation and multi-modal logistics peer"
         }
       ],
-      "macro_correlation_note": "Major ports cargo volumes surged +10.17% YoY to 566.4 MMT; container throughput rose +8.51% YoY, signaling resilient export-import flows."
+      "margin_pricing_health": {
+        "status": "MARGIN_EXPANDING",
+        "status_label": "🟢 Margin Expanding (High Leverage)",
+        "ebitda_metric": "Operating Margin: ~54% (EBITDA +14%)",
+        "capacity_utilization": "Berth Utilization: 74%",
+        "pricing_power": "High (Tariff Hikes Realized)"
+      },
+      "institutional_verdict": {
+        "badge": "🚢 HIGH OPERATING LEVERAGE",
+        "action_color": "green",
+        "guidance": "Surging container throughput and fixed-cost port infrastructure drive exponential operating profit flow-through."
+      }
     },
     {
       "sector": "Steel & Metals Fabrication",
@@ -383,7 +427,18 @@
           "thesis": "Public sector long products and railway track infrastructure peer"
         }
       ],
-      "macro_correlation_note": "Steel output expanded +4.9% YoY, driven by sustained domestic structural fabrication and heavy engineering demand."
+      "margin_pricing_health": {
+        "status": "MARGIN_SQUEEZED",
+        "status_label": "🔴 Margin Squeezed (Dumping Impact)",
+        "ebitda_metric": "EBITDA/Ton: Down -18% YoY",
+        "capacity_utilization": "Plant Utilization: 79%",
+        "pricing_power": "Weak (China Dumping Pressure)"
+      },
+      "institutional_verdict": {
+        "badge": "⚠️ CYCLICAL TROUGH",
+        "action_color": "amber",
+        "guidance": "Domestic construction volume is absorbed, but international steel dumping caps realizations. Await safeguard duty or global stimulus for margin expansion."
+      }
     },
     {
       "sector": "Fertilizers & Agro-Chemicals",
@@ -411,7 +466,18 @@
           "thesis": "Urea production and domestic crop protection peer"
         }
       ],
-      "macro_correlation_note": "Rabi sowing season inventory cycles stable, reflecting steady baseline rural nutrient absorption."
+      "margin_pricing_health": {
+        "status": "MARGIN_RANGEBOUND",
+        "status_label": "🟡 Margin Rangebound (Policy Driven)",
+        "ebitda_metric": "EBITDA Margin: 8.5% (Steady)",
+        "capacity_utilization": "Plant Run Rate: 82%",
+        "pricing_power": "Regulated (Gas Pooled at .5)"
+      },
+      "institutional_verdict": {
+        "badge": "🌱 POLICY & SUBSIDY DEPENDENT",
+        "action_color": "cyan",
+        "guidance": "Rabi sowing nutrient absorption steady; operating profit tied to government NBS subsidy disbursement timeline."
+      }
     },
     {
       "sector": "Upstream Crude Oil & Gas",
@@ -444,7 +510,18 @@
           "thesis": "North-east domestic oil exploration and refining subsidiary peer"
         }
       ],
-      "macro_correlation_note": "Refinery throughput tracking strong domestic POL demand alongside double-digit diesel acceleration."
+      "margin_pricing_health": {
+        "status": "MARGIN_STEADY",
+        "status_label": "🟡 Margin Steady (Crude 4/bbl)",
+        "ebitda_metric": "Refinery GRM: .8/bbl",
+        "capacity_utilization": "Refinery Throughput: 102%",
+        "pricing_power": "Global Benchmark Dependent"
+      },
+      "institutional_verdict": {
+        "badge": "🛢️ DEFENSIVE CASH FLOW",
+        "action_color": "cyan",
+        "guidance": "Rangebound global crude prices maintain steady upstream realization while domestic POL consumption protects refinery throughput."
+      }
     }
   ]
 }

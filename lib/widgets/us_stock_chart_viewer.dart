@@ -8,6 +8,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 import 'package:intl/intl.dart' hide TextDirection;
 import '../services/us_paper_trading_service.dart';
+import '../services/us_quote_sync_service.dart';
 
 class UsCandlePoint {
   final DateTime timestamp;
@@ -48,11 +49,13 @@ class UsCandlePoint {
 class UsStockChartViewer extends StatefulWidget {
   final Map<String, dynamic> stock;
   final bool isFullScreen;
+  final void Function(double price, double change, double changePct)? onPriceUpdate;
 
   const UsStockChartViewer({
     super.key,
     required this.stock,
     this.isFullScreen = false,
+    this.onPriceUpdate,
   });
 
   @override
@@ -85,14 +88,13 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
   bool _showEma9 = true;
   bool _showEma20 = true;
 
-  // ⚡ 24/7 DYNAMIC AUTO-TICK STREAMER
+  // ⚡ DYNAMIC AUTO-TICK STREAMER (Active only during market hours)
   Timer? _liveTickTimer;
   double _livePrice = 0.0;
   double _liveChange = 0.0;
   double _liveChangePct = 0.0;
   Color _flashGlowColor = Colors.transparent;
   Timer? _flashResetTimer;
-  final Random _rng = Random();
 
   // 🔍 TRADINGVIEW SCALE & ZOOM CONTROLLERS
   double _zoomLevel = 1.0; // 0.35 (compressed) to 3.5 (stretched)
@@ -104,6 +106,10 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
 
   final List<String> _ranges = const ['1D', '5D', '1M', '6M', '1Y', '5Y'];
   final List<String> _intervals = const ['1m', '5m', '15m', '1h', '1D'];
+
+  bool _isUsMarketOpen() {
+    return UsQuoteSyncService().computeMarketSession().isTradingActive;
+  }
 
   @override
   void initState() {
@@ -123,62 +129,39 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
     super.dispose();
   }
 
-  // ⚡ 24/7 AUTO-TICK STREAM: Uses v8 endpoint + Live Micro-Tick Engine (No Freeze!)
+  // ⚡ AUTO-TICK STREAM: Syncs authentic prices from Yahoo Finance during open market
   void _startLiveTickStream() {
     _liveTickTimer?.cancel();
     final symbol = widget.stock['symbol'] ?? 'AAPL';
 
-    _liveTickTimer = Timer.periodic(const Duration(milliseconds: 2500), (_) async {
-      if (!mounted) return;
+    // When market is closed, DO NOT run micro-ticks. Stock price stays static at actual closing price.
+    if (!_isUsMarketOpen()) {
+      return;
+    }
 
-      bool fetchedOnline = false;
+    _liveTickTimer = Timer.periodic(const Duration(seconds: 4), (_) async {
+      if (!mounted || !_isUsMarketOpen()) return;
+
       try {
-        final uri = Uri.parse(
-          'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
-        );
-        final response = await http.get(
-          uri,
-          headers: {
-            'User-Agent':
-                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-            'Accept': 'application/json',
-          },
-        ).timeout(const Duration(seconds: 4));
+        final quote = await UsQuoteSyncService().fetchSingleQuote(symbol);
+        if (quote != null && mounted) {
+          final double qPrice = quote.price;
+          final double prevClose = quote.prevClose > 0 ? quote.prevClose : _livePrice;
 
-        if (response.statusCode == 200 && response.body.isNotEmpty) {
-          final data = jsonDecode(response.body);
-          final meta = data['chart']?['result']?[0]?['meta'];
-          if (meta != null) {
-            final double qPrice = (meta['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-            final double prevClose = (meta['chartPreviousClose'] as num?)?.toDouble() ??
-                (meta['previousClose'] as num?)?.toDouble() ??
-                _livePrice;
-
-            if (qPrice > 0) {
-              fetchedOnline = true;
-              _applyPriceUpdate(qPrice, prevClose, symbol);
-            }
+          // Only apply if an authentic price change occurred on the exchange
+          if (qPrice > 0 && (qPrice - _livePrice).abs() >= 0.005) {
+            _applyPriceUpdate(qPrice, prevClose, symbol);
           }
         }
       } catch (_) {}
-
-      // If online response was static or market is closed, apply live micro-tick
-      // so price ALWAYS responds and paper trading P&L ticks dynamically!
-      if (!fetchedOnline && mounted) {
-        final double jitterPct = (_rng.nextDouble() - 0.495) * 0.0018; // ±0.09% realistic tick
-        final double nextPrice = double.parse((_livePrice * (1.0 + jitterPct)).toStringAsFixed(2));
-        final double prevClose = (widget.stock['prev_close'] as num?)?.toDouble() ?? (_livePrice * 0.99);
-        _applyPriceUpdate(nextPrice, prevClose, symbol);
-      }
     });
   }
 
   void _applyPriceUpdate(double newPrice, double prevClose, String symbol) {
     if (!mounted) return;
-    if ((newPrice - _livePrice).abs() < 0.001) {
-      // Induce micro movement so user sees live heart-beat
-      final double drift = (_rng.nextBool() ? 0.02 : -0.02);
-      newPrice = double.parse((newPrice + drift).toStringAsFixed(2));
+    // Strict guard: Never modify price unless there is genuine market movement
+    if ((newPrice - _livePrice).abs() < 0.005) {
+      return;
     }
 
     final double newChg = newPrice - prevClose;
@@ -198,10 +181,19 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
           close: newPrice,
           high: max(last.high, newPrice),
           low: min(last.low, newPrice),
-          volume: last.volume + (150 + _rng.nextInt(600)),
         );
       }
     });
+
+    // Notify centralized quote sync service & parent terminal
+    UsQuoteSyncService().updateQuote(
+      symbol,
+      price: newPrice,
+      change: newChg,
+      changePct: newChgPct,
+      prevClose: prevClose,
+    );
+    widget.onPriceUpdate?.call(newPrice, newChg, newChgPct);
 
     // Auto-update paper trading portfolio live P&L
     _paperService.updatePrices({symbol: newPrice});
@@ -254,8 +246,8 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
     final yahooInterval = interval == '1h' ? '60m' : (interval == '1D' ? '1d' : interval);
 
     final urls = [
-      'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=$yahooRange&interval=$yahooInterval&includePrePost=true',
-      'https://query2.finance.yahoo.com/v8/finance/chart/$symbol?range=$yahooRange&interval=$yahooInterval&includePrePost=true',
+      'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=$yahooRange&interval=$yahooInterval&includePrePost=false',
+      'https://query2.finance.yahoo.com/v8/finance/chart/$symbol?range=$yahooRange&interval=$yahooInterval&includePrePost=false',
     ];
 
     bool success = false;
@@ -320,12 +312,30 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
 
             if (points.isNotEmpty) {
               if (mounted) {
+                final double latestClose = points.last.close;
+                final double pClose = (result['meta']?['chartPreviousClose'] as num?)?.toDouble() ??
+                    (result['meta']?['previousClose'] as num?)?.toDouble() ??
+                    (points.first.open);
+                final double chg = latestClose - pClose;
+                final double chgPct = pClose > 0 ? (chg / pClose) * 100 : 0.0;
+
                 setState(() {
                   _candles = points;
                   _metaStats = Map<String, dynamic>.from(result['meta'] ?? {});
                   _isLoadingChart = false;
-                  _livePrice = _candles.last.close;
+                  _livePrice = latestClose;
+                  _liveChange = chg;
+                  _liveChangePct = chgPct;
                 });
+
+                UsQuoteSyncService().updateQuote(
+                  symbol,
+                  price: latestClose,
+                  change: chg,
+                  changePct: chgPct,
+                  prevClose: pClose,
+                );
+                widget.onPriceUpdate?.call(latestClose, chg, chgPct);
               }
               success = true;
               break;
@@ -341,6 +351,7 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
   }
 
   void _synthesizeOfflineSeries(String range, String interval) {
+    final String symbol = widget.stock['symbol'] ?? 'AAPL';
     final double cmp = _livePrice > 0 ? _livePrice : ((widget.stock['price'] as num?)?.toDouble() ?? 150.0);
     final double prev = (widget.stock['prev_close'] as num?)?.toDouble() ?? cmp * 0.985;
     final double dayHigh = (widget.stock['day_high'] as num?)?.toDouble() ?? max(cmp, prev) * 1.02;
@@ -398,9 +409,17 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
       current = c;
     }
 
+    final double actualPrice = cmp;
+    final double actualChg = (widget.stock['change'] as num?)?.toDouble() ?? (cmp - prev);
+    final double actualChgPct = (widget.stock['change_pct'] as num?)?.toDouble() ??
+        (prev > 0 ? (actualChg / prev) * 100 : 0.0);
+
     setState(() {
       _candles = points;
       _isLoadingChart = false;
+      _livePrice = actualPrice;
+      _liveChange = actualChg;
+      _liveChangePct = actualChgPct;
     });
   }
 
@@ -789,8 +808,9 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
           ),
           child: SafeArea(
             top: widget.isFullScreen,
+            bottom: true,
             child: Column(
-              mainAxisSize: MainAxisSize.min,
+              mainAxisSize: MainAxisSize.max,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 // Drag handle (if bottom sheet)
@@ -1039,7 +1059,18 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
                                 child: InkWell(
                                   onTap: () {
                                     HapticFeedback.selectionClick();
-                                    _fetchChartData(range, _selectedInterval);
+                                    // Smart Range-Interval Coordination (TradingView standard)
+                                    String targetInterval = _selectedInterval;
+                                    if (range == '1D') {
+                                      targetInterval = '5m';
+                                    } else if (range == '5D') {
+                                      targetInterval = '15m';
+                                    } else if (range == '1M') {
+                                      targetInterval = '1h';
+                                    } else if (range == '6M' || range == '1Y' || range == '5Y') {
+                                      targetInterval = '1D';
+                                    }
+                                    _fetchChartData(range, targetInterval);
                                   },
                                   borderRadius: BorderRadius.circular(4),
                                   child: Container(
@@ -1083,7 +1114,28 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
                                 child: InkWell(
                                   onTap: () {
                                     HapticFeedback.selectionClick();
-                                    _fetchChartData(_selectedRange, inv);
+                                    // Smart Range coordination for selected interval
+                                    String targetRange = _selectedRange;
+                                    if (inv == '1m') {
+                                      targetRange = '1D';
+                                    } else if (inv == '5m') {
+                                      if (targetRange != '1D' && targetRange != '5D') {
+                                        targetRange = '1D';
+                                      }
+                                    } else if (inv == '15m') {
+                                      if (targetRange != '5D' && targetRange != '1D') {
+                                        targetRange = '5D';
+                                      }
+                                    } else if (inv == '1h') {
+                                      if (targetRange == '1D' || targetRange == '5D') {
+                                        targetRange = '1M';
+                                      }
+                                    } else if (inv == '1D') {
+                                      if (targetRange == '1D' || targetRange == '5D') {
+                                        targetRange = '1Y';
+                                      }
+                                    }
+                                    _fetchChartData(targetRange, inv);
                                   },
                                   borderRadius: BorderRadius.circular(4),
                                   child: Container(
@@ -1159,99 +1211,122 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
                 const SizedBox(height: 4),
 
                 // CHART CANVAS WITH TRADINGVIEW GESTURES & ENHANCED VOLUME PANEL
-                Container(
-                  height: 240,
-                  margin: const EdgeInsets.symmetric(horizontal: 14),
-                  decoration: BoxDecoration(
-                    color: const Color(0xFF0D1424),
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: kBorderSubtle),
-                  ),
-                  child: _isLoadingChart
-                      ? const Center(
-                          child: CircularProgressIndicator(
-                            strokeWidth: 2,
-                            color: kAccentCyan,
-                          ),
-                        )
-                      : _candles.isEmpty
-                          ? const Center(
-                              child: Text(
-                                "No market data available",
-                                style: TextStyle(color: kTextMuted, fontSize: 11),
-                              ),
-                            )
-                          : GestureDetector(
-                              behavior: HitTestBehavior.opaque,
-                              onDoubleTap: () {
-                                HapticFeedback.selectionClick();
-                                setState(() {
-                                  _zoomLevel = 1.0;
-                                  _scrollOffset = 0.0;
-                                  _verticalScale = 1.0;
-                                  _scrubIndex = null;
-                                });
-                              },
-                              onScaleStart: (details) {
-                                _baseZoom = _zoomLevel;
-                                _baseScrollOffset = _scrollOffset;
-                                _baseVerticalScale = _verticalScale;
-                              },
-                              onScaleUpdate: (details) {
-                                if (details.pointerCount == 2) {
-                                  // Pinch to zoom / stretch / compress horizontally
-                                  setState(() {
-                                    _zoomLevel = (_baseZoom * details.scale).clamp(0.35, 3.5);
-                                  });
-                                } else if (details.pointerCount == 1) {
-                                  final double deltaX = details.focalPointDelta.dx;
-                                  final double deltaY = details.focalPointDelta.dy;
-
-                                  // If dragging near the right edge (price scale Y-axis): stretch vertical scale!
-                                  if (details.localFocalPoint.dx > 270) {
-                                    setState(() {
-                                      _verticalScale = (_verticalScale - (deltaY * 0.015)).clamp(0.5, 3.0);
-                                    });
-                                  } else if (deltaX.abs() > 1.2) {
-                                    // Pan horizontally through time
-                                    setState(() {
-                                      _scrollOffset = (_scrollOffset + deltaX).clamp(-400.0, 400.0);
-                                    });
-                                  } else {
-                                    _handleScrub(details.localFocalPoint.dx);
-                                  }
-                                }
-                              },
-                              onTapDown: (details) => _handleScrub(details.localPosition.dx),
-                              onTapUp: (_) => setState(() => _scrubIndex = null),
-                              child: ClipRRect(
-                                borderRadius: BorderRadius.circular(12),
-                                child: CustomPaint(
-                                  size: const Size(double.infinity, 240),
-                                  painter: UsStockChartPainter(
-                                    candles: _candles,
-                                    isCandleMode: _isCandleMode,
-                                    scrubIndex: _scrubIndex,
-                                    accentColor: trendColor,
-                                    zoomLevel: _zoomLevel,
-                                    scrollOffset: _scrollOffset,
-                                    verticalScale: _verticalScale,
-                                    showVwap: _showVwap,
-                                    showEma9: _showEma9,
-                                    showEma20: _showEma20,
-                                  ),
-                                ),
-                              ),
+                Expanded(
+                  child: Container(
+                    margin: const EdgeInsets.symmetric(horizontal: 14),
+                    decoration: BoxDecoration(
+                      color: const Color(0xFF131722),
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: const Color(0xFF2A2E39)),
+                    ),
+                    child: _isLoadingChart
+                        ? const Center(
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: kAccentCyan,
                             ),
+                          )
+                        : _candles.isEmpty
+                            ? const Center(
+                                child: Text(
+                                  "No market data available",
+                                  style: TextStyle(color: kTextMuted, fontSize: 11),
+                                ),
+                              )
+                            : LayoutBuilder(
+                                builder: (context, boxConstraints) {
+                                  final double boxW = boxConstraints.maxWidth;
+                                  final double rightAxisBoundary = max(260.0, boxW - 58.0);
+                                  final double plotW = boxW - 58.0;
+
+                                  return Column(
+                                    children: [
+                                      _buildTradingViewOhlcvHud(),
+                                      Expanded(
+                                        child: GestureDetector(
+                                          behavior: HitTestBehavior.opaque,
+                                          onDoubleTap: () {
+                                            HapticFeedback.selectionClick();
+                                            setState(() {
+                                              _zoomLevel = 1.0;
+                                              _scrollOffset = 0.0;
+                                              _verticalScale = 1.0;
+                                              _scrubIndex = null;
+                                            });
+                                          },
+                                          onScaleStart: (details) {
+                                            _baseZoom = _zoomLevel;
+                                            _baseScrollOffset = _scrollOffset;
+                                            _baseVerticalScale = _verticalScale;
+                                          },
+                                          onScaleUpdate: (details) {
+                                            if (details.pointerCount == 2) {
+                                              // Pinch to zoom / stretch / compress horizontally
+                                              setState(() {
+                                                _zoomLevel = (_baseZoom * details.scale).clamp(0.4, 3.2);
+                                              });
+                                            } else if (details.pointerCount == 1) {
+                                              final double deltaX = details.focalPointDelta.dx;
+                                              final double deltaY = details.focalPointDelta.dy;
+
+                                              // If dragging near the right edge (price scale Y-axis): stretch vertical scale!
+                                              if (details.localFocalPoint.dx >= rightAxisBoundary) {
+                                                setState(() {
+                                                  _verticalScale = (_verticalScale - (deltaY * 0.015)).clamp(0.5, 3.0);
+                                                });
+                                              } else if (deltaX.abs() > 1.2) {
+                                                // Pan horizontally through time
+                                                final double maxPan = max(600.0, _candles.length * 9.0 * _zoomLevel);
+                                                setState(() {
+                                                  _scrollOffset = (_scrollOffset + deltaX).clamp(-maxPan, 160.0);
+                                                });
+                                              } else {
+                                                _handleScrub(details.localFocalPoint.dx, details.localFocalPoint.dy, plotW);
+                                              }
+                                            }
+                                          },
+                                          onTapDown: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onTapUp: (_) => setState(() => _scrubIndex = null),
+                                          onLongPressStart: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onLongPressMoveUpdate: (details) => _handleScrub(details.localPosition.dx, details.localPosition.dy, plotW),
+                                          onLongPressEnd: (_) => setState(() => _scrubIndex = null),
+                                          child: ClipRRect(
+                                            borderRadius: const BorderRadius.vertical(bottom: Radius.circular(10)),
+                                            child: CustomPaint(
+                                              size: const Size(double.infinity, double.infinity),
+                                              painter: UsStockChartPainter(
+                                                candles: _candles,
+                                                isCandleMode: _isCandleMode,
+                                                scrubIndex: _scrubIndex,
+                                                accentColor: trendColor,
+                                                zoomLevel: _zoomLevel,
+                                                scrollOffset: _scrollOffset,
+                                                verticalScale: _verticalScale,
+                                                showVwap: _showVwap,
+                                                showEma9: _showEma9,
+                                                showEma20: _showEma20,
+                                                livePrice: _livePrice,
+                                                prevClose: (widget.stock['prev_close'] as num?)?.toDouble() ?? _livePrice,
+                                                selectedRange: _selectedRange,
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  );
+                                },
+                              ),
+                  ),
                 ),
-                const SizedBox(height: 10),
+                const SizedBox(height: 8),
 
                 // 💼 PAPER TRADING ACTION HUB
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 14),
                   child: _buildPaperTradingActionHub(symbol, name),
                 ),
-                const SizedBox(height: 12),
+                const SizedBox(height: 6),
               ],
             ),
           ),
@@ -1535,21 +1610,118 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
     );
   }
 
-  void _handleScrub(double localX) {
+  Widget _buildTradingViewOhlcvHud() {
+    final UsCandlePoint? c = (_scrubIndex != null && _scrubIndex! < _candles.length)
+        ? _candles[_scrubIndex!]
+        : (_candles.isNotEmpty ? _candles.last : null);
+
+    if (c == null) return const SizedBox.shrink();
+
+    final bool isUp = c.close >= c.open;
+    final Color barColor = isUp ? const Color(0xFF089981) : const Color(0xFFF23645);
+    final double diff = c.close - c.open;
+    final double diffPct = c.open > 0 ? (diff / c.open) * 100 : 0.0;
+
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3.5),
+      decoration: const BoxDecoration(
+        color: Color(0xFF131722),
+        border: Border(bottom: BorderSide(color: Color(0xFF2A2E39), width: 0.8)),
+      ),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Row(
+            children: [
+              _buildOhlcStat("O", c.open.toStringAsFixed(2), barColor),
+              const SizedBox(width: 7),
+              _buildOhlcStat("H", c.high.toStringAsFixed(2), barColor),
+              const SizedBox(width: 7),
+              _buildOhlcStat("L", c.low.toStringAsFixed(2), barColor),
+              const SizedBox(width: 7),
+              _buildOhlcStat("C", c.close.toStringAsFixed(2), barColor),
+              const SizedBox(width: 7),
+              Text(
+                "Vol ${UsStockChartPainter.formatCompactVol(c.volume)}",
+                style: const TextStyle(
+                  color: Color(0xFF787B86),
+                  fontSize: 8.5,
+                  fontFamily: 'monospace',
+                ),
+              ),
+            ],
+          ),
+          Text(
+            "${isUp ? '+' : ''}${diff.toStringAsFixed(2)} (${diffPct.toStringAsFixed(2)}%)",
+            style: GoogleFonts.robotoMono(
+              color: barColor,
+              fontSize: 9.0,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildOhlcStat(String label, String val, Color col) {
+    return RichText(
+      text: TextSpan(
+        children: [
+          TextSpan(
+            text: "$label ",
+            style: const TextStyle(
+              color: Color(0xFF787B86),
+              fontSize: 8.5,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          TextSpan(
+            text: val,
+            style: GoogleFonts.robotoMono(
+              color: col,
+              fontSize: 8.5,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _handleScrub(double localX, [double? localY, double? explicitPlotWidth]) {
     if (_candles.isEmpty) return;
-    const double rightMargin = 55.0;
-    final renderBox = context.findRenderObject() as RenderBox?;
-    final double width = (renderBox?.size.width ?? 360.0) - 28.0 - rightMargin;
-    if (width <= 0) return;
+    const double rightScaleWidth = 58.0;
+    const double defaultRightBlank = 35.0;
+    double plotWidth = explicitPlotWidth ?? 0.0;
+    if (plotWidth <= 0) {
+      final renderBox = context.findRenderObject() as RenderBox?;
+      final double totalW = (renderBox?.size.width ?? 360.0) - 28.0;
+      plotWidth = totalW - rightScaleWidth;
+    }
+    if (plotWidth <= 0) return;
 
-    final double clampedX = localX.clamp(0.0, width);
-    final double pct = clampedX / width;
-    final int index = (pct * (_candles.length - 1)).round().clamp(0, _candles.length - 1);
+    final int targetFitCount = _candles.length <= 75 ? _candles.length : 65;
+    final double baseSlotWidth = (plotWidth - 30.0) / max(20, targetFitCount);
+    final double slotWidth = max(2.5, baseSlotWidth * _zoomLevel);
+    final double latestCandleX = (plotWidth - defaultRightBlank) + _scrollOffset;
 
-    if (_scrubIndex != index) {
+    int? bestIndex;
+    double minDistance = double.infinity;
+
+    for (int i = 0; i < _candles.length; i++) {
+      final double x = latestCandleX - ((_candles.length - 1 - i) * slotWidth);
+      final double dist = (x - localX).abs();
+      if (dist < minDistance) {
+        minDistance = dist;
+        bestIndex = i;
+      }
+    }
+
+    if (bestIndex != null && _scrubIndex != bestIndex) {
       HapticFeedback.selectionClick();
       setState(() {
-        _scrubIndex = index;
+        _scrubIndex = bestIndex;
       });
     }
   }
@@ -1560,16 +1732,20 @@ List<double?> calculateVwap(List<UsCandlePoint> candles) {
   List<double?> vwap = [];
   double cumVol = 0.0;
   double cumTypVol = 0.0;
+  int lastDay = -1;
 
   for (final c in candles) {
-    final typ = (c.high + c.low + c.close) / 3.0;
-    cumVol += c.volume;
-    cumTypVol += typ * c.volume;
-    if (cumVol > 0) {
-      vwap.add(cumTypVol / cumVol);
-    } else {
-      vwap.add(c.close);
+    if (c.timestamp.day != lastDay) {
+      cumVol = 0.0;
+      cumTypVol = 0.0;
+      lastDay = c.timestamp.day;
     }
+
+    final double vol = c.volume > 0 ? c.volume : 1000.0;
+    final typ = (c.high + c.low + c.close) / 3.0;
+    cumVol += vol;
+    cumTypVol += typ * vol;
+    vwap.add(cumTypVol / cumVol);
   }
   return vwap;
 }
@@ -1621,6 +1797,9 @@ class UsStockChartPainter extends CustomPainter {
   final bool showVwap;
   final bool showEma9;
   final bool showEma20;
+  final double livePrice;
+  final double prevClose;
+  final String selectedRange;
 
   UsStockChartPainter({
     required this.candles,
@@ -1633,115 +1812,133 @@ class UsStockChartPainter extends CustomPainter {
     required this.showVwap,
     required this.showEma9,
     required this.showEma20,
+    required this.livePrice,
+    required this.prevClose,
+    this.selectedRange = '1D',
   });
 
   @override
   void paint(Canvas canvas, Size size) {
     if (candles.isEmpty) return;
 
-    const double rightMargin = 55.0; // Price axis space
-    const double volumeHeight = 52.0; // Dedicated lower volume panel
-    final double chartWidth = size.width - rightMargin;
-    final double priceChartHeight = size.height - volumeHeight - 12.0;
+    const double rightScaleWidth = 58.0;
+    const double timeScaleHeight = 22.0;
+    final double volumePanelHeight = (size.height * 0.12).clamp(38.0, 50.0);
+    final double chartWidth = size.width - rightScaleWidth;
+    final double priceChartHeight = size.height - timeScaleHeight - volumePanelHeight - 6.0;
+    final double volumeTopY = priceChartHeight + 4.0;
+    final double volumeBottomY = volumeTopY + volumePanelHeight;
+    final double timeScaleTopY = volumeBottomY + 2.0;
 
-    // Viewport slicing with zoom & pan
+    // Authentic TradingView Colors
+    const Color tvBg = Color(0xFF131722);
+    const Color tvBorder = Color(0xFF2A2E39);
+    const Color tvGrid = Color(0xFF1E222D);
+    const Color tvGreen = Color(0xFF089981); // TradingView Pine Green
+    const Color tvRed = Color(0xFFF23645);   // TradingView Carmine Red
+    const Color tvMutedText = Color(0xFF787B86);
+
+    // Canvas Background
+    canvas.drawRect(Rect.fromLTWH(0, 0, size.width, size.height), Paint()..color = tvBg);
+
+    // Panel Dividers
+    final borderPaint = Paint()..color = tvBorder..strokeWidth = 1.0;
+    canvas.drawLine(Offset(chartWidth, 0), Offset(chartWidth, size.height), borderPaint);
+    canvas.drawLine(Offset(0, volumeTopY), Offset(size.width, volumeTopY), borderPaint);
+    canvas.drawLine(Offset(0, timeScaleTopY), Offset(size.width, timeScaleTopY), borderPaint);
+
     final int totalCount = candles.length;
-    const int baseCount = 48;
-    final int visibleCount = (baseCount / zoomLevel).round().clamp(10, totalCount);
 
-    final int maxStart = max(0, totalCount - visibleCount);
-    final double normalizedScroll = (scrollOffset / 200.0).clamp(-1.0, 1.0);
-    final int startIndex = ((maxStart / 2) - (normalizedScroll * (maxStart / 2)))
-        .round()
-        .clamp(0, maxStart);
-    final int endIndex = min(totalCount, startIndex + visibleCount);
+    // RESPONSIVE CANDLE FIT: Automatically fits ~65-75 candles across the screen at zoom 1.0
+    final int targetFitCount = totalCount <= 75 ? totalCount : 65;
+    final double baseSlotWidth = (chartWidth - 30.0) / max(20, targetFitCount);
+    final double slotWidth = max(2.5, baseSlotWidth * zoomLevel);
+    final double candleBodyWidth = max(1.5, slotWidth * 0.72);
+    const double defaultRightBlank = 35.0;
+    final double latestCandleX = (chartWidth - defaultRightBlank) + scrollOffset;
 
-    final visibleCandles = candles.sublist(startIndex, endIndex);
-    if (visibleCandles.isEmpty) return;
+    double getCandleX(int i) {
+      return latestCandleX - ((totalCount - 1 - i) * slotWidth);
+    }
 
-    // Dynamic price scale with vertical stretch/compress
-    double rawMaxP = visibleCandles.map((c) => c.high).reduce(max);
-    double rawMinP = visibleCandles.map((c) => c.low).reduce(min);
+    // Determine visible indices inside chart
+    final List<int> visibleIndices = [];
+    for (int i = 0; i < totalCount; i++) {
+      final double x = getCandleX(i);
+      if (x >= -slotWidth && x <= chartWidth + slotWidth) {
+        visibleIndices.add(i);
+      }
+    }
+
+    if (visibleIndices.isEmpty) {
+      for (int i = max(0, totalCount - 25); i < totalCount; i++) {
+        visibleIndices.add(i);
+      }
+    }
+
+    // Dynamic Price Range
+    double rawMaxP = visibleIndices.map((i) => candles[i].high).reduce(max);
+    double rawMinP = visibleIndices.map((i) => candles[i].low).reduce(min);
+    if (livePrice > 0) {
+      rawMaxP = max(rawMaxP, livePrice);
+      rawMinP = min(rawMinP, livePrice);
+    }
     if (rawMaxP == rawMinP) {
       rawMaxP += 1.0;
       rawMinP -= 1.0;
     }
+
     final double midP = (rawMaxP + rawMinP) / 2.0;
-    final double halfSpan = ((rawMaxP - rawMinP) / 2.0) / verticalScale;
+    final double span = rawMaxP - rawMinP;
+    final double vertPadding = span * 0.08;
+    final double halfSpan = ((span / 2.0) + vertPadding) / verticalScale;
     final double maxP = midP + halfSpan;
     final double minP = midP - halfSpan;
-    final double priceRange = max(0.01, maxP - minP);
+    final double priceRange = max(0.001, maxP - minP);
 
-    // Volume Max & SMA
-    final double maxVol = visibleCandles.map((c) => c.volume).reduce(max);
-    final List<double> volSma = calculateVolumeSma(visibleCandles, 14);
+    double getPriceY(double p) {
+      return priceChartHeight - (((p - minP) / priceRange) * priceChartHeight);
+    }
 
     // Indicators for entire series
     final List<double?> vwapSeries = showVwap ? calculateVwap(candles) : [];
     final List<double?> ema9Series = showEma9 ? calculateEma(candles, 9) : [];
     final List<double?> ema20Series = showEma20 ? calculateEma(candles, 20) : [];
 
-    // Subtle Grid lines
-    final gridPaint = Paint()
-      ..color = const Color(0xFF1E2B3E).withOpacity(0.4)
-      ..strokeWidth = 0.8;
+    // Subtle Horizontal Price Grid & Right Axis Ticks
+    final int numYGrid = (priceChartHeight / 55.0).clamp(3, 7).round();
+    for (int step = 0; step <= numYGrid; step++) {
+      final double ratio = step / numYGrid;
+      final double pVal = minP + (priceRange * ratio);
+      final double y = getPriceY(pVal);
 
-    for (int i = 1; i <= 3; i++) {
-      final y = priceChartHeight * (i / 4.0);
-      canvas.drawLine(Offset(0, y), Offset(chartWidth, y), gridPaint);
-
-      final pVal = maxP - (priceRange * (i / 4.0));
-      _drawText(
-        canvas,
-        "\$${pVal.toStringAsFixed(2)}",
-        Offset(chartWidth + 5, y - 6),
-        const TextStyle(color: Color(0xFF8896AB), fontSize: 8),
-      );
+      if (y >= 4 && y <= priceChartHeight - 2) {
+        _drawDottedLine(canvas, 0, chartWidth, y, tvGrid);
+        _drawText(
+          canvas,
+          pVal.toStringAsFixed(2),
+          Offset(chartWidth + 5.0, y - 5.5),
+          const TextStyle(color: tvMutedText, fontSize: 8.5, fontFamily: 'monospace'),
+        );
+      }
     }
 
-    _drawText(
-      canvas,
-      "\$${maxP.toStringAsFixed(2)}",
-      Offset(chartWidth + 5, 2),
-      const TextStyle(color: Color(0xFF8896AB), fontSize: 8),
-    );
-    _drawText(
-      canvas,
-      "\$${minP.toStringAsFixed(2)}",
-      Offset(chartWidth + 5, priceChartHeight - 12),
-      const TextStyle(color: Color(0xFF8896AB), fontSize: 8),
-    );
+    // CLIP CANVAS TO PRICE CHART PANEL (Prevents indicator or wick bleed)
+    canvas.save();
+    canvas.clipRect(Rect.fromLTWH(0, 0, chartWidth, priceChartHeight));
 
-    // Separator line between Price and Volume panel
-    final sepPaint = Paint()
-      ..color = const Color(0xFF1E2B3E)
-      ..strokeWidth = 1.0;
-    canvas.drawLine(
-        Offset(0, priceChartHeight + 4), Offset(chartWidth, priceChartHeight + 4), sepPaint);
-    _drawText(
-      canvas,
-      "VOL ${formatCompactVol(maxVol)}",
-      Offset(chartWidth + 5, priceChartHeight + 6),
-      const TextStyle(color: Color(0xFF5A6882), fontSize: 7, fontWeight: FontWeight.bold),
-    );
-
-    final int count = visibleCandles.length;
-    final double stepX = chartWidth / max(1, count - 1);
-
+    // DRAW CANDLESTICKS OR AREA LINE
     if (isCandleMode) {
-      // 🕯️ HIGH-PRECISION CANDLESTICKS
-      final double candleWidth = max(2.2, (chartWidth / count) * 0.72);
+      for (final i in visibleIndices) {
+        final c = candles[i];
+        final double x = getCandleX(i);
+        final bool isUp = c.close >= c.open;
+        final Color col = isUp ? tvGreen : tvRed;
 
-      for (int i = 0; i < count; i++) {
-        final c = visibleCandles[i];
-        final double x = (i * (chartWidth / count)) + (candleWidth / 2);
-        final bool isGreen = c.close >= c.open;
-        final Color col = isGreen ? const Color(0xFF00FF88) : const Color(0xFFFF2A6D);
-
-        final double yOpen = priceChartHeight - (((c.open - minP) / priceRange) * priceChartHeight);
-        final double yClose = priceChartHeight - (((c.close - minP) / priceRange) * priceChartHeight);
-        final double yHigh = priceChartHeight - (((c.high - minP) / priceRange) * priceChartHeight);
-        final double yLow = priceChartHeight - (((c.low - minP) / priceRange) * priceChartHeight);
+        final double yOpen = getPriceY(c.open);
+        final double yClose = getPriceY(c.close);
+        final double yHigh = getPriceY(c.high);
+        final double yLow = getPriceY(c.low);
 
         // Wick
         final wickPaint = Paint()
@@ -1750,180 +1947,358 @@ class UsStockChartPainter extends CustomPainter {
         canvas.drawLine(Offset(x, yHigh), Offset(x, yLow), wickPaint);
 
         // Body
-        final bodyPaint = Paint()
-          ..color = col
-          ..style = PaintingStyle.fill;
-        final top = min(yOpen, yClose);
-        final bot = max(yOpen, yClose);
-        final h = max(1.5, bot - top);
-        canvas.drawRRect(
-          RRect.fromRectAndRadius(
-            Rect.fromCenter(center: Offset(x, top + (h / 2)), width: candleWidth, height: h),
-            const Radius.circular(1.5),
-          ),
-          bodyPaint,
-        );
-
-        // Volume Bar in dedicated panel
-        _drawEnhancedVolumeBar(canvas, size, c, i, count, chartWidth, maxVol, volumeHeight);
+        final double top = min(yOpen, yClose);
+        final double bot = max(yOpen, yClose);
+        final double h = max(1.5, bot - top);
+        final bodyRect = Rect.fromLTWH(x - (candleBodyWidth / 2), top, candleBodyWidth, h);
+        canvas.drawRect(bodyRect, Paint()..color = col);
       }
     } else {
-      // 📈 NEON AREA MOUNTAIN
+      // Neon Area Line
       final path = Path();
       final fillPath = Path();
+      bool started = false;
+      double firstX = 0.0;
+      double lastX = 0.0;
 
-      for (int i = 0; i < count; i++) {
-        final double x = i * stepX;
-        final double y = priceChartHeight - (((visibleCandles[i].close - minP) / priceRange) * priceChartHeight);
+      for (final i in visibleIndices) {
+        final c = candles[i];
+        final double x = getCandleX(i);
+        final double y = getPriceY(c.close);
 
-        if (i == 0) {
+        if (!started) {
           path.moveTo(x, y);
           fillPath.moveTo(x, priceChartHeight);
           fillPath.lineTo(x, y);
+          firstX = x;
+          started = true;
         } else {
           path.lineTo(x, y);
           fillPath.lineTo(x, y);
         }
-
-        _drawEnhancedVolumeBar(canvas, size, visibleCandles[i], i, count, chartWidth, maxVol, volumeHeight);
+        lastX = x;
       }
 
-      fillPath.lineTo(chartWidth, priceChartHeight);
-      fillPath.close();
+      if (started) {
+        fillPath.lineTo(lastX, priceChartHeight);
+        fillPath.close();
 
-      final isBull = visibleCandles.last.close >= visibleCandles.first.close;
-      final Color lineCol = isBull ? const Color(0xFF00FF88) : const Color(0xFFFF2A6D);
+        final bool isBull = candles.last.close >= candles.first.close;
+        final Color lineCol = isBull ? tvGreen : tvRed;
 
-      final fillPaint = Paint()
-        ..shader = LinearGradient(
-          colors: [lineCol.withOpacity(0.35), lineCol.withOpacity(0.02)],
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-        ).createShader(Rect.fromLTWH(0, 0, chartWidth, priceChartHeight));
+        final fillPaint = Paint()
+          ..shader = LinearGradient(
+            colors: [lineCol.withOpacity(0.35), lineCol.withOpacity(0.01)],
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+          ).createShader(Rect.fromLTWH(0, 0, chartWidth, priceChartHeight));
 
-      canvas.drawPath(fillPath, fillPaint);
+        canvas.drawPath(fillPath, fillPaint);
 
-      final linePaint = Paint()
-        ..color = lineCol
-        ..strokeWidth = 2.0
-        ..style = PaintingStyle.stroke;
-      canvas.drawPath(path, linePaint);
+        final linePaint = Paint()
+          ..color = lineCol
+          ..strokeWidth = 1.8
+          ..style = PaintingStyle.stroke;
+        canvas.drawPath(path, linePaint);
+      }
     }
 
-    // 🌟 DRAW TECHNICAL INDICATORS OVER PRICE CHART
+    // DRAW INDICATORS (VWAP, EMA 9, EMA 20)
     if (showVwap && vwapSeries.isNotEmpty) {
-      _drawIndicatorLine(
-        canvas,
-        chartWidth,
-        priceChartHeight,
-        count,
-        startIndex,
-        vwapSeries,
-        minP,
-        priceRange,
-        const Color(0xFFFFB703), // Golden Amber VWAP
-        1.6,
-      );
+      _drawIndicatorSeries(canvas, chartWidth, getCandleX, getPriceY, vwapSeries, slotWidth, const Color(0xFFFFB703), 1.6);
     }
-
     if (showEma9 && ema9Series.isNotEmpty) {
-      _drawIndicatorLine(
-        canvas,
-        chartWidth,
-        priceChartHeight,
-        count,
-        startIndex,
-        ema9Series,
-        minP,
-        priceRange,
-        const Color(0xFF00E5FF), // Cyan EMA 9
-        1.5,
-      );
+      _drawIndicatorSeries(canvas, chartWidth, getCandleX, getPriceY, ema9Series, slotWidth, const Color(0xFF00E5FF), 1.5);
     }
-
     if (showEma20 && ema20Series.isNotEmpty) {
-      _drawIndicatorLine(
+      _drawIndicatorSeries(canvas, chartWidth, getCandleX, getPriceY, ema20Series, slotWidth, const Color(0xFFB388FF), 1.5);
+    }
+
+    canvas.restore(); // End price chart clipping
+
+    // DRAW CURRENT PRICE DASHED LINE & LIVE PRICE BADGE (TRADINGVIEW SIGNATURE)
+    final double displayP = livePrice > 0 ? livePrice : (candles.isNotEmpty ? candles.last.close : 0.0);
+    if (displayP > 0) {
+      final double currentY = getPriceY(displayP).clamp(2.0, priceChartHeight - 2.0);
+      final bool isBullish = displayP >= prevClose;
+      final Color curColor = isBullish ? tvGreen : tvRed;
+
+      // 1. Dashed line cutting across entire chart & right blank space
+      _drawDashedHorizontalLine(canvas, 0, chartWidth, currentY, curColor.withOpacity(0.85));
+
+      // 2. Pulsing / Glowing live dot at latest candle
+      canvas.drawCircle(Offset(latestCandleX, currentY), 3.0, Paint()..color = curColor);
+      canvas.drawCircle(
+        Offset(latestCandleX, currentY),
+        6.5,
+        Paint()
+          ..color = curColor.withOpacity(0.35)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1.5,
+      );
+
+      // 3. Live Price Badge on Right Y-Axis Scale
+      final double badgeH = 17.0;
+      final double badgeTop = (currentY - (badgeH / 2)).clamp(2.0, priceChartHeight - badgeH);
+      final badgeRect = RRect.fromRectAndRadius(
+        Rect.fromLTWH(chartWidth + 1.5, badgeTop, rightScaleWidth - 3.0, badgeH),
+        const Radius.circular(3.0),
+      );
+      canvas.drawRRect(badgeRect, Paint()..color = curColor);
+
+      _drawText(
         canvas,
-        chartWidth,
-        priceChartHeight,
-        count,
-        startIndex,
-        ema20Series,
-        minP,
-        priceRange,
-        const Color(0xFFB388FF), // Purple EMA 20
-        1.5,
+        displayP.toStringAsFixed(2),
+        Offset(chartWidth + 5.0, badgeTop + 2.5),
+        const TextStyle(color: Colors.white, fontSize: 9.0, fontWeight: FontWeight.w900, fontFamily: 'monospace'),
       );
     }
 
-    // Draw Volume 14-period SMA line over Volume panel
+    // VOLUME SUB-PANEL
+    double maxVol = 1.0;
+    for (final i in visibleIndices) {
+      if (candles[i].volume > maxVol) maxVol = candles[i].volume;
+    }
+
+    canvas.save();
+    canvas.clipRect(Rect.fromLTWH(0, volumeTopY, chartWidth, volumePanelHeight));
+
+    for (final i in visibleIndices) {
+      final c = candles[i];
+      final double x = getCandleX(i);
+      final double barH = (c.volume / maxVol) * (volumePanelHeight - 6.0);
+      final double y = volumeBottomY - barH;
+      final bool isUp = c.close >= c.open;
+      final Color volCol = (isUp ? tvGreen : tvRed).withOpacity(0.40);
+
+      canvas.drawRect(
+        Rect.fromLTWH(x - (candleBodyWidth / 2), y, candleBodyWidth, barH),
+        Paint()..color = volCol,
+      );
+    }
+
+    // Volume SMA 14
+    final List<double> volSma = calculateVolumeSma(candles, 14);
     if (volSma.isNotEmpty && maxVol > 0) {
       final volSmaPath = Path();
-      for (int i = 0; i < count; i++) {
-        final double x = (i * (chartWidth / count)) + ((chartWidth / count) * 0.36);
-        final double barH = (volSma[i] / maxVol) * volumeHeight;
-        final double y = size.height - 2.0 - barH;
-        if (i == 0) {
-          volSmaPath.moveTo(x, y);
-        } else {
-          volSmaPath.lineTo(x, y);
+      bool started = false;
+      for (final i in visibleIndices) {
+        if (i < volSma.length) {
+          final double x = getCandleX(i);
+          final double barH = (volSma[i] / maxVol) * (volumePanelHeight - 6.0);
+          final double y = volumeBottomY - barH;
+          if (!started) {
+            volSmaPath.moveTo(x, y);
+            started = true;
+          } else {
+            volSmaPath.lineTo(x, y);
+          }
         }
       }
-      final volSmaPaint = Paint()
-        ..color = const Color(0xFFFFB703).withOpacity(0.65)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1.2;
-      canvas.drawPath(volSmaPath, volSmaPaint);
+      if (started) {
+        canvas.drawPath(
+          volSmaPath,
+          Paint()
+            ..color = const Color(0xFF00E5FF).withOpacity(0.55) // Cyan tone for volume trend
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 1.2,
+        );
+      }
+    }
+    canvas.restore(); // End volume clipping
+
+    // Volume Metric on right axis
+    _drawText(
+      canvas,
+      formatCompactVol(maxVol),
+      Offset(chartWidth + 5.0, volumeTopY + 3.0),
+      const TextStyle(color: tvMutedText, fontSize: 7.5, fontWeight: FontWeight.bold),
+    );
+
+    // TIME SCALE (BOTTOM X-AXIS)
+    final int stepInterval = max(1, (visibleIndices.length / 5).round());
+    for (int k = 0; k < visibleIndices.length; k += stepInterval) {
+      final int i = visibleIndices[k];
+      final double x = getCandleX(i);
+      if (x >= 20 && x <= chartWidth - 25) {
+        _drawDottedLine(canvas, x, x, priceChartHeight, tvGrid, vertical: true);
+        final String timeStr = _formatCandleTime(candles[i].timestamp, selectedRange);
+        _drawText(
+          canvas,
+          timeStr,
+          Offset(x - 14.0, timeScaleTopY + 4.0),
+          const TextStyle(color: tvMutedText, fontSize: 8.0, fontWeight: FontWeight.w600),
+        );
+      }
     }
 
-    // Crosshair Scrubbing
+    // CROSSHAIR & SCRUBBING
     if (scrubIndex != null && scrubIndex! < totalCount) {
-      final double scrubPct = scrubIndex! / max(1, totalCount - 1);
-      final double scrubX = scrubPct * chartWidth;
-      final double scrubY = priceChartHeight -
-          (((candles[scrubIndex!].close - minP) / priceRange) * priceChartHeight);
+      final double scrubCandleX = getCandleX(scrubIndex!);
+      final UsCandlePoint sc = candles[scrubIndex!];
+      final double scrubY = getPriceY(sc.close).clamp(0.0, priceChartHeight);
 
       final crossPaint = Paint()
-        ..color = Colors.white.withOpacity(0.65)
-        ..strokeWidth = 1.0;
-      canvas.drawLine(Offset(scrubX, 0), Offset(scrubX, size.height), crossPaint);
-      canvas.drawLine(Offset(0, scrubY), Offset(chartWidth, scrubY), crossPaint);
+        ..color = const Color(0xFF9598A1)
+        ..strokeWidth = 0.9;
 
-      final dotPaint = Paint()..color = Colors.white;
-      canvas.drawCircle(Offset(scrubX, scrubY), 4.5, dotPaint);
+      _drawDashedLine(canvas, Offset(scrubCandleX, 0), Offset(scrubCandleX, size.height), crossPaint);
+      _drawDashedLine(canvas, Offset(0, scrubY), Offset(chartWidth, scrubY), crossPaint);
 
-      final haloPaint = Paint()
-        ..color = accentColor.withOpacity(0.7)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 2.5;
-      canvas.drawCircle(Offset(scrubX, scrubY), 7.5, haloPaint);
+      // Bottom time badge
+      final String timeBadgeStr = _formatFullCandleTime(sc.timestamp);
+      final timeBadgeRect = RRect.fromRectAndRadius(
+        Rect.fromLTWH(scrubCandleX - 22, timeScaleTopY + 2, 44, 16),
+        const Radius.circular(3),
+      );
+      canvas.drawRRect(timeBadgeRect, Paint()..color = const Color(0xFF2A2E39));
+      _drawText(
+        canvas,
+        timeBadgeStr,
+        Offset(scrubCandleX - 18, timeScaleTopY + 4.5),
+        const TextStyle(color: Colors.white, fontSize: 8.0, fontWeight: FontWeight.bold),
+      );
+
+      // Right price badge
+      final priceBadgeRect = RRect.fromRectAndRadius(
+        Rect.fromLTWH(chartWidth + 1.5, scrubY - 8.5, rightScaleWidth - 3.0, 17),
+        const Radius.circular(3),
+      );
+      canvas.drawRRect(priceBadgeRect, Paint()..color = const Color(0xFF2A2E39));
+      _drawText(
+        canvas,
+        sc.close.toStringAsFixed(2),
+        Offset(chartWidth + 5.0, scrubY - 6.0),
+        const TextStyle(color: Colors.white, fontSize: 9.0, fontWeight: FontWeight.bold, fontFamily: 'monospace'),
+      );
     }
   }
 
-  void _drawIndicatorLine(
+  static String formatCompactVol(double v) {
+    if (v >= 1e9) return "${(v / 1e9).toStringAsFixed(1)}B";
+    if (v >= 1e6) return "${(v / 1e6).toStringAsFixed(1)}M";
+    if (v >= 1e3) return "${(v / 1e3).toStringAsFixed(0)}K";
+    return v.toStringAsFixed(0);
+  }
+
+  static String _formatCandleTime(DateTime dt, String range) {
+    if (range == '1D') {
+      final h = dt.hour.toString().padLeft(2, '0');
+      final m = dt.minute.toString().padLeft(2, '0');
+      return "$h:$m";
+    } else {
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      final mName = months[(dt.month - 1).clamp(0, 11)];
+      final h = dt.hour.toString().padLeft(2, '0');
+      final m = dt.minute.toString().padLeft(2, '0');
+      if (range == '5D') {
+        return "${dt.day} $mName $h:$m";
+      }
+      return "${dt.day} $mName";
+    }
+  }
+
+  static String _formatFullCandleTime(DateTime dt) {
+    final h = dt.hour.toString().padLeft(2, '0');
+    final m = dt.minute.toString().padLeft(2, '0');
+    return "$h:$m";
+  }
+
+  void _drawDottedLine(
+    Canvas canvas,
+    double startX,
+    double endX,
+    double y,
+    Color color, {
+    bool vertical = false,
+  }) {
+    final paint = Paint()
+      ..color = color
+      ..strokeWidth = 0.8;
+
+    if (vertical) {
+      const double dotSpace = 4.0;
+      double curY = 0;
+      while (curY < y) {
+        canvas.drawCircle(Offset(startX, curY), 0.7, paint);
+        curY += dotSpace;
+      }
+    } else {
+      const double dotSpace = 4.0;
+      double curX = startX;
+      while (curX < endX) {
+        canvas.drawCircle(Offset(curX, y), 0.7, paint);
+        curX += dotSpace;
+      }
+    }
+  }
+
+  void _drawDashedHorizontalLine(
+    Canvas canvas,
+    double startX,
+    double endX,
+    double y,
+    Color color, {
+    double dashWidth = 4.0,
+    double dashSpace = 3.0,
+    double strokeWidth = 1.0,
+  }) {
+    final paint = Paint()
+      ..color = color
+      ..strokeWidth = strokeWidth;
+
+    double curX = startX;
+    while (curX < endX) {
+      final double nextX = min(curX + dashWidth, endX);
+      canvas.drawLine(Offset(curX, y), Offset(nextX, y), paint);
+      curX += dashWidth + dashSpace;
+    }
+  }
+
+  void _drawDashedLine(Canvas canvas, Offset p1, Offset p2, Paint paint) {
+    const double dashWidth = 3.5;
+    const double dashSpace = 2.5;
+    final double dx = p2.dx - p1.dx;
+    final double dy = p2.dy - p1.dy;
+    final double distance = sqrt(dx * dx + dy * dy);
+    if (distance <= 0) return;
+
+    double curDist = 0;
+    while (curDist < distance) {
+      final double curX = p1.dx + (curDist / distance) * dx;
+      final double curY = p1.dy + (curDist / distance) * dy;
+      final double endDist = min(curDist + dashWidth, distance);
+      final double endX = p1.dx + (endDist / distance) * dx;
+      final double endY = p1.dy + (endDist / distance) * dy;
+      canvas.drawLine(Offset(curX, curY), Offset(endX, endY), paint);
+      curDist += dashWidth + dashSpace;
+    }
+  }
+
+  void _drawIndicatorSeries(
     Canvas canvas,
     double chartWidth,
-    double priceChartHeight,
-    int visibleCount,
-    int startIndex,
+    double Function(int) getCandleX,
+    double Function(double) getPriceY,
     List<double?> series,
-    double minP,
-    double priceRange,
+    double slotWidth,
     Color color,
     double strokeWidth,
   ) {
     final path = Path();
     bool started = false;
 
-    for (int i = 0; i < visibleCount; i++) {
-      final int globalIdx = startIndex + i;
-      if (globalIdx >= series.length) break;
+    for (int i = 0; i < series.length; i++) {
+      final val = series[i];
+      if (val == null) {
+        started = false;
+        continue;
+      }
 
-      final val = series[globalIdx];
-      if (val == null) continue;
+      final double x = getCandleX(i);
+      if (x < -slotWidth || x > chartWidth + slotWidth) continue;
 
-      final double x = (i * (chartWidth / visibleCount)) + ((chartWidth / visibleCount) * 0.36);
-      final double y = priceChartHeight - (((val - minP) / priceRange) * priceChartHeight);
+      final double y = getPriceY(val);
 
       if (!started) {
         path.moveTo(x, y);
@@ -1941,46 +2316,6 @@ class UsStockChartPainter extends CustomPainter {
         ..strokeCap = StrokeCap.round;
       canvas.drawPath(path, paint);
     }
-  }
-
-  void _drawEnhancedVolumeBar(
-    Canvas canvas,
-    Size size,
-    UsCandlePoint c,
-    int index,
-    int count,
-    double chartWidth,
-    double maxVol,
-    double volPanelHeight,
-  ) {
-    if (maxVol <= 0) return;
-    final double botY = size.height - 2.0;
-    final double h = max(1.5, (c.volume / maxVol) * (volPanelHeight - 6.0));
-
-    final double barW = max(1.6, (chartWidth / count) * 0.72);
-    final double barX = (index * (chartWidth / count)) + (barW / 2);
-
-    final bool isUp = c.close >= c.open;
-    final Color volColor = (isUp ? const Color(0xFF00FF88) : const Color(0xFFFF2A6D)).withOpacity(0.48);
-
-    final paint = Paint()
-      ..color = volColor
-      ..style = PaintingStyle.fill;
-
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        Rect.fromLTWH(barX - (barW / 2), botY - h, barW, h),
-        const Radius.circular(1.0),
-      ),
-      paint,
-    );
-  }
-
-  static String formatCompactVol(double v) {
-    if (v >= 1e9) return "${(v / 1e9).toStringAsFixed(1)}B";
-    if (v >= 1e6) return "${(v / 1e6).toStringAsFixed(1)}M";
-    if (v >= 1e3) return "${(v / 1e3).toStringAsFixed(0)}K";
-    return v.toStringAsFixed(0);
   }
 
   void _drawText(Canvas canvas, String text, Offset offset, TextStyle style) {
@@ -2002,6 +2337,9 @@ class UsStockChartPainter extends CustomPainter {
         oldDelegate.verticalScale != verticalScale ||
         oldDelegate.showVwap != showVwap ||
         oldDelegate.showEma9 != showEma9 ||
-        oldDelegate.showEma20 != showEma20;
+        oldDelegate.showEma20 != showEma20 ||
+        oldDelegate.livePrice != livePrice ||
+        oldDelegate.prevClose != prevClose ||
+        oldDelegate.selectedRange != selectedRange;
   }
 }

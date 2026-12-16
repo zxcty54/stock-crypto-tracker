@@ -56,6 +56,8 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
 
   // Dynamic remote data CDNs
   static const List<String> dataUrls = [
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/7c56217e-stock-crypto-tracker/assets/data/global_economy_radar.json',
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/7c56217e-stock-crypto-tracker/global_economy_radar.json',
     'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/global_economy_radar.json',
     'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/global_economy_radar.json',
     'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/assets/data/global_economy_radar.json',
@@ -83,10 +85,20 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
     return DateTime.tryParse(dateStr);
   }
 
-  bool _isStaleDowngrade(String? incomingDateStr, String? currentDateStr) {
-    if (incomingDateStr == null || currentDateStr == null) return false;
-    final inDate = _parseFlexibleDate(incomingDateStr);
-    final curDate = _parseFlexibleDate(currentDateStr);
+  bool _isStaleDowngrade(Map<String, dynamic> incomingMeta, Map<String, dynamic> currentMeta) {
+    // 1. Precise ISO timestamp comparison
+    final String? inIso = incomingMeta['generated_timestamp'];
+    final String? curIso = currentMeta['generated_timestamp'];
+    if (inIso != null && curIso != null) {
+      final inDt = DateTime.tryParse(inIso);
+      final curDt = DateTime.tryParse(curIso);
+      if (inDt != null && curDt != null) {
+        return inDt.isBefore(curDt);
+      }
+    }
+    // 2. Flexible date string fallback
+    final inDate = _parseFlexibleDate(incomingMeta['last_updated']);
+    final curDate = _parseFlexibleDate(currentMeta['last_updated']);
     if (inDate != null && curDate != null) {
       return inDate.isBefore(curDate);
     }
@@ -110,7 +122,7 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
       if (response.statusCode == 200) {
         final data = jsonDecode(response.body);
         final inr = (data['rates']?['INR'] as num?)?.toDouble();
-        if (inr != null && inr > 60.0 && mounted) {
+        if (inr != null && inr >= 75.0 && inr <= 90.0 && mounted) {
           setState(() {
             _liveUsdInr = double.parse(inr.toStringAsFixed(2));
           });
@@ -196,10 +208,8 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           if (parsed is Map<String, dynamic> &&
               parsed['global_superpowers'] != null) {
             final incomingMeta = parsed['metadata'] as Map<String, dynamic>? ?? {};
-            final String? incomingDateStr = incomingMeta['last_updated'];
-            final String? currentDateStr = _metadata['last_updated'];
 
-            if (_isStaleDowngrade(incomingDateStr, currentDateStr)) {
+            if (_isStaleDowngrade(incomingMeta, _metadata)) {
               continue;
             }
 
@@ -1488,6 +1498,17 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
       String rbiForex,
       Map<String, dynamic> crudeRule,
       List<dynamic> eximDynamics) {
+    final inrChangePct = (_currencyTradeTelemetry['usd_inr_change_pct'] as num?)?.toDouble();
+    final inrDayLow = _currencyTradeTelemetry['usd_inr_day_low'];
+    final inrDayHigh = _currencyTradeTelemetry['usd_inr_day_high'];
+    final inrPrevClose = _currencyTradeTelemetry['usd_inr_prev_close'];
+    final inr52Low = _currencyTradeTelemetry['usd_inr_52w_low'];
+    final inr52High = _currencyTradeTelemetry['usd_inr_52w_high'];
+
+    final double spotVal = (usdInr is num)
+        ? usdInr.toDouble()
+        : (double.tryParse(usdInr.toString()) ?? 84.42);
+
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
@@ -1529,17 +1550,46 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           ),
           const SizedBox(height: 8),
 
-          // Rates Row
+          // Rates Row & Live Intraday Delta
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Text(
-                "SPOT: ₹$usdInr",
-                style: GoogleFonts.robotoMono(
-                  color: Colors.white,
-                  fontSize: 18,
-                  fontWeight: FontWeight.w900,
-                ),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.baseline,
+                textBaseline: TextBaseline.alphabetic,
+                children: [
+                  Text(
+                    "SPOT: ₹${spotVal.toStringAsFixed(2)}",
+                    style: GoogleFonts.robotoMono(
+                      color: Colors.white,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                  if (inrChangePct != null) ...[
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 4.5, vertical: 1.5),
+                      decoration: BoxDecoration(
+                        color: (inrChangePct >= 0 ? kAccentRed : kAccentGreen).withOpacity(0.14),
+                        borderRadius: BorderRadius.circular(4),
+                        border: Border.all(
+                          color: (inrChangePct >= 0 ? kAccentRed : kAccentGreen).withOpacity(0.35),
+                          width: 0.5,
+                        ),
+                      ),
+                      child: Text(
+                        "${inrChangePct >= 0 ? '+' : ''}${inrChangePct.toStringAsFixed(2)}%",
+                        style: GoogleFonts.robotoMono(
+                          color: inrChangePct >= 0 ? kAccentRed : kAccentGreen,
+                          fontSize: 9,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                  ],
+                ],
               ),
               Text(
                 "WARCHEST: $rbiForex",
@@ -1551,6 +1601,29 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
               ),
             ],
           ),
+
+          // Rupee Intraday Micro-Telemetry Strip
+          if (inrDayLow != null && inrDayHigh != null) ...[
+            const SizedBox(height: 6),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              decoration: BoxDecoration(
+                color: const Color(0xFF090D16),
+                borderRadius: BorderRadius.circular(6),
+                border: Border.all(color: Colors.white.withOpacity(0.06)),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  _buildMicroTelemetryItem("DAY RANGE", "₹$inrDayLow — ₹$inrDayHigh", kAccentCyan),
+                  if (inr52Low != null && inr52High != null)
+                    _buildMicroTelemetryItem("52W RANGE", "₹$inr52Low — ₹$inr52High", kAccentAmber),
+                  if (inrPrevClose != null)
+                    _buildMicroTelemetryItem("PREV CLOSE", "₹$inrPrevClose", Colors.white70),
+                ],
+              ),
+            ),
+          ],
           const SizedBox(height: 8),
 
           // 3-Band Color Gauge Bar
@@ -1870,9 +1943,17 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
     final isPressure = g['flow_direction'] == 'PRESSURE';
     final Color barColor = isPressure ? kAccentRed : kAccentGreen;
     final range = g['historical_range'] ?? '';
-    final String indiaImpact = _getGaugeIndiaSummary(g['id'], g['market_impact'] ?? '');
-    final String traderBottomLine = _getGaugeTraderBottomLine(g['id']);
+    final String valStr = val != null ? "$val" : "--";
+    final String indiaImpact = _getGaugeIndiaSummary(g['id'], g['market_impact'] ?? '', valStr);
+    final String traderBottomLine = _getGaugeTraderBottomLine(g['id'], valStr, range, unit);
     final List<String> assets = _getGaugeAssets(g['id']);
+
+    final num? changePct = g['change_pct'];
+    final num? dayHigh = g['day_high'];
+    final num? dayLow = g['day_low'];
+    final num? prevClose = g['prev_close'];
+    final num? high52 = g['fifty_two_week_high'];
+    final num? low52 = g['fifty_two_week_low'];
 
     return Container(
       margin: const EdgeInsets.only(bottom: 10),
@@ -1917,10 +1998,10 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           ),
           const SizedBox(height: 6),
 
-          // Big Metric Value & Range
+          // Big Metric Value, Live Change Chip & Range
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            crossAxisAlignment: CrossAxisAlignment.end,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Row(
                 crossAxisAlignment: CrossAxisAlignment.baseline,
@@ -1943,6 +2024,28 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
                       fontWeight: FontWeight.w700,
                     ),
                   ),
+                  if (changePct != null) ...[
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 4.5, vertical: 1.5),
+                      decoration: BoxDecoration(
+                        color: (changePct >= 0 ? kAccentGreen : kAccentRed).withOpacity(0.14),
+                        borderRadius: BorderRadius.circular(4),
+                        border: Border.all(
+                          color: (changePct >= 0 ? kAccentGreen : kAccentRed).withOpacity(0.35),
+                          width: 0.5,
+                        ),
+                      ),
+                      child: Text(
+                        "${changePct >= 0 ? '+' : ''}${changePct.toStringAsFixed(2)}%",
+                        style: GoogleFonts.robotoMono(
+                          color: changePct >= 0 ? kAccentGreen : kAccentRed,
+                          fontSize: 9,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                  ],
                 ],
               ),
               Text(
@@ -2001,6 +2104,42 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
               ),
             ],
           ),
+
+          // Intraday & 52-Week Range Micro-Telemetry Strip
+          if (dayLow != null || high52 != null || prevClose != null) ...[
+            const SizedBox(height: 7),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4.5),
+              decoration: BoxDecoration(
+                color: const Color(0xFF090D16),
+                borderRadius: BorderRadius.circular(6),
+                border: Border.all(color: Colors.white.withOpacity(0.06)),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  if (dayLow != null && dayHigh != null)
+                    _buildMicroTelemetryItem(
+                      "DAY RANGE",
+                      "$dayLow — $dayHigh",
+                      kAccentCyan,
+                    ),
+                  if (low52 != null && high52 != null)
+                    _buildMicroTelemetryItem(
+                      "52W RANGE",
+                      "$low52 — $high52",
+                      kAccentAmber,
+                    ),
+                  if (prevClose != null)
+                    _buildMicroTelemetryItem(
+                      "PREV CLOSE",
+                      "$prevClose",
+                      Colors.white70,
+                    ),
+                ],
+              ),
+            ),
+          ],
 
           // 🇮🇳 India Transmission Strip (Crisp, wrapped, no truncation)
           if (indiaImpact.isNotEmpty) ...[
@@ -2113,43 +2252,73 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
     );
   }
 
-  String _getGaugeTraderBottomLine(String? id) {
+  Widget _buildMicroTelemetryItem(String label, String value, Color color) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          label,
+          style: const TextStyle(
+            color: kTextMuted,
+            fontSize: 7.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: 0.3,
+          ),
+        ),
+        const SizedBox(height: 1),
+        Text(
+          value,
+          style: GoogleFonts.robotoMono(
+            color: color,
+            fontSize: 8.5,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      ],
+    );
+  }
+
+  String _getGaugeTraderBottomLine(String? id, String valStr, String range, String unit) {
     switch (id) {
       case 'dxy':
       case 'dxy_dollar':
-        return "Dollar Index 106.25 (Peak Range 100-107) par hai. Jab Dollar itna strong hota hai, FIIs Indian Market se paisa nikal kar US Dollars me le jate hain. Isliye Indian Rupee par pressure aur FII selling active rehti hai.";
+        final rStr = range.isNotEmpty ? range : '100 - 107';
+        return "Dollar Index $valStr (Range: $rStr) par trade kar raha hai. Jab Dollar strong hota hai, FIIs Indian equities se capital nikal kar safe US Treasury assets me shift karte hain, jisse domestic market aur Rupee par selling pressure rehta hai.";
       case 'us10y':
       case 'us_10y_yield':
-        return "US me bina kisi risk ke 4.42% interest mil raha hai. Jab US yields high rehti hain, foreign funds risky shares me kam paisa lagate hain, jisse overall market PE valuation par gravity rehti hai.";
+        return "US 10-Year yield abhi $valStr% par chal raha hai. Jab US risk-free yields elevated rehti hain, foreign institutional investors risky equity valuations par cautious rehte hain, jisse broader PE multiples par downward gravity banti hai.";
       case 'brent_crude':
-        return "Crude USD 73.4 safe comfort zone me hai (USD 70-78). India ke liye ye positive hai — Paint, Tyre, Aviation aur Chemical stocks ke raw material margins safe rehte hain.";
+        return "Brent Crude oil abhi \$$valStr $unit zone me hai. India >85% oil import karta hai — ye level Paint, Tyre, Aviation aur Chemical companies ke gross profit margins aur Current Account Deficit (CAD) ko directly impact karta hai.";
       case 'gold_spot':
-        return "Sovereign Gold USD 2,655 all-time high zone me hai. Iska matlab Central Banks US Dollar par depend hone ke bajaye physical Gold reserves jama kar rahe hain.";
+        return "Sovereign Gold abhi \$$valStr $unit par hai. Central Banks (PBOC, RBI) dollar dominance kam karne aur sovereign sanction hedge ke liye physical gold reserves me continuous accumulation kar rahe hain.";
       case 'semicon_utilization':
-        return "AI Chip factories 94.5% full capacity par chal rahi hain. Iska direct fayda Indian EMS aur Electronics manufacturing stocks (Kaynes, Dixon, Syrma) ko heavy orders ke roop me milta hai.";
+        return "AI Chip & Semiconductor Foundries $valStr% capacity utilization par hain. High fab utilization verify karta hai ki global AI hardware demand robust hai, jiska direct order spillover Indian EMS aur OSAT packaging players ko milta hai.";
       case 'baltic_dry':
-        return "Shipping freight rates normal range me hain. Global raw material import/export me koi cost inflation nahi hai.";
+        return "Baltic Dry Shipping Index abhi $valStr $unit par hai. Global ocean bulk freight rates steady hain, jisse raw material transit me supply chain freight inflation muted hai.";
       default:
         return "";
     }
   }
 
-  String _getGaugeIndiaSummary(String? id, String defaultText) {
+  String _getGaugeIndiaSummary(String? id, String defaultText, String valStr) {
+    final double liveUsdInr = _liveUsdInr ??
+        (_currencyTradeTelemetry['usd_inr_current'] as num?)?.toDouble() ??
+        84.42;
     switch (id) {
       case 'dxy':
       case 'dxy_dollar':
-        return "Drains emerging market liquidity • Pressures Rupee toward 84.42 • FII outflow bias";
+        return "Drains emerging market liquidity • Pressures Rupee (₹${liveUsdInr.toStringAsFixed(2)}) • FII outflow bias";
       case 'us10y':
       case 'us_10y_yield':
-        return "Compresses equity PE multiples • Raises refinancing cost on dollar corporate debt";
+        return "Compresses equity PE multiples ($valStr%) • Raises refinancing cost on dollar corporate debt";
       case 'brent_crude':
-        return "Oil sweet spot keeps CAD manageable • Boosts operating margins for Paints, Chemicals & OMCs";
+        return "Crude at \$$valStr keeps CAD in check • Directly protects Paint, Tyre & Chemical gross margins";
       case 'gold_spot':
         return "Confirms central bank reserve diversification (PBOC, RBI) into neutral physical assets";
       case 'semicon_utilization':
-        return "Massive AI capex utilization spills over into Indian EMS & electronics packaging orderbooks";
+        return "Massive AI capex fab load ($valStr%) spills over into Indian EMS & electronics packaging orderbooks";
       case 'baltic_dry':
-        return "Steady raw material bulk shipments without pandemic maritime freight cost disruptions";
+        return "Steady dry bulk shipping ($valStr pts) without pandemic maritime freight cost disruptions";
       default:
         return defaultText.split('.').first;
     }

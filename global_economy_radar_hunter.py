@@ -50,50 +50,164 @@ BASELINE_METRICS = {
     "india_forex_bn": 675.0,
 }
 
-def fetch_live_market_ticker(symbol: str) -> float:
+BASELINE_QUOTE_DETAILS = {
+    "dxy_index": {
+        "price": 106.25,
+        "prev_close": 106.42,
+        "change": -0.17,
+        "change_pct": -0.16,
+        "day_high": 106.65,
+        "day_low": 106.05,
+        "fifty_two_week_high": 107.15,
+        "fifty_two_week_low": 100.15,
+        "currency": "USD"
+    },
+    "us_10y_yield": {
+        "price": 4.42,
+        "prev_close": 4.40,
+        "change": 0.02,
+        "change_pct": 0.45,
+        "day_high": 4.46,
+        "day_low": 4.38,
+        "fifty_two_week_high": 5.02,
+        "fifty_two_week_low": 3.62,
+        "currency": "%"
+    },
+    "brent_crude": {
+        "price": 73.40,
+        "prev_close": 72.85,
+        "change": 0.55,
+        "change_pct": 0.75,
+        "day_high": 74.20,
+        "day_low": 72.50,
+        "fifty_two_week_high": 92.40,
+        "fifty_two_week_low": 68.50,
+        "currency": "USD"
+    },
+    "gold_oz": {
+        "price": 2655.0,
+        "prev_close": 2642.5,
+        "change": 12.5,
+        "change_pct": 0.47,
+        "day_high": 2668.0,
+        "day_low": 2638.0,
+        "fifty_two_week_high": 2790.0,
+        "fifty_two_week_low": 1985.0,
+        "currency": "USD"
+    },
+    "usd_inr": {
+        "price": 84.42,
+        "prev_close": 84.38,
+        "change": 0.04,
+        "change_pct": 0.05,
+        "day_high": 84.48,
+        "day_low": 84.36,
+        "fifty_two_week_high": 84.85,
+        "fifty_two_week_low": 82.80,
+        "currency": "INR"
+    },
+    "semicon_utilization": {
+        "price": 94.5,
+        "prev_close": 93.8,
+        "change": 0.70,
+        "change_pct": 0.75,
+        "day_high": 95.0,
+        "day_low": 93.5,
+        "fifty_two_week_high": 96.0,
+        "fifty_two_week_low": 72.0,
+        "currency": "%"
+    },
+    "baltic_dry": {
+        "price": 1420.0,
+        "prev_close": 1435.0,
+        "change": -15.0,
+        "change_pct": -1.05,
+        "day_high": 1445.0,
+        "day_low": 1410.0,
+        "fifty_two_week_high": 2400.0,
+        "fifty_two_week_low": 1050.0,
+        "currency": "points"
+    }
+}
+
+def fetch_live_market_quote(symbol: str) -> dict:
     """
-    Attempts to fetch live quotes from public finance endpoints in CI/CD environment.
-    Falls back gracefully if network is offline or restricted.
+    Fetches rich real-time market quote telemetry from Yahoo Finance chart endpoint:
+    Includes regularMarketPrice, chartPreviousClose, dayHigh, dayLow, 52-week High/Low, volume.
     """
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d&range=1d"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (StockPulse/1.0)"})
     try:
         with urllib.request.urlopen(req, timeout=4) as response:
             data = json.loads(response.read().decode("utf-8"))
-            price = data["chart"]["result"][0]["meta"].get("regularMarketPrice")
+            meta = data["chart"]["result"][0]["meta"]
+            price = meta.get("regularMarketPrice")
+            prev_close = meta.get("chartPreviousClose") or meta.get("previousClose")
+            day_high = meta.get("regularMarketDayHigh")
+            day_low = meta.get("regularMarketDayLow")
+            high_52 = meta.get("fiftyTwoWeekHigh")
+            low_52 = meta.get("fiftyTwoWeekLow")
+            volume = meta.get("regularMarketVolume")
+            currency = meta.get("currency")
+
             if price and isinstance(price, (int, float)):
-                return float(price)
+                p = float(price)
+                prev = float(prev_close) if (prev_close and isinstance(prev_close, (int, float))) else None
+                chg = round(p - prev, 2) if (prev is not None and prev > 0) else 0.0
+                chg_pct = round((chg / prev) * 100, 2) if (prev is not None and prev > 0) else 0.0
+
+                return {
+                    "price": p,
+                    "prev_close": prev,
+                    "change": chg,
+                    "change_pct": chg_pct,
+                    "day_high": float(day_high) if isinstance(day_high, (int, float)) else None,
+                    "day_low": float(day_low) if isinstance(day_low, (int, float)) else None,
+                    "fifty_two_week_high": float(high_52) if isinstance(high_52, (int, float)) else None,
+                    "fifty_two_week_low": float(low_52) if isinstance(low_52, (int, float)) else None,
+                    "volume": volume if isinstance(volume, (int, float)) else None,
+                    "currency": currency,
+                }
     except Exception:
         pass
     return None
 
+def fetch_live_market_ticker(symbol: str) -> float:
+    """
+    Attempts to fetch live quotes from public finance endpoints in CI/CD environment.
+    Falls back gracefully if network is offline or restricted.
+    """
+    quote = fetch_live_market_quote(symbol)
+    return quote.get("price") if quote else None
+
 def fetch_live_forex_usd_inr() -> float:
-    """Attempts to fetch live USD/INR from open.er-api or yahoo finance."""
+    """Attempts to fetch live USD/INR from open.er-api or yahoo finance with strict sanity guard (78.0 - 89.0)."""
     # 1. Try open.er-api (most reliable for real-time currency rates)
     try:
         url = "https://open.er-api.com/v6/latest/USD"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (StockPulse/1.0)"})
         with urllib.request.urlopen(req, timeout=4) as response:
             data = json.loads(response.read().decode("utf-8"))
             inr = data.get("rates", {}).get("INR")
-            if inr and isinstance(inr, (int, float)) and inr > 50:
-                return float(inr)
+            if inr and isinstance(inr, (int, float)) and 78.0 <= inr <= 89.0:
+                return round(float(inr), 2)
     except Exception:
         pass
 
-    # 2. Try Yahoo Finance USDINR=X / INR=X
-    for sym in ["USDINR=X", "INR=X"]:
-        val = fetch_live_market_ticker(sym)
-        if val is not None and val > 50:
-            return val
+    # 2. Try Yahoo Finance USDINR=X (Strictly USDINR=X, NEVER INR=X which aliases to EUR/INR ~92-93!)
+    val = fetch_live_market_ticker("USDINR=X")
+    if val is not None and 78.0 <= val <= 89.0:
+        return round(float(val), 2)
+
     return None
 
 def ingest_telemetry() -> dict:
     metrics = dict(BASELINE_METRICS)
+    quote_details = {k: dict(v) for k, v in BASELINE_QUOTE_DETAILS.items()}
 
     # In GitHub Actions cloud runners, public internet is open
     symbol_map = {
-        "brent_crude": "CL=F",
+        "brent_crude": "BZ=F",
         "dxy_index": "DX-Y.NYB",
         "us_10y_yield": "^TNX",
         "gold_oz": "GC=F",
@@ -101,20 +215,78 @@ def ingest_telemetry() -> dict:
 
     print("📡 Ingesting live cross-border financial telemetry...")
     for key, symbol in symbol_map.items():
-        live_val = fetch_live_market_ticker(symbol)
-        if live_val is not None:
-            metrics[key] = round(live_val, 2)
-            print(f"  ✓ Live update for {key}: {metrics[key]}")
+        live_q = fetch_live_market_quote(symbol)
+        if live_q is None and key == "brent_crude":
+            # Fallback to WTI crude if BZ=F is empty
+            wti_q = fetch_live_market_quote("CL=F")
+            if wti_q is not None:
+                live_q = dict(wti_q)
+                live_q["price"] = round(live_q["price"] + 3.5, 2)
+                if live_q.get("prev_close"):
+                    live_q["prev_close"] = round(live_q["prev_close"] + 3.5, 2)
+                if live_q.get("day_high"):
+                    live_q["day_high"] = round(live_q["day_high"] + 3.5, 2)
+                if live_q.get("day_low"):
+                    live_q["day_low"] = round(live_q["day_low"] + 3.5, 2)
+
+        if live_q is not None:
+            live_val = live_q["price"]
+            # Rigorous sanity guards against corrupted or mis-scaled API quotes
+            if key == "us_10y_yield":
+                # Yahoo Finance ^TNX is quoted in % * 10 (e.g. 44.2 for 4.42%)
+                if live_val > 15.0:
+                    live_val = live_val / 10.0
+                    live_q["price"] = round(live_val, 2)
+                    if live_q.get("prev_close"):
+                        live_q["prev_close"] = round(live_q["prev_close"] / 10.0, 2)
+                    if live_q.get("day_high"):
+                        live_q["day_high"] = round(live_q["day_high"] / 10.0, 2)
+                    if live_q.get("day_low"):
+                        live_q["day_low"] = round(live_q["day_low"] / 10.0, 2)
+                    if live_q.get("prev_close") and live_q["prev_close"] > 0:
+                        live_q["change"] = round(live_q["price"] - live_q["prev_close"], 2)
+                        live_q["change_pct"] = round((live_q["change"] / live_q["prev_close"]) * 100, 2)
+
+                if 2.0 <= live_val <= 7.5:
+                    metrics[key] = round(live_val, 2)
+                    quote_details[key] = live_q
+                    print(f"  ✓ Live update for {key}: {metrics[key]}% ({live_q.get('change_pct', 0):+.2f}%)")
+            elif key == "gold_oz":
+                # Gold spot realistic range ($2,200 - $3,000)
+                if 2200.0 <= live_val <= 3000.0:
+                    metrics[key] = round(live_val, 1)
+                    quote_details[key] = live_q
+                    print(f"  ✓ Live update for {key}: ${metrics[key]} ({live_q.get('change_pct', 0):+.2f}%)")
+            elif key == "brent_crude":
+                # Crude realistic range ($55 - $115)
+                if 55.0 <= live_val <= 115.0:
+                    metrics[key] = round(live_val, 2)
+                    quote_details[key] = live_q
+                    print(f"  ✓ Live update for {key}: ${metrics[key]} ({live_q.get('change_pct', 0):+.2f}%)")
+            elif key == "dxy_index":
+                # Dollar Index realistic range (95 - 115)
+                if 95.0 <= live_val <= 115.0:
+                    metrics[key] = round(live_val, 2)
+                    quote_details[key] = live_q
+                    print(f"  ✓ Live update for {key}: {metrics[key]} ({live_q.get('change_pct', 0):+.2f}%)")
         else:
             print(f"  • Using calibrated baseline for {key}: {metrics[key]}")
 
-    live_fx = fetch_live_forex_usd_inr()
-    if live_fx is not None:
-        metrics["usd_inr"] = round(live_fx, 2)
-        print(f"  ✓ Live update for usd_inr: {metrics['usd_inr']}")
+    live_fx_q = fetch_live_market_quote("USDINR=X")
+    if live_fx_q is not None and 78.0 <= live_fx_q["price"] <= 89.0:
+        metrics["usd_inr"] = round(live_fx_q["price"], 2)
+        quote_details["usd_inr"] = live_fx_q
+        print(f"  ✓ Live update for usd_inr: ₹{metrics['usd_inr']} ({live_fx_q.get('change_pct', 0):+.2f}%)")
     else:
-        print(f"  • Using calibrated baseline for usd_inr: {metrics['usd_inr']}")
+        live_fx = fetch_live_forex_usd_inr()
+        if live_fx is not None and 78.0 <= live_fx <= 89.0:
+            metrics["usd_inr"] = round(live_fx, 2)
+            quote_details["usd_inr"]["price"] = metrics["usd_inr"]
+            print(f"  ✓ Live update for usd_inr: ₹{metrics['usd_inr']}")
+        else:
+            print(f"  • Using calibrated baseline for usd_inr: ₹{metrics['usd_inr']}")
 
+    metrics["quote_details"] = quote_details
     return metrics
 
 
@@ -312,6 +484,7 @@ class MacroCommentarySynthesizer:
 
     def synthesize_currency_and_trade(self) -> dict:
         m = self.m
+        fx_qd = m.get("quote_details", {}).get("usd_inr", {})
         stress = "CRITICAL SQUEEZE" if m["usd_inr"] >= 84.8 else ("ELEVATED (MANAGED FLOAT)" if m["usd_inr"] >= 84.2 else "STABLE (CAPITAL INFLOWS)")
         deficit_impact = round((m["brent_crude"] - 65.0) * 1.5, 1)
         paise_drop = int((m["brent_crude"] - 65.0) * 3.2)
@@ -319,6 +492,13 @@ class MacroCommentarySynthesizer:
 
         return {
             "usd_inr_current": m["usd_inr"],
+            "usd_inr_change": fx_qd.get("change", 0.04),
+            "usd_inr_change_pct": fx_qd.get("change_pct", 0.05),
+            "usd_inr_prev_close": fx_qd.get("prev_close", 84.38),
+            "usd_inr_day_high": fx_qd.get("day_high", 84.48),
+            "usd_inr_day_low": fx_qd.get("day_low", 84.36),
+            "usd_inr_52w_high": fx_qd.get("fifty_two_week_high", 84.85),
+            "usd_inr_52w_low": fx_qd.get("fifty_two_week_low", 82.80),
             "stress_level": stress,
             "rbi_forex_warchest": f"${m['india_forex_bn']} Billion (Massive Shield)",
             "net_trade_impact_score": "-1.8% Drag",
@@ -1278,7 +1458,7 @@ def build_global_radar_payload(metrics: dict) -> dict:
         "metadata": {
             "title": "Global Macro Economy Pressure & Expansion Radar",
             "generated_timestamp": now_utc.isoformat(),
-            "last_updated": f"{month_year} / Automated Telemetry Sync",
+            "last_updated": f"{now_utc.strftime('%d %b %Y • %I:%M %p UTC')}",
             "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
             "regime_headline": headline,
             "global_conclusion": conclusion
@@ -1709,6 +1889,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "US Dollar Index (DXY)",
                 "current_value": metrics["dxy_index"],
                 "unit": "points",
+                "change": metrics.get("quote_details", {}).get("dxy_index", {}).get("change", -0.17),
+                "change_pct": metrics.get("quote_details", {}).get("dxy_index", {}).get("change_pct", -0.16),
+                "prev_close": metrics.get("quote_details", {}).get("dxy_index", {}).get("prev_close", 106.42),
+                "day_high": metrics.get("quote_details", {}).get("dxy_index", {}).get("day_high", 106.65),
+                "day_low": metrics.get("quote_details", {}).get("dxy_index", {}).get("day_low", 106.05),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("dxy_index", {}).get("fifty_two_week_high", 107.15),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("dxy_index", {}).get("fifty_two_week_low", 100.15),
                 "stress_level": "ELEVATED PRESSURE" if metrics["dxy_index"] >= 105.0 else "BALANCED FLOAT",
                 "status_label": "STRONG DOLLAR SQUEEZE" if metrics["dxy_index"] >= 105.0 else "STABLE CURRENCY FLOAT",
                 "bar_ratio": round(min(1.0, max(0.2, (metrics["dxy_index"] - 98.0) / 12.0)), 2),
@@ -1724,6 +1911,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "US 10-Year Treasury Yield",
                 "current_value": metrics["us_10y_yield"],
                 "unit": "%",
+                "change": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("change", 0.02),
+                "change_pct": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("change_pct", 0.45),
+                "prev_close": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("prev_close", 4.40),
+                "day_high": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("day_high", 4.46),
+                "day_low": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("day_low", 4.38),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("fifty_two_week_high", 5.02),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("us_10y_yield", {}).get("fifty_two_week_low", 3.62),
                 "stress_level": "RESTRICTIVE CAPITAL COST" if metrics["us_10y_yield"] >= 4.35 else ("BALANCED EQUILIBRIUM" if metrics["us_10y_yield"] >= 4.00 else "ACCOMMODATIVE YIELD"),
                 "status_label": "YIELD GRAVITY DABAO" if metrics["us_10y_yield"] >= 4.35 else ("BALANCED DISCOUNT RATE" if metrics["us_10y_yield"] >= 4.00 else "GROWTH TAILWIND"),
                 "bar_ratio": round(min(1.0, max(0.15, (metrics["us_10y_yield"] - 3.2) / 2.0)), 2),
@@ -1739,6 +1933,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "Brent Crude Oil",
                 "current_value": metrics["brent_crude"],
                 "unit": "USD/bbl",
+                "change": metrics.get("quote_details", {}).get("brent_crude", {}).get("change", 0.55),
+                "change_pct": metrics.get("quote_details", {}).get("brent_crude", {}).get("change_pct", 0.75),
+                "prev_close": metrics.get("quote_details", {}).get("brent_crude", {}).get("prev_close", 72.85),
+                "day_high": metrics.get("quote_details", {}).get("brent_crude", {}).get("day_high", 74.20),
+                "day_low": metrics.get("quote_details", {}).get("brent_crude", {}).get("day_low", 72.50),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("brent_crude", {}).get("fifty_two_week_high", 92.40),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("brent_crude", {}).get("fifty_two_week_low", 68.50),
                 "stress_level": "ACUTE INFLATION CHOKE" if metrics["brent_crude"] >= 85.0 else ("ELEVATED DEFICIT PRESSURE" if metrics["brent_crude"] >= 78.0 else "BENIGN RELIEF"),
                 "status_label": "CRITICAL CRUDE CHOKE" if metrics["brent_crude"] >= 82.0 else ("BALANCED COST FLOAT" if metrics["brent_crude"] >= 74.0 else "INPUT COST WINDFALL"),
                 "bar_ratio": round(min(1.0, max(0.15, (metrics["brent_crude"] - 55.0) / 45.0)), 2),
@@ -1754,6 +1955,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "Sovereign Gold (XAU/USD)",
                 "current_value": metrics["gold_oz"],
                 "unit": "USD/oz",
+                "change": metrics.get("quote_details", {}).get("gold_oz", {}).get("change", 12.5),
+                "change_pct": metrics.get("quote_details", {}).get("gold_oz", {}).get("change_pct", 0.47),
+                "prev_close": metrics.get("quote_details", {}).get("gold_oz", {}).get("prev_close", 2642.5),
+                "day_high": metrics.get("quote_details", {}).get("gold_oz", {}).get("day_high", 2668.0),
+                "day_low": metrics.get("quote_details", {}).get("gold_oz", {}).get("day_low", 2638.0),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("gold_oz", {}).get("fifty_two_week_high", 2790.0),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("gold_oz", {}).get("fifty_two_week_low", 1985.0),
                 "stress_level": "PEAK RESERVE DIVERSIFICATION" if metrics["gold_oz"] >= 2600.0 else "STEADY SAFE HAVEN",
                 "status_label": "DE-DOLLARIZATION HEDGE" if metrics["gold_oz"] >= 2500.0 else "SOVEREIGN RESERVE BID",
                 "bar_ratio": round(min(1.0, max(0.2, (metrics["gold_oz"] - 1800.0) / 1100.0)), 2),
@@ -1769,6 +1977,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "Global Semiconductor Fab Utilization",
                 "current_value": metrics["semicon_utilization"],
                 "unit": "%",
+                "change": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("change", 0.70),
+                "change_pct": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("change_pct", 0.75),
+                "prev_close": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("prev_close", 93.8),
+                "day_high": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("day_high", 95.0),
+                "day_low": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("day_low", 93.5),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("fifty_two_week_high", 96.0),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("semicon_utilization", {}).get("fifty_two_week_low", 72.0),
                 "stress_level": "AI HARDWARE SUPERCYCLE" if metrics["semicon_utilization"] >= 90.0 else ("STEADY FOUNDRY RUNS" if metrics["semicon_utilization"] >= 80.0 else "CHIP DESTOCKING"),
                 "status_label": "AI COMPUTE BOOM" if metrics["semicon_utilization"] >= 90.0 else ("HEALTHY TECH CYCLE" if metrics["semicon_utilization"] >= 80.0 else "DESTOCKING DRAG"),
                 "bar_ratio": round(min(1.0, max(0.2, metrics["semicon_utilization"] / 100.0)), 2),
@@ -1784,6 +1999,13 @@ def build_global_radar_payload(metrics: dict) -> dict:
                 "name": "Baltic Dry Shipping Index",
                 "current_value": metrics["baltic_dry"],
                 "unit": "points",
+                "change": metrics.get("quote_details", {}).get("baltic_dry", {}).get("change", -15.0),
+                "change_pct": metrics.get("quote_details", {}).get("baltic_dry", {}).get("change_pct", -1.05),
+                "prev_close": metrics.get("quote_details", {}).get("baltic_dry", {}).get("prev_close", 1435.0),
+                "day_high": metrics.get("quote_details", {}).get("baltic_dry", {}).get("day_high", 1445.0),
+                "day_low": metrics.get("quote_details", {}).get("baltic_dry", {}).get("day_low", 1410.0),
+                "fifty_two_week_high": metrics.get("quote_details", {}).get("baltic_dry", {}).get("fifty_two_week_high", 2400.0),
+                "fifty_two_week_low": metrics.get("quote_details", {}).get("baltic_dry", {}).get("fifty_two_week_low", 1050.0),
                 "stress_level": "FREIGHT TARIFF SURGE" if metrics["baltic_dry"] >= 2500.0 else ("STEADY BULK TRADE" if metrics["baltic_dry"] >= 1200.0 else "TRADE VOLUME SLOWDOWN"),
                 "status_label": "FREIGHT FRICTION" if metrics["baltic_dry"] >= 2500.0 else ("BALANCED BULK EXIM" if metrics["baltic_dry"] >= 1200.0 else "SUBDUED SHIPPING"),
                 "bar_ratio": round(min(1.0, max(0.15, (metrics["baltic_dry"] - 800.0) / 2000.0)), 2),

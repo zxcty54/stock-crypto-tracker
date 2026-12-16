@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:http/http.dart' as http;
 import '../widgets/us_stock_chart_viewer.dart';
 import '../services/us_paper_trading_service.dart';
+import '../services/us_quote_sync_service.dart';
 import '../data/us_stocks_catalog.dart';
 
 class UsMarketTerminalScreen extends StatefulWidget {
@@ -27,15 +28,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   static const Color kTextMuted = Color(0xFF8896AB);
 
   final UsPaperTradingService _paperService = UsPaperTradingService();
+  final UsQuoteSyncService _quoteSync = UsQuoteSyncService();
 
-  static const List<String> dataUrls = [
-    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
-    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/us_market_screener.json',
-    'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@arena/8f55797e-stock-crypto-tracker/assets/data/us_market_screener.json',
-    'https://cdn.jsdelivr.net/gh/zxcty54/stock-crypto-tracker@main/assets/data/us_market_screener.json',
-  ];
-
-  bool _isLoading = true;
+  bool _isLoading = false; // Fast instant render - never block screen with full-screen spinner
   bool _isSyncing = false;
   String _selectedTab = 'GAINERS';
   String _searchQuery = '';
@@ -49,6 +44,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   List<dynamic> _highs52w = [];
   List<dynamic> _lows52w = [];
   List<dynamic> _mag7 = [];
+  List<dynamic> _largeCap = [];
+  List<dynamic> _midCap = [];
+  List<dynamic> _allStocks = [];
 
   Timer? _autoTickTimer;
   final Map<String, Color> _tickingFlashes = {};
@@ -57,32 +55,57 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     {'id': 'GAINERS', 'label': 'Top Gainers', 'icon': '🚀'},
     {'id': 'LOSERS', 'label': 'Top Losers', 'icon': '🔻'},
     {'id': 'VOLUME', 'label': 'Volume Shockers', 'icon': '⚡'},
+    {'id': 'LARGE_CAP', 'label': 'Large Cap Leaders', 'icon': '🏛️'},
+    {'id': 'MID_CAP', 'label': 'Mid Cap Growth', 'icon': '📈'},
+    {'id': 'ALL_STOCKS', 'label': 'All Liquid Stocks (200+)', 'icon': '🌐'},
     {'id': '52W_HIGH', 'label': '52W Highs', 'icon': '🎯'},
     {'id': '52W_LOW', 'label': '52W Lows', 'icon': '⚠️'},
     {'id': 'MAG7', 'label': 'Mag 7 Leaders', 'icon': '👑'},
   ];
 
+  Map<String, dynamic> _computeCurrentMarketState() {
+    return _quoteSync.computeMarketSession().toMap();
+  }
+
   @override
   void initState() {
     super.initState();
+    _populateData({});
+    _quoteSync.addListener(_onQuoteSyncUpdated);
     _loadDataset();
     _startBackgroundAutoTick();
   }
 
   @override
   void dispose() {
+    _quoteSync.removeListener(_onQuoteSyncUpdated);
     _autoTickTimer?.cancel();
     _searchController.dispose();
     super.dispose();
   }
 
-  // ⚡ 2.5-SECOND AUTO-TICK TIMER: Uses crumb-less v8 Endpoint
+  void _onQuoteSyncUpdated() {
+    if (mounted) {
+      _applyQuotes(_quoteSync.allQuotes);
+    }
+  }
+
+  // ⚡ CONTINUOUS 3.5-SECOND BATCH AUTO-TICK: Syncs visible tab symbols & indices during market hours
   void _startBackgroundAutoTick() {
     _autoTickTimer?.cancel();
-    _autoTickTimer = Timer.periodic(const Duration(milliseconds: 2500), (_) async {
+    _autoTickTimer = Timer.periodic(const Duration(milliseconds: 3500), (_) async {
       if (!mounted || _isLoading) return;
 
+      final session = _quoteSync.computeMarketSession();
+      if (!session.isTradingActive) {
+        // Market is overnight/weekend closed; stock prices remain strictly frozen at official close
+        return;
+      }
+
       final Set<String> symbolsToPoll = {
+        '^GSPC',
+        '^IXIC',
+        '^DJI',
         'NVDA',
         'AAPL',
         'MSFT',
@@ -96,111 +119,94 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         symbolsToPoll.add(p.symbol);
       }
 
-      final activeBatch = symbolsToPoll.toList()..shuffle();
-      final targetBatch = activeBatch.take(3).toList(); // Poll 3 symbols per tick cycle
+      // Actively poll ALL symbols from the currently visible screener tab/search so list prices never lag
+      final activeList = _getActiveStockList();
+      for (final item in activeList.take(12)) {
+        final s = item['symbol']?.toString();
+        if (s != null && s.isNotEmpty) {
+          symbolsToPoll.add(s);
+        }
+      }
 
-      final Map<String, double> priceMap = {};
-      await Future.wait(targetBatch.map((sym) async {
-        final q = await _fetchSingleV8Quote(sym);
-        if (q != null && (q['price'] as double) > 0) {
-          priceMap[sym] = q['price'] as double;
-        }
-      }));
-
-      if (priceMap.isNotEmpty && mounted) {
-        _updateLivePricesAcrossState(priceMap);
-        _paperService.updatePrices(priceMap);
-      } else if (mounted) {
-        // Fallback micro-tick so UI & P&L heart-beat never freeze
-        final rng = Random();
-        final Map<String, double> microMap = {};
-        for (final sym in targetBatch) {
-          double currentP = 150.0;
-          for (final l in [_mag7, _gainers, _losers, _volumeShockers]) {
-            for (final item in l) {
-              if (item['symbol'] == sym) {
-                currentP = (item['price'] as num?)?.toDouble() ?? currentP;
-                break;
-              }
-            }
-          }
-          final double delta = (rng.nextDouble() - 0.495) * (currentP * 0.0016);
-          final double nextP = double.parse((currentP + delta).toStringAsFixed(2));
-          microMap[sym] = nextP;
-        }
-        if (microMap.isNotEmpty) {
-          _updateLivePricesAcrossState(microMap);
-          _paperService.updatePrices(microMap);
-        }
+      final quotes = await _quoteSync.fetchBatchQuotes(symbolsToPoll.toList());
+      if (quotes.isNotEmpty && mounted) {
+        _applyQuotes(quotes);
       }
     });
   }
 
-  Future<Map<String, dynamic>?> _fetchSingleV8Quote(String symbol) async {
-    final urls = [
-      'https://query1.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
-      'https://query2.finance.yahoo.com/v8/finance/chart/$symbol?range=1d&interval=1m',
-    ];
-
-    for (final url in urls) {
-      try {
-        final resp = await http.get(
-          Uri.parse(url),
-          headers: {
-            'User-Agent':
-                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-            'Accept': 'application/json',
-          },
-        ).timeout(const Duration(seconds: 4));
-
-        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
-          final data = jsonDecode(resp.body);
-          final meta = data['chart']?['result']?[0]?['meta'];
-          if (meta != null) {
-            final double price = (meta['regularMarketPrice'] as num?)?.toDouble() ?? 0.0;
-            final double prevClose = (meta['chartPreviousClose'] as num?)?.toDouble() ??
-                (meta['previousClose'] as num?)?.toDouble() ??
-                price;
-            final double dayHigh = (meta['regularMarketDayHigh'] as num?)?.toDouble() ?? price;
-            final double dayLow = (meta['regularMarketDayLow'] as num?)?.toDouble() ?? price;
-            final num volume = meta['regularMarketVolume'] ?? 0;
-            final double chg = price - prevClose;
-            final double chgPct = prevClose > 0 ? (chg / prevClose) * 100 : 0.0;
-
-            if (price > 0) {
-              return {
-                'symbol': symbol,
-                'price': price,
-                'change': chg,
-                'change_pct': chgPct,
-                'day_high': dayHigh,
-                'day_low': dayLow,
-                'prev_close': prevClose,
-                'volume': volume,
-                'fifty_two_high': meta['fiftyTwoWeekHigh'] ?? (price * 1.15),
-                'fifty_two_low': meta['fiftyTwoWeekLow'] ?? (price * 0.85),
-              };
-            }
-          }
-        }
-      } catch (_) {}
-    }
-    return null;
-  }
-
-  void _updateLivePricesAcrossState(Map<String, double> priceMap) {
+  void _applyQuotes(Map<String, UsStockQuote> quotes) {
+    if (quotes.isEmpty || !mounted) return;
     bool hasChanged = false;
 
     void updateList(List<dynamic> list) {
       for (final item in list) {
-        final sym = item['symbol']?.toString() ?? '';
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
+        final q = quotes[sym];
+        if (q != null && q.price > 0) {
+          final double oldP = (item['price'] as num?)?.toDouble() ?? 0.0;
+          if ((q.price - oldP).abs() > 0.001) {
+            item['price'] = q.price;
+            item['change'] = q.change;
+            item['change_pct'] = q.changePct;
+            item['day_high'] = q.dayHigh;
+            item['day_low'] = q.dayLow;
+            item['prev_close'] = q.prevClose;
+            item['volume'] = q.volume;
+            item['fifty_two_high'] = q.fiftyTwoWeekHigh;
+            item['fifty_two_low'] = q.fiftyTwoWeekLow;
+            _tickingFlashes[sym] = q.price >= oldP ? kAccentGreen : kAccentRed;
+            hasChanged = true;
+          }
+        }
+      }
+    }
+
+    updateList(_indices);
+    updateList(_mag7);
+    updateList(_gainers);
+    updateList(_losers);
+    updateList(_volumeShockers);
+    updateList(_highs52w);
+    updateList(_lows52w);
+    updateList(_largeCap);
+    updateList(_midCap);
+    updateList(_allStocks);
+
+    _recomputeDynamicScreenerLists();
+
+    if (hasChanged && mounted) {
+      setState(() {});
+      Timer(const Duration(milliseconds: 650), () {
+        if (mounted) {
+          setState(() {
+            _tickingFlashes.clear();
+          });
+        }
+      });
+    }
+
+    final priceMap = <String, double>{};
+    for (final e in quotes.entries) {
+      priceMap[e.key] = e.value.price;
+    }
+    _paperService.updatePrices(priceMap);
+  }
+
+  void _updateLivePricesAcrossState(Map<String, double> priceMap) {
+    if (priceMap.isEmpty || !mounted) return;
+    bool hasChanged = false;
+
+    void updateList(List<dynamic> list) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
         if (priceMap.containsKey(sym)) {
           final double newP = priceMap[sym]!;
           final double oldP = (item['price'] as num?)?.toDouble() ?? 0.0;
           if ((newP - oldP).abs() > 0.001) {
             item['price'] = newP;
-            item['change'] = newP - ((item['prev_close'] as num?)?.toDouble() ?? newP);
             final prev = (item['prev_close'] as num?)?.toDouble() ?? newP;
+            item['change'] = newP - prev;
             if (prev > 0) {
               item['change_pct'] = ((newP - prev) / prev) * 100;
             }
@@ -216,10 +222,17 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     updateList(_gainers);
     updateList(_losers);
     updateList(_volumeShockers);
+    updateList(_highs52w);
+    updateList(_lows52w);
+    updateList(_largeCap);
+    updateList(_midCap);
+    updateList(_allStocks);
+
+    _recomputeDynamicScreenerLists();
 
     if (hasChanged && mounted) {
       setState(() {});
-      Timer(const Duration(milliseconds: 600), () {
+      Timer(const Duration(milliseconds: 650), () {
         if (mounted) {
           setState(() {
             _tickingFlashes.clear();
@@ -227,17 +240,270 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         }
       });
     }
+
+    _paperService.updatePrices(priceMap);
   }
 
   void _populateData(Map<String, dynamic> data) {
-    _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
-    _indices = List<dynamic>.from(data['key_indices'] ?? []);
-    _gainers = List<dynamic>.from(data['top_gainers'] ?? []);
-    _losers = List<dynamic>.from(data['top_losers'] ?? []);
-    _volumeShockers = List<dynamic>.from(data['volume_shockers'] ?? []);
-    _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
-    _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
-    _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
+    if (data.containsKey('metadata')) {
+      _metadata = Map<String, dynamic>.from(data['metadata'] ?? {});
+    }
+    // Always compute real-time market session state dynamically
+    final computedState = _computeCurrentMarketState();
+    _metadata['market_state'] = computedState['market_state'];
+    _metadata['market_state_label'] = computedState['market_state_label'];
+    _metadata['market_state_desc'] = computedState['market_state_desc'];
+
+    if (data.containsKey('key_indices')) {
+      _indices = List<dynamic>.from(data['key_indices'] ?? []);
+    }
+    if (_indices.isEmpty) {
+      _indices = kIndexBenchmarks.map((c) => _createCatalogMapItem(c)).toList();
+    }
+
+    if (data.containsKey('magnificent_seven')) {
+      _mag7 = List<dynamic>.from(data['magnificent_seven'] ?? []);
+    }
+    if (_mag7.isEmpty) {
+      _mag7 = kMag7Stocks.map((c) => _createCatalogMapItem(c)).toList();
+    }
+
+    if (data.containsKey('top_gainers')) _gainers = List<dynamic>.from(data['top_gainers'] ?? []);
+    if (data.containsKey('top_losers')) _losers = List<dynamic>.from(data['top_losers'] ?? []);
+    if (data.containsKey('volume_shockers')) _volumeShockers = List<dynamic>.from(data['volume_shockers'] ?? []);
+    if (data.containsKey('week_52_highs')) _highs52w = List<dynamic>.from(data['week_52_highs'] ?? []);
+    if (data.containsKey('week_52_lows')) _lows52w = List<dynamic>.from(data['week_52_lows'] ?? []);
+
+    // Seed quote sync service with genuine official closing prices from bundled screener
+    for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w]) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
+        final price = (item['price'] as num?)?.toDouble() ?? 0.0;
+        if (sym.isNotEmpty && price > 0) {
+          final prev = (item['prev_close'] as num?)?.toDouble() ?? price;
+          final chg = (item['change'] as num?)?.toDouble() ?? (price - prev);
+          final chgPct = (item['change_pct'] as num?)?.toDouble() ?? (prev > 0 ? (chg / prev) * 100 : 0.0);
+          final dayH = (item['day_high'] as num?)?.toDouble() ?? price;
+          final dayL = (item['day_low'] as num?)?.toDouble() ?? price;
+          final vol = item['volume'] as num? ?? 0;
+          final h52 = (item['fifty_two_high'] as num?)?.toDouble() ?? (price * 1.15);
+          final l52 = (item['fifty_two_low'] as num?)?.toDouble() ?? (price * 0.85);
+
+          if (_quoteSync.getQuote(sym) == null) {
+            _quoteSync.updateQuote(
+              sym,
+              price: price,
+              change: chg,
+              changePct: chgPct,
+              prevClose: prev,
+              dayHigh: dayH,
+              dayLow: dayL,
+              volume: vol,
+              fiftyTwoWeekHigh: h52,
+              fiftyTwoWeekLow: l52,
+              name: item['name']?.toString(),
+            );
+          }
+        }
+      }
+    }
+
+    _largeCap = kLargeCapStocks.map((c) => _createCatalogMapItem(c)).toList();
+    _midCap = kMidCapStocks.map((c) => _createCatalogMapItem(c)).toList();
+    _allStocks = kAllEquities.map((c) => _createCatalogMapItem(c)).toList();
+
+    _recomputeDynamicScreenerLists();
+  }
+
+  /// Automatically re-ranks Top Gainers, Top Losers, Volume Shockers,
+  /// 52-Week Highs, and 52-Week Lows across the entire 200+ liquid stock catalog
+  /// so that Gainers NEVER contain negative stocks, and Losers NEVER contain positive stocks!
+  void _recomputeDynamicScreenerLists() {
+    final Map<String, dynamic> uniqueMap = {};
+    for (final list in [
+      _allStocks,
+      _largeCap,
+      _midCap,
+      _mag7,
+      _gainers,
+      _losers,
+      _volumeShockers,
+      _highs52w,
+      _lows52w,
+    ]) {
+      for (final item in list) {
+        final sym = item['symbol']?.toString().toUpperCase() ?? '';
+        if (sym.isNotEmpty && !sym.startsWith('^')) {
+          uniqueMap[sym] = item;
+        }
+      }
+    }
+
+    final List<dynamic> allEquities = uniqueMap.values.toList();
+    if (allEquities.isEmpty) return;
+
+    // 1. TOP GAINERS: Strictly positive percentage change, sorted descending (+15% -> +0.01%)
+    final validGainers = allEquities.where((s) {
+      final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return pct > 0;
+    }).toList();
+    validGainers.sort((a, b) {
+      final aPct = (a['change_pct'] as num?)?.toDouble() ?? 0.0;
+      final bPct = (b['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return bPct.compareTo(aPct);
+    });
+
+    if (validGainers.isNotEmpty) {
+      _gainers = validGainers;
+    }
+
+    // 2. TOP LOSERS: Strictly negative percentage change, sorted ascending (-15% -> -0.01%)
+    final validLosers = allEquities.where((s) {
+      final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return pct < 0;
+    }).toList();
+    validLosers.sort((a, b) {
+      final aPct = (a['change_pct'] as num?)?.toDouble() ?? 0.0;
+      final bPct = (b['change_pct'] as num?)?.toDouble() ?? 0.0;
+      return aPct.compareTo(bPct); // most negative first
+    });
+
+    if (validLosers.isNotEmpty) {
+      _losers = validLosers;
+    }
+
+    // 3. VOLUME SHOCKERS: Sorted by volume or surge descending
+    final volumeList = List<dynamic>.from(allEquities);
+    volumeList.sort((a, b) {
+      final aSurge = (a['vol_surge'] as num?)?.toDouble() ?? 0.0;
+      final bSurge = (b['vol_surge'] as num?)?.toDouble() ?? 0.0;
+      if (aSurge > 0 || bSurge > 0) {
+        return bSurge.compareTo(aSurge);
+      }
+      final aVol = (a['volume'] as num?)?.toDouble() ?? 0.0;
+      final bVol = (b['volume'] as num?)?.toDouble() ?? 0.0;
+      return bVol.compareTo(aVol);
+    });
+    if (volumeList.isNotEmpty) {
+      _volumeShockers = volumeList.take(30).toList();
+    }
+
+    // 4. 52-WEEK HIGHS: Dynamically ranked by proximity to 52-week high ((price / fifty_two_high) descending)
+    final high52List = allEquities.where((s) {
+      final price = (s['price'] as num?)?.toDouble() ?? 0.0;
+      final high = (s['fifty_two_high'] as num?)?.toDouble() ?? 0.0;
+      return price > 0 && high > 0;
+    }).toList();
+    high52List.sort((a, b) {
+      final aPrice = (a['price'] as num?)?.toDouble() ?? 0.0;
+      final aHigh = (a['fifty_two_high'] as num?)?.toDouble() ?? 1.0;
+      final aRatio = aHigh > 0 ? aPrice / aHigh : 0.0;
+
+      final bPrice = (b['price'] as num?)?.toDouble() ?? 0.0;
+      final bHigh = (b['fifty_two_high'] as num?)?.toDouble() ?? 1.0;
+      final bRatio = bHigh > 0 ? bPrice / bHigh : 0.0;
+
+      return bRatio.compareTo(aRatio); // closest to 1.0 or breaking out first
+    });
+    if (high52List.isNotEmpty) {
+      _highs52w = high52List.take(30).toList();
+    }
+
+    // 5. 52-WEEK LOWS: Dynamically ranked by proximity to 52-week low ((price / fifty_two_low) ascending)
+    final low52List = allEquities.where((s) {
+      final price = (s['price'] as num?)?.toDouble() ?? 0.0;
+      final low = (s['fifty_two_low'] as num?)?.toDouble() ?? 0.0;
+      return price > 0 && low > 0;
+    }).toList();
+    low52List.sort((a, b) {
+      final aPrice = (a['price'] as num?)?.toDouble() ?? 0.0;
+      final aLow = (a['fifty_two_low'] as num?)?.toDouble() ?? 1.0;
+      final aRatio = aLow > 0 ? aPrice / aLow : 0.0;
+
+      final bPrice = (b['price'] as num?)?.toDouble() ?? 0.0;
+      final bLow = (b['fifty_two_low'] as num?)?.toDouble() ?? 1.0;
+      final bRatio = bLow > 0 ? bPrice / bLow : 0.0;
+
+      return aRatio.compareTo(bRatio); // closest to 1.0 or breaking down first
+    });
+    if (low52List.isNotEmpty) {
+      _lows52w = low52List.take(30).toList();
+    }
+  }
+
+  Map<String, dynamic> _createCatalogMapItem(UsStockCatalogItem c) {
+    final cached = _quoteSync.getQuote(c.symbol);
+    return {
+      'symbol': c.symbol,
+      'name': c.name,
+      'price': cached?.price ?? c.defaultPrice,
+      'change': cached?.change ?? 0.0,
+      'change_pct': cached?.changePct ?? 0.0,
+      'day_high': cached?.dayHigh ?? (c.defaultPrice * 1.015),
+      'day_low': cached?.dayLow ?? (c.defaultPrice * 0.985),
+      'prev_close': cached?.prevClose ?? c.defaultPrice,
+      'volume': cached?.volume ?? 5000000,
+      'fifty_two_high': cached?.fiftyTwoWeekHigh ?? (c.defaultPrice * 1.2),
+      'fifty_two_low': cached?.fiftyTwoWeekLow ?? (c.defaultPrice * 0.8),
+      'sector': c.sector,
+      'market_cap_tier': c.marketCapTier,
+    };
+  }
+
+  Map<String, dynamic> _quoteToStockMap(UsStockQuote q) {
+    final catalogItem = kCatalogBySymbol[q.symbol.toUpperCase()];
+    return {
+      'symbol': q.symbol,
+      'name': q.name ?? catalogItem?.name ?? q.symbol,
+      'price': q.price,
+      'change': q.change,
+      'change_pct': q.changePct,
+      'day_high': q.dayHigh,
+      'day_low': q.dayLow,
+      'prev_close': q.prevClose,
+      'volume': q.volume,
+      'fifty_two_high': q.fiftyTwoWeekHigh,
+      'fifty_two_low': q.fiftyTwoWeekLow,
+      'sector': catalogItem?.sector ?? 'US Equities',
+      'market_cap_tier': catalogItem?.marketCapTier ?? 'Large Cap',
+    };
+  }
+
+  void _ingestPredefinedQuotes(String scrId, List<UsStockQuote> quotes) {
+    if (quotes.isEmpty) return;
+
+    if (scrId == 'day_gainers') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        if (q.changePct > 0) {
+          updated.add(_quoteToStockMap(q));
+        }
+      }
+      if (updated.isNotEmpty) {
+        _gainers = updated;
+      }
+    } else if (scrId == 'day_losers') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        if (q.changePct < 0) {
+          updated.add(_quoteToStockMap(q));
+        }
+      }
+      if (updated.isNotEmpty) {
+        _losers = updated;
+      }
+    } else if (scrId == 'most_actives') {
+      final List<dynamic> updated = [];
+      for (final q in quotes) {
+        updated.add(_quoteToStockMap(q));
+      }
+      if (updated.isNotEmpty) {
+        _volumeShockers = updated;
+      }
+    }
+
+    final quoteMap = {for (final q in quotes) q.symbol.toUpperCase(): q};
+    _applyQuotes(quoteMap);
   }
 
   Future<void> _loadDataset({bool isRefresh = false}) async {
@@ -246,8 +512,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       setState(() => _isSyncing = true);
     }
 
-    // 1. Instant cold-boot from bundled asset
-    if (!isRefresh && _indices.isEmpty) {
+    // 1. Instant cold-boot from bundled asset so UI renders immediately
+    if (!isRefresh) {
       try {
         final localJson = await rootBundle
             .loadString('assets/data/us_market_screener.json');
@@ -263,39 +529,12 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       } catch (_) {}
     }
 
-    // 2. Fetch live from Yahoo Finance API directly
-    bool fetchedLive = await _fetchLiveYahooFinance();
-
-    // 3. Fallback to remote CDN if Yahoo direct is rate-limited
-    if (!fetchedLive) {
-      for (final url in dataUrls) {
-        try {
-          final uri = Uri.parse("$url?t=${DateTime.now().millisecondsSinceEpoch}");
-          final response = await http.get(
-            uri,
-            headers: {
-              'Cache-Control': 'no-cache, no-store, must-revalidate',
-              'Pragma': 'no-cache',
-              'Accept': 'application/json',
-            },
-          ).timeout(const Duration(seconds: 8));
-
-          if (response.statusCode == 200 && response.body.isNotEmpty) {
-            final dynamic parsed = jsonDecode(utf8.decode(response.bodyBytes));
-            if (parsed is Map<String, dynamic> && parsed['key_indices'] != null) {
-              if (mounted) {
-                setState(() {
-                  _populateData(parsed);
-                  _isSyncing = false;
-                  _isLoading = false;
-                });
-              }
-              break;
-            }
-          }
-        } catch (_) {}
-      }
+    if (_isLoading && mounted) {
+      setState(() => _isLoading = false);
     }
+
+    // 2. Fetch live quotes for visible priority symbols & predefined screeners
+    await _fetchAllScreenerQuotesLive();
 
     if (mounted) {
       setState(() {
@@ -318,12 +557,15 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     }
   }
 
-  Future<bool> _fetchLiveYahooFinance() async {
+  Future<void> _fetchAllScreenerQuotesLive() async {
     try {
-      final keySymbols = [
+      final activeList = _getActiveStockList();
+      final prioritySymbols = <String>{
         '^GSPC',
         '^IXIC',
         '^DJI',
+        '^RUT',
+        '^VIX',
         'NVDA',
         'AAPL',
         'MSFT',
@@ -331,75 +573,150 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
         'GOOGL',
         'META',
         'TSLA',
-      ];
+      };
 
-      final List<dynamic> updatedIndices = [];
-      final List<dynamic> updatedMag7 = [];
+      for (final item in activeList.take(15)) {
+        final s = item['symbol']?.toString();
+        if (s != null && s.isNotEmpty) prioritySymbols.add(s);
+      }
 
-      await Future.wait(keySymbols.map((sym) async {
-        final q = await _fetchSingleV8Quote(sym);
-        if (q != null && (q['price'] as double) > 0) {
-          final price = q['price'] as double;
-          final chg = q['change'] as double;
-          final chgPct = q['change_pct'] as double;
+      for (final p in _paperService.positions) {
+        prioritySymbols.add(p.symbol);
+      }
 
-          if (sym.startsWith('^')) {
-            String name = "Index";
-            if (sym == '^GSPC') name = "S&P 500";
-            if (sym == '^IXIC') name = "Nasdaq";
-            if (sym == '^DJI') name = "Dow Jones";
-
-            updatedIndices.add({
-              'symbol': sym,
-              'name': name,
-              'price': price,
-              'change': chg,
-              'change_pct': chgPct,
-              'day_high': q['day_high'],
-              'day_low': q['day_low'],
-              'prev_close': q['prev_close'],
-            });
-          } else {
-            updatedMag7.add({
-              'symbol': sym,
-              'name': sym,
-              'price': price,
-              'change': chg,
-              'change_pct': chgPct,
-              'volume': q['volume'],
-              'day_high': q['day_high'],
-              'day_low': q['day_low'],
-              'prev_close': q['prev_close'],
-              'fifty_two_high': q['fifty_two_high'],
-              'fifty_two_low': q['fifty_two_low'],
-              'sector': 'Mega-Cap Leader',
-            });
-          }
-        }
-      }));
-
-      if (mounted && (updatedIndices.isNotEmpty || updatedMag7.isNotEmpty)) {
+      // 1. Fetch priority visible items first (<1 sec response)
+      final priorityQuotes = await _quoteSync.fetchBatchQuotes(prioritySymbols.toList());
+      if (priorityQuotes.isNotEmpty && mounted) {
+        _applyQuotes(priorityQuotes);
         setState(() {
-          if (updatedIndices.isNotEmpty) _indices = updatedIndices;
-          if (updatedMag7.isNotEmpty) _mag7 = updatedMag7;
           _metadata['last_updated'] = "Live • Cboe BZX Feed";
         });
-        return true;
       }
+
+      // 2. Fetch Yahoo Finance official predefined screeners concurrently in background
+      _quoteSync.fetchPredefinedScreener('day_gainers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_gainers', quotes);
+        }
+      });
+      _quoteSync.fetchPredefinedScreener('day_losers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_losers', quotes);
+        }
+      });
+      _quoteSync.fetchPredefinedScreener('most_actives').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('most_actives', quotes);
+        }
+      });
+
+      // 3. Background fetch for remaining symbols (non-blocking)
+      _fetchRemainingSymbolsInBackground(prioritySymbols);
     } catch (_) {}
-    return false;
+  }
+
+  void _fetchRemainingSymbolsInBackground(Set<String> excludeSymbols) {
+    Future.delayed(const Duration(milliseconds: 600), () async {
+      if (!mounted) return;
+      final remainingSymbols = <String>{};
+      for (final list in [_indices, _mag7, _gainers, _losers, _volumeShockers, _highs52w, _lows52w, _largeCap, _midCap]) {
+        for (final item in list) {
+          final sym = item['symbol']?.toString();
+          if (sym != null && sym.isNotEmpty && !excludeSymbols.contains(sym)) {
+            remainingSymbols.add(sym);
+          }
+        }
+      }
+
+      if (remainingSymbols.isNotEmpty && mounted) {
+        final restQuotes = await _quoteSync.fetchBatchQuotes(remainingSymbols.take(35).toList());
+        if (restQuotes.isNotEmpty && mounted) {
+          _applyQuotes(restQuotes);
+        }
+      }
+    });
+  }
+
+  void _refreshVisibleQuotes() {
+    if (_selectedTab == 'GAINERS') {
+      _quoteSync.fetchPredefinedScreener('day_gainers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_gainers', quotes);
+        }
+      });
+    } else if (_selectedTab == 'LOSERS') {
+      _quoteSync.fetchPredefinedScreener('day_losers').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('day_losers', quotes);
+        }
+      });
+    } else if (_selectedTab == 'VOLUME') {
+      _quoteSync.fetchPredefinedScreener('most_actives').then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _ingestPredefinedQuotes('most_actives', quotes);
+        }
+      });
+    }
+
+    final activeList = _getActiveStockList();
+    final symbols = <String>[];
+    for (final item in activeList.take(35)) {
+      final s = item['symbol']?.toString();
+      if (s != null && s.isNotEmpty) symbols.add(s);
+    }
+    if (symbols.isNotEmpty) {
+      _quoteSync.fetchBatchQuotes(symbols).then((quotes) {
+        if (mounted && quotes.isNotEmpty) {
+          _applyQuotes(quotes);
+        }
+      });
+    }
   }
 
   void _openLiveChart(Map<String, dynamic> stock) {
     HapticFeedback.mediumImpact();
+    final String sym = stock['symbol']?.toString() ?? '';
+
+    // Synchronize latest quote from cache before opening chart
+    final cached = _quoteSync.getQuote(sym);
+    if (cached != null) {
+      stock['price'] = cached.price;
+      stock['change'] = cached.change;
+      stock['change_pct'] = cached.changePct;
+      stock['day_high'] = cached.dayHigh;
+      stock['day_low'] = cached.dayLow;
+      stock['prev_close'] = cached.prevClose;
+      stock['volume'] = cached.volume;
+      stock['fifty_two_high'] = cached.fiftyTwoWeekHigh;
+      stock['fifty_two_low'] = cached.fiftyTwoWeekLow;
+    }
+
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
       enableDrag: false,
       backgroundColor: Colors.transparent,
       builder: (ctx) => FractionallySizedBox(
-        heightFactor: 0.94,
-        child: UsStockChartViewer(stock: stock),
+        heightFactor: 0.95,
+        child: UsStockChartViewer(
+          stock: stock,
+          onPriceUpdate: (newPrice, chg, chgPct) {
+            if (mounted && sym.isNotEmpty) {
+              setState(() {
+                stock['price'] = newPrice;
+                stock['change'] = chg;
+                stock['change_pct'] = chgPct;
+              });
+              _quoteSync.updateQuote(
+                sym,
+                price: newPrice,
+                change: chg,
+                changePct: chgPct,
+              );
+              _updateLivePricesAcrossState({sym: newPrice});
+            }
+          },
+        ),
       ),
     );
   }
@@ -408,11 +725,25 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     if (_searchQuery.trim().isEmpty) {
       switch (_selectedTab) {
         case 'GAINERS':
-          return _gainers;
+          final strictlyGreen = _gainers.where((s) {
+            final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+            return pct > 0;
+          }).toList();
+          return strictlyGreen.isNotEmpty ? strictlyGreen : _gainers;
         case 'LOSERS':
-          return _losers;
+          final strictlyRed = _losers.where((s) {
+            final pct = (s['change_pct'] as num?)?.toDouble() ?? 0.0;
+            return pct < 0;
+          }).toList();
+          return strictlyRed.isNotEmpty ? strictlyRed : _losers;
         case 'VOLUME':
           return _volumeShockers;
+        case 'LARGE_CAP':
+          return _largeCap;
+        case 'MID_CAP':
+          return _midCap;
+        case 'ALL_STOCKS':
+          return _allStocks;
         case '52W_HIGH':
           return _highs52w;
         case '52W_LOW':
@@ -436,6 +767,8 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       ..._highs52w,
       ..._lows52w,
       ..._indices,
+      ..._largeCap,
+      ..._midCap,
     ];
 
     for (final item in allScreener) {
@@ -448,7 +781,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
       }
     }
 
-    // 2. Search comprehensive US stock master catalog (100+ stocks)
+    // 2. Search comprehensive US stock master catalog (200+ liquid stocks)
     for (final catItem in kUsStocksMasterCatalog) {
       final s = catItem.symbol.toUpperCase();
       final n = catItem.name.toUpperCase();
@@ -456,16 +789,21 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
 
       if (s.contains(q) || n.contains(q) || sec.contains(q)) {
         if (!combinedMap.containsKey(s)) {
+          final cached = _quoteSync.getQuote(s);
           combinedMap[s] = {
             'symbol': catItem.symbol,
             'name': catItem.name,
-            'price': catItem.defaultPrice,
-            'change': 0.0,
-            'change_pct': 0.0,
-            'day_high': catItem.defaultPrice * 1.015,
-            'day_low': catItem.defaultPrice * 0.985,
-            'prev_close': catItem.defaultPrice,
+            'price': cached?.price ?? catItem.defaultPrice,
+            'change': cached?.change ?? 0.0,
+            'change_pct': cached?.changePct ?? 0.0,
+            'day_high': cached?.dayHigh ?? (catItem.defaultPrice * 1.015),
+            'day_low': cached?.dayLow ?? (catItem.defaultPrice * 0.985),
+            'prev_close': cached?.prevClose ?? catItem.defaultPrice,
+            'volume': cached?.volume ?? 5000000,
+            'fifty_two_high': cached?.fiftyTwoWeekHigh ?? (catItem.defaultPrice * 1.2),
+            'fifty_two_low': cached?.fiftyTwoWeekLow ?? (catItem.defaultPrice * 0.8),
             'sector': catItem.sector,
+            'market_cap_tier': catItem.marketCapTier,
           };
         }
       }
@@ -482,25 +820,26 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     setState(() => _isSyncing = true);
 
     try {
-      final q = await _fetchSingleV8Quote(sym);
-      if (q != null && (q['price'] as double) > 0) {
+      final quotes = await _quoteSync.fetchBatchQuotes([sym]);
+      final q = quotes[sym];
+      if (q != null && q.price > 0) {
         final stock = {
           'symbol': sym,
-          'name': "$sym Stock",
-          'price': q['price'],
-          'change': q['change'],
-          'change_pct': q['change_pct'],
-          'volume': q['volume'],
-          'day_high': q['day_high'],
-          'day_low': q['day_low'],
-          'prev_close': q['prev_close'],
-          'fifty_two_high': q['fifty_two_high'],
-          'fifty_two_low': q['fifty_two_low'],
+          'name': q.name ?? "$sym Stock",
+          'price': q.price,
+          'change': q.change,
+          'change_pct': q.changePct,
+          'volume': q.volume,
+          'day_high': q.dayHigh,
+          'day_low': q.dayLow,
+          'prev_close': q.prevClose,
+          'fifty_two_high': q.fiftyTwoWeekHigh,
+          'fifty_two_low': q.fiftyTwoWeekLow,
           'sector': 'US Equity',
         };
 
-        _openLiveChart(stock);
         setState(() => _isSyncing = false);
+        _openLiveChart(stock);
         return;
       }
     } catch (_) {}
@@ -772,12 +1111,10 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   @override
   Widget build(BuildContext context) {
     final activeList = _getActiveStockList();
-    final String marketState = _metadata['market_state'] ?? 'REGULAR';
-    final String marketStateLabel = _metadata['market_state_label'] ?? 'Market Open';
-    final bool isMarketOpen = marketState == 'REGULAR';
-    final Color stateColor = isMarketOpen
-        ? kAccentGreen
-        : (marketState == 'PRE' || marketState == 'POST' ? kAccentAmber : kAccentRed);
+    final session = _quoteSync.computeMarketSession();
+    final String marketState = session.state;
+    final String marketStateLabel = session.label;
+    final Color stateColor = session.statusColor;
 
     return Scaffold(
       backgroundColor: kBgDark,
@@ -839,7 +1176,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
             ),
             const SizedBox(height: 1),
             Text(
-              "Live 3s Auto-Ticks • Paper Trading Enabled",
+              "${session.description} • 3s Live Ticks",
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
               style: const TextStyle(color: kTextMuted, fontSize: 8.5),
             ),
           ],
@@ -1178,6 +1517,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
                 setState(() {
                   _selectedTab = tab['id'];
                 });
+                _refreshVisibleQuotes();
               },
               borderRadius: BorderRadius.circular(8),
               child: AnimatedContainer(
@@ -1227,6 +1567,15 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     } else if (_selectedTab == 'VOLUME') {
       title = "VOLUME SHOCKERS (MOST ACTIVE)";
       subtitle = "Stocks with 2x to 5x+ abnormal volume surge over 3-Month average";
+    } else if (_selectedTab == 'LARGE_CAP') {
+      title = "LARGE-CAP LEADERS (S&P 500 / NASDAQ)";
+      subtitle = "Bluechip market leaders across Mega-Cap Tech, Finance, Healthcare & Energy";
+    } else if (_selectedTab == 'MID_CAP') {
+      title = "MID-CAP GROWTH & HIGH BETA MOMENTUM";
+      subtitle = "High-velocity liquid mid-caps with intense institutional & retail volume";
+    } else if (_selectedTab == 'ALL_STOCKS') {
+      title = "ALL ACTIVE US EQUITIES (200+ LIQUID STOCKS)";
+      subtitle = "Comprehensive Wall Street master catalog across all sectors";
     } else if (_selectedTab == '52W_HIGH') {
       title = "52-WEEK HIGH BREAKOUTS";
       subtitle = "Stocks trading at or within 2% of their 52-week all-time record highs";
@@ -1399,12 +1748,38 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
                 ),
                 const SizedBox(height: 2),
 
-                // Company Name
-                Text(
-                  name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(color: kTextMuted, fontSize: 9.5),
+                // Company Name & Sector Badge
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        name,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(color: kTextMuted, fontSize: 9.5),
+                      ),
+                    ),
+                    if (stock['sector'] != null) ...[
+                      const SizedBox(width: 6),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFF1E2B3E).withOpacity(0.5),
+                          borderRadius: BorderRadius.circular(3),
+                        ),
+                        child: Text(
+                          stock['sector'].toString(),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: Color(0xFF8896AB),
+                            fontSize: 7.5,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
 
                 if (trigger != null) ...[
