@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-02 17:12:56 IST",
+  "timestamp": "2026-12-16 11:56:37 IST",
   "reports": {
     "ipa_ports_traffic": {
-      "title": null,
-      "file_url": null,
-      "local_path": null
+      "title": "Major Ports Traffic from November 2026",
+      "file_url": "https://ipa.org.in/upload/media/media-2026120710195252847257.xlsx",
+      "local_path": "downloaded_macro_pdfs/IPA_Traffic_Latest.xlsx"
     },
     "dpiit_eight_core": {
       "title": "Press Release",
@@ -13,7 +13,7 @@
     },
     "dpiit_wpi": {
       "title": "WPI & PPI(Goods) Press Release",
-      "pdf_url": "https://eaindustry.nic.in/press_release/press_release_202610.pdf",
+      "pdf_url": "https://eaindustry.nic.in/press_release/press_release_202611.pdf",
       "local_path": "downloaded_macro_pdfs/DPIIT_WPI_Latest.pdf"
     },
     "ppac_petroleum_icr": {
