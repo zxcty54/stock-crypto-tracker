@@ -1498,6 +1498,17 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
       String rbiForex,
       Map<String, dynamic> crudeRule,
       List<dynamic> eximDynamics) {
+    final inrChangePct = (_currencyTradeTelemetry['usd_inr_change_pct'] as num?)?.toDouble();
+    final inrDayLow = _currencyTradeTelemetry['usd_inr_day_low'];
+    final inrDayHigh = _currencyTradeTelemetry['usd_inr_day_high'];
+    final inrPrevClose = _currencyTradeTelemetry['usd_inr_prev_close'];
+    final inr52Low = _currencyTradeTelemetry['usd_inr_52w_low'];
+    final inr52High = _currencyTradeTelemetry['usd_inr_52w_high'];
+
+    final double spotVal = (usdInr is num)
+        ? usdInr.toDouble()
+        : (double.tryParse(usdInr.toString()) ?? 84.42);
+
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
@@ -1539,17 +1550,46 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           ),
           const SizedBox(height: 8),
 
-          // Rates Row
+          // Rates Row & Live Intraday Delta
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Text(
-                "SPOT: ₹$usdInr",
-                style: GoogleFonts.robotoMono(
-                  color: Colors.white,
-                  fontSize: 18,
-                  fontWeight: FontWeight.w900,
-                ),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.baseline,
+                textBaseline: TextBaseline.alphabetic,
+                children: [
+                  Text(
+                    "SPOT: ₹${spotVal.toStringAsFixed(2)}",
+                    style: GoogleFonts.robotoMono(
+                      color: Colors.white,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                  if (inrChangePct != null) ...[
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 4.5, vertical: 1.5),
+                      decoration: BoxDecoration(
+                        color: (inrChangePct >= 0 ? kAccentRed : kAccentGreen).withOpacity(0.14),
+                        borderRadius: BorderRadius.circular(4),
+                        border: Border.all(
+                          color: (inrChangePct >= 0 ? kAccentRed : kAccentGreen).withOpacity(0.35),
+                          width: 0.5,
+                        ),
+                      ),
+                      child: Text(
+                        "${inrChangePct >= 0 ? '+' : ''}${inrChangePct.toStringAsFixed(2)}%",
+                        style: GoogleFonts.robotoMono(
+                          color: inrChangePct >= 0 ? kAccentRed : kAccentGreen,
+                          fontSize: 9,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                  ],
+                ],
               ),
               Text(
                 "WARCHEST: $rbiForex",
@@ -1561,6 +1601,29 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
               ),
             ],
           ),
+
+          // Rupee Intraday Micro-Telemetry Strip
+          if (inrDayLow != null && inrDayHigh != null) ...[
+            const SizedBox(height: 6),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              decoration: BoxDecoration(
+                color: const Color(0xFF090D16),
+                borderRadius: BorderRadius.circular(6),
+                border: Border.all(color: Colors.white.withOpacity(0.06)),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  _buildMicroTelemetryItem("DAY RANGE", "₹$inrDayLow — ₹$inrDayHigh", kAccentCyan),
+                  if (inr52Low != null && inr52High != null)
+                    _buildMicroTelemetryItem("52W RANGE", "₹$inr52Low — ₹$inr52High", kAccentAmber),
+                  if (inrPrevClose != null)
+                    _buildMicroTelemetryItem("PREV CLOSE", "₹$inrPrevClose", Colors.white70),
+                ],
+              ),
+            ),
+          ],
           const SizedBox(height: 8),
 
           // 3-Band Color Gauge Bar
@@ -1885,6 +1948,13 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
     final String traderBottomLine = _getGaugeTraderBottomLine(g['id'], valStr, range, unit);
     final List<String> assets = _getGaugeAssets(g['id']);
 
+    final num? changePct = g['change_pct'];
+    final num? dayHigh = g['day_high'];
+    final num? dayLow = g['day_low'];
+    final num? prevClose = g['prev_close'];
+    final num? high52 = g['fifty_two_week_high'];
+    final num? low52 = g['fifty_two_week_low'];
+
     return Container(
       margin: const EdgeInsets.only(bottom: 10),
       padding: const EdgeInsets.all(12),
@@ -1928,10 +1998,10 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           ),
           const SizedBox(height: 6),
 
-          // Big Metric Value & Range
+          // Big Metric Value, Live Change Chip & Range
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            crossAxisAlignment: CrossAxisAlignment.end,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Row(
                 crossAxisAlignment: CrossAxisAlignment.baseline,
@@ -1954,6 +2024,28 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
                       fontWeight: FontWeight.w700,
                     ),
                   ),
+                  if (changePct != null) ...[
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 4.5, vertical: 1.5),
+                      decoration: BoxDecoration(
+                        color: (changePct >= 0 ? kAccentGreen : kAccentRed).withOpacity(0.14),
+                        borderRadius: BorderRadius.circular(4),
+                        border: Border.all(
+                          color: (changePct >= 0 ? kAccentGreen : kAccentRed).withOpacity(0.35),
+                          width: 0.5,
+                        ),
+                      ),
+                      child: Text(
+                        "${changePct >= 0 ? '+' : ''}${changePct.toStringAsFixed(2)}%",
+                        style: GoogleFonts.robotoMono(
+                          color: changePct >= 0 ? kAccentGreen : kAccentRed,
+                          fontSize: 9,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ),
+                  ],
                 ],
               ),
               Text(
@@ -2012,6 +2104,42 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
               ),
             ],
           ),
+
+          // Intraday & 52-Week Range Micro-Telemetry Strip
+          if (dayLow != null || high52 != null || prevClose != null) ...[
+            const SizedBox(height: 7),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4.5),
+              decoration: BoxDecoration(
+                color: const Color(0xFF090D16),
+                borderRadius: BorderRadius.circular(6),
+                border: Border.all(color: Colors.white.withOpacity(0.06)),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  if (dayLow != null && dayHigh != null)
+                    _buildMicroTelemetryItem(
+                      "DAY RANGE",
+                      "$dayLow — $dayHigh",
+                      kAccentCyan,
+                    ),
+                  if (low52 != null && high52 != null)
+                    _buildMicroTelemetryItem(
+                      "52W RANGE",
+                      "$low52 — $high52",
+                      kAccentAmber,
+                    ),
+                  if (prevClose != null)
+                    _buildMicroTelemetryItem(
+                      "PREV CLOSE",
+                      "$prevClose",
+                      Colors.white70,
+                    ),
+                ],
+              ),
+            ),
+          ],
 
           // 🇮🇳 India Transmission Strip (Crisp, wrapped, no truncation)
           if (indiaImpact.isNotEmpty) ...[
@@ -2121,6 +2249,32 @@ class _GlobalEconomyRadarScreenState extends State<GlobalEconomyRadarScreen>
           ],
         ],
       ),
+    );
+  }
+
+  Widget _buildMicroTelemetryItem(String label, String value, Color color) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          label,
+          style: const TextStyle(
+            color: kTextMuted,
+            fontSize: 7.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: 0.3,
+          ),
+        ),
+        const SizedBox(height: 1),
+        Text(
+          value,
+          style: GoogleFonts.robotoMono(
+            color: color,
+            fontSize: 8.5,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      ],
     );
   }
 
