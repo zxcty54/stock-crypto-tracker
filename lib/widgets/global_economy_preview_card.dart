@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:http/http.dart' as http;
 import '../screens/global_economy_radar_screen.dart';
 
 class GlobalEconomyPreviewCard extends StatefulWidget {
@@ -13,9 +14,17 @@ class GlobalEconomyPreviewCard extends StatefulWidget {
 }
 
 class _GlobalEconomyPreviewCardState extends State<GlobalEconomyPreviewCard> {
-  String _usText = "US: +2.8% Tech";
+  String _usText = "US: 54.9 PMI";
   String _euText = "EU: 46.0 Slump";
-  String _emText = "EM: +7.2% Peak";
+  String _emText = "Asia: 58.6 Peak";
+  String _lastUpdated = "Live Sync";
+
+  static const List<String> remoteUrls = [
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/7c56217e-stock-crypto-tracker/assets/data/global_economy_radar.json',
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/arena/7c56217e-stock-crypto-tracker/global_economy_radar.json',
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/global_economy_radar.json',
+    'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/global_economy_radar.json',
+  ];
 
   @override
   void initState() {
@@ -24,22 +33,75 @@ class _GlobalEconomyPreviewCardState extends State<GlobalEconomyPreviewCard> {
   }
 
   Future<void> _loadPreviewStats() async {
+    // 1. Instant cold-boot from bundled local asset
     try {
       final jsonStr = await rootBundle
           .loadString('assets/data/global_economy_radar.json');
       final data = jsonDecode(jsonStr);
-      final hud = data['executive_hud'] as Map<String, dynamic>?;
-      if (hud != null) {
-        final pillars = (hud['core_pillars'] as List<dynamic>? ?? []);
-        if (mounted && pillars.length >= 5) {
-          setState(() {
-            _usText = "US: 54.9 PMI";
-            _euText = "EU: 46.0 Slump";
-            _emText = "Asia: 58.6 Peak";
-          });
-        }
+      if (data is Map<String, dynamic>) {
+        _applyData(data);
       }
     } catch (_) {}
+
+    // 2. Background live telemetry fetch from CDN
+    for (final url in remoteUrls) {
+      try {
+        final uri = Uri.parse("$url?t=${DateTime.now().millisecondsSinceEpoch}");
+        final resp = await http.get(
+          uri,
+          headers: {
+            'Cache-Control': 'no-cache, no-store, must-revalidate',
+            'Pragma': 'no-cache',
+            'Accept': 'application/json',
+          },
+        ).timeout(const Duration(seconds: 4));
+
+        if (resp.statusCode == 200 && resp.body.isNotEmpty) {
+          final data = jsonDecode(utf8.decode(resp.bodyBytes));
+          if (data is Map<String, dynamic> && data['executive_hud'] != null) {
+            _applyData(data);
+            break;
+          }
+        }
+      } catch (_) {}
+    }
+  }
+
+  void _applyData(Map<String, dynamic> data) {
+    if (!mounted) return;
+    final hud = data['executive_hud'] as Map<String, dynamic>?;
+    final meta = data['metadata'] as Map<String, dynamic>?;
+
+    if (hud != null) {
+      final pillars = (hud['core_pillars'] as List<dynamic>? ?? []);
+      String us = _usText;
+      String eu = _euText;
+      String em = _emText;
+
+      for (var p in pillars) {
+        final id = p['region_id']?.toString().toLowerCase() ?? '';
+        final pmi = p['growth_pmi'];
+        if (id == 'us' && pmi != null) {
+          final status = p['status_type'] == 'EXPANSION' ? 'PMI' : 'Drag';
+          us = "US: $pmi $status";
+        } else if ((id == 'europe' || id == 'eu') && pmi != null) {
+          final status = p['status_type'] == 'EXPANSION' ? 'Exp' : 'Slump';
+          eu = "EU: $pmi $status";
+        } else if ((id == 'em_india' || id == 'india') && pmi != null) {
+          em = "Asia: $pmi Peak";
+        }
+      }
+
+      setState(() {
+        _usText = us;
+        _euText = eu;
+        _emText = em;
+        final updatedStr = meta?['last_updated']?.toString();
+        if (updatedStr != null && updatedStr.isNotEmpty) {
+          _lastUpdated = updatedStr;
+        }
+      });
+    }
   }
 
   @override
@@ -135,10 +197,14 @@ class _GlobalEconomyPreviewCardState extends State<GlobalEconomyPreviewCard> {
                                 ),
                               ],
                             ),
-                            const Text(
-                              "Where Pressure is Building vs Where Growth is Expanding",
-                              style: TextStyle(
-                                  color: Colors.white54, fontSize: 9.5),
+                            Text(
+                              "Where Pressure Builds vs Growth Expands • $_lastUpdated",
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: Colors.white54,
+                                fontSize: 9.0,
+                              ),
                             ),
                           ],
                         ),

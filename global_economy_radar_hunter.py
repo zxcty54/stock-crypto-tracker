@@ -68,24 +68,24 @@ def fetch_live_market_ticker(symbol: str) -> float:
     return None
 
 def fetch_live_forex_usd_inr() -> float:
-    """Attempts to fetch live USD/INR from open.er-api or yahoo finance."""
+    """Attempts to fetch live USD/INR from open.er-api or yahoo finance with strict sanity guard (78.0 - 89.0)."""
     # 1. Try open.er-api (most reliable for real-time currency rates)
     try:
         url = "https://open.er-api.com/v6/latest/USD"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (StockPulse/1.0)"})
         with urllib.request.urlopen(req, timeout=4) as response:
             data = json.loads(response.read().decode("utf-8"))
             inr = data.get("rates", {}).get("INR")
-            if inr and isinstance(inr, (int, float)) and inr > 50:
-                return float(inr)
+            if inr and isinstance(inr, (int, float)) and 78.0 <= inr <= 89.0:
+                return round(float(inr), 2)
     except Exception:
         pass
 
-    # 2. Try Yahoo Finance USDINR=X / INR=X
-    for sym in ["USDINR=X", "INR=X"]:
-        val = fetch_live_market_ticker(sym)
-        if val is not None and val > 50:
-            return val
+    # 2. Try Yahoo Finance USDINR=X (Strictly USDINR=X, NEVER INR=X which aliases to EUR/INR ~92-93!)
+    val = fetch_live_market_ticker("USDINR=X")
+    if val is not None and 78.0 <= val <= 89.0:
+        return round(float(val), 2)
+
     return None
 
 def ingest_telemetry() -> dict:
@@ -93,7 +93,7 @@ def ingest_telemetry() -> dict:
 
     # In GitHub Actions cloud runners, public internet is open
     symbol_map = {
-        "brent_crude": "CL=F",
+        "brent_crude": "BZ=F",
         "dxy_index": "DX-Y.NYB",
         "us_10y_yield": "^TNX",
         "gold_oz": "GC=F",
@@ -102,18 +102,45 @@ def ingest_telemetry() -> dict:
     print("📡 Ingesting live cross-border financial telemetry...")
     for key, symbol in symbol_map.items():
         live_val = fetch_live_market_ticker(symbol)
+        if live_val is None and key == "brent_crude":
+            # Fallback to WTI crude if BZ=F is empty
+            wti = fetch_live_market_ticker("CL=F")
+            if wti is not None:
+                live_val = wti + 3.5
+
         if live_val is not None:
-            metrics[key] = round(live_val, 2)
-            print(f"  ✓ Live update for {key}: {metrics[key]}")
+            # Rigorous sanity guards against corrupted or mis-scaled API quotes
+            if key == "us_10y_yield":
+                # Yahoo Finance ^TNX is quoted in % * 10 (e.g. 44.2 for 4.42%)
+                if live_val > 15.0:
+                    live_val = live_val / 10.0
+                if 2.0 <= live_val <= 7.5:
+                    metrics[key] = round(live_val, 2)
+                    print(f"  ✓ Live update for {key}: {metrics[key]}%")
+            elif key == "gold_oz":
+                # Gold spot realistic range ($2,200 - $3,000)
+                if 2200.0 <= live_val <= 3000.0:
+                    metrics[key] = round(live_val, 1)
+                    print(f"  ✓ Live update for {key}: ${metrics[key]}")
+            elif key == "brent_crude":
+                # Crude realistic range ($55 - $115)
+                if 55.0 <= live_val <= 115.0:
+                    metrics[key] = round(live_val, 2)
+                    print(f"  ✓ Live update for {key}: ${metrics[key]}")
+            elif key == "dxy_index":
+                # Dollar Index realistic range (95 - 115)
+                if 95.0 <= live_val <= 115.0:
+                    metrics[key] = round(live_val, 2)
+                    print(f"  ✓ Live update for {key}: {metrics[key]}")
         else:
             print(f"  • Using calibrated baseline for {key}: {metrics[key]}")
 
     live_fx = fetch_live_forex_usd_inr()
     if live_fx is not None:
         metrics["usd_inr"] = round(live_fx, 2)
-        print(f"  ✓ Live update for usd_inr: {metrics['usd_inr']}")
+        print(f"  ✓ Live update for usd_inr: ₹{metrics['usd_inr']}")
     else:
-        print(f"  • Using calibrated baseline for usd_inr: {metrics['usd_inr']}")
+        print(f"  • Using calibrated baseline for usd_inr: ₹{metrics['usd_inr']}")
 
     return metrics
 
@@ -1278,7 +1305,7 @@ def build_global_radar_payload(metrics: dict) -> dict:
         "metadata": {
             "title": "Global Macro Economy Pressure & Expansion Radar",
             "generated_timestamp": now_utc.isoformat(),
-            "last_updated": f"{month_year} / Automated Telemetry Sync",
+            "last_updated": f"{now_utc.strftime('%d %b %Y • %I:%M %p UTC')}",
             "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
             "regime_headline": headline,
             "global_conclusion": conclusion
