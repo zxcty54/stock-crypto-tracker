@@ -64,47 +64,7 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   ];
 
   Map<String, dynamic> _computeCurrentMarketState() {
-    final nowUtc = DateTime.now().toUtc();
-    final bool isDst = (nowUtc.month > 3 && nowUtc.month < 11) ||
-        (nowUtc.month == 3 && nowUtc.day >= 8) ||
-        (nowUtc.month == 11 && nowUtc.day < 7);
-    final int tzOffset = isDst ? -4 : -5;
-    final nowEst = nowUtc.add(Duration(hours: tzOffset));
-
-    final weekday = nowEst.weekday; // 1 = Monday, 7 = Sunday
-    final totalMinutes = nowEst.hour * 60 + nowEst.minute;
-
-    if (weekday == DateTime.saturday || weekday == DateTime.sunday) {
-      return {
-        'market_state': 'CLOSED',
-        'market_state_label': 'Weekend Closed',
-        'market_state_desc': 'US Markets open Monday 9:30 AM EST',
-      };
-    } else if (totalMinutes >= 570 && totalMinutes < 960) {
-      return {
-        'market_state': 'REGULAR',
-        'market_state_label': 'Market Open',
-        'market_state_desc': 'Regular Trading Hours (9:30 AM - 4:00 PM EST)',
-      };
-    } else if (totalMinutes >= 240 && totalMinutes < 570) {
-      return {
-        'market_state': 'PRE',
-        'market_state_label': 'Pre-Market',
-        'market_state_desc': 'US Pre-Market Trading (4:00 AM - 9:30 AM EST)',
-      };
-    } else if (totalMinutes >= 960 && totalMinutes < 1200) {
-      return {
-        'market_state': 'POST',
-        'market_state_label': 'After-Hours',
-        'market_state_desc': 'US After-Hours Trading (4:00 PM - 8:00 PM EST)',
-      };
-    } else {
-      return {
-        'market_state': 'CLOSED',
-        'market_state_label': 'Market Closed',
-        'market_state_desc': 'Overnight Session (Pre-market opens 4:00 AM EST)',
-      };
-    }
+    return _quoteSync.computeMarketSession().toMap();
   }
 
   @override
@@ -136,9 +96,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
     _autoTickTimer = Timer.periodic(const Duration(milliseconds: 3500), (_) async {
       if (!mounted || _isLoading) return;
 
-      final mState = _computeCurrentMarketState()['market_state'];
-      if (mState == 'CLOSED') {
-        // Market is closed; stock prices remain strictly frozen at official close
+      final session = _quoteSync.computeMarketSession();
+      if (!session.isTradingActive) {
+        // Market is overnight/weekend closed; stock prices remain strictly frozen at official close
         return;
       }
 
@@ -1151,12 +1111,10 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
   @override
   Widget build(BuildContext context) {
     final activeList = _getActiveStockList();
-    final String marketState = _metadata['market_state'] ?? 'REGULAR';
-    final String marketStateLabel = _metadata['market_state_label'] ?? 'Market Open';
-    final bool isMarketOpen = marketState == 'REGULAR';
-    final Color stateColor = isMarketOpen
-        ? kAccentGreen
-        : (marketState == 'PRE' || marketState == 'POST' ? kAccentAmber : kAccentRed);
+    final session = _quoteSync.computeMarketSession();
+    final String marketState = session.state;
+    final String marketStateLabel = session.label;
+    final Color stateColor = session.statusColor;
 
     return Scaffold(
       backgroundColor: kBgDark,
@@ -1218,7 +1176,9 @@ class _UsMarketTerminalScreenState extends State<UsMarketTerminalScreen> {
             ),
             const SizedBox(height: 1),
             Text(
-              "Live 3s Auto-Ticks • Paper Trading Enabled",
+              "${session.description} • 3s Live Ticks",
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
               style: const TextStyle(color: kTextMuted, fontSize: 8.5),
             ),
           ],

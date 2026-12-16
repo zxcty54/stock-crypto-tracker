@@ -18,21 +18,27 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
   String _sp500Str = "S&P 500: Syncing...";
   String _nasdaqStr = "Nasdaq: Syncing...";
   String _topGainerStr = "Market: Live";
-  String _marketStatus = "MARKET OPEN";
-  Color _statusColor = const Color(0xFF00FF88);
   bool _spIsBull = true;
   bool _nqIsBull = true;
+  Timer? _statusTickerTimer;
 
   @override
   void initState() {
     super.initState();
-    _computeMarketState();
     _quoteSync.addListener(_onSyncUpdated);
     _loadPreviewStats();
+
+    // Re-check session state every 10 seconds to smoothly transition across market open / close
+    _statusTickerTimer = Timer.periodic(const Duration(seconds: 10), (_) {
+      if (mounted) {
+        setState(() {});
+      }
+    });
   }
 
   @override
   void dispose() {
+    _statusTickerTimer?.cancel();
     _quoteSync.removeListener(_onSyncUpdated);
     super.dispose();
   }
@@ -40,35 +46,6 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
   void _onSyncUpdated() {
     if (mounted) {
       _applyLiveQuotes();
-    }
-  }
-
-  void _computeMarketState() {
-    final nowUtc = DateTime.now().toUtc();
-    final bool isDst = (nowUtc.month > 3 && nowUtc.month < 11) ||
-        (nowUtc.month == 3 && nowUtc.day >= 8) ||
-        (nowUtc.month == 11 && nowUtc.day < 7);
-    final int tzOffset = isDst ? -4 : -5;
-    final nowEst = nowUtc.add(Duration(hours: tzOffset));
-
-    final weekday = nowEst.weekday;
-    final totalMinutes = nowEst.hour * 60 + nowEst.minute;
-
-    if (weekday == DateTime.saturday || weekday == DateTime.sunday) {
-      _marketStatus = "WEEKEND CLOSED";
-      _statusColor = const Color(0xFFFF2A6D);
-    } else if (totalMinutes >= 570 && totalMinutes < 960) {
-      _marketStatus = "MARKET OPEN";
-      _statusColor = const Color(0xFF00FF88);
-    } else if (totalMinutes >= 240 && totalMinutes < 570) {
-      _marketStatus = "PRE-MARKET";
-      _statusColor = const Color(0xFFFFB703);
-    } else if (totalMinutes >= 960 && totalMinutes < 1200) {
-      _marketStatus = "AFTER-HOURS";
-      _statusColor = const Color(0xFFFFB703);
-    } else {
-      _marketStatus = "MARKET CLOSED";
-      _statusColor = const Color(0xFFFF2A6D);
     }
   }
 
@@ -104,8 +81,6 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
   }
 
   Future<void> _loadPreviewStats() async {
-    _computeMarketState();
-
     // 1. Check if quotes are already cached in sync service
     _applyLiveQuotes();
 
@@ -152,6 +127,12 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
 
   @override
   Widget build(BuildContext context) {
+    // Dynamically evaluate authentic US market trading session
+    final session = _quoteSync.computeMarketSession();
+    final Color statusColor = session.statusColor;
+    final String statusLabel = session.label.toUpperCase();
+    final String statusDesc = session.description;
+
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 14.0, vertical: 5.0),
       child: Material(
@@ -195,80 +176,87 @@ class _UsMarketPreviewCardState extends State<UsMarketPreviewCard> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Row(
-                      children: [
-                        Container(
-                          padding: const EdgeInsets.all(6),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF00E5FF).withOpacity(0.15),
-                            borderRadius: BorderRadius.circular(8),
+                    Expanded(
+                      child: Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.all(6),
+                            decoration: BoxDecoration(
+                              color: const Color(0xFF00E5FF).withOpacity(0.15),
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: const Icon(
+                              Icons.candlestick_chart_rounded,
+                              color: Color(0xFF00E5FF),
+                              size: 16,
+                            ),
                           ),
-                          child: const Icon(
-                            Icons.candlestick_chart_rounded,
-                            color: Color(0xFF00E5FF),
-                            size: 16,
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
-                                  "🇺🇸 US MARKET TERMINAL",
-                                  style: GoogleFonts.plusJakartaSans(
-                                    color: Colors.white,
-                                    fontSize: 11.5,
-                                    fontWeight: FontWeight.w900,
-                                    letterSpacing: 0.5,
-                                  ),
+                                Row(
+                                  children: [
+                                    Text(
+                                      "🇺🇸 US MARKET TERMINAL",
+                                      style: GoogleFonts.plusJakartaSans(
+                                        color: Colors.white,
+                                        fontSize: 11.5,
+                                        fontWeight: FontWeight.w900,
+                                        letterSpacing: 0.5,
+                                      ),
+                                    ),
+                                    const SizedBox(width: 6),
+                                    Container(
+                                      padding: const EdgeInsets.symmetric(
+                                          horizontal: 5, vertical: 1),
+                                      decoration: BoxDecoration(
+                                        color: statusColor.withOpacity(0.15),
+                                        borderRadius: BorderRadius.circular(4),
+                                        border: Border.all(
+                                            color: statusColor.withOpacity(0.4)),
+                                      ),
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          Container(
+                                            width: 5,
+                                            height: 5,
+                                            decoration: BoxDecoration(
+                                              color: statusColor,
+                                              shape: BoxShape.circle,
+                                            ),
+                                          ),
+                                          const SizedBox(width: 3),
+                                          Text(
+                                            statusLabel,
+                                            style: TextStyle(
+                                              color: statusColor,
+                                              fontSize: 7.5,
+                                              fontWeight: FontWeight.w900,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ],
                                 ),
-                                const SizedBox(width: 6),
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                      horizontal: 5, vertical: 1),
-                                  decoration: BoxDecoration(
-                                    color: _statusColor.withOpacity(0.15),
-                                    borderRadius: BorderRadius.circular(4),
-                                    border: Border.all(
-                                        color: _statusColor.withOpacity(0.4)),
-                                  ),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Container(
-                                        width: 5,
-                                        height: 5,
-                                        decoration: BoxDecoration(
-                                          color: _statusColor,
-                                          shape: BoxShape.circle,
-                                        ),
-                                      ),
-                                      const SizedBox(width: 3),
-                                      Text(
-                                        _marketStatus,
-                                        style: TextStyle(
-                                          color: _statusColor,
-                                          fontSize: 7.5,
-                                          fontWeight: FontWeight.w900,
-                                        ),
-                                      ),
-                                    ],
+                                const SizedBox(height: 1),
+                                Text(
+                                  statusDesc,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Color(0xFF8896AB),
+                                    fontSize: 8.5,
                                   ),
                                 ),
                               ],
                             ),
-                            const Text(
-                              "Real-time Screener • Top Gainers, Losers & Interactive OHLC Charts",
-                              style: TextStyle(
-                                color: Color(0xFF8896AB),
-                                fontSize: 8.5,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ],
+                          ),
+                        ],
+                      ),
                     ),
                     const Icon(
                       Icons.arrow_forward_ios_rounded,

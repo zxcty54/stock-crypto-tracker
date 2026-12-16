@@ -108,21 +108,7 @@ class _UsStockChartViewerState extends State<UsStockChartViewer> {
   final List<String> _intervals = const ['1m', '5m', '15m', '1h', '1D'];
 
   bool _isUsMarketOpen() {
-    final nowUtc = DateTime.now().toUtc();
-    final bool isDst = (nowUtc.month > 3 && nowUtc.month < 11) ||
-        (nowUtc.month == 3 && nowUtc.day >= 8) ||
-        (nowUtc.month == 11 && nowUtc.day < 7);
-    final int tzOffset = isDst ? -4 : -5;
-    final nowEst = nowUtc.add(Duration(hours: tzOffset));
-
-    final weekday = nowEst.weekday; // 1 = Mon, 7 = Sun
-    final totalMinutes = nowEst.hour * 60 + nowEst.minute;
-
-    if (weekday == DateTime.saturday || weekday == DateTime.sunday) {
-      return false;
-    }
-    // Pre-market (4:00 AM) to After-hours (8:00 PM) EST: 240 to 1200 minutes
-    return totalMinutes >= 240 && totalMinutes < 1200;
+    return UsQuoteSyncService().computeMarketSession().isTradingActive;
   }
 
   @override
