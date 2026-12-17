@@ -1,20 +1,20 @@
 {
-  "last_updated": "17-Dec-2026 02:21 IST",
+  "last_updated": "17-Dec-2026 14:22 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_443058",
+      "id": "rss_589860",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "From E20 to E100: India’s ethanol journey strengthens energy security, farmer prosperity and cleaner mobility",
-      "summary": "New Delhi: India’s Ethanol Blended Petrol (EBP) programme-anchored by the nationwide rollout of E20 (20% ethanol blended with 80% petrol) &#8211; has moved from an ambitious biofuel goal to a core pillar of national energy security, climate action, and rural income growth. By building domestic distillation capacity and aligning fuel standards with evolving vehicle technology, [&#8230;] Vivek Waghmode",
-      "published_at": "Wed, 16 Dec 2026 09:13:46",
+      "title": "EIA weekly data: US fuel ethanol production hits record 1.205 million barrels per day; exports rise 17%",
+      "summary": "U.S. fuel ethanol production reached a record high of 1.205 million barrels per day in the week ended December 11, 2026, rising 3% week-on-week and 6.5% year-on-year, according to data released by the U.S. Energy Information Administration (EIA) on December 16 and accessed by ChiniMandi. Production increased by 35,000 barrels per day, or 3%, from [&#8230;] Jose Kottanani",
+      "published_at": "Thu, 17 Dec 2026 05:44:14",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/from-e20-to-e100-indias-ethanol-journey-strengthens-energy-security-farmer-prosperity-and-cleaner-mobility/",
+      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-fuel-ethanol-production-hits-record-1-205-million-barrels-per-day-exports-rise-17/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_265854",
+      "id": "rss_841371",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ICT–SASMIRA technical workshop on sustainable textile processing in Bhiwandi",
-      "summary": "The workshop witnessed enthusiastic participation of about 50 industry professionals, providing an excellent platform for industry–academia interaction. The Department of Fibres and Textile Processing Technology, Institute of Chemical Technology (ICT), Mumbai, in collaboration with SASMIRA’s Centre of Excellence, organised a technical workshop on “Utility, Sustainability and Circularity in Textile Processing” on 15 D",
-      "published_at": "Wed, 16 Dec 2026 05:56:12",
+      "title": "CMAI joins forces with IWE and iiCARE Foundation to launch women’s apparel training and production hubs",
+      "summary": "Tripartite MoU to integrate skill development with employment, entrepreneurship and market-linked manufacturing opportunities for women. The Clothing Manufacturers Association of India (CMAI) has entered into a strategic partnership with the Institute for Women Empowerment (IWE) and iiCARE Foundation to establish, operate and strengthen Women’s Garment Training and Manufacturing Centres across India. The initiative s",
+      "published_at": "Wed, 16 Dec 2026 06:13:32",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/ict-sasmira-technical-workshop-on-sustainable-textile-processing-in-bhiwandi/",
+      "source_url": "https://indiantextilejournal.com/cmai-joins-forces-with-iwe-and-iicare-foundation-to-launch-womens-apparel-training-and-production-hubs/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_987046",
+      "id": "rss_817981",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_405356",
+      "id": "rss_612236",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
-      "summary": "Three grades for candles, coatings and inks open the next phase of Gulbrandsen’s global functional polymers expansion",
-      "published_at": "Wed, 16 Dec 2026 00:00:00",
+      "title": "hubergroup secures RecyClass approval for solvent-free lamination adhesives",
+      "summary": "The approved products are part of hubergroup's Gecko LA portfolio",
+      "published_at": "Thu, 17 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-33033",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/hubergroup-secures-recyclass-approval-for-solvent-free-lamination-adhesives-33041",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_142941",
+      "id": "rss_121344",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_839849",
+      "id": "rss_858983",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_700680",
+      "id": "rss_820467",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_122913",
+      "id": "rss_820248",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_122913",
+      "id": "rss_820248",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_405356",
+      "id": "rss_612236",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
-      "summary": "Three grades for candles, coatings and inks open the next phase of Gulbrandsen’s global functional polymers expansion",
-      "published_at": "Wed, 16 Dec 2026 00:00:00",
+      "title": "hubergroup secures RecyClass approval for solvent-free lamination adhesives",
+      "summary": "The approved products are part of hubergroup's Gecko LA portfolio",
+      "published_at": "Thu, 17 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-33033",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/hubergroup-secures-recyclass-approval-for-solvent-free-lamination-adhesives-33041",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_739222",
+      "id": "rss_287253",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_626582",
+      "id": "rss_099328",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Valmet to Implement Mill-Wide Optimisation at Södra Cell Mörrum in Sweden",
-      "summary": "Valmet will deliver its MWO solution to Södra Cell Mörrum in Sweden, integrating Production Planning and Quality Tracking applications to improve mill-wide coordination, optimise pulp production, monitor product quality and enhance resource efficiency. Dec 15, 2026 Valmet&#8217;s Mill-Wide Optimisation (MWO) solution will provide Södra Cell Mörrum with a comprehensive view...",
-      "published_at": "Wed, 16 Dec 2026 09:25:28",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/valmet-to-implement-mill-wide-optimisation/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_447882",
+      "id": "rss_007556",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_930798",
+      "id": "rss_697829",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_289777",
+      "id": "rss_673879",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
-      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
-      "published_at": "Wed, 16 Dec 2026 10:33:38",
+      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:23",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
+      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_289777",
+      "id": "rss_673879",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
-      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
-      "published_at": "Wed, 16 Dec 2026 10:33:38",
+      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:23",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
+      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_289777",
+      "id": "rss_673879",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
-      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
-      "published_at": "Wed, 16 Dec 2026 10:33:38",
+      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:23",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
+      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_289777",
+      "id": "rss_673879",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP",
-      "summary": "Responses to Pre-Application Conference Queries Raised in Round 3 of RFP admin Wed, 12/16/2026 - 16:03 Attachment File 16-12-2026a-wn.pdf (325.77 KB) Date Wed, 12/16/2026 - 12:00 - Tue, 12/16/2036 - 12:00 Is What's New On",
-      "published_at": "Wed, 16 Dec 2026 10:33:38",
+      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
+      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:23",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/responses-pre-application-conference-queries-raised-round-3-rfp",
+      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_113072",
+      "id": "rss_944535",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_429943",
+      "id": "rss_701522",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-EU Naval Cooperation Set to Get a Boost as Modi Heads to Brussels for ‘Mother of All Deals’",
-      "summary": "The proposed India-European Union Free Trade Agreement (FTA), widely described as the ‘Mother of All Deals’, is expected to be the centrepiece of Prime Minister Narendra Modi’s December 16 meeting with European Commission President Ursula von der Leyen and European Council President António Costa in Brussels. Besides the major trade negotiations, the two sides are [&#8230;] The post India-EU Naval Cooperation Set to ",
-      "published_at": "Wed, 16 Dec 2026 11:09:10",
+      "title": "IAF Airlifts Indigenous Zorawar Light Tank to Leh, Extending Reach on Northern Frontiers",
+      "summary": "The Indian Air Force (IAF) has demonstrated its strategic airlift capability by transporting the indigenous 25-tonne Light Tank Zorawar aboard a C-17 Globemaster III transport aircraft from Chandigarh to Leh, at an altitude of 10,628 feet. The operation marks an important step in validating the air mobility of India&#8217;s next-generation light tank, designed specifically for [&#8230;] The post IAF Airlifts Indigeno",
+      "published_at": "Wed, 16 Dec 2026 15:49:04",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/india-eu-naval-cooperation-set-to-get-a-boost-as-modi-heads-to-brussels-for-mother-of-all-deals/",
+      "source_url": "https://bharatshakti.in/iaf-airlifts-indigenous-zorawar-light-tank-to-leh-extending-reach-on-northern-frontiers/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_185273",
+      "id": "rss_071340",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_918159",
+      "id": "rss_563146",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
-      "summary": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers across South India. The port has recently operationalised a dedicated DPD examination facility within its premises to speed up the processing of import containers. T",
-      "published_at": "Wed, 16 Dec 2026 18:57:19",
+      "title": "India-EU FTA sets stage for wider trade and investment links",
+      "summary": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Council President Ant&oacute;nio Costa and European Commission President Ursula von der Leyen met in Brussels on 16 December 2026, where they reviewed progress on ",
+      "published_at": "Thu, 17 Dec 2026 12:54:09",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
+      "source_url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_918159",
+      "id": "rss_563146",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "VOC Port expands DPE and DPD facilities to speed up cargo clearance",
-      "summary": "V.O. Chidambaranar Port Authority (VOC Port) in Tuticorin has expanded its Direct Port Entry (DPE) and Direct Port Delivery (DPD) facilities to reduce logistics costs, speed up cargo clearance and improve trade competitiveness for exporters and importers across South India. The port has recently operationalised a dedicated DPD examination facility within its premises to speed up the processing of import containers. T",
-      "published_at": "Wed, 16 Dec 2026 18:57:19",
+      "title": "India-EU FTA sets stage for wider trade and investment links",
+      "summary": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Council President Ant&oacute;nio Costa and European Commission President Ursula von der Leyen met in Brussels on 16 December 2026, where they reviewed progress on ",
+      "published_at": "Thu, 17 Dec 2026 12:54:09",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/shipping/voc-port-expands-dpe-and-dpd-facilities-to-speed-up-cargo-clearance-12915829",
+      "source_url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_081687",
+      "id": "rss_835787",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_224655",
+      "id": "rss_636600",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_262611",
+      "id": "rss_630745",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans - NDTV",
-      "summary": "3-Lender Rule, Rs 2 Lakh Cap: How Microfinance Firms Curbed Bad Loans &nbsp;&nbsp; NDTV",
-      "published_at": "Tue, 21 Jul 2026 07:00:00",
+      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
+      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
+      "published_at": "Mon, 15 Jun 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTBZZnppM2FkVWJ1NFV1UlRQWmk2V2wwQ3JiMmFGeHNGVUFSSkdPZXJqVHFFZ1Q2YVE3VUNmTUFiRklDclIyY1pyTjdLSkZVV0RCa21SQUpHQTZhNlh5bk1YaU4wN3pPeUxMMGJrM2R2WGVNY016NkcwUE9nSWNWbmVoMlJBREdfRjVlRE5yWVFkSHFEc0dfQlF3ZnVrTEtobHpKcElKbmpEOWdjbzFSMDNROHVBUXhOa0NHdNIBxAFBVV95cUxNajZvT2Y5LXZqZ3N1aldZUERzUFdxa3ZXdWF0bWZtRWJtc0lwTEhZa0JIdEZYZXJwdlNpN1c4SVBiOVU1UWpzNEo5amU4dGZxUUZYYzJjTEo0UzNKMHgzWmpMRTlsRjdHMHZnbzU2ZUh4RjVZWVRpYXpBWUlTWXFqNWNfR2tiSmV1OUlPazFsR2tPQmVkSU1CZ0cwMWhQa0JITWFoTFN0VmtEcEJYMHZUQXlQN3p1Y0JabXpLRGF6azIwWDly?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_224655",
+      "id": "rss_636600",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_224655",
+      "id": "rss_636600",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_224655",
+      "id": "rss_636600",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_224655",
+      "id": "rss_636600",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_805008",
+      "id": "rss_807529",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News - Kotak Neo",
-      "summary": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News &nbsp;&nbsp; Kotak Neo",
-      "published_at": "Fri, 09 Oct 2026 07:00:00",
+      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
+      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
+      "published_at": "Mon, 02 Feb 2026 08:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdVc5VW9YYnh1enphWXNaNlR0MXUteUhmZmprNmx0Y0pqUC0zYzAydU1CVlVJdmoyT05wRkdEMzMtQVRpNC1qSmMyQngwQzE4NGdlclduWEpEbUNTNmdHUlRxd0Q?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_009913",
+      "id": "rss_842122",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_328239",
+      "id": "rss_773970",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Merck&#039;s experimental drug shows mixed results in bowel disease, arthritis trials",
-      "summary": "The drugmaker acquired tulisokibart through its $10.8 ⁠billion purchase of Prometheus Biosciences in 2023 to strengthen its presence in treatments ​for immune-related diseases.",
-      "published_at": "Wed, 16 Dec 2026 15:26:22",
+      "title": "Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy",
+      "summary": "Laurus Labs and Divi’s Laboratories are among the most notable winners, with their shares having surged more than 146% and 98% this year, respectively, on expectations for strong sales of a key protein-based ingredient used in anti-obesity and diabetes treatments.",
+      "published_at": "Thu, 17 Dec 2026 13:46:56",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/research-and-development/mercks-experimental-drug-shows-mixed-results-in-bowel-disease-arthritis-trials/136785374",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/indian-firms-make-sharp-gains-on-weight-loss-drug-frenzy/136814373",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_899662",
+      "id": "rss_372999",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Philips to partner with Tata Group arms to manufacture diagnostics imaging systems in India",
-      "summary": "The proposed collaboration will combine Philips’ medical imaging, AI and software expertise with Tata AutoComp’s engineering and manufacturing capabilities and Tata Elxsi’s medical technology design, R&amp;D and regulatory expertise.",
-      "published_at": "Tue, 15 Dec 2026 13:03:32",
+      "title": "Medtech industry seeks tariff exemption under India-US trade deal",
+      "summary": "The US had earlier proposed a 25 per cent additional tariff on Indian goods. Under the interim trade deal, this has been brought down to 17 per cent for eligible goods. However, the final list of products covered is yet to be announced.",
+      "published_at": "Wed, 16 Dec 2026 07:43:00",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/philips-to-partner-with-tata-group-arms-to-manufacture-diagnostics-imaging-systems-in-india/136750219",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/medtech-seeks-tariff-exemption-under-india-us-trade-deal/136775454",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_320617",
+      "id": "rss_066955",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
-      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
-      "published_at": "Tue, 15 Dec 2026 12:03:53",
+      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
+      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
+      "published_at": "Wed, 16 Dec 2026 09:15:10",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_320617",
+      "id": "rss_066955",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
-      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
-      "published_at": "Tue, 15 Dec 2026 12:03:53",
+      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
+      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
+      "published_at": "Wed, 16 Dec 2026 09:15:10",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_320617",
+      "id": "rss_066955",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features: Report",
-      "summary": "A beta version of the technologies, which allow Apple&#039;s smart watches to listen to conversations and generate bullet point summaries or a transcript of the prior 15 seconds, underperformed similar features offered by the likes of Otter and Amazon, Bloomberg said.",
-      "published_at": "Tue, 15 Dec 2026 12:03:53",
+      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
+      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
+      "published_at": "Wed, 16 Dec 2026 09:15:10",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-indefinitely-delays-launch-of-some-ai-powered-smartwatch-features-report/136748887",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_393413",
+      "id": "rss_186464",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_326893",
+      "id": "rss_706543",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_323037",
+      "id": "rss_199758",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Kindle’s India Retreat",
-      "summary": "Amazon will close its Kindle Store and end Kindle Unlimited and Prime Reading in India from February 27, 2027, while continuing device, app and purchased-book support. The retreat follows limited adoption, falling dedicated e-reader sales, delayed hardware availability and criticism that Amazon underinvested in regional content, affordable pricing and local relevance, leaving smartphone-first services better suited t",
-      "published_at": "Wed, 16 Dec 2026 07:11:15",
+      "title": "CX Diaries: How Practo is addressing patient drop-offs with AI-led engagement",
+      "summary": "Practo is leveraging AI to extend its role from connecting patients with doctors to supporting consumers throughout their healthcare journey. Jagnoor Singh, chief executive officer, Practo, shared how the company deployed AI across four stages of the patient journey, improved business conversions, reduced customer service costs and addressed the challenges of automated consumer engagement.",
+      "published_at": "Thu, 17 Dec 2026 08:28:16",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/kindles-india-retreat/136771086",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/cx-diaries-how-practo-is-addressing-patient-drop-offs-with-ai-led-engagement/136807597",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_860605",
+      "id": "rss_867252",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Bihar Governor orders weekly reports from universities on academic, exam calendar compliance",
-      "summary": "Bihar Governor Syed Ata Hasnain has directed state universities to submit weekly reports on academic and examination calendar compliance. He also called for timely grants, regular salary and pension payments, periodic affiliation reviews and digitisation of ancient manuscripts.",
-      "published_at": "Wed, 16 Dec 2026 21:17:10",
+      "title": "AI, drones, EVs and 3D printing: UP Board proposes new vocational courses for school students",
+      "summary": "UP Board has sought state government approval to introduce 11 vocational trades for students of Classes 9–12. The proposed courses cover AI, robotics, drones, electric vehicles and 3D printing, aiming to strengthen practical learning and industry-oriented skills.",
+      "published_at": "Thu, 17 Dec 2026 13:09:59",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/bihar-governor-orders-weekly-reports-from-universities-on-academic-exam-calendar-compliance/136796344",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/ai-drones-evs-and-3d-printing-up-board-proposes-new-vocational-courses-for-school-students/136813264",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
