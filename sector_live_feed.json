@@ -1,20 +1,20 @@
 {
-  "last_updated": "17-Dec-2026 14:22 IST",
+  "last_updated": "17-Dec-2026 23:14 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_589860",
+      "id": "rss_855859",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "EIA weekly data: US fuel ethanol production hits record 1.205 million barrels per day; exports rise 17%",
-      "summary": "U.S. fuel ethanol production reached a record high of 1.205 million barrels per day in the week ended December 11, 2026, rising 3% week-on-week and 6.5% year-on-year, according to data released by the U.S. Energy Information Administration (EIA) on December 16 and accessed by ChiniMandi. Production increased by 35,000 barrels per day, or 3%, from [&#8230;] Jose Kottanani",
-      "published_at": "Thu, 17 Dec 2026 05:44:14",
+      "title": "GEMA seeks one-year transitional measures to secure feedstock and support E20 programme",
+      "summary": "The Grain Ethanol Manufacturers Association (GEMA) has asked the Centre for one-year transitional policy measures to ensure feedstock availability and support the smooth implementation of the E20 blending programme, in a letter dated December 17, 2026. Its proposals include reserving Resultant Broken Rice (RBR) for ethanol makers, suspending broken rice exports and allowing duty free [&#8230;] Vivek Waghmode",
+      "published_at": "Thu, 17 Dec 2026 07:26:17",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-fuel-ethanol-production-hits-record-1-205-million-barrels-per-day-exports-rise-17/",
+      "source_url": "https://www.chinimandi.com/gema-seeks-one-year-transitional-measures-to-secure-feedstock-and-support-e20-programme/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_841371",
+      "id": "rss_037995",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_817981",
+      "id": "rss_986086",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_612236",
+      "id": "rss_739905",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_121344",
+      "id": "rss_865478",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_858983",
+      "id": "rss_809044",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_820467",
+      "id": "rss_136776",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_820248",
+      "id": "rss_587799",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_820248",
+      "id": "rss_587799",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_612236",
+      "id": "rss_739905",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_287253",
+      "id": "rss_722223",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_099328",
+      "id": "rss_048571",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_007556",
+      "id": "rss_493000",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_697829",
+      "id": "rss_274252",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_984682",
+      "id": "rss_624345",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ESP32 Board Combines Local Voice Control And Room Automation",
-      "summary": "The ESP32-based Project-HORUS combines local voice processing, presence detection and wireless device control for Home Assistant. Project-HORUS is an ESP32-S3-based board designed to combine local voice control and room automation through Home Assistant. Developed by Lemaro2211, the system integrates an XMOS XU316 audio processor, dual microphones, millimetre-wave radar, environmental sensing and infrared controls on",
-      "published_at": "Tue, 15 Dec 2026 12:08:38",
+      "title": "Liquid Gallium And Sunlight Recover Gold From Old Electronics",
+      "summary": "The gold recovery process developed by University of Sydney engineers uses liquid gallium to extract precious metals from discarded electronics, followed by a light-driven separation stage. Engineers at the University of Sydney have developed a method to recover gold and other precious metals from electronic waste using liquid gallium and a light-driven separation process. Called [&#8230;]",
+      "published_at": "Thu, 17 Dec 2026 10:47:43",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/esp32-board-combines-local-voice-control-and-room-automation",
+      "source_url": "https://www.electronicsforu.com/news/liquid-gallium-and-sunlight-recover-gold-from-old-electronics",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_673879",
+      "id": "rss_373312",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
-      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
-      "published_at": "Thu, 17 Dec 2026 06:28:23",
+      "title": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL",
+      "summary": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL admin Thu, 12/17/2026 - 11:58 Attachment File Pib161226.pdf (221.63 KB) Date Wed, 12/16/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:55",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
+      "source_url": "http://coal.gov.in/press-release/high-level-meeting-pmo-reviews-rescue-and-relief-operations-chinakuri-no-3-mine-ecl",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_673879",
+      "id": "rss_373312",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
-      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
-      "published_at": "Thu, 17 Dec 2026 06:28:23",
+      "title": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL",
+      "summary": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL admin Thu, 12/17/2026 - 11:58 Attachment File Pib161226.pdf (221.63 KB) Date Wed, 12/16/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:55",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
+      "source_url": "http://coal.gov.in/press-release/high-level-meeting-pmo-reviews-rescue-and-relief-operations-chinakuri-no-3-mine-ecl",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_673879",
+      "id": "rss_373312",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
-      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
-      "published_at": "Thu, 17 Dec 2026 06:28:23",
+      "title": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL",
+      "summary": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL admin Thu, 12/17/2026 - 11:58 Attachment File Pib161226.pdf (221.63 KB) Date Wed, 12/16/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:55",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
+      "source_url": "http://coal.gov.in/press-release/high-level-meeting-pmo-reviews-rescue-and-relief-operations-chinakuri-no-3-mine-ecl",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_673879",
+      "id": "rss_373312",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal",
-      "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal admin Thu, 12/17/2026 - 11:58 Attachment File Pib141226.pdf (250.09 KB) Date Mon, 12/14/2026 - 12:00 Is What's New Is What's New",
-      "published_at": "Thu, 17 Dec 2026 06:28:23",
+      "title": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL",
+      "summary": "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL admin Thu, 12/17/2026 - 11:58 Attachment File Pib161226.pdf (221.63 KB) Date Wed, 12/16/2026 - 12:00 Is What's New Is What's New",
+      "published_at": "Thu, 17 Dec 2026 06:28:55",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/press-release/update-explosion-chinakuri-no-3-colliery-west-bengal",
+      "source_url": "http://coal.gov.in/press-release/high-level-meeting-pmo-reviews-rescue-and-relief-operations-chinakuri-no-3-mine-ecl",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_944535",
+      "id": "rss_969363",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_131458",
+      "id": "rss_027099",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "NHSRCL appoints Shri Uday Prasad Singh as Director (Works)",
-      "summary": "The National High Speed Rail Corporation Limited (NHSRCL) has appointed Shri Uday Prasad Singh as Director (Works). He&#8230; The post NHSRCL appoints Shri Uday Prasad Singh as Director (Works) appeared first on Rail Analysis India .",
-      "published_at": "Wed, 16 Dec 2026 06:04:46",
+      "title": "Shri Rajiv Kumar assumes charge as Wholetime Director of Jindal Steel Limited",
+      "summary": "Shri Rajiv Kumar, formerly serving as Chief Operating Officer of Jindal Steel Limited, assumed charge as Additional Director&#8230; The post Shri Rajiv Kumar assumes charge as Wholetime Director of Jindal Steel Limited appeared first on Rail Analysis India .",
+      "published_at": "Thu, 17 Dec 2026 07:44:09",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/appointment/nhsrcl-appoints-shri-uday-prasad-singh-as-director-works/",
+      "source_url": "https://railanalysis.in/appointment/shri-rajiv-kumar-assumes-charge-as-wholetime-director-of-jindal-steel-limited/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_701522",
+      "id": "rss_675706",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IAF Airlifts Indigenous Zorawar Light Tank to Leh, Extending Reach on Northern Frontiers",
-      "summary": "The Indian Air Force (IAF) has demonstrated its strategic airlift capability by transporting the indigenous 25-tonne Light Tank Zorawar aboard a C-17 Globemaster III transport aircraft from Chandigarh to Leh, at an altitude of 10,628 feet. The operation marks an important step in validating the air mobility of India&#8217;s next-generation light tank, designed specifically for [&#8230;] The post IAF Airlifts Indigeno",
-      "published_at": "Wed, 16 Dec 2026 15:49:04",
+      "title": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel Samudra Prachet",
+      "summary": "The Indian Coast Guard (ICG) on Wednesday inducted Samudra Prachet, its second indigenously designed and built Pollution Control Vessel (PCV), at Goa Shipyard Limited (GSL), marking the completion of the two-vessel project and a significant boost to India&#8217;s capabilities in combating marine pollution. The 114.5-metre-long vessel, designated Yard 1268, was formally handed over to the [&#8230;] The post Indian Coa",
+      "published_at": "Thu, 17 Dec 2026 14:57:48",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/iaf-airlifts-indigenous-zorawar-light-tank-to-leh-extending-reach-on-northern-frontiers/",
+      "source_url": "https://bharatshakti.in/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_071340",
+      "id": "rss_026622",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_563146",
+      "id": "rss_487281",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-EU FTA sets stage for wider trade and investment links",
-      "summary": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Council President Ant&oacute;nio Costa and European Commission President Ursula von der Leyen met in Brussels on 16 December 2026, where they reviewed progress on ",
-      "published_at": "Thu, 17 Dec 2026 12:54:09",
+      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
+      "summary": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. Planet Material Labs is a deep tech startup founded by former ISRO engineers. It wants to make composites cheap and fast enough to replace steel in mass-market ",
+      "published_at": "Thu, 17 Dec 2026 15:58:29",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
+      "source_url": "https://www.itln.in/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918425",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_563146",
+      "id": "rss_487281",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-EU FTA sets stage for wider trade and investment links",
-      "summary": "India and the European Union have welcomed the signing of their Free Trade Agreement (FTA), alongside new initiatives to strengthen customs cooperation, maritime security, industrial investment and trade connectivity. Prime Minister Narendra Modi, European Council President Ant&oacute;nio Costa and European Commission President Ursula von der Leyen met in Brussels on 16 December 2026, where they reviewed progress on ",
-      "published_at": "Thu, 17 Dec 2026 12:54:09",
+      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
+      "summary": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. Planet Material Labs is a deep tech startup founded by former ISRO engineers. It wants to make composites cheap and fast enough to replace steel in mass-market ",
+      "published_at": "Thu, 17 Dec 2026 15:58:29",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/trade/india-eu-fta-sets-stage-for-wider-trade-and-investment-links-12917672",
+      "source_url": "https://www.itln.in/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918425",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_835787",
+      "id": "rss_131012",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IndiGo, Air India and Akasa get additional SpiceJet slots on Dubai route",
-      "summary": "India reassigned SpiceJet’s unused Dubai flight rights to IndiGo, Air India and Akasa, expanding capacity. IndiGo received 6,500 seats weekly, the Air India group more than 2,000, and Akasa 5,500.",
-      "published_at": "Wed, 16 Dec 2026 08:11:02",
+      "title": "Noida International Airport appoints Sanjay Khanna as CEO",
+      "summary": "Sanjay will take charge as CEO from April 1, 2027, succeeding Nitu Samra, who will continue as Chief Financial Officer.",
+      "published_at": "Thu, 17 Dec 2026 17:03:37",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-air-india-and-akasa-get-additional-spicejet-slots-on-dubai-route/136775894",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/noida-international-airport-appoints-sanjay-khanna-as-ceo/136819668",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_636600",
+      "id": "rss_445656",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
-      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "published_at": "16 Dec, 2026 +0530",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "summary": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "published_at": "17 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_630745",
+      "id": "rss_808449",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_636600",
+      "id": "rss_445656",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
-      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "published_at": "16 Dec, 2026 +0530",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "summary": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "published_at": "17 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_636600",
+      "id": "rss_445656",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
-      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "published_at": "16 Dec, 2026 +0530",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "summary": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "published_at": "17 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_636600",
+      "id": "rss_445656",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
-      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "published_at": "16 Dec, 2026 +0530",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "summary": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "published_at": "17 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_636600",
+      "id": "rss_445656",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI",
-      "summary": "Release Order dated December 16, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited (AAGCI9545K) in the matter of Investowryght Research Analytics Private Limited",
-      "published_at": "16 Dec, 2026 +0530",
+      "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "summary": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+      "published_at": "17 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_807529",
+      "id": "rss_776307",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
-      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
-      "published_at": "Mon, 02 Feb 2026 08:00:00",
+      "title": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News - Kotak Neo",
+      "summary": "IT Stocks Rally: TCS Share Price Leads Gains As Infosys, Wipro And HCLTech Rise On AI And Visa News &nbsp;&nbsp; Kotak Neo",
+      "published_at": "Fri, 09 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdVc5VW9YYnh1enphWXNaNlR0MXUteUhmZmprNmx0Y0pqUC0zYzAydU1CVlVJdmoyT05wRkdEMzMtQVRpNC1qSmMyQngwQzE4NGdlclduWEpEbUNTNmdHUlRxd0Q?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_842122",
+      "id": "rss_631846",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Junagadh (Gujarat) by Rajkot Saher Jilla Grahak Suraksha Mandal",
-      "summary": "Consumer Awareness Program at Junagadh (Gujarat) by Rajkot Saher Jilla Grahak Suraksha Mandal nitinkumar Wed, 12/16/2026 - 17:45 Date Mon, 12/28/2026 - 12:00 District Junagadh Division Consumer Affairs Date &amp; Time Mon, 12/28/2026 - 09:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Smt. Ramaben R. Mavani Contact person Email ramjibhaimavani@gmail.com Event Category COP By TRAI Venu",
-      "published_at": "Wed, 16 Dec 2026 12:15:03",
+      "title": "Performance against various QoS Parameters of Access Service (Wireless) for the Month of November 2026",
+      "summary": "Performance against various QoS Parameters of Access Service (Wireless) for the Month of November 2026 nitinkumar Thu, 12/17/2026 - 15:45 File Download (827.43 KB) QoS Quarter November Qos Report Type PMR Reports Report Type Access (Wireless) Date of Release Thu, 12/17/2026 - 12:00 Months November Year 2026",
+      "published_at": "Thu, 17 Dec 2026 10:15:17",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-junagadh-gujarat-rajkot-saher-jilla-grahak-suraksha",
+      "source_url": "http://www.trai.gov.in/node/19119",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_773970",
+      "id": "rss_167596",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian Firms Make Sharp Gains on Weight-Loss-Drug Frenzy",
-      "summary": "Laurus Labs and Divi’s Laboratories are among the most notable winners, with their shares having surged more than 146% and 98% this year, respectively, on expectations for strong sales of a key protein-based ingredient used in anti-obesity and diabetes treatments.",
-      "published_at": "Thu, 17 Dec 2026 13:46:56",
+      "title": "Harmony Biosciences to pay up to $1.14 bn for epilepsy drugmaker Neurelis",
+      "summary": "Harmony Biosciences said on Wednesday it will buy privately held Neurelis in a deal worth up to $1.14 billion, adding a second marketed drug to its portfolio as it expands beyond",
+      "published_at": "Thu, 17 Dec 2026 17:34:47",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/indian-firms-make-sharp-gains-on-weight-loss-drug-frenzy/136814373",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/harmony-biosciences-to-pay-up-to-1-14-bn-for-epilepsy-drugmaker-neurelis/136820524",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_372999",
+      "id": "rss_808171",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Medtech industry seeks tariff exemption under India-US trade deal",
-      "summary": "The US had earlier proposed a 25 per cent additional tariff on Indian goods. Under the interim trade deal, this has been brought down to 17 per cent for eligible goods. However, the final list of products covered is yet to be announced.",
-      "published_at": "Wed, 16 Dec 2026 07:43:00",
+      "title": "Healthium secures US patent for orthopaedic sports medicine implant",
+      "summary": "T-Button addresses the limited availability of adjustable-loop fixation options designed specifically for the tibial side of fixation, the medical devices company explained.",
+      "published_at": "Thu, 17 Dec 2026 12:52:14",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/medtech-seeks-tariff-exemption-under-india-us-trade-deal/136775454",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthium-secures-us-patent-for-orthopaedic-sports-medicine-implant/136813111",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_066955",
+      "id": "rss_822702",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_066955",
+      "id": "rss_822702",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_066955",
+      "id": "rss_822702",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_186464",
+      "id": "rss_639521",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_706543",
+      "id": "rss_156868",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_199758",
+      "id": "rss_999466",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_375500",
+      "id": "rss_528408",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_867252",
+      "id": "rss_570980",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AI, drones, EVs and 3D printing: UP Board proposes new vocational courses for school students",
-      "summary": "UP Board has sought state government approval to introduce 11 vocational trades for students of Classes 9–12. The proposed courses cover AI, robotics, drones, electric vehicles and 3D printing, aiming to strengthen practical learning and industry-oriented skills.",
-      "published_at": "Thu, 17 Dec 2026 13:09:59",
+      "title": "BSEB offers free JEE, NEET residential coaching in Patna with hostel, meals and scholarship",
+      "summary": "The Bihar School Examination Board is offering free residential coaching in Patna for JEE and NEET aspirants. Selected students will receive tuition, accommodation, meals, monthly scholarships, study materials and regular assessments to support their entrance examination preparation.",
+      "published_at": "Thu, 17 Dec 2026 21:27:58",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/ai-drones-evs-and-3d-printing-up-board-proposes-new-vocational-courses-for-school-students/136813264",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/bseb-offers-free-jee-neet-residential-coaching-in-patna-with-hostel-meals-and-scholarship/136827223",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
