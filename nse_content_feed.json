@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-17 01:31:04 IST",
-  "worthy_count": 4,
-  "skipped_count": 0,
+  "generated_at": "2026-12-17 14:12:51 IST",
+  "worthy_count": 7,
+  "skipped_count": 2,
   "content_feed": [
+    {
+      "hash": "2ba8ee639b8c",
+      "symbol": "DEEDEV",
+      "company_name": "DEE Development Engineers Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "CAPEX",
+      "broadcast_date": "17-Dec-2026 11:43:23",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/DDEL_17122026114145_NSEBSE_MOU_Signed.pdf",
+      "headline": "DEE Development Engineers signs MoU with Gujarat Government for Rs. 200 Crore project",
+      "content_worthy": true,
+      "worthiness_reason": "Material capex and MoU signed for establishing a new fabrication project with specific financial investment.",
+      "telegram_post": "🏭 <b>#CAPEX</b> | <b>DEE Development Engineers Limited (NSE: DEEDEV)</b>\n\n<b>DEE Development Engineers signs MoU with Gujarat Government for Rs. 200 Crore project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Government of Gujarat\n- <b>Proposed Investment:</b> INR 200 Crores\n- <b>Project:</b> Heavy & Specialized Spool Fabrication Services\n- <b>Location:</b> Lakhapar, Anjar, Kachchh, Gujarat\n- <b>Employment Generation:</b> 250 persons\n- <b>Year of Commencement:</b> 2027\n\n📌 <b>What happened:</b>\n↳ The company entered into an MoU with the Government of Gujarat to establish a Heavy & Specialized Spool Fabrication Services project with a proposed investment of INR 200 Crores.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/DDEL_17122026114145_NSEBSE_MOU_Signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-17 14:12:51 IST"
+    },
+    {
+      "hash": "70f23a6f1a26",
+      "symbol": "MGEL",
+      "company_name": "Mangalam Global Enterprise Limited",
+      "category": "ORDER",
+      "event_type": "ACQUISITION",
+      "broadcast_date": "17-Dec-2026 12:57:32",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/MGEL_17122026125640_Press_Release_MGEL_Signs_LOI_to_Acquire_Healthy_Roots_Signed.pdf",
+      "headline": "Mangalam Global Enterprise Signs LOI to Acquire Organic Food Brand 'Healthy Roots'",
+      "content_worthy": true,
+      "worthiness_reason": "Signing of a Letter of Intent to acquire a third-party brand and business assets constitutes a material corporate acquisition.",
+      "telegram_post": "🤝 <b>#ACQUISITION</b> | <b>Mangalam Global Enterprise Limited (NSE: MGEL)</b>\n\n<b>Mangalam Global Enterprise Signs LOI to Acquire Organic Food Brand 'Healthy Roots'</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Target Brand:</b> Healthy Roots\n- <b>Sellers:</b> Hindprakash Organic Private Limited and Mr. Sanjay Prakash Mangal\n- <b>LOI Date:</b> December 15, 2026\n- <b>Scope of Acquisition:</b> Brand, trademarks, proprietary recipes, manufacturing assets, inventory, and distribution network\n\n📌 <b>What happened:</b>\n↳ Mangalam Global Enterprise has signed a Letter of Intent to acquire the organic and natural food brand Healthy Roots to expand its consumer portfolio alongside its existing wellness brand, NEAT Everyday.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MGEL_17122026125640_Press_Release_MGEL_Signs_LOI_to_Acquire_Healthy_Roots_Signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-17 14:12:28 IST"
+    },
+    {
+      "hash": "ca76f680cd94",
+      "symbol": "WANBURY",
+      "company_name": "Wanbury Limited",
+      "category": "NEW_BUSINESS",
+      "event_type": "NEW_PRODUCT",
+      "broadcast_date": "17-Dec-2026 14:05:32",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/WANBURY_17122026140507_Wanbury_Press_Release_17122026_Signed.pdf",
+      "headline": "Wanbury launches Buddhiwan Syrup, entering children brain health nutraceutical segment",
+      "content_worthy": true,
+      "worthiness_reason": "Major new product launch marking entry into a new nutraceutical segment.",
+      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>Wanbury Limited (NSE: WANBURY)</b>\n\n<b>Wanbury enters children brain health nutraceutical segment with Buddhiwan Syrup launch</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product:</b> Buddhiwan Syrup\n- <b>Segment:</b> Children's brain health & development nutraceuticals\n- <b>Distribution:</b> Healthcare professionals, paediatricians, and general physicians\n- <b>Future Plans:</b> Progressive portfolio expansion including drops and adult supplements\n\n📌 <b>What happened:</b>\n↳ Wanbury Limited has announced the launch of Buddhiwan Syrup, marking its official entry into the children's brain health development nutraceutical segment.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/WANBURY_17122026140507_Wanbury_Press_Release_17122026_Signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-17 14:12:02 IST"
+    },
     {
       "hash": "b2f59ba8a45b",
       "symbol": "SUKHJITS",
@@ -60,5 +102,34 @@
       "analyzed_at": "2026-12-17 01:29:56 IST"
     }
   ],
-  "skipped_archive": []
+  "skipped_archive": [
+    {
+      "hash": "629eb1c9d6b1",
+      "symbol": "V2RETAIL",
+      "company_name": "V2 Retail Limited",
+      "category": "ACQUISITION",
+      "event_type": "OTHER",
+      "broadcast_date": "17-Dec-2026 11:48:28",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/team_sandeshc_17122026114548_Disclosure.pdf",
+      "headline": "Disclosure under SEBI Takeover Regulations",
+      "content_worthy": false,
+      "worthiness_reason": "Promoter inter-se transfer of shares by way of gift under SEBI SAST Regulation 10(1)(a). Mandatory rejection.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-17 14:12:28 IST"
+    },
+    {
+      "hash": "06ed6ba87bf9",
+      "symbol": "ACEVECTOR",
+      "company_name": "AceVector Limited",
+      "category": "RESULT",
+      "event_type": "OTHER",
+      "broadcast_date": "17-Dec-2026 13:18:21",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SNAPDEAL_17122026131341_Outcome_of_Board_Meeting.pdf",
+      "headline": "General Updates",
+      "content_worthy": false,
+      "worthiness_reason": "Financial results filing lacks explicit numeric values for Revenue and PAT in the summary details.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-17 14:12:02 IST"
+    }
+  ]
 }
