@@ -2,14 +2,14 @@
   {
     "id": "supreet-chemicals",
     "company_name": "Supreet Chemicals",
-    "symbol": "",
+    "symbol": "SUPREET",
     "issue_type": "Mainboard",
     "exchange": "NSE & BSE",
     "open_date": "2026-12-22",
     "close_date": "2026-12-24",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹0",
+    "price_band": "Rs.134 to Rs.142",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -20,7 +20,34 @@
     "est_listing_price": "",
     "kostak": "",
     "sub2sauda": "",
-    "subscription": {},
+    "subscription": {
+      "shares_offered": "0",
+      "source": "NSE India Official Bidding Feed",
+      "demand_graph": {
+        "total_issue_size": "29850746",
+        "total_bids": null,
+        "cut_off_bids": null,
+        "no_of_times": null,
+        "price_levels": [
+          {
+            "price": ">= No. of Bids",
+            "shares": null
+          },
+          {
+            "price": ">= NSE Confirmed Bid Quantity",
+            "shares": null
+          },
+          {
+            "price": ">= Cumulative Confirmed Bid Quantity",
+            "shares": null
+          }
+        ],
+        "source": "NSE India Official Demand Graph (issue-information)"
+      },
+      "total": "0.00x",
+      "total_bids": "0",
+      "updated_at": "Updated as on null"
+    },
     "registrar": {
       "name": "",
       "url": ""
@@ -47,7 +74,28 @@
     "telegraph_url": "https://telegra.ph/Supreet-Chemicals-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-16",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-28",
-    "last_updated": "2026-12-17T04:04:16.988753+05:30"
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
+    "demand_graph": {
+      "total_issue_size": "29850746",
+      "total_bids": null,
+      "cut_off_bids": null,
+      "no_of_times": null,
+      "price_levels": [
+        {
+          "price": ">= No. of Bids",
+          "shares": null
+        },
+        {
+          "price": ">= NSE Confirmed Bid Quantity",
+          "shares": null
+        },
+        {
+          "price": ">= Cumulative Confirmed Bid Quantity",
+          "shares": null
+        }
+      ],
+      "source": "NSE India Official Demand Graph (issue-information)"
+    }
   },
   {
     "id": "sagar-defence-engineering",
@@ -219,11 +267,11 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "28645845",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "0",
-        "total_bids": null,
+        "total_bids": "658582",
         "cut_off_bids": null,
         "no_of_times": null,
         "price_levels": [
@@ -242,9 +290,10 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "0.02x",
+      "total_bids": "653123",
+      "updated_at": "Updated as on 18th December 2026 at 12:15 hrs",
+      "retail_bids": "650651"
     },
     "registrar": {
       "name": "",
@@ -263,19 +312,20 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 0,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/NDR-InvIT-Trust-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30",
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
     "demand_graph": {
       "total_issue_size": "0",
-      "total_bids": null,
+      "total_bids": "658582",
       "cut_off_bids": null,
       "no_of_times": null,
       "price_levels": [
@@ -317,13 +367,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "15039062",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "15039062",
-        "total_bids": null,
+        "total_bids": "20871594",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "1.39x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -340,9 +390,18 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "2.21x",
+      "total_bids": "33306741",
+      "updated_at": "Updated as on 18-Dec-2026 14:51:00",
+      "qib": "0.01x",
+      "qib_bids": "28161",
+      "qib_offered": "4296875",
+      "nii": "7.39x",
+      "nii_bids": "7940835",
+      "nii_offered": "1074218",
+      "retail_bids": "17766162",
+      "retail": "2.36x",
+      "retail_offered": "7519531"
     },
     "registrar": {
       "name": "",
@@ -361,21 +420,22 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": 0,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Anjali-Labtech-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-24",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30",
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
     "demand_graph": {
       "total_issue_size": "15039062",
-      "total_bids": null,
+      "total_bids": "20871594",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "1.39x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -419,9 +479,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "13405980",
-        "total_bids": "3350070",
+        "total_bids": "14575950",
         "cut_off_bids": null,
-        "no_of_times": "0.25x",
+        "no_of_times": "1.09x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -438,17 +498,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.43x",
-      "total_bids": "5752710",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
-      "qib": "0.17x",
-      "qib_bids": "666810",
+      "total": "1.33x",
+      "total_bids": "17799930",
+      "updated_at": "Updated as on 18-Dec-2026 14:51:00",
+      "qib": "2.76x",
+      "qib_bids": "10566810",
       "qib_offered": "3830280",
-      "nii": "0.20x",
-      "nii_bids": "187110",
+      "nii": "0.49x",
+      "nii_bids": "470610",
       "nii_offered": "957570",
-      "retail_bids": "1314810",
-      "retail": "0.20x",
+      "retail_bids": "2631960",
+      "retail": "0.39x",
       "retail_offered": "6702990"
     },
     "registrar": {
@@ -478,12 +538,12 @@
     "telegraph_url": "https://telegra.ph/Ujin-Pharma-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-12",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30",
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
     "demand_graph": {
       "total_issue_size": "13405980",
-      "total_bids": "3350070",
+      "total_bids": "14575950",
       "cut_off_bids": null,
-      "no_of_times": "0.25x",
+      "no_of_times": "1.09x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -527,9 +587,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "11154928",
-        "total_bids": "442310",
+        "total_bids": "697180",
         "cut_off_bids": null,
-        "no_of_times": "0.04x",
+        "no_of_times": "0.06x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -546,17 +606,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.05x",
-      "total_bids": "591195",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
+      "total": "0.09x",
+      "total_bids": "953260",
+      "updated_at": "Updated as on 18-Dec-2026 14:51:00",
       "qib": "0.00x",
       "qib_bids": "0",
       "qib_offered": "3118641",
-      "nii": "0.02x",
-      "nii_bids": "12265",
+      "nii": "0.03x",
+      "nii_bids": "22550",
       "nii_offered": "803628",
-      "retail_bids": "228250",
-      "retail": "0.04x",
+      "retail_bids": "380325",
+      "retail": "0.07x",
       "retail_offered": "5625401"
     },
     "registrar": {
@@ -586,12 +646,12 @@
     "telegraph_url": "https://telegra.ph/Hotel-Polo-Towers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30",
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
     "demand_graph": {
       "total_issue_size": "11154928",
-      "total_bids": "442310",
+      "total_bids": "697180",
       "cut_off_bids": null,
-      "no_of_times": "0.04x",
+      "no_of_times": "0.06x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -635,9 +695,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "60493222",
-        "total_bids": "33849725",
+        "total_bids": "81624095",
         "cut_off_bids": null,
-        "no_of_times": "0.56x",
+        "no_of_times": "1.35x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -654,17 +714,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.80x",
-      "total_bids": "48560575",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
-      "qib": "0.22x",
-      "qib_bids": "3844925",
+      "total": "1.92x",
+      "total_bids": "116351655",
+      "updated_at": "Updated as on 18-Dec-2026 14:51:00",
+      "qib": "0.28x",
+      "qib_bids": "4846065",
       "qib_offered": "17283777",
-      "nii": "1.90x",
-      "nii_bids": "8224510",
+      "nii": "5.00x",
+      "nii_bids": "21601020",
       "nii_offered": "4320944",
-      "retail_bids": "25815160",
-      "retail": "0.85x",
+      "retail_bids": "56918575",
+      "retail": "1.88x",
       "retail_offered": "30246611"
     },
     "registrar": {
@@ -695,9 +755,9 @@
     "last_posted_gmp": "",
     "demand_graph": {
       "total_issue_size": "60493222",
-      "total_bids": "33849725",
+      "total_bids": "81624095",
       "cut_off_bids": null,
-      "no_of_times": "0.56x",
+      "no_of_times": "1.35x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -715,7 +775,7 @@
       "source": "NSE India Official Demand Graph (issue-information)"
     },
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30"
+    "last_updated": "2026-12-18T14:52:01.210110+05:30"
   },
   {
     "id": "appl-containers",
@@ -743,9 +803,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "2621500",
-        "total_bids": "3072060",
+        "total_bids": "3607614",
         "cut_off_bids": null,
-        "no_of_times": "1.17x",
+        "no_of_times": "1.38x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -762,17 +822,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "3.26x",
-      "total_bids": "8536644",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
+      "total": "3.62x",
+      "total_bids": "9497106",
+      "updated_at": "Updated as on 18-Dec-2026 14:51:00",
       "qib": "10.71x",
-      "qib_bids": "8018406",
+      "qib_bids": "8018658",
       "qib_offered": "749000",
-      "nii": "0.29x",
-      "nii_bids": "54936",
+      "nii": "0.83x",
+      "nii_bids": "154800",
       "nii_offered": "187250",
-      "retail_bids": "399672",
-      "retail": "0.30x",
+      "retail_bids": "1179324",
+      "retail": "0.90x",
       "retail_offered": "1310750"
     },
     "registrar": {
@@ -802,12 +862,12 @@
     "telegraph_url": "https://telegra.ph/Appl-Containers-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-23",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30",
+    "last_updated": "2026-12-18T14:52:01.210110+05:30",
     "demand_graph": {
       "total_issue_size": "2621500",
-      "total_bids": "3072060",
+      "total_bids": "3607614",
       "cut_off_bids": null,
-      "no_of_times": "1.17x",
+      "no_of_times": "1.38x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -853,9 +913,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "142828578",
-        "total_bids": "26313552",
+        "total_bids": "69807440",
         "cut_off_bids": null,
-        "no_of_times": "0.18x",
+        "no_of_times": "0.49x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -872,20 +932,20 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.47x",
-      "total_bids": "67075064",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
-      "qib": "1.08x",
-      "qib_bids": "43616560",
+      "total": "1.46x",
+      "total_bids": "208437408",
+      "updated_at": "Updated as on 18-Dec-2026 14:45:00",
+      "qib": "3.55x",
+      "qib_bids": "143388200",
       "qib_offered": "40440384",
-      "nii": "0.24x",
-      "nii_bids": "2460512",
+      "nii": "1.05x",
+      "nii_bids": "10618336",
       "nii_offered": "10110096",
-      "retail_bids": "17940168",
-      "retail": "0.25x",
+      "retail_bids": "37075504",
+      "retail": "0.52x",
       "retail_offered": "70770672",
-      "employee": "0.68x",
-      "employee_bids": "872304",
+      "employee": "1.12x",
+      "employee_bids": "1443912",
       "employee_offered": "1287234"
     },
     "registrar": {
@@ -916,9 +976,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "142828578",
-      "total_bids": "26313552",
+      "total_bids": "69807440",
       "cut_off_bids": null,
-      "no_of_times": "0.18x",
+      "no_of_times": "0.49x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -939,12 +999,13 @@
     "created_at": "2026-12-15T00:25:46.490461+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
-      "IPO_OPENS_TODAY"
+      "IPO_OPENS_TODAY",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Svatantra-Microfin-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-21",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30"
+    "last_updated": "2026-12-18T14:52:01.210110+05:30"
   },
   {
     "id": "sillverton-industries",
@@ -974,9 +1035,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "42367648",
-        "total_bids": "73573344",
+        "total_bids": "156765648",
         "cut_off_bids": null,
-        "no_of_times": "1.74x",
+        "no_of_times": "3.70x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -993,17 +1054,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "2.21x",
-      "total_bids": "93729168",
-      "updated_at": "Updated as on 17-Dec-2026 17:03:00",
-      "qib": "1.64x",
-      "qib_bids": "19340672",
+      "total": "4.97x",
+      "total_bids": "210544464",
+      "updated_at": "Updated as on 18-Dec-2026 14:45:00",
+      "qib": "1.70x",
+      "qib_bids": "20102160",
       "qib_offered": "11808823",
-      "nii": "2.60x",
-      "nii_bids": "7932496",
+      "nii": "8.84x",
+      "nii_bids": "27024816",
       "nii_offered": "3055882",
-      "retail_bids": "39720096",
-      "retail": "1.86x",
+      "retail_bids": "96777824",
+      "retail": "4.52x",
       "retail_offered": "21391177"
     },
     "registrar": {
@@ -1030,9 +1091,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "42367648",
-      "total_bids": "73573344",
+      "total_bids": "156765648",
       "cut_off_bids": null,
-      "no_of_times": "1.74x",
+      "no_of_times": "3.70x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -1053,12 +1114,13 @@
     "created_at": "2026-12-15T00:25:46.490461+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
-      "IPO_OPENS_TODAY"
+      "IPO_OPENS_TODAY",
+      "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Sillverton-Industries-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-14",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-21",
-    "last_updated": "2026-12-17T22:39:55.294368+05:30"
+    "last_updated": "2026-12-18T14:52:01.210110+05:30"
   },
   {
     "id": "oravel-stays",
