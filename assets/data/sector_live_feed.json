@@ -1,20 +1,20 @@
 {
-  "last_updated": "17-Dec-2026 23:14 IST",
+  "last_updated": "18-Dec-2026 14:15 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_855859",
+      "id": "rss_165512",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "GEMA seeks one-year transitional measures to secure feedstock and support E20 programme",
-      "summary": "The Grain Ethanol Manufacturers Association (GEMA) has asked the Centre for one-year transitional policy measures to ensure feedstock availability and support the smooth implementation of the E20 blending programme, in a letter dated December 17, 2026. Its proposals include reserving Resultant Broken Rice (RBR) for ethanol makers, suspending broken rice exports and allowing duty free [&#8230;] Vivek Waghmode",
-      "published_at": "Thu, 17 Dec 2026 07:26:17",
+      "title": "Pakistan’s $5 billion refinery upgrade plans face financing delays, PACRA reports",
+      "summary": "Pakistan’s planned refinery modernisation programme is facing delays, with none of the four refineries that signed upgrade agreements with the government in September achieving financial closure so far, according to a report by the Pakistan Credit Rating Agency (PACRA). The projects are still at the feasibility study or front-end engineering design stage, raising questions about [&#8230;] ChiniMandi",
+      "published_at": "Fri, 18 Dec 2026 03:00:28",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/gema-seeks-one-year-transitional-measures-to-secure-feedstock-and-support-e20-programme/",
+      "source_url": "https://www.chinimandi.com/pakistans-5-billion-refinery-upgrade-plans-face-financing-delays-pacra-reports/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_986086",
+      "id": "rss_357094",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_739905",
+      "id": "rss_033059",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "hubergroup secures RecyClass approval for solvent-free lamination adhesives",
-      "summary": "The approved products are part of hubergroup's Gecko LA portfolio",
-      "published_at": "Thu, 17 Dec 2026 00:00:00",
+      "title": "Nextchem to deploy proprietary technology at Italy’s first biomethanol plant",
+      "summary": "The plant will follow a circular economy model, using waste-derived biomass as feedstock",
+      "published_at": "Fri, 18 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/hubergroup-secures-recyclass-approval-for-solvent-free-lamination-adhesives-33041",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/nextchem-to-deploy-proprietary-technology-at-italys-first-biomethanol-plant-33050",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_865478",
+      "id": "rss_411282",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_587799",
+      "id": "rss_016256",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_587799",
+      "id": "rss_016256",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_739905",
+      "id": "rss_033059",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "hubergroup secures RecyClass approval for solvent-free lamination adhesives",
-      "summary": "The approved products are part of hubergroup's Gecko LA portfolio",
-      "published_at": "Thu, 17 Dec 2026 00:00:00",
+      "title": "Nextchem to deploy proprietary technology at Italy’s first biomethanol plant",
+      "summary": "The plant will follow a circular economy model, using waste-derived biomass as feedstock",
+      "published_at": "Fri, 18 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/hubergroup-secures-recyclass-approval-for-solvent-free-lamination-adhesives-33041",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/nextchem-to-deploy-proprietary-technology-at-italys-first-biomethanol-plant-33050",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_048571",
+      "id": "rss_767411",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -282,7 +282,7 @@
       "source_name": "IPMA - Association Updates",
       "source_type": "ASSOCIATION",
       "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "summary": "Sector news and market update from IPMA - Association Updates.",
       "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
       "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_624345",
+      "id": "rss_856009",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Liquid Gallium And Sunlight Recover Gold From Old Electronics",
-      "summary": "The gold recovery process developed by University of Sydney engineers uses liquid gallium to extract precious metals from discarded electronics, followed by a light-driven separation stage. Engineers at the University of Sydney have developed a method to recover gold and other precious metals from electronic waste using liquid gallium and a light-driven separation process. Called [&#8230;]",
-      "published_at": "Thu, 17 Dec 2026 10:47:43",
+      "title": "Vintage Needle Meter Turns Wi-Fi Signal Strength Into A Moving Display",
+      "summary": "A Wi-Fi detector combines an Arduino Nano and an AD8317 amplifier to make 2.4GHz signal strength visible on an analogue meter. A vintage laboratory meter gets a new purpose as a Wi-Fi signal detector in a project developed by three students. Built using an Arduino Nano and an AD8317 logarithmic amplifier, the device converts detected [&#8230;]",
+      "published_at": "Fri, 18 Dec 2026 06:04:31",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/liquid-gallium-and-sunlight-recover-gold-from-old-electronics",
+      "source_url": "https://www.electronicsforu.com/news/vintage-needle-meter-turns-wi-fi-signal-strength-into-a-moving-display",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_373312",
+      "id": "rss_347510",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_373312",
+      "id": "rss_347510",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_373312",
+      "id": "rss_347510",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_373312",
+      "id": "rss_347510",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_969363",
+      "id": "rss_344950",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_027099",
+      "id": "rss_451703",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Shri Rajiv Kumar assumes charge as Wholetime Director of Jindal Steel Limited",
-      "summary": "Shri Rajiv Kumar, formerly serving as Chief Operating Officer of Jindal Steel Limited, assumed charge as Additional Director&#8230; The post Shri Rajiv Kumar assumes charge as Wholetime Director of Jindal Steel Limited appeared first on Rail Analysis India .",
-      "published_at": "Thu, 17 Dec 2026 07:44:09",
+      "title": "DMRC receives ‘Transforming India’ Award at 14th Urban Rail India Conference",
+      "summary": "The Delhi Metro Rail Corporation (DMRC) has received the prestigious ‘Transforming India’ Award at the 14th Annual Conference&#8230; The post DMRC receives ‘Transforming India’ Award at 14th Urban Rail India Conference appeared first on Rail Analysis India .",
+      "published_at": "Thu, 17 Dec 2026 09:14:11",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/appointment/shri-rajiv-kumar-assumes-charge-as-wholetime-director-of-jindal-steel-limited/",
+      "source_url": "https://railanalysis.in/metro/dmrc-receives-transforming-india-award-at-14th-urban-rail-india-conference/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_675706",
+      "id": "rss_276377",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel Samudra Prachet",
-      "summary": "The Indian Coast Guard (ICG) on Wednesday inducted Samudra Prachet, its second indigenously designed and built Pollution Control Vessel (PCV), at Goa Shipyard Limited (GSL), marking the completion of the two-vessel project and a significant boost to India&#8217;s capabilities in combating marine pollution. The 114.5-metre-long vessel, designated Yard 1268, was formally handed over to the [&#8230;] The post Indian Coa",
-      "published_at": "Thu, 17 Dec 2026 14:57:48",
+      "title": "India-Canada: From Reset to Strategic Partnership",
+      "summary": "Editor&#8217;s Note India and Canada have an opportunity to turn renewed diplomatic engagement into a substantive strategic partnership, with aerospace and defence offering the most promising avenues. The author in this piece argues that both countries’ pursuit of strategic autonomy creates scope for co-development, defence manufacturing, technology sharing and stronger industrial supply chains. From aviation [&#8230",
+      "published_at": "Fri, 18 Dec 2026 08:02:46",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/",
+      "source_url": "https://bharatshakti.in/india-canada-from-reset-to-strategic-partnership/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_026622",
+      "id": "rss_073061",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_487281",
+      "id": "rss_141204",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
-      "summary": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. Planet Material Labs is a deep tech startup founded by former ISRO engineers. It wants to make composites cheap and fast enough to replace steel in mass-market ",
-      "published_at": "Thu, 17 Dec 2026 15:58:29",
+      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
+      "summary": "TVS Industrial &amp; Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade A industrial and logistics park. It will cater to manufacturing and warehousing requirements across sectors including automotive, engineering goods, fast-m",
+      "published_at": "Fri, 18 Dec 2026 10:43:11",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918425",
+      "source_url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_487281",
+      "id": "rss_141204",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "From ISRO to cargo boxes: The case against steel in EVs and logistics",
-      "summary": "If we can make a rocket light, why are cars, trucks, cargo boxes and containers still made of steel? At the Auto SCM Summit in Chennai, Reji John, Editor, STAT Publishing Group, speaks one-on-one with Gagan Agrawal, Co-Founder and CEO of Planet Material Labs. Planet Material Labs is a deep tech startup founded by former ISRO engineers. It wants to make composites cheap and fast enough to replace steel in mass-market ",
-      "published_at": "Thu, 17 Dec 2026 15:58:29",
+      "title": "TVS ILP acquires 24 acres in Haridwar for logistics park",
+      "summary": "TVS Industrial &amp; Logistics Parks (TVS ILP) has acquired 24 acres of land in Dhanpura, Haridwar, to develop a 600,000 sq. ft. industrial and logistics park, marking its entry into North India. The proposed development is expected to be Uttarakhand's first Grade A industrial and logistics park. It will cater to manufacturing and warehousing requirements across sectors including automotive, engineering goods, fast-m",
+      "published_at": "Fri, 18 Dec 2026 10:43:11",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/videos/from-isro-to-cargo-boxes-the-case-against-steel-in-evs-and-logistics-12918425",
+      "source_url": "https://www.itln.in/logistics/tvs-ilp-acquires-24-acres-in-haridwar-for-logistics-park-12920444",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_131012",
+      "id": "rss_355342",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Noida International Airport appoints Sanjay Khanna as CEO",
-      "summary": "Sanjay will take charge as CEO from April 1, 2027, succeeding Nitu Samra, who will continue as Chief Financial Officer.",
-      "published_at": "Thu, 17 Dec 2026 17:03:37",
+      "title": "SpiceJet lenders seek fresh equity commitment before extending further credit",
+      "summary": "Banks are asking SpiceJet to secure equity before they consider additional loans, including funding under the ECLGS scheme. With no equity raised, lending talks remain stalled, and lenders are questioning the airline’s ability to keep operating.",
+      "published_at": "Fri, 18 Dec 2026 08:19:06",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/noida-international-airport-appoints-sanjay-khanna-as-ceo/136819668",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-lenders-seek-fresh-equity-commitment-before-extending-further-credit/136837878",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_445656",
+      "id": "rss_680015",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_445656",
+      "id": "rss_680015",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_445656",
+      "id": "rss_680015",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_445656",
+      "id": "rss_680015",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_445656",
+      "id": "rss_680015",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_631846",
+      "id": "rss_011104",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_167596",
+      "id": "rss_956364",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Harmony Biosciences to pay up to $1.14 bn for epilepsy drugmaker Neurelis",
-      "summary": "Harmony Biosciences said on Wednesday it will buy privately held Neurelis in a deal worth up to $1.14 billion, adding a second marketed drug to its portfolio as it expands beyond",
-      "published_at": "Thu, 17 Dec 2026 17:34:47",
+      "title": "Glenmark gets FDA nod to initiate sold tumor candidate ISB 2301 Phase 1 trials",
+      "summary": "The trial will evaluate safety, tolerability, and maximum dosage range of the investigational drug as a monotherapy in adults with advanced, unresectable or metastatic solid tumors.",
+      "published_at": "Fri, 18 Dec 2026 08:30:00",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/harmony-biosciences-to-pay-up-to-1-14-bn-for-epilepsy-drugmaker-neurelis/136820524",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/glenmark-gets-fda-nod-to-initiate-sold-tumor-candidate-isb-2301-phase-1-trials/136823913",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_808171",
+      "id": "rss_410618",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_822702",
+      "id": "rss_172013",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
-      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
-      "published_at": "Wed, 16 Dec 2026 09:15:10",
+      "title": "AC makers announce fresh price hikes of up to 6 pc from January amid rising input costs",
+      "summary": "Manufacturers including Voltas, Daikin, Bosch Home Comfort India and Haier have confirmed plans to increase prices from January 1, 2027, and have already informed their dealers about the proposed hikes.",
+      "published_at": "Fri, 18 Dec 2026 07:57:08",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/ac-makers-announce-fresh-price-hikes-of-up-to-6-pc-from-january-amid-rising-input-costs/136837655",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_822702",
+      "id": "rss_172013",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
-      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
-      "published_at": "Wed, 16 Dec 2026 09:15:10",
+      "title": "AC makers announce fresh price hikes of up to 6 pc from January amid rising input costs",
+      "summary": "Manufacturers including Voltas, Daikin, Bosch Home Comfort India and Haier have confirmed plans to increase prices from January 1, 2027, and have already informed their dealers about the proposed hikes.",
+      "published_at": "Fri, 18 Dec 2026 07:57:08",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/ac-makers-announce-fresh-price-hikes-of-up-to-6-pc-from-january-amid-rising-input-costs/136837655",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_822702",
+      "id": "rss_172013",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electronics Mart plans Rs 150 crore investment, 30 stores in Kolkata over two years",
-      "summary": "The retailer has secured over 20 properties in the city and expects around 15 to become operational over the next two to three quarters.",
-      "published_at": "Wed, 16 Dec 2026 09:15:10",
+      "title": "AC makers announce fresh price hikes of up to 6 pc from January amid rising input costs",
+      "summary": "Manufacturers including Voltas, Daikin, Bosch Home Comfort India and Haier have confirmed plans to increase prices from January 1, 2027, and have already informed their dealers about the proposed hikes.",
+      "published_at": "Fri, 18 Dec 2026 07:57:08",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electronics-mart-plans-rs-150-crore-investment-30-stores-in-kolkata-over-two-years/136765954",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/ac-makers-announce-fresh-price-hikes-of-up-to-6-pc-from-january-amid-rising-input-costs/136837655",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_156868",
+      "id": "rss_784373",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_999466",
+      "id": "rss_811969",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "CX Diaries: How Practo is addressing patient drop-offs with AI-led engagement",
-      "summary": "Practo is leveraging AI to extend its role from connecting patients with doctors to supporting consumers throughout their healthcare journey. Jagnoor Singh, chief executive officer, Practo, shared how the company deployed AI across four stages of the patient journey, improved business conversions, reduced customer service costs and addressed the challenges of automated consumer engagement.",
-      "published_at": "Thu, 17 Dec 2026 08:28:16",
+      "title": "Defender banks on brand experiences and local storytelling as sales rise in India",
+      "summary": "JLR India is building the Defender&#039;s presence by bringing its story closer to customers and investing in ways to experience the SUV. More than 9,000 have been sold in about three-and-a-half years, making it the company&#039;s sales leader. Local Pune manufacturing lowered prices by up to INR 34 lakh and shortened waits.",
+      "published_at": "Fri, 18 Dec 2026 08:07:39",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/digital/cx-diaries-how-practo-is-addressing-patient-drop-offs-with-ai-led-engagement/136807597",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_570980",
+      "id": "rss_427019",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "BSEB offers free JEE, NEET residential coaching in Patna with hostel, meals and scholarship",
-      "summary": "The Bihar School Examination Board is offering free residential coaching in Patna for JEE and NEET aspirants. Selected students will receive tuition, accommodation, meals, monthly scholarships, study materials and regular assessments to support their entrance examination preparation.",
-      "published_at": "Thu, 17 Dec 2026 21:27:58",
+      "title": "No private coaching during school hours: Bihar issues new directive for govt schools",
+      "summary": "Bihar has directed private coaching classes operating in government schools to restrict sessions to morning and evening hours. Education Minister Mithilesh Tiwari also reviewed Aadhaar enrolment for students, online teacher transfers, school security and infrastructure development through public-private partnerships.",
+      "published_at": "Fri, 18 Dec 2026 13:13:27",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/bseb-offers-free-jee-neet-residential-coaching-in-patna-with-hostel-meals-and-scholarship/136827223",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/no-private-coaching-during-school-hours-bihar-issues-new-directive-for-govt-schools/136843434",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
