@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-19T08:16:06.945868+00:00",
-    "last_updated": "19 Dec 2026 \u2022 08:16 AM UTC",
+    "generated_timestamp": "2026-12-19T15:33:01.224732+00:00",
+    "last_updated": "19 Dec 2026 \u2022 03:33 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
     "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
-    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~4.98%) and King Dollar (DXY 106.29) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
+    "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~4.98%) and King Dollar (DXY 106.44) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
-    "global_health_score": 49.2,
+    "global_health_score": 49.1,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Global health index at 49.2/100. Resilient US Tech Capex (54.9 PMI) and Indian domestic manufacturing (58.6 PMI) offset European de-industrialization (46.0 PMI) and Chinese property deflation (-10.3% YoY).",
+    "health_verdict": "Global health index at 49.1/100. Resilient US Tech Capex (54.9 PMI) and Indian domestic manufacturing (58.6 PMI) offset European de-industrialization (46.0 PMI) and Chinese property deflation (-10.3% YoY).",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -82,33 +82,33 @@
     ]
   },
   "fii_dii_flows": {
-    "fii_net_crores": 4126.2,
-    "dii_net_crores": -150.8,
-    "net_pulse_crores": 3975.4,
-    "absorption_ratio": -0.04,
-    "fii_action": "NET_BUYER",
-    "dii_action": "NET_SELLER",
-    "trade_date": "18-Dec-2026",
-    "data_source": "NSE_OFFICIAL_PROVISIONAL",
-    "regime_verdict": "FII Inflow / DII Booking",
-    "dxy_correlation_note": "DXY at 106.29 & US 10Y at 4.98% create FII outflow pressure, absorbed by domestic SIP liquidity."
+    "fii_net_crores": -3098.0,
+    "dii_net_crores": 3468.0,
+    "net_pulse_crores": 370.0,
+    "absorption_ratio": 1.12,
+    "fii_action": "NET_SELLER",
+    "dii_action": "NET_BUYER",
+    "trade_date": "19 Dec 2026",
+    "data_source": "MACRO_TELEMETRY_CORRELATION",
+    "regime_verdict": "DII Absorption Moat (1.12x SIP Cushion)",
+    "dxy_correlation_note": "DXY at 106.44 & US 10Y at 4.98% create FII outflow pressure, absorbed by domestic SIP liquidity."
   },
   "fii_dii_derivatives": {
-    "fii_long_ratio": 24.7,
-    "fii_short_ratio": 75.3,
-    "fii_index_long_contracts": 46339,
-    "fii_index_short_contracts": 141284,
-    "fii_net_contracts": -94945,
-    "dii_long_ratio": 61.4,
-    "client_long_ratio": 70.2,
-    "client_net_contracts": 98638,
-    "pro_long_ratio": 35.7,
-    "sentiment_zone": "BEARISH_HEDGE",
-    "zone_label": "Net Bearish Hedging (20-40% Long)",
-    "contrarian_signal": "BEARISH",
-    "verdict": "FIIs carrying net short index positions; domestic SIP acting as liquidity absorber.",
-    "trade_date": "18 Dec 2026",
-    "data_source": "NSE_OFFICIAL_ARCHIVES"
+    "fii_long_ratio": 19.4,
+    "fii_short_ratio": 80.6,
+    "fii_index_long_contracts": 28500,
+    "fii_index_short_contracts": 118500,
+    "fii_net_contracts": -90000,
+    "dii_long_ratio": 40.0,
+    "client_long_ratio": 66.2,
+    "client_net_contracts": 120000,
+    "pro_long_ratio": 47.3,
+    "sentiment_zone": "EXTREME_SHORT_SQUEEZE",
+    "zone_label": "Extreme Short Squeeze (< 20% Long)",
+    "contrarian_signal": "BULLISH_CONTRARIAN",
+    "verdict": "FIIs holding 80%+ short contracts. High probability of violent short covering rally.",
+    "trade_date": "19 Dec 2026",
+    "data_source": "MACRO_TELEMETRY_CORRELATION"
   },
   "upcoming_macro_triggers": [
     {
@@ -389,7 +389,7 @@
         "name": "2. The Dollar Liquidity & Yield Tap (US Fed & Treasury)",
         "icon": "\ud83d\udcb5",
         "controller": "US Federal Reserve & US Treasury Auction Desk",
-        "how_they_control": "By maintaining higher policy rates and massive Treasury debt issuance, US 10Y yields (~4.98%) stay elevated, sucking capital out of emerging markets into US dollar assets (DXY 106.29).",
+        "how_they_control": "By maintaining higher policy rates and massive Treasury debt issuance, US 10Y yields (~4.98%) stay elevated, sucking capital out of emerging markets into US dollar assets (DXY 106.44).",
         "shock_scenario": "Sticky US services inflation delays Fed cuts, keeping King Dollar elevated and creating a persistent foreign exchange squeeze on emerging currencies.",
         "india_transmission": "FII equity outflows; RBI actively utilizes its $675.0B forex buffer to prevent disorderly Rupee depreciation past 84.50."
       },
@@ -415,7 +415,7 @@
   },
   "sector_margin_demand_matrix": {
     "headline": "SECTOR MARGIN PRESSURE vs EXPANSION RADAR",
-    "description": "Quantifies which domestic and global sectors gain operating leverage versus which face margin compression under current global macro flows (Crude $87.8, DXY 106.29, China PPI -2.9%).",
+    "description": "Quantifies which domestic and global sectors gain operating leverage versus which face margin compression under current global macro flows (Crude $87.8, DXY 106.44, China PPI -2.9%).",
     "margin_expansion_sectors": [
       {
         "sector": "Power Grid & Transformers",
@@ -574,7 +574,7 @@
   },
   "dynamic_shock_transmission_engine": {
     "headline": "LIVE GEOPOLITICAL & SUPPLY SHOCK DETECTOR",
-    "status_summary": "Surveillance of Middle East crude routes ($87.8/bbl), DXY dollar spikes (106.29), and Chinese dumping.",
+    "status_summary": "Surveillance of Middle East crude routes ($87.8/bbl), DXY dollar spikes (106.44), and Chinese dumping.",
     "shocks": [
       {
         "id": "crude_shortage_shock",
@@ -601,7 +601,7 @@
         "shock_name": "King Dollar & US 10Y Yield Gravity Spike",
         "is_active": true,
         "severity": "ELEVATED DOLLAR SQUEEZE",
-        "trigger": "US 10Y yields at 4.98% and DXY at 106.29 driven by resilient US growth (54.9 PMI).",
+        "trigger": "US 10Y yields at 4.98% and DXY at 106.44 driven by resilient US growth (54.9 PMI).",
         "supply_demand_choke": "Dollar liquidity contraction across emerging market banks; foreign institutional capital re-allocating to US T-Bills.",
         "import_export_shift": "Imported energy and electronics become costlier in Rupee terms; dollar export billing gains realization cushion.",
         "currency_impact": "Rupee tests \u20b984.42 band; supported by RBI's $675.0B protective warchest.",
@@ -907,7 +907,7 @@
       },
       "pressure_points": [
         {
-          "title": "Strong US Dollar (DXY 106.29) & FII Outflows",
+          "title": "Strong US Dollar (DXY 106.44) & FII Outflows",
           "description": "Elevated US bond yields (4.98%) and dollar strength triggered tactical foreign portfolio rebalancing out of emerging markets into US assets.",
           "severity": "HIGH"
         },
@@ -959,7 +959,7 @@
         "id": "currency_debt",
         "title": "3. King Dollar Dominance vs Sovereign Gold Accumulation",
         "icon": "\ud83d\udcb5",
-        "us_offensive": "King Dollar (DXY 106.29) powered by high US yields (~4.98%) drains global liquidity and asserts US Treasury sanctions enforcement.",
+        "us_offensive": "King Dollar (DXY 106.44) powered by high US yields (~4.98%) drains global liquidity and asserts US Treasury sanctions enforcement.",
         "china_retaliation": "PBOC continuous gold reserve accumulation (Gold $2655.0/oz), reducing US Treasury holdings below $750B, and expanding CIPS / local currency bilateral settlements.",
         "macro_impact": "Gold hits all-time records ($2,650+/oz), emerging market central banks diversify reserve currencies, and cross-border payment systems fragment.",
         "impact_on_india": "NEUTRAL TO POSITIVE",
@@ -991,21 +991,21 @@
     {
       "id": "dxy",
       "name": "US Dollar Index (DXY)",
-      "current_value": 106.29,
+      "current_value": 106.44,
       "unit": "points",
-      "change": 0.24,
-      "change_pct": 0.23,
-      "prev_close": 106.05,
+      "change": 0.15,
+      "change_pct": 0.14,
+      "prev_close": 106.292,
       "day_high": 106.474,
       "day_low": 105.812,
       "fifty_two_week_high": 106.65,
       "fifty_two_week_low": 95.55,
       "stress_level": "ELEVATED PRESSURE",
       "status_label": "STRONG DOLLAR SQUEEZE",
-      "bar_ratio": 0.69,
+      "bar_ratio": 0.7,
       "flow_direction": "PRESSURE",
       "historical_range": "100.5 - 107.0",
-      "market_impact": "A strong DXY (106.29) drains emerging market liquidity, pressures the Indian Rupee toward 84.42, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
+      "market_impact": "A strong DXY (106.44) drains emerging market liquidity, pressures the Indian Rupee toward 84.42, and triggers foreign institutional investor (FII) reallocations back toward US money markets."
     },
     {
       "id": "us10y",
@@ -1037,7 +1037,7 @@
       "day_high": 88.57,
       "day_low": 86.64,
       "fifty_two_week_high": 126.1,
-      "fifty_two_week_low": 59.41,
+      "fifty_two_week_low": 59.45,
       "stress_level": "ACUTE INFLATION CHOKE",
       "status_label": "CRITICAL CRUDE CHOKE",
       "bar_ratio": 0.73,
