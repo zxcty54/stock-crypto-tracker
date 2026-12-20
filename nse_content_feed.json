@@ -1,8 +1,64 @@
 {
-  "generated_at": "2026-12-20 04:48:34 IST",
-  "worthy_count": 17,
+  "generated_at": "2026-12-20 21:15:39 IST",
+  "worthy_count": 18,
   "skipped_count": 6,
   "content_feed": [
+    {
+      "hash": "d12702c3dd36",
+      "symbol": "PVRINOX",
+      "company_name": "PVR INOX Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "CONTRACT",
+      "broadcast_date": "18-Dec-2026 11:42:55",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/PVRINOXLTD_18122026114239_PVRINOXPressRelease18122026.pdf",
+      "headline": "PVR INOX partners with M3M India to launch 11 cinema screens in Noida and Gurugram",
+      "content_worthy": true,
+      "worthiness_reason": "Strategic partnership by PVR INOX to add 11 premium cinema screens in Noida and Gurugram.",
+      "telegram_post": "📜 <b>#CONTRACT</b> | <b>PVR INOX Limited (NSE: PVRINOX)</b>\n\n<b>PVR INOX enters strategic partnership with M3M India for 11 new screens</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> M3M India Group\n- <b>Locations:</b> M3M The Cullinan (Noida) & M3M 65th Avenue (Gurugram)\n- <b>Screen Count:</b> 11 screens across both developments\n- <b>Formats:</b> LUXE and SCREENX\n- <b>Timeline:</b> Operations targeted between February-March 2027 and mid-2028\n\n📌 <b>What happened:</b>\n↳ PVR INOX Limited has signed a strategic partnership with M3M India to establish multiplexes featuring 11 premium cinema screens across retail destinations in Noida and Gurugram, with operations scheduled to roll out between 2027 and 2028.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/PVRINOXLTD_18122026114239_PVRINOXPressRelease18122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-20 21:15:19 IST"
+    },
+    {
+      "hash": "5e045cc2d6ec",
+      "symbol": "REFEX",
+      "company_name": "Refex Industries Limited",
+      "category": "ORDER",
+      "event_type": "ORDER_WIN",
+      "broadcast_date": "18-Dec-2026 12:59:12",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/REFEX2002_18122026125806_RIL_order_Pond_Ash_18122026.pdf",
+      "headline": "Refex Industries secures rate contract worth Rs. 18.74 Cr from Maharatna PSU",
+      "content_worthy": true,
+      "worthiness_reason": "Material order win for transportation of pond ash worth Rs. 18.74 crores.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Refex Industries Limited (NSE: REFEX)</b>\n\n<b>Refex Industries bags Rs. 18.74 Cr pond ash transportation contract</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Maharatna PSU under Ministry of Power\n- <b>Contract Value:</b> INR 18.74 Crores (incl. GST)\n- <b>Scope:</b> Rate Contract for Transportation of Pond Ash to NHAI Road Construction Site\n- <b>Execution Period:</b> Valid for 1 year, extendable by another 6 months\n- <b>Entity Type:</b> Domestic\n\n📌 <b>What happened:</b>\n↳ Refex Industries Limited has received a rate contract for the transportation of pond ash to NHAI road construction sites from a Maharatna PSU under the Ministry of Power for a total consideration of INR 18.74 crores.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/REFEX2002_18122026125806_RIL_order_Pond_Ash_18122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-20 21:15:19 IST"
+    },
+    {
+      "hash": "6d533050938a",
+      "symbol": "REFEX",
+      "company_name": "Refex Industries Limited",
+      "category": "ORDER",
+      "event_type": "ORDER_WIN",
+      "broadcast_date": "19-Dec-2026 11:37:27",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/REFEX2002_19122026113706_RIL_order_Pond_Ash_19122026.pdf",
+      "headline": "Refex Industries Secures Contract Worth INR 23.48 Crores",
+      "content_worthy": true,
+      "worthiness_reason": "Material order win valued at INR 23.48 Crores.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Refex Industries Limited (NSE: REFEX)</b>\n\n<b>Refex Industries Secures Contract Worth INR 23.48 Crores</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> INR 23.48 Crores (incl. GST)\n- <b>Client:</b> State Government-Owned Power Generation utility\n- <b>Scope:</b> Improvement of Pond Ash Utilisation by reclamation of low-lying areas\n- <b>Execution Period:</b> 270 days\n- <b>Geography:</b> Domestic\n\n📌 <b>What happened:</b>\n↳ Refex Industries Limited has received an award for a contract regarding the improvement of pond ash utilisation by reclamation of low-lying areas from a state-owned power generation utility.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/REFEX2002_19122026113706_RIL_order_Pond_Ash_19122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-20 21:14:55 IST"
+    },
+    {
+      "hash": "24cdea89c283",
+      "symbol": "RPPL",
+      "company_name": "Rajshree Polypack Limited",
+      "category": "CAPACITY_EXPANSION",
+      "event_type": "OTHER",
+      "broadcast_date": "20-Dec-2026 13:32:58",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/RPPL_20122026133223_RPPL_NSE_Intimation_20122026.pdf",
+      "headline": "Fire Incident Reported at Rajshree Polypack Unit I Facility",
+      "content_worthy": true,
+      "worthiness_reason": "Material operational disruption due to a fire incident at a manufacturing facility.",
+      "telegram_post": "⚡ <b>#OTHER</b> | <b>Rajshree Polypack Limited (NSE: RPPL)</b>\n\n<b>Fire Incident Reported at Rajshree Polypack Unit I Facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Incident Date:</b> December 20, 2026\n- <b>Location:</b> Factory Unit I, Sarigam, Umbergaon, Valsad, Gujarat\n- <b>Casualties:</b> No injuries or casualties reported\n- <b>Operations Status:</b> Temporarily suspended at Unit I; other units operating normally\n\n📌 <b>What happened:</b>\n↳ A fire broke out at the company's manufacturing facility at around 02:00 A.M. and has been extinguished. The financial loss, extent of damage, and cause of the fire are currently under assessment.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/RPPL_20122026133223_RPPL_NSE_Intimation_20122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-20 21:14:55 IST"
+    },
     {
       "hash": "93dee5c3a58b",
       "symbol": "E2E",
@@ -198,51 +254,23 @@
       "worthiness_reason": "Material order win worth over Rs 52 crore from Indian Railways.",
       "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>A B Infrabuild Limited (NSE: ABINFRA)</b>\n\n<b>A B Infrabuild Bags Rs 52.70 Cr Railway Construction Contract</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> East Coast Railways, Indian Railways\n- <b>Contract Value:</b> Rs. 52,70,42,264.50\n- <b>Execution Period:</b> 24 Months\n- <b>Scope:</b> Construction of Road Over Bridge and approach portions on the Howrah-Visakhapatnam Main Line\n\n📌 <b>What happened:</b>\n↳ The company received a letter of acceptance for a railway construction project under the Khurda Road Division, to be executed within 24 months.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/ABINFRA_18122026181952_Intimation.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-20 01:25:11 IST"
-    },
-    {
-      "hash": "d12702c3dd36",
-      "symbol": "PVRINOX",
-      "company_name": "PVR INOX Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "COMMERCIAL_PRODUCTION",
-      "broadcast_date": "18-Dec-2026 11:42:55",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/PVRINOXLTD_18122026114239_PVRINOXPressRelease18122026.pdf",
-      "headline": "PVR Inox partners with M3M India to launch 11 premium cinema screens in Noida and Gurugram",
-      "content_worthy": true,
-      "worthiness_reason": "Strategic partnership to bring 11 premium cinema screens across Noida and Gurugram.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>PVR INOX Limited (NSE: PVRINOX)</b>\n\n<b>PVR Inox enters strategic partnership with M3M India for 11 new screens</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> M3M India Group\n- <b>Scope:</b> 11 cinema screens across Noida and Gurugram\n- <b>Locations:</b> M3M The Cullinan (Noida) & M3M 65th Avenue (Gurugram)\n- <b>Formats:</b> LUXE and SCREENX\n- <b>Timeline:</b> Operations targeted between February-March 2027 and mid-2028\n\n📌 <b>What happened:</b>\n↳ PVR INOX has signed a strategic partnership with M3M India to establish multiplexes featuring premium formats like Luxe and ScreenX at major retail destinations in Noida and Gurugram.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/PVRINOXLTD_18122026114239_PVRINOXPressRelease18122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-19 21:02:39 IST"
-    },
-    {
-      "hash": "5e045cc2d6ec",
-      "symbol": "REFEX",
-      "company_name": "Refex Industries Limited",
-      "category": "ORDER",
-      "event_type": "CONTRACT",
-      "broadcast_date": "18-Dec-2026 12:59:12",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/REFEX2002_18122026125806_RIL_order_Pond_Ash_18122026.pdf",
-      "headline": "Refex Industries bags rate contract worth Rs. 18.74 Crore for Pond Ash transportation",
-      "content_worthy": true,
-      "worthiness_reason": "Secured a commercial rate contract worth INR 18.74 crores from a Maharatna PSU.",
-      "telegram_post": "📜 <b>#CONTRACT</b> | <b>Refex Industries Limited (NSE: REFEX)</b>\n\n<b>Refex Industries secures Rs. 18.74 Cr rate contract for Pond Ash transportation</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Awarded by:</b> Maharatna PSU under the Ministry of Power\n- <b>Contract Value:</b> INR 18.74 Crores (incl. GST)\n- <b>Scope of Work:</b> Rate Contract for Transportation of Pond Ash to NHAI Road Construction Site\n- <b>Execution Period:</b> Valid for 1 year, extendable by another 6 months\n\n📌 <b>What happened:</b>\n↳ Refex Industries has received and accepted a rate contract for transporting pond ash to NHAI road construction sites from a Maharatna company under the Ministry of Power.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/REFEX2002_18122026125806_RIL_order_Pond_Ash_18122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-19 21:02:39 IST"
-    },
-    {
-      "hash": "6d533050938a",
-      "symbol": "REFEX",
-      "company_name": "Refex Industries Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "19-Dec-2026 11:37:27",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/REFEX2002_19122026113706_RIL_order_Pond_Ash_19122026.pdf",
-      "headline": "Refex Industries secures contract worth Rs. 23.48 Crores",
-      "content_worthy": true,
-      "worthiness_reason": "Material contract win with a specific order value and execution timeline.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Refex Industries Limited (NSE: REFEX)</b>\n\n<b>Refex Industries secures Rs. 23.48 Cr contract for pond ash utilisation</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Awarded by:</b> State Government-Owned Power Generation utility\n- <b>Contract Value:</b> INR 23,48,20,000 (incl. GST)\n- <b>Scope:</b> Improvement of Pond Ash Utilisation by reclamation of low-lying areas\n- <b>Execution Period:</b> 270 days\n- <b>Geography:</b> Domestic\n\n📌 <b>What happened:</b>\n↳ Refex Industries Limited has received an award for the improvement of pond ash utilisation by reclamation of low-lying areas from a state government-owned power generation utility.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/REFEX2002_19122026113706_RIL_order_Pond_Ash_19122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-19 13:46:06 IST"
     }
   ],
   "skipped_archive": [
+    {
+      "hash": "4584e41b2ad8",
+      "symbol": "MANINFRA",
+      "company_name": "Man Infraconstruction Limited",
+      "category": "BUYBACK",
+      "event_type": "BUYBACK",
+      "broadcast_date": "18-Dec-2026 10:49:08",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_18122026104640_MICL.pdf",
+      "headline": "Post Buyback Public Announcement",
+      "content_worthy": false,
+      "worthiness_reason": "Post-buyback public advertisement notice in newspapers, which is a routine procedural compliance disclosure and not a first-time buyback approval.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-20 21:15:39 IST"
+    },
     {
       "hash": "f705a5a5378b",
       "symbol": "NFL",
@@ -312,20 +340,6 @@
       "worthiness_reason": "Routine post-buyback compliance filing; the buyback closure is a procedural administrative update.",
       "telegram_post": "",
       "analyzed_at": "2026-12-20 01:25:33 IST"
-    },
-    {
-      "hash": "4584e41b2ad8",
-      "symbol": "MANINFRA",
-      "company_name": "Man Infraconstruction Limited",
-      "category": "BUYBACK",
-      "event_type": "BUYBACK",
-      "broadcast_date": "18-Dec-2026 10:49:08",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_18122026104640_MICL.pdf",
-      "headline": "Post Buyback Public Announcement",
-      "content_worthy": false,
-      "worthiness_reason": "Post-buyback public announcement notice in newspapers, which falls under routine post-event disclosures and is excluded under mandatory rejections.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-19 21:03:00 IST"
     }
   ]
 }
