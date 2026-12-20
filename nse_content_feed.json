@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-21 01:43:29 IST",
-  "worthy_count": 15,
-  "skipped_count": 4,
+  "worthy_count": 7,
+  "skipped_count": 2,
   "content_feed": [
     {
       "hash": "c54d8015294b",
@@ -100,118 +100,6 @@
       "worthiness_reason": "Material operational disruption due to a fire incident at a manufacturing facility.",
       "telegram_post": "⚡ <b>#OTHER</b> | <b>Rajshree Polypack Limited (NSE: RPPL)</b>\n\n<b>Fire Incident Reported at Rajshree Polypack Unit I Facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Incident Date:</b> December 20, 2026\n- <b>Location:</b> Factory Unit I, Sarigam, Umbergaon, Valsad, Gujarat\n- <b>Casualties:</b> No injuries or casualties reported\n- <b>Operations Status:</b> Temporarily suspended at Unit I; other units operating normally\n\n📌 <b>What happened:</b>\n↳ A fire broke out at the company's manufacturing facility at around 02:00 A.M. and has been extinguished. The financial loss, extent of damage, and cause of the fire are currently under assessment.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/RPPL_20122026133223_RPPL_NSE_Intimation_20122026.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-20 21:14:55 IST"
-    },
-    {
-      "hash": "93dee5c3a58b",
-      "symbol": "E2E",
-      "company_name": "E2E Networks Limited",
-      "category": "NEW_PRODUCT",
-      "event_type": "NEW_PRODUCT",
-      "broadcast_date": "17-Dec-2026 16:00:51",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/E2E_17122026155503_BlazeBox_Product_Launch2026.pdf",
-      "headline": "E2E Networks launches 'BlazeBox' cloud service for AI agents",
-      "content_worthy": true,
-      "worthiness_reason": "New product launch by a listed company targeting both domestic and international markets.",
-      "telegram_post": "🚀 <b>#NEW_PRODUCT</b> | <b>E2E Networks Limited (NSE: E2E)</b>\n\n<b>E2E Networks launches 'BlazeBox' cloud service for AI agents</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Product Name:</b> BlazeBox\n- <b>Launch Date:</b> December 16, 2026\n- <b>Category:</b> Fast isolated computers for AI agents\n- <b>Target Market:</b> Both domestic and international (Global)\n\n📌 <b>What happened:</b>\n↳ E2E Networks has launched BlazeBox, a cloud service providing isolated microVM sandboxes for AI agents to run code, install packages, and host applications with per-second billing.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/E2E_17122026155503_BlazeBox_Product_Launch2026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:48:34 IST"
-    },
-    {
-      "hash": "1716f365b472",
-      "symbol": "EMSLIMITED",
-      "company_name": "EMS Limited",
-      "category": "ORDER",
-      "event_type": "CONTRACT",
-      "broadcast_date": "17-Dec-2026 17:20:39",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/EMSLIMITED_17122026172027_Intimation_Tender_Cancellation.pdf",
-      "headline": "EMS Limited announces premature termination of NHAI work order",
-      "content_worthy": true,
-      "worthiness_reason": "Premature termination of an NHAI contract by the company due to lack of financial viability, accompanied by penalty imposition.",
-      "telegram_post": "📜 <b>#CONTRACT</b> | <b>EMS Limited (NSE: EMSLIMITED)</b>\n\n<b>EMS Limited announces premature termination of NHAI work order</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> National Highways Authority of India (NHAI)\n- <b>Original Order Value:</b> Rs. 1,395.99 Lakhs\n- <b>Project:</b> User Fee Collection at Ratowa Fee Plaza on NH-715 and upkeep of toilet blocks\n- <b>Penalty Imposed:</b> Rs. 58,16,750\n\n📌 <b>What happened:</b>\n↳ EMS Limited voluntarily requested the premature termination of the awarded work order after assessing that the continuation of the contract would not be financially viable. NHAI accepted the request and imposed a termination penalty of Rs. 58.16 Lakhs.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/EMSLIMITED_17122026172027_Intimation_Tender_Cancellation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:48:34 IST"
-    },
-    {
-      "hash": "8c8e9c24f379",
-      "symbol": "NFL",
-      "company_name": "National Fertilizers Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "CAPEX",
-      "broadcast_date": "17-Dec-2026 17:24:54",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/NFL_17122026172425_SignedNSE.pdf",
-      "headline": "National Fertilizers Board approves setting up of new brownfield urea unit at Nangal with an investment of Rs 10,382 Cr",
-      "content_worthy": true,
-      "worthiness_reason": "Board approval for a major brownfield capacity expansion involving a substantial investment of Rs 10,382 crores.",
-      "telegram_post": "🏭 <b>#CAPEX</b> | <b>National Fertilizers Limited (NSE: NFL)</b>\n\n<b>Board approves Rs 10,382 Cr brownfield urea manufacturing unit at Nangal</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Project:</b> New gas-based Brownfield Urea Manufacturing Unit\n- <b>Location:</b> NFL Nangal Unit, Punjab\n- <b>Proposed Capacity:</b> 12.7 LMT (subject to replacement of existing old plant)\n- <b>Investment Required:</b> Rs 10,382 Crores (Tentative)\n- <b>Implementation Timeline:</b> 36 months from zero date\n\n📌 <b>What happened:</b>\n↳ The Board of Directors accorded administrative approval for setting up a new gas-based brownfield urea manufacturing unit with an annual installed capacity of 12.7 LMT at the Nangal unit.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NFL_17122026172425_SignedNSE.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:48:12 IST"
-    },
-    {
-      "hash": "4682f9eea57f",
-      "symbol": "KUSUMGAR",
-      "company_name": "Kusumgar Limited",
-      "category": "JV",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "17-Dec-2026 17:33:18",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/KUSUMGAR_17122026173232_JV_Execution_Reg30.pdf",
-      "headline": "Kusumgar Limited executes Joint Venture Agreement with Certoplast Holding GmbH",
-      "content_worthy": true,
-      "worthiness_reason": "Execution of a material joint venture agreement for manufacturing technical adhesive tapes.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Kusumgar Limited (NSE: KUSUMGAR)</b>\n\n<b>Kusumgar Limited executes Joint Venture Agreement with Certoplast Holding GmbH</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> Certoplast Holding GmbH\n- <b>Objective:</b> Form a JV company in India for manufacturing and sale of technical adhesive tapes (acrylic, synthetic/rubber, silicone)\n- <b>Sectors:</b> White goods, solar, electronics and electrical, shipbuilding, and others\n- <b>Board Composition:</b> 4 Directors (2 nominated by Kusumgar, 2 by Certoplast)\n- <b>Lock-in Period:</b> 5-year share transfer lock-in\n\n📌 <b>What happened:</b>\n↳ Kusumgar Limited has executed a joint venture agreement with Certoplast Holding GmbH to establish a manufacturing entity in India for technical adhesive tapes, subject to customary conditions precedent.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/KUSUMGAR_17122026173232_JV_Execution_Reg30.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:46:31 IST"
-    },
-    {
-      "hash": "daca18caecfb",
-      "symbol": "TVSSCS",
-      "company_name": "TVS Supply Chain Solutions Limited",
-      "category": "ORDER",
-      "event_type": "LITIGATION",
-      "broadcast_date": "17-Dec-2026 17:59:47",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_17122026175914_SE_Disclosure___SCS__Karnataka___ordersd.pdf",
-      "headline": "TVS Supply Chain Solutions Receives Tax Demand Order from Karnataka Commissioner",
-      "content_worthy": true,
-      "worthiness_reason": "Material tax litigation order with explicit financial demands.",
-      "telegram_post": "⚖️ <b>#LITIGATION</b> | <b>TVS Supply Chain Solutions Limited (NSE: TVSSCS)</b>\n\n<b>TVS Supply Chain Solutions Receives Tax Demand Order from Karnataka Commissioner</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Authority:</b> Commissioner of Central Tax, Karnataka\n- <b>Period:</b> FY 2022-23\n- <b>Tax Demand:</b> Rs 2,27,38,479\n- <b>Penalty:</b> Rs 22,74,770\n\n📌 <b>What happened:</b>\n↳ The company received an order regarding short payment of outward liability and availment of ineligible credit. TVS Supply Chain Solutions stated it will file an appropriate response and appeal the order before the authorities.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_17122026175914_SE_Disclosure___SCS__Karnataka___ordersd.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:46:10 IST"
-    },
-    {
-      "hash": "305698b6a60b",
-      "symbol": "JIOFIN",
-      "company_name": "Jio Financial Services Limited",
-      "category": "JV",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "17-Dec-2026 18:27:53",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_17122026182744_JFSL.pdf",
-      "headline": "Jio Financial Services Invests Rs 101 Cr in Jio BlackRock JV",
-      "content_worthy": true,
-      "worthiness_reason": "Material capital infusion into a joint venture entity.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Jio Financial Services Limited (NSE: JIOFIN)</b>\n\n<b>Jio Financial Services Invests Rs 101 Cr in Jio BlackRock JV</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> BlackRock\n- <b>Shares Allotted:</b> 10,10,00,000 equity shares\n- <b>Investment Amount:</b> Rs 101 crore\n- <b>Total Investment to Date:</b> Rs 334 crore\n\n📌 <b>What happened:</b>\n↳ Jio Financial Services and BlackRock each subscribed to 10.10 crore equity shares of face value Rs 10 each in Jio BlackRock Investment Advisers Private Limited on a rights issue basis, aggregating Rs 101 crore for the company.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_17122026182744_JFSL.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:46:10 IST"
-    },
-    {
-      "hash": "ea53d611cd50",
-      "symbol": "MEDPLUS",
-      "company_name": "Medplus Health Services Limited",
-      "category": "BUYBACK",
-      "event_type": "BUYBACK",
-      "broadcast_date": "17-Dec-2026 21:21:13",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MEDPLUS_17122026212103_MedPlus_Extinguishment_Intimation.pdf",
-      "headline": "MedPlus Health Services Extinguishes 5,65,594 Shares Under Buyback",
-      "content_worthy": true,
-      "worthiness_reason": "Execution and completion of share extinguishment under ongoing buyback.",
-      "telegram_post": "💰 <b>#BUYBACK</b> | <b>Medplus Health Services Limited (NSE: MEDPLUS)</b>\n\n<b>MedPlus Health Services Extinguishes 5,65,594 Shares Under Buyback</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Shares Extinguished:</b> 5,65,594 equity shares\n- <b>Face Value:</b> INR 2 per share\n- <b>Route:</b> Open market through stock exchanges\n- <b>Period:</b> December 01, 2026 to December 14, 2026\n- <b>Post-Buyback Paid-up Capital:</b> INR 23,61,28,868 (11,80,64,434 shares)\n\n📌 <b>What happened:</b>\n↳ MedPlus Health Services has extinguished 5,65,594 equity shares bought back through the open market route between December 1 and December 14, 2026, reducing its total paid-up equity share capital accordingly.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MEDPLUS_17122026212103_MedPlus_Extinguishment_Intimation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:45:48 IST"
-    },
-    {
-      "hash": "d287a7f7ff7f",
-      "symbol": "GABRIEL",
-      "company_name": "Gabriel India Limited",
-      "category": "JV",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "17-Dec-2026 22:14:46",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/GABRIEL_17122026221336_Stock_exchange_Final_signed.pdf",
-      "headline": "Gabriel India Infuses INR 40 Crores as Second Tranche in JV",
-      "content_worthy": true,
-      "worthiness_reason": "Material capital infusion and investment in joint venture.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Gabriel India Limited (NSE: GABRIEL)</b>\n\n<b>Gabriel India Infuses INR 40 Crores as Second Tranche in JV</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Investment Amount:</b> INR 40 Crores\n- <b>Counterparty:</b> Faurecia Automotive Seating India Private Limited (FASI)\n- <b>Joint Venture Company:</b> Faurecia Anand Seating India Private Limited\n- <b>Total JV Capital:</b> INR 100 Crores\n- <b>Holding Ratio:</b> Gabriel India (50% less 1 share), FASI (50% plus 1 share)\n\n📌 <b>What happened:</b>\n↳ Gabriel India has invested INR 40 Crores by subscribing to 4 crore equity shares on a rights basis in its joint venture company, Faurecia Anand Seating India Private Limited. FASI concurrently invested an equal amount, completing the additional aggregate investment of INR 80 Crores.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GABRIEL_17122026221336_Stock_exchange_Final_signed.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-20 04:45:48 IST"
     }
   ],
   "skipped_archive": [
@@ -242,34 +130,6 @@
       "worthiness_reason": "Post-buyback public advertisement notice in newspapers, which is a routine procedural compliance disclosure and not a first-time buyback approval.",
       "telegram_post": "",
       "analyzed_at": "2026-12-20 21:15:39 IST"
-    },
-    {
-      "hash": "f705a5a5378b",
-      "symbol": "NFL",
-      "company_name": "National Fertilizers Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "OTHER",
-      "broadcast_date": "17-Dec-2026 17:21:17",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/NFL_17122026171840_SignedNSE.pdf",
-      "headline": "Outcome of Board Meeting",
-      "content_worthy": false,
-      "worthiness_reason": "Duplicate filing of input_id 1 containing the exact same corporate announcement details.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-20 04:48:12 IST"
-    },
-    {
-      "hash": "c0f58136c5a1",
-      "symbol": "ANSALAPI",
-      "company_name": "Ansal Properties & Infrastructure Limited",
-      "category": "RESULT",
-      "event_type": "OTHER",
-      "broadcast_date": "17-Dec-2026 17:26:38",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/ANSALAPI_17122026172609_cancellation_of_bm.pdf",
-      "headline": "Updates",
-      "content_worthy": false,
-      "worthiness_reason": "Cancellation and postponement of a board meeting to approve financial results.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-20 04:46:31 IST"
     }
   ]
 }
