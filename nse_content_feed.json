@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-21 01:43:29 IST",
-  "worthy_count": 7,
-  "skipped_count": 2,
+  "generated_at": "2026-12-21 11:29:44 IST",
+  "worthy_count": 8,
+  "skipped_count": 3,
   "content_feed": [
+    {
+      "hash": "0a560eeaa0a2",
+      "symbol": "LMW",
+      "company_name": "LMW Limited",
+      "category": "COMMERCIAL_PRODUCTION",
+      "event_type": "COMMERCIAL_PRODUCTION",
+      "broadcast_date": "21-Dec-2026 09:55:52",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/LAXMIMACH_21122026095507_Commencementofcommericaloperations.pdf",
+      "headline": "LMW Limited commences commercial operations at Machine Tool Division - Unit III",
+      "content_worthy": true,
+      "worthiness_reason": "Commencement of commercial operations at a new manufacturing unit constitutes a material operational update.",
+      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>LMW Limited (NSE: LMW)</b>\n\n<b>LMW Limited commences commercial operations at Machine Tool Division - Unit III</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Machine Tool Division - Unit III\n- <b>Location:</b> Sangothipalayam, Arasur Village, Sulur Taluk, Coimbatore District\n- <b>Effective Date:</b> 21st December 2026\n\n📌 <b>What happened:</b>\n↳ LMW Limited successfully commenced commercial operations at its new Machine Tool Division - Unit III located in Coimbatore, Tamil Nadu, effective 21st December 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/LAXMIMACH_21122026095507_Commencementofcommericaloperations.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-21 11:29:44 IST"
+    },
     {
       "hash": "c54d8015294b",
       "symbol": "BOSCHLTD",
@@ -103,6 +117,20 @@
     }
   ],
   "skipped_archive": [
+    {
+      "hash": "a2aba25911c6",
+      "symbol": "BLUECLOUDS",
+      "company_name": "Blue Cloud Softech Solutions Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "OTHER",
+      "broadcast_date": "21-Dec-2026 09:07:42",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/BLUECLOUD_21122026090704_Final_Press_release.pdf",
+      "headline": "Press Release",
+      "content_worthy": false,
+      "worthiness_reason": "Non-financial Memorandum of Understanding for academic collaboration with no financial outlay or project funding.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-21 11:29:44 IST"
+    },
     {
       "hash": "cb458b3cbbf7",
       "symbol": "MANINFRA",
