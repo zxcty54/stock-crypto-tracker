@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20 23:08:35 IST",
+  "timestamp": "2026-12-22 03:01:36 IST",
   "reports": {
     "ipa_ports_traffic": {
       "title": "Major Ports Traffic from November 2026",
@@ -8,7 +8,7 @@
     },
     "dpiit_eight_core": {
       "title": "Press Release",
-      "pdf_url": "https://eaindustry.nic.in/eight_core_infra/Press_Release_ICI_20261120.pdf",
+      "pdf_url": "https://eaindustry.nic.in/eight_core_infra/Press_Release_ICI_20261221.pdf",
       "local_path": "downloaded_macro_pdfs/DPIIT_Eight_Core_Latest.pdf"
     },
     "dpiit_wpi": {
