@@ -1,20 +1,20 @@
 {
-  "last_updated": "18-Dec-2026 22:58 IST",
+  "last_updated": "21-Dec-2026 15:09 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_243702",
+      "id": "rss_178040",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AIDA seeks duty-free corn imports, curbs on broken rice exports amid ethanol feedstock shortage",
-      "summary": "India’s grain-based ethanol producers have urged the government to allow duty-free imports of up to 2 million tonnes of corn and restrict broken rice exports to ease a feedstock shortage following a decline in domestic grain production and a sharp rise in prices, Business Standard reported. The All India Distillers’ Association (AIDA), which represents grain-based [&#8230;] ChiniMandi",
-      "published_at": "Fri, 18 Dec 2026 10:19:06",
+      "title": "Tamil Nadu MP seeks permanent closure of Erode ethanol plant over pollution concerns",
+      "summary": "Tiruppur MP K. Subbarayan has urged the Tamil Nadu government to order the immediate and permanent closure of an ethanol manufacturing unit in Ramachandrapuram near Poonachi in Erode district, citing alleged pollution and health risks to nearby residents, The Hindu reported. In a representation to the government, Subbarayan raised concerns over the bio-ethanol division of [&#8230;] ChiniMandi",
+      "published_at": "Sun, 20 Dec 2026 03:38:25",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/aida-seeks-duty-free-corn-imports-curbs-on-broken-rice-exports-amid-ethanol-feedstock-shortage/",
+      "source_url": "https://www.chinimandi.com/tamil-nadu-mp-seeks-permanent-closure-of-erode-ethanol-plant-over-pollution-concerns/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_037995",
+      "id": "rss_168848",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CMAI joins forces with IWE and iiCARE Foundation to launch women’s apparel training and production hubs",
-      "summary": "Tripartite MoU to integrate skill development with employment, entrepreneurship and market-linked manufacturing opportunities for women. The Clothing Manufacturers Association of India (CMAI) has entered into a strategic partnership with the Institute for Women Empowerment (IWE) and iiCARE Foundation to establish, operate and strengthen Women’s Garment Training and Manufacturing Centres across India. The initiative s",
-      "published_at": "Wed, 16 Dec 2026 06:13:32",
+      "title": "How multi-client warehousing protects unit economics for emerging apparel and D2C brands",
+      "summary": "A 3PL can offer suitable facilities, enhanced services and warehouse layouts designed around each client&#8217;s operating requirements, informs Jitendar Kumar. For emerging apparel and direct-to-consumer (D2C) brands, growth brings a logistical equation that can become difficult to manage. Higher order volumes require more inventory, storage space, trained manpower and fulfilment capacity. Yet committing to a [...] ",
+      "published_at": "Mon, 21 Dec 2026 07:24:22",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/cmai-joins-forces-with-iwe-and-iicare-foundation-to-launch-womens-apparel-training-and-production-hubs/",
+      "source_url": "https://indiantextilejournal.com/how-multi-client-warehousing-protects-unit-economics-for-emerging-apparel-and-d2c-brands/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_132984",
+      "id": "rss_421042",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_130881",
+      "id": "rss_799131",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Nextchem to deploy proprietary technology at Italy’s first biomethanol plant",
-      "summary": "The plant will follow a circular economy model, using waste-derived biomass as feedstock",
-      "published_at": "Fri, 18 Dec 2026 00:00:00",
+      "title": "N.A.N. Silox GreenMet raises Andhra Pradesh investment to Rs. 3,200 Cr",
+      "summary": "The phased project will establish facilities with an ultimate annual capacity of 40,000 tonnes of battery shredding",
+      "published_at": "Mon, 21 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/nextchem-to-deploy-proprietary-technology-at-italys-first-biomethanol-plant-33050",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/nan-silox-greenmet-raises-andhra-pradesh-investment-to-rs-3200-cr-33079",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_572098",
+      "id": "rss_301555",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_846514",
+      "id": "rss_457600",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_364945",
+      "id": "rss_845968",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_036679",
+      "id": "rss_856648",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_036679",
+      "id": "rss_856648",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_130881",
+      "id": "rss_799131",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Nextchem to deploy proprietary technology at Italy’s first biomethanol plant",
-      "summary": "The plant will follow a circular economy model, using waste-derived biomass as feedstock",
-      "published_at": "Fri, 18 Dec 2026 00:00:00",
+      "title": "N.A.N. Silox GreenMet raises Andhra Pradesh investment to Rs. 3,200 Cr",
+      "summary": "The phased project will establish facilities with an ultimate annual capacity of 40,000 tonnes of battery shredding",
+      "published_at": "Mon, 21 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/epc/nextchem-to-deploy-proprietary-technology-at-italys-first-biomethanol-plant-33050",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/nan-silox-greenmet-raises-andhra-pradesh-investment-to-rs-3200-cr-33079",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_451069",
+      "id": "rss_697808",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_706299",
+      "id": "rss_557684",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,18 +294,18 @@
       ]
     },
     {
-      "id": "rss_493000",
+      "id": "rss_157415",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Cement Review - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "We always stay at our customer’s side",
-      "summary": "Justus von Wedel, Managing Director, IKN GmbH, discusses long-term service commitments and sustained performance the company has delivered over 25 years. Twenty-five years after its first Indian cooler started up at Arasmeta, IKN counts more than 80 coolers across the country. Justus von Wedel, Managing Director, IKN GmbH, explains how a single-product specialist earned that [&#8230;] The post We always stay at our c",
-      "published_at": "Thu, 26 Nov 2026 09:00:12",
+      "title": "Inside High-AFR Cement Kilns",
+      "summary": "Avishek Mitra, Ankita Das and Dr Saumen Sinha of Calderys investigate how magnesia quality influences the performance of magnesia spinel refractory bricks under alkali-sulphur exposure. The post Inside High-AFR Cement Kilns appeared first on Indian Cement Reviews .",
+      "published_at": "Fri, 18 Dec 2026 11:14:08",
       "kya_dekhna_hai": "Regional 50kg bag prices (East/South/North/West), delivered petcoke fuel costs.",
-      "source_url": "https://indiancementreview.com/2026/11/we-always-stay-at-our-customers-side/",
+      "source_url": "https://indiancementreview.com/2026/12/inside-high-afr-cement-kilns/",
       "key_tickers": [
         "ULTRACEMCO",
         "AMBUJACEM",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_910269",
+      "id": "rss_058143",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Can Indigenous Brain-Inspired Computing Reduce Reliance On GPUs?",
-      "summary": "While AI computing relies heavily on powerful GPUs, researchers in India are exploring a different route, one that mimics the brain and packs 16,500 memory states into a molecular film. Researchers from the Indian Institute of Science (IISc) have developed an analog neuromorphic computing platform that can store and process data in 16,500 distinct conductance [&#8230;]",
-      "published_at": "Fri, 18 Dec 2026 08:15:40",
+      "title": "32-Bit Microcontrollers Developed In India Enter Pre-Production",
+      "summary": "The microcontrollers target motor control, industrial systems and home appliances, with production expected to begin in 2027. At SEMICON2.0, Vervesemi Microelectronics have revealed that it has developed a range of 32-bit microcontrollers (MCUs) in India for applications including motor control, industrial and commercial systems, and home appliances. The company says it is the first in [&#8230;]",
+      "published_at": "Mon, 21 Dec 2026 07:03:01",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/can-indigenous-brain-inspired-computing-reduce-reliance-on-gpus",
+      "source_url": "https://www.electronicsforu.com/news/32-bit-microcontrollers-developed-in-india-enter-pre-production",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_571129",
+      "id": "rss_708368",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_571129",
+      "id": "rss_708368",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_571129",
+      "id": "rss_708368",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_571129",
+      "id": "rss_708368",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_896522",
+      "id": "rss_248627",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Worli to face 24-hour water supply disruption on December 21-22 as BMC diverts pipeline",
-      "summary": "According to a civic circular issued on Thursday, water supply will be completely suspended in Maya Nagar, P K Atre Marg and Worli Hill Road during their scheduled supply hours between noon and 2pm.",
-      "published_at": "Fri, 18 Dec 2026 19:44:00",
+      "title": "HMWSSB plans to tap farm, private borewells to meet water demand in western Hyderabad",
+      "summary": "The urgency of the situation is underscored by critically low levels in Singur and Manjeera reservoirs, which have reserves sufficient to meet demand for another 15 days.",
+      "published_at": "Fri, 18 Dec 2026 19:48:53",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/worli-to-face-24-hour-water-supply-disruption-on-december-21-22-as-bmc-diverts-pipeline/136854910",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/hmwssb-plans-to-tap-farm-private-borewells-to-meet-water-demand-in-western-hyderabad/136854899",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_729715",
+      "id": "rss_388240",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Railway Minister flags off Vande Bharat Express between Jammu Tawi and Srinagar to boost connectivity",
-      "summary": "Indian Railways has introduced an additional Vande Bharat Express service between Jammu Tawi and Srinagar, increasing the number&#8230; The post Railway Minister flags off Vande Bharat Express between Jammu Tawi and Srinagar to boost connectivity appeared first on Rail Analysis India .",
-      "published_at": "Fri, 18 Dec 2026 10:40:57",
+      "title": "Chennai Metro Phase-2: Entry-Exit superstructure works begin at stations on the Sholinganallur–Siruseri SIPCOT section",
+      "summary": "Chennai Metro Rail Limited (CMRL) has commenced superstructure works for the Entry-Exit structures at Semmenchery-2 and Gandhi Nagar&#8230; The post Chennai Metro Phase-2: Entry-Exit superstructure works begin at stations on the Sholinganallur–Siruseri SIPCOT section appeared first on Rail Analysis India .",
+      "published_at": "Sat, 19 Dec 2026 10:52:00",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/railway-minister-flags-off-vande-bharat-express-between-jammu-tawi-and-srinagar-to-boost-connectivity/",
+      "source_url": "https://railanalysis.in/metro/chennai-metro-phase-2-entry-exit-superstructure-works-begin-at-stations-on-the-sholinganallur-siruseri-sipcot-section/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_530220",
+      "id": "rss_562084",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-Canada: From Reset to Strategic Partnership",
-      "summary": "Editor&#8217;s Note India and Canada have an opportunity to turn renewed diplomatic engagement into a substantive strategic partnership, with aerospace and defence offering the most promising avenues. The author in this piece argues that both countries’ pursuit of strategic autonomy creates scope for co-development, defence manufacturing, technology sharing and stronger industrial supply chains. From aviation [&#8230",
-      "published_at": "Fri, 18 Dec 2026 08:02:46",
+      "title": "Indian Navy, Mauritius Seize 360 kg of Crystal Meth in Record Maritime Drug Haul",
+      "summary": "In a major maritime counter-narcotics success, the Indian Navy and Mauritius National Coast Guard (NCG) have seized approximately 360 kg of suspected crystal methamphetamine from a dhow intercepted nearly 450 nautical miles off Mauritius, in what Mauritian authorities have described as their largest-ever drug seizure at sea. The drugs, recovered in 18 packages, are estimated [&#8230;] The post Indian Navy, Mauritius ",
+      "published_at": "Sat, 19 Dec 2026 07:35:09",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/india-canada-from-reset-to-strategic-partnership/",
+      "source_url": "https://bharatshakti.in/indian-navy-mauritius-seize-360-kg-of-crystal-meth-in-record-maritime-drug-haul/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_625449",
+      "id": "rss_415807",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_484849",
+      "id": "rss_509681",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
-      "summary": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from the port. The initiative aims to make greater use of Dedicated Freight Corridor (DFC) connectivity, with the provision to load 40-foot containers on the upper dec",
-      "published_at": "Fri, 18 Dec 2026 15:20:41",
+      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
+      "summary": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales &amp; Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentation, he discusses Allcargo Logistics' automotive logistics operations, including inbound logistics, line feeding, implant management, finished vehicle logist",
+      "published_at": "Mon, 21 Dec 2026 11:30:48",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
+      "source_url": "https://www.itln.in/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932054",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_484849",
+      "id": "rss_509681",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CONCOR starts domestic container movement from Nhava Sheva to Dadri",
-      "summary": "Container Corporation of India (CONCOR), with support from Jawaharlal Nehru Port Authority (JNPA) and Customs, has commenced the transportation of domestic containers from Nhava Sheva to Dadri, marking an expansion of rail-based domestic cargo movement from the port. The initiative aims to make greater use of Dedicated Freight Corridor (DFC) connectivity, with the provision to load 40-foot containers on the upper dec",
-      "published_at": "Fri, 18 Dec 2026 15:20:41",
+      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
+      "summary": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales &amp; Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentation, he discusses Allcargo Logistics' automotive logistics operations, including inbound logistics, line feeding, implant management, finished vehicle logist",
+      "published_at": "Mon, 21 Dec 2026 11:30:48",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/railway/concor-starts-domestic-container-movement-from-nhava-sheva-to-dadri-12921552",
+      "source_url": "https://www.itln.in/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932054",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_359298",
+      "id": "rss_830791",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
-      "summary": "The proposed $3.6 billion programme awaits finance and cabinet approval after submission ahead of budget. It would support purchases of up to 400 aircraft through capital support and interest subsidies.",
-      "published_at": "Fri, 18 Dec 2026 15:21:26",
+      "title": "SpiceJet staff protest in Gurugram over delayed salaries and unpaid provident fund dues",
+      "summary": "Two to three employees, who spoke on condition of anonymity, said some staff had received only staggered salary payments. In some cases, they said, the amounts were as low as ₹5,000 against monthly salaries of about ₹50,000.",
+      "published_at": "Mon, 21 Dec 2026 12:28:57",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/india-weighs-3-6-billion-plan-to-get-airlines-buy-locally-made-smaller-jets/136847502",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-staff-protest-in-gurugram-over-delayed-salaries-and-unpaid-provident-fund-dues/136913658",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_506952",
+      "id": "rss_077486",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_520004",
+      "id": "rss_449100",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_506952",
+      "id": "rss_077486",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_506952",
+      "id": "rss_077486",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_506952",
+      "id": "rss_077486",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_506952",
+      "id": "rss_077486",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_600733",
+      "id": "rss_206787",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_597837",
+      "id": "rss_601780",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Performance against various QoS Parameters of Access Service (Wireless) for the Month of November 2026",
-      "summary": "Performance against various QoS Parameters of Access Service (Wireless) for the Month of November 2026 nitinkumar Thu, 12/17/2026 - 15:45 File Download (827.43 KB) QoS Quarter November Qos Report Type PMR Reports Report Type Access (Wireless) Date of Release Thu, 12/17/2026 - 12:00 Months November Year 2026",
-      "published_at": "Thu, 17 Dec 2026 10:15:17",
+      "title": "Consumer Awareness Program at Surajpur (Chhattisgarh) by Upbhokta Surksha Avam Shiksha Foundation",
+      "summary": "Consumer Awareness Program at Surajpur (Chhattisgarh) by Upbhokta Surksha Avam Shiksha Foundation nitinkumar Mon, 12/21/2026 - 13:00 Date Sat, 12/19/2026 - 12:00 District Surajpur Division Consumer Affairs Date &amp; Time Sat, 12/19/2026 - 12:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Navin Shrivastava Contact person Email cpef19@gmail.com Event Category COP By TRAI Venue Details ",
+      "published_at": "Mon, 21 Dec 2026 07:30:20",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/node/19119",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-surajpur-chhattisgarh-upbhokta-surksha-avam-shiksha",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_335346",
+      "id": "rss_185795",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Pharma MSMEs fall short on proactive measurers to avert quality lapses: DCGI",
-      "summary": "Speaking at the 75th Indian Pharmaceutical Congress, the DCGI stressed that even four years after the introduction of revised Schedule M guidelines, several manufacturing facilities continue to lag in adopting and complying with the prescribed GMP standards and risk-based inspections continue to flag gaps in adherence to the revised norms.",
-      "published_at": "Fri, 18 Dec 2026 17:25:38",
+      "title": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar",
+      "summary": "The development comes as a setback to a much anticipated regulatory milestone, as the FDA&#039;s final decision on the application was due this month.",
+      "published_at": "Mon, 21 Dec 2026 04:06:38",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/pharma-msmes-fall-short-on-proactive-measurers-to-avert-quality-lapses-dcgi/136851075",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/dr-reddys-receives-fda-complete-response-letter-for-abatacept-biosimilar/136906938",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_087142",
+      "id": "rss_784895",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_777741",
+      "id": "rss_434840",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_777741",
+      "id": "rss_434840",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_777741",
+      "id": "rss_434840",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_085786",
+      "id": "rss_232422",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India–Canada CEPA: GJEPC targets $2 billion in gem and jewellery exports to Canada within three years - FashionNetwork - The World's Fashion",
-      "summary": "India–Canada CEPA: GJEPC targets $2 billion in gem and jewellery exports to Canada within three years &nbsp;&nbsp; FashionNetwork - The World's Fashion Business News",
-      "published_at": "Mon, 14 Dec 2026 16:27:06",
+      "title": "GJEPC launches Unnati, to empower women in the gems & jewellery industry to drive growth - The Retail Jeweller India",
+      "summary": "GJEPC launches Unnati, to empower women in the gems & jewellery industry to drive growth &nbsp;&nbsp; The Retail Jeweller India",
+      "published_at": "Fri, 18 Dec 2026 08:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdW1kbExiWWE1ZmRSQUFVWnJXZEV6SlpCWDRFRFd1NktubDBsTVVXNHhtUWFIRjhsME9BaDdHSUF2Ym9mYmNxSi1NTVF0T3NFb0xxTkZxd09HTmNWQ3Rxa1NleVY1SGpkMS0wVWpOZURBUzhEX2JPM3RiZUFpVk9LMHFjcG1yZFpBazZSNHNxVmM5TklweU04MDVfSFlzSnRCM092OWh4VUd3R0h5Qm5Dckc3eV9uWS1OeTM3MXJwMkdUaUVCUWQ5UVVFUlJIdlFHbldkdUJfUmtDSkJrT3ZseQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkctTzgtbzFQNF9TR3RfcWZDczV6THNXN1cxT1plOUZDd21MRkFIdEtLclo5TXBYdDhnNGc3MEozTHV4RUZJbTJsVkpzRUxreVVyMzdNU0w1YUM4UFhPODlBRVBKQ1dESGlTanFOa19oSTFOelZFVUFPS2txcHpOOFhrRFlEeUxLQTY1VnZVZHhoOTJZNEhua0pTRHA4RURnR2duS3JQTEh0cVI4OUctQjBlN0JiUy1mV1E?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_802804",
+      "id": "rss_505732",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_758350",
+      "id": "rss_588202",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Defender banks on brand experiences and local storytelling as sales rise in India",
-      "summary": "JLR India is building the Defender&#039;s presence by bringing its story closer to customers and investing in ways to experience the SUV. More than 9,000 have been sold in about three-and-a-half years, making it the company&#039;s sales leader. Local Pune manufacturing lowered prices by up to INR 34 lakh and shortened waits.",
-      "published_at": "Fri, 18 Dec 2026 08:07:39",
+      "title": "Ferrero deepens India play as it looks to expand its global brand portfolio",
+      "summary": "With India emerging as a key growth market, the confectionery maker is looking to bring more of its global portfolio to the country while strengthening local product development and manufacturing capabilities.",
+      "published_at": "Mon, 21 Dec 2026 08:27:19",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/ferrero-deepens-india-play-as-it-looks-to-expand-its-global-brand-portfolio/136901976",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_728615",
+      "id": "rss_090470",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_920800",
+      "id": "rss_005107",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IIM Bangalore secures five-year EQUIS reaccreditation for third time",
-      "summary": "IIM Bangalore has secured a five-year EQUIS reaccreditation for the third time, receiving the longest accreditation period offered by EFMD. The evaluation recognised its management programmes, doctoral research, graduate career trajectories, research output and industry engagement.",
-      "published_at": "Fri, 18 Dec 2026 21:37:07",
+      "title": "AI in education, private tutoring on agenda at 96th Gulf education council session",
+      "summary": "Qatar participated in the 96th ABEGS Executive Council session, where Gulf education officials discussed artificial intelligence, private tutoring and regional cooperation. Qatar also presented its approach to educating students with disabilities, highlighting its efforts towards inclusive education.",
+      "published_at": "Mon, 21 Dec 2026 14:33:19",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/iim-bangalore-secures-five-year-equis-reaccreditation-for-third-time/136857342",
+      "source_url": "https://education.economictimes.indiatimes.com/news/international/ai-in-education-private-tutoring-on-agenda-at-96th-gulf-education-council-session/136916164",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
