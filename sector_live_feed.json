@@ -1,20 +1,20 @@
 {
-  "last_updated": "21-Dec-2026 15:09 IST",
+  "last_updated": "22-Dec-2026 02:22 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_178040",
+      "id": "rss_285041",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Tamil Nadu MP seeks permanent closure of Erode ethanol plant over pollution concerns",
-      "summary": "Tiruppur MP K. Subbarayan has urged the Tamil Nadu government to order the immediate and permanent closure of an ethanol manufacturing unit in Ramachandrapuram near Poonachi in Erode district, citing alleged pollution and health risks to nearby residents, The Hindu reported. In a representation to the government, Subbarayan raised concerns over the bio-ethanol division of [&#8230;] ChiniMandi",
-      "published_at": "Sun, 20 Dec 2026 03:38:25",
+      "title": "Sugarcane share in ethanol supply drops to 24.9% in ESY 2025-26: Suresh Gopi",
+      "summary": "Sugarcane-based feedstocks supplied 291 crore litres of ethanol to public sector oil marketing companies (OMCs) in Ethanol Supply Year (ESY) 2025-26. That was 24.9 per cent of total receipts of 1,164 crore litres, according to provisional figures up to November 30, 2026. Minister of State for Petroleum and Natural Gas Suresh Gopi shared the data [&#8230;] Vivek Waghmode",
+      "published_at": "Mon, 21 Dec 2026 11:19:11",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/tamil-nadu-mp-seeks-permanent-closure-of-erode-ethanol-plant-over-pollution-concerns/",
+      "source_url": "https://www.chinimandi.com/sugarcane-share-in-ethanol-supply-drops-to-24-9-in-esy-2025-26-suresh-gopi/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_421042",
+      "id": "rss_975221",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_799131",
+      "id": "rss_318835",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_301555",
+      "id": "rss_631182",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_457600",
+      "id": "rss_063939",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_845968",
+      "id": "rss_615975",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_856648",
+      "id": "rss_003992",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_856648",
+      "id": "rss_003992",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_799131",
+      "id": "rss_318835",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_697808",
+      "id": "rss_564643",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_557684",
+      "id": "rss_265116",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Sunmarc Paper Industry Commissions New Film Size Press at Nagpur Plant",
+      "summary": "Sunmarc Paper Industry, Nagpur, has successfully completed and commissioned a new film size press project, achieving paper reel production following the installation. The project involved technology and equipment suppliers SLMC and CTE from China. Dec 21, 2026 Sunmarc Paper Industry has commissioned a new film size press at its Nagpur...",
+      "published_at": "Mon, 21 Dec 2026 04:57:15",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/sunmarc-paper-industry-commissions/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_058143",
+      "id": "rss_859740",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "32-Bit Microcontrollers Developed In India Enter Pre-Production",
-      "summary": "The microcontrollers target motor control, industrial systems and home appliances, with production expected to begin in 2027. At SEMICON2.0, Vervesemi Microelectronics have revealed that it has developed a range of 32-bit microcontrollers (MCUs) in India for applications including motor control, industrial and commercial systems, and home appliances. The company says it is the first in [&#8230;]",
-      "published_at": "Mon, 21 Dec 2026 07:03:01",
+      "title": "2nm AI GPU In Development For Data Centres",
+      "summary": "The Indian fabless startup is developing a high-performance GPU using advanced packaging, targeting power-intensive AI computing systems and global markets. Agrani Labs, an Indian fabless semiconductor startup, is developing a high-performance graphics processing unit (GPU) for data centre applications using a 2nm process technology. The company is building the product from the ground up, with [&#8230;]",
+      "published_at": "Mon, 21 Dec 2026 10:35:20",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/32-bit-microcontrollers-developed-in-india-enter-pre-production",
+      "source_url": "https://www.electronicsforu.com/news/2nm-ai-gpu-in-development-for-data-centres",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_708368",
+      "id": "rss_708587",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_708368",
+      "id": "rss_708587",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_708368",
+      "id": "rss_708587",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_708368",
+      "id": "rss_708587",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_248627",
+      "id": "rss_985831",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_388240",
+      "id": "rss_967876",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Chennai Metro Phase-2: Entry-Exit superstructure works begin at stations on the Sholinganallur–Siruseri SIPCOT section",
-      "summary": "Chennai Metro Rail Limited (CMRL) has commenced superstructure works for the Entry-Exit structures at Semmenchery-2 and Gandhi Nagar&#8230; The post Chennai Metro Phase-2: Entry-Exit superstructure works begin at stations on the Sholinganallur–Siruseri SIPCOT section appeared first on Rail Analysis India .",
-      "published_at": "Sat, 19 Dec 2026 10:52:00",
+      "title": "Rail Coach Factory awards Rs. 13.33 crore contract to Airfloa Rail Technology for LACCN Amrit Bharat 3.0 Coaches",
+      "summary": "Rail Coach Factory (RCF), Kapurthala, has awarded a Rs. 13.33 crore purchase order to Airfloa Rail Technology Limited&#8230; The post Rail Coach Factory awards Rs. 13.33 crore contract to Airfloa Rail Technology for LACCN Amrit Bharat 3.0 Coaches appeared first on Rail Analysis India .",
+      "published_at": "Mon, 21 Dec 2026 07:06:06",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/chennai-metro-phase-2-entry-exit-superstructure-works-begin-at-stations-on-the-sholinganallur-siruseri-sipcot-section/",
+      "source_url": "https://railanalysis.in/rail-news/rail-coach-factory-awards-rs-13-33-crore-contract-to-airfloa-rail-technology-for-laccn-amrit-bharat-3-0-coaches/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_562084",
+      "id": "rss_444624",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian Navy, Mauritius Seize 360 kg of Crystal Meth in Record Maritime Drug Haul",
-      "summary": "In a major maritime counter-narcotics success, the Indian Navy and Mauritius National Coast Guard (NCG) have seized approximately 360 kg of suspected crystal methamphetamine from a dhow intercepted nearly 450 nautical miles off Mauritius, in what Mauritian authorities have described as their largest-ever drug seizure at sea. The drugs, recovered in 18 packages, are estimated [&#8230;] The post Indian Navy, Mauritius ",
-      "published_at": "Sat, 19 Dec 2026 07:35:09",
+      "title": "Coast Guard Commissions Indigenous Fast Patrol Vessel ‘Aparajit’",
+      "summary": "The Indian Coast Guard (ICG) commissioned its new-generation Fast Patrol Vessel (FPV) Aparajit, built by Goa Shipyard Limited (GSL), on December 21, marking another milestone in India&#8217;s indigenous shipbuilding efforts and the maritime force&#8217;s ongoing capability modernisation. The vessel was formally commissioned by Inspector General Bhisham Sharma, Commander, Coast Guard Region (West), in the presence [&#",
+      "published_at": "Mon, 21 Dec 2026 14:04:01",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/indian-navy-mauritius-seize-360-kg-of-crystal-meth-in-record-maritime-drug-haul/",
+      "source_url": "https://bharatshakti.in/coast-guard-commissions-indigenous-fast-patrol-vessel-aparajit/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_415807",
+      "id": "rss_918467",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_509681",
+      "id": "rss_205035",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_509681",
+      "id": "rss_205035",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_830791",
+      "id": "rss_350573",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SpiceJet staff protest in Gurugram over delayed salaries and unpaid provident fund dues",
-      "summary": "Two to three employees, who spoke on condition of anonymity, said some staff had received only staggered salary payments. In some cases, they said, the amounts were as low as ₹5,000 against monthly salaries of about ₹50,000.",
-      "published_at": "Mon, 21 Dec 2026 12:28:57",
+      "title": "Ensure Mumbai airport redevelopment transition is fair, non-discriminatory: Govt tells operator MIAL",
+      "summary": "The ministry asked MIAL and AAI to explain capacity reductions at Mumbai airport during redevelopment and called for transition plans to limit disruption for passengers and airlines.",
+      "published_at": "Mon, 21 Dec 2026 16:38:52",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-staff-protest-in-gurugram-over-delayed-salaries-and-unpaid-provident-fund-dues/136913658",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/ensure-mumbai-airport-redevelopment-transition-is-fair-non-discriminatory-govt-tells-operator-mial/136919790",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_077486",
+      "id": "rss_776247",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "published_at": "18 Dec, 2026 +0530",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "published_at": "21 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_449100",
+      "id": "rss_459796",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_077486",
+      "id": "rss_776247",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "published_at": "18 Dec, 2026 +0530",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "published_at": "21 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_077486",
+      "id": "rss_776247",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "published_at": "18 Dec, 2026 +0530",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "published_at": "21 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_077486",
+      "id": "rss_776247",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "published_at": "18 Dec, 2026 +0530",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "published_at": "21 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_077486",
+      "id": "rss_776247",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
-      "published_at": "18 Dec, 2026 +0530",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "published_at": "21 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_206787",
+      "id": "rss_011691",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_601780",
+      "id": "rss_767813",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Surajpur (Chhattisgarh) by Upbhokta Surksha Avam Shiksha Foundation",
-      "summary": "Consumer Awareness Program at Surajpur (Chhattisgarh) by Upbhokta Surksha Avam Shiksha Foundation nitinkumar Mon, 12/21/2026 - 13:00 Date Sat, 12/19/2026 - 12:00 District Surajpur Division Consumer Affairs Date &amp; Time Sat, 12/19/2026 - 12:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Navin Shrivastava Contact person Email cpef19@gmail.com Event Category COP By TRAI Venue Details ",
-      "published_at": "Mon, 21 Dec 2026 07:30:20",
+      "title": "Consumer Education Workshop at Malda (West Bengal) by Bharat Sanchar Nigam Ltd",
+      "summary": "Consumer Education Workshop at Malda (West Bengal) by Bharat Sanchar Nigam Ltd nitinkumar Mon, 12/21/2026 - 17:49 Date Wed, 12/23/2026 - 12:00 District Malda Division Consumer Affairs Date &amp; Time Wed, 12/23/2026 - 12:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Md Manaul Hossain Contact person Email manaulhossain@gmail.com Event Category COP By TRAI Venue Details Malda Main Tele",
+      "published_at": "Mon, 21 Dec 2026 12:19:07",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-surajpur-chhattisgarh-upbhokta-surksha-avam-shiksha",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-malda-west-bengal-bharat-sanchar-nigam-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_185795",
+      "id": "rss_073040",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar",
-      "summary": "The development comes as a setback to a much anticipated regulatory milestone, as the FDA&#039;s final decision on the application was due this month.",
-      "published_at": "Mon, 21 Dec 2026 04:06:38",
+      "title": "Trade deals trigger push to overhaul Patent laws, but Patient groups wary of losing hard won safeguards",
+      "summary": "As the initial buzz around the three trade pacts begins to subside, attention is shifting to its implications for India&#039;s pharmaceutical industry, with multinational innovators renewing pushing for stronger patent protection to de-risk R&amp;D investments, while domestic drugmakers and patient groups fear that stringent norms could entend monopolies, delay generic competition and jeopardise access to affordable ",
+      "published_at": "Mon, 21 Dec 2026 12:24:20",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/dr-reddys-receives-fda-complete-response-letter-for-abatacept-biosimilar/136906938",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/trade-deals-trigger-push-to-overhaul-patent-laws-but-patients-groups-wary-of-losing-hard-won-safeguards/136913463",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_784895",
+      "id": "rss_701291",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_434840",
+      "id": "rss_937410",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_434840",
+      "id": "rss_937410",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_434840",
+      "id": "rss_937410",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_232422",
+      "id": "rss_955236",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_505732",
+      "id": "rss_668959",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_588202",
+      "id": "rss_701930",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_090470",
+      "id": "rss_185883",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_005107",
+      "id": "rss_631384",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AI in education, private tutoring on agenda at 96th Gulf education council session",
-      "summary": "Qatar participated in the 96th ABEGS Executive Council session, where Gulf education officials discussed artificial intelligence, private tutoring and regional cooperation. Qatar also presented its approach to educating students with disabilities, highlighting its efforts towards inclusive education.",
-      "published_at": "Mon, 21 Dec 2026 14:33:19",
+      "title": "Don’t push children into medicine for prestige, educationist tells parents",
+      "summary": "At a Srinagar conference on medical education, speakers urged schools to identify students’ interests early and called on families to scrutinise overseas medical programmes before enrolling.",
+      "published_at": "Mon, 21 Dec 2026 17:27:12",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/international/ai-in-education-private-tutoring-on-agenda-at-96th-gulf-education-council-session/136916164",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/dont-push-children-into-medicine-for-prestige-educationist-tells-parents/136921520",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
