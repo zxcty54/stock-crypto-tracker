@@ -2,11 +2,11 @@
   "metadata": {
     "title": "US Market Live Terminal & Screener",
     "provider": "Yahoo Finance (Free Public Endpoint)",
-    "last_updated": "22 Dec 2026 \u2022 08:29 PM UTC",
-    "timestamp_iso": "2026-12-22T20:29:13.650801+00:00",
-    "market_state": "REGULAR",
-    "market_state_label": "Market Open",
-    "market_state_desc": "Regular Trading Hours (9:30 AM - 4:00 PM EST / 8:00 PM - 2:30 AM IST)",
+    "last_updated": "22 Dec 2026 \u2022 09:48 PM UTC",
+    "timestamp_iso": "2026-12-22T21:48:58.890815+00:00",
+    "market_state": "POST",
+    "market_state_label": "After-Hours Active",
+    "market_state_desc": "US After-Hours Trading (4:00 PM - 8:00 PM EST / 2:30 AM - 6:30 AM IST)",
     "exchange_timezone": "America/New_York (EST)"
   },
   "key_indices": [
