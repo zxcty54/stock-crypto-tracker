@@ -1,5 +1,5 @@
 {
-  "last_updated": "22-Dec-2026 15:02 IST",
+  "last_updated": "23-Dec-2026 00:22 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_168848",
+      "id": "rss_231224",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How multi-client warehousing protects unit economics for emerging apparel and D2C brands",
-      "summary": "A 3PL can offer suitable facilities, enhanced services and warehouse layouts designed around each client&#8217;s operating requirements, informs Jitendar Kumar. For emerging apparel and direct-to-consumer (D2C) brands, growth brings a logistical equation that can become difficult to manage. Higher order volumes require more inventory, storage space, trained manpower and fulfilment capacity. Yet committing to a [...] ",
-      "published_at": "Mon, 21 Dec 2026 07:24:22",
+      "title": "Shiv Gupta: Protective clothing is no longer simply a uniform",
+      "summary": "Industrial workwear is evolving from conventional uniforms into engineered protective garments as workplace safety standards and industrial risks become increasingly complex. Shiv Gupta, Head – Domestic Sales, PERF, in an interview with Divya Shetty, discusses the company’s journey, advancements in fibre and garment engineering, and the introduction of biogenic inherent flame-resistant and arc flash protective [...] ",
+      "published_at": "Mon, 21 Dec 2026 14:14:12",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/how-multi-client-warehousing-protects-unit-economics-for-emerging-apparel-and-d2c-brands/",
+      "source_url": "https://indiantextilejournal.com/shiv-gupta-protective-clothing-is-no-longer-simply-a-uniform/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_229235",
+      "id": "rss_476537",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_300646",
+      "id": "rss_887601",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_275131",
+      "id": "rss_820118",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_447312",
+      "id": "rss_551444",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_356138",
+      "id": "rss_342824",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_764207",
+      "id": "rss_429530",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_764207",
+      "id": "rss_429530",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_300646",
+      "id": "rss_887601",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_202279",
+      "id": "rss_806515",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_694729",
+      "id": "rss_398576",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Seshasayee Paper and Boards Commissions Second Calijet CD Caliper Control System",
-      "summary": "Seshasayee Paper and Boards Limited (SPB) has commissioned its second Calijet CD Caliper Control System at its Erode facility, strengthening process control and sheet uniformity on Machine Floor 1 (MF1). Dec 21, 2026 Seshasayee Paper and Boards Limited has commissioned its second Calijet CD Caliper Control System at its Erode...",
-      "published_at": "Mon, 21 Dec 2026 07:08:11",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/seshasayee-paper-and-boards-3/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_157415",
+      "id": "rss_380053",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_220254",
+      "id": "rss_024337",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "2nm AI GPU In Development For Data Centres",
-      "summary": "The Indian fabless startup is developing a high-performance GPU using advanced packaging, targeting power-intensive AI computing systems and global markets. Agrani Labs, an Indian fabless semiconductor startup, is developing a high-performance graphics processing unit (GPU) for data centre applications using a 2nm process technology. The company is building the product from the ground up, with [&#8230;]",
-      "published_at": "Mon, 21 Dec 2026 10:35:20",
+      "title": "Turning Laser Data Into Better Fab Decisions",
+      "summary": "Can laser data reveal more about what happens during wafer exposure? Extracting exposure-specific information could help fabs sharpen process analysis and improve yield. Gigaphoton has upgraded its Fabscape software platform to extract laser operational data collected during wafer exposure and deliver analysis-ready information to customers&#8217; Fault Detection and Classification (FDC) systems. The capability, intr",
+      "published_at": "Tue, 22 Dec 2026 08:24:32",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/2nm-ai-gpu-in-development-for-data-centres",
+      "source_url": "https://www.electronicsforu.com/news/turning-laser-data-into-better-fab-decisions",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_423957",
+      "id": "rss_292784",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_423957",
+      "id": "rss_292784",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_423957",
+      "id": "rss_292784",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_423957",
+      "id": "rss_292784",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_482082",
+      "id": "rss_725833",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_011489",
+      "id": "rss_559202",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Gurugram Metro Depot construction begins in Sector-33 with a Rs. 419 Crore investment by Dilip Buildcon Limited",
-      "summary": "Gurugram Metro Rail Limited (GMRL) has performed the Bhoomi Poojan ceremony for its upcoming metro depot at Sector-33,&#8230; The post Gurugram Metro Depot construction begins in Sector-33 with a Rs. 419 Crore investment by Dilip Buildcon Limited appeared first on Rail Analysis India .",
-      "published_at": "Mon, 21 Dec 2026 10:34:34",
+      "title": "ABB wins Rs. 271 crore contract to supply advanced traction systems for 153 locomotives to PLW and CLW",
+      "summary": "ABB has won a Rs. 271 crore contract from Patiala Locomotive Works and Chittaranjan Locomotive Works to supply&#8230; The post ABB wins Rs. 271 crore contract to supply advanced traction systems for 153 locomotives to PLW and CLW appeared first on Rail Analysis India .",
+      "published_at": "Tue, 22 Dec 2026 06:41:49",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/gurugram-metro-depot-construction-begins-in-sector-33-with-a-rs-419-crore-investment-by-dilip-buildcon-limited/",
+      "source_url": "https://railanalysis.in/rail-news/abb-wins-rs-271-crore-contract-to-supply-advanced-traction-systems-for-153-locomotives-to-plw-and-clw/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_827811",
+      "id": "rss_044843",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India, Egypt Look to Expand Defence Industrial Cooperation, Co-production",
-      "summary": "India and Egypt have agreed to expand defence industrial cooperation, with a particular focus on co-production and supply-chain integration, as the two countries seek to impart greater momentum to their strategic defence partnership. The understanding was reached during bilateral talks between Defence Minister Rajnath Singh and Egypt’s Minister of Defence and Military Production and Commander-in-Chief [&#8230;] The p",
-      "published_at": "Mon, 21 Dec 2026 15:49:37",
+      "title": "IAF Inducts Indigenous HTT-40 ‘Ankur’ Trainer, Air Chief Eyes More Pilot Graduates",
+      "summary": "The Indian Air Force (IAF) on Tuesday formally inducted the indigenous HTT-40 basic trainer aircraft, christened ‘Ankur’, at Air Force Station Tambaram, marking a significant milestone in India&#8217;s efforts to strengthen indigenous aerospace capabilities and modernise its pilot training infrastructure. Developed by Hindustan Aeronautics Limited (HAL), the HTT-40 will join the IAF&#8217;s existing fleet of [&#8230;",
+      "published_at": "Tue, 22 Dec 2026 13:40:36",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/india-egypt-look-to-expand-defence-industrial-cooperation-co-production/",
+      "source_url": "https://bharatshakti.in/iaf-inducts-indigenous-htt-40-ankur-trainer-air-chief-eyes-more-pilot-graduates/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_012681",
+      "id": "rss_276715",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_228295",
+      "id": "rss_785408",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AI in automotive supply chains: Production, forecasting & after-sales | Auto SCM Summit 2026",
-      "summary": "How can AI help automotive manufacturers respond faster to supply-chain disruptions, improve production planning and make better decisions? At Auto SCM Summit 2026 in Chennai, Libin Chacko Kurian moderated a panel on The Connected Assembly Line: AI, Digitalisation and the Factory of the Future. The discussion brought together perspectives from automotive manufacturing, plant engineering, supply chain, distribution, a",
-      "published_at": "Tue, 22 Dec 2026 10:42:36",
+      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
+      "summary": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to transport clinker and coal across two key logistics corridors in Assam, connecting Umrangso to Lanka and Umrangso to Jagi Road. The routes cover one-way distances",
+      "published_at": "Tue, 22 Dec 2026 19:50:39",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/videos/ai-in-automotive-supply-chains-production-forecasting-after-sales-auto-scm-summit-2026-12935523",
+      "source_url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_228295",
+      "id": "rss_785408",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AI in automotive supply chains: Production, forecasting & after-sales | Auto SCM Summit 2026",
-      "summary": "How can AI help automotive manufacturers respond faster to supply-chain disruptions, improve production planning and make better decisions? At Auto SCM Summit 2026 in Chennai, Libin Chacko Kurian moderated a panel on The Connected Assembly Line: AI, Digitalisation and the Factory of the Future. The discussion brought together perspectives from automotive manufacturing, plant engineering, supply chain, distribution, a",
-      "published_at": "Tue, 22 Dec 2026 10:42:36",
+      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
+      "summary": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to transport clinker and coal across two key logistics corridors in Assam, connecting Umrangso to Lanka and Umrangso to Jagi Road. The routes cover one-way distances",
+      "published_at": "Tue, 22 Dec 2026 19:50:39",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/videos/ai-in-automotive-supply-chains-production-forecasting-after-sales-auto-scm-summit-2026-12935523",
+      "source_url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_314406",
+      "id": "rss_968446",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_323255",
+      "id": "rss_281565",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "published_at": "21 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published_at": "22 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_580097",
+      "id": "rss_110231",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_323255",
+      "id": "rss_281565",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "published_at": "21 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published_at": "22 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_323255",
+      "id": "rss_281565",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "published_at": "21 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published_at": "22 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_323255",
+      "id": "rss_281565",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "published_at": "21 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published_at": "22 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_323255",
+      "id": "rss_281565",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-      "published_at": "21 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "published_at": "22 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_506810",
+      "id": "rss_549277",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_948707",
+      "id": "rss_852655",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_680409",
+      "id": "rss_734195",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Lupin, Alembic gets FDA nod for blockbuster depression drug",
-      "summary": "The approved generics are therapeutically equivalent to Takeda’s Trintellix, which clocked over $1.3 billion for the twelve-month period ending September this year, according to IQVIA.",
-      "published_at": "Tue, 22 Dec 2026 08:02:21",
+      "title": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
+      "summary": "Development of volrustomig has been halted in late-stage trials in several solid tumours, following an analysis of various data.",
+      "published_at": "Tue, 22 Dec 2026 16:03:03",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/lupin-alembic-gets-fda-nod-for-blockbuster-depression-drug/136936917",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/research-and-development/astrazeneca-scraps-experimental-cancer-drug-programme-lupus-drug-succeeds-trial/136948053",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_567815",
+      "id": "rss_328172",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_959875",
+      "id": "rss_302859",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_959875",
+      "id": "rss_302859",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_959875",
+      "id": "rss_302859",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_580424",
+      "id": "rss_554418",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_354919",
+      "id": "rss_384307",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_613663",
+      "id": "rss_563156",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_118813",
+      "id": "rss_368916",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_046655",
+      "id": "rss_038948",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Maharashtra revises teacher training framework; 10 council meetings to be held every year",
-      "summary": "Maharashtra has expanded its education council initiative to include teachers from Classes 1 to 12. The revised system mandates at least 10 annual meetings, with 10 hours counting towards teachers&#039; professional development requirement under NEP 2020.",
-      "published_at": "Tue, 22 Dec 2026 14:10:00",
+      "title": "Dr Sushil Bhargav announces appointment as President (Vice-Chancellor) of Madhav University",
+      "summary": "Dr Sushil Bhargav has announced a new position as President (Vice Chancellor) of Madhav University, Rajasthan. The announcement follows his earlier appointment as Pro-President, although the university’s website continues to list him in that role.",
+      "published_at": "Tue, 22 Dec 2026 19:50:09",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/maharashtra-revises-teacher-training-framework-10-council-meetings-to-be-held-every-year/136944419",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/dr-sushil-bhargav-announces-appointment-as-president-vice-chancellor-of-madhav-university/136954539",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
