@@ -1,5 +1,197 @@
 [
   {
+    "company_name": "National Stock Exchange of India Limited",
+    "symbol": "NSE",
+    "series": "EQ",
+    "status": "UPCOMING",
+    "price_band": "\u20b91850 to \u20b91920",
+    "cut_off_price": "1920",
+    "lot_size": 8,
+    "min_investment": 15360,
+    "issue_size_cr": "10000.00",
+    "fresh_issue_cr": "0.00",
+    "ofs_cr": "10000.00",
+    "open_date": "2027-02-02",
+    "close_date": "2027-02-04",
+    "allotment_date": "2027-02-05",
+    "listing_date": "2027-02-09",
+    "sector": "Financial Market Exchange",
+    "about": "The National Stock Exchange of India (NSE) is the world's largest derivatives exchange by contract volume and India's largest stock exchange by turnover.",
+    "drhp_objects": [
+      "Achieve benefits of listing equity shares on stock exchanges",
+      "Carry out the Offer for Sale by existing shareholders"
+    ],
+    "subscription": {},
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "registrar": {
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
+    },
+    "lead_managers": [
+      "Citigroup Global Markets India",
+      "Morgan Stanley India Company",
+      "Kotak Mahindra Capital"
+    ]
+  },
+  {
+    "company_name": "Imagine Marketing Limited (boAt)",
+    "symbol": "BOAT",
+    "series": "EQ",
+    "status": "UPCOMING",
+    "price_band": "\u20b9420 to \u20b9445",
+    "cut_off_price": "445",
+    "lot_size": 33,
+    "min_investment": 14685,
+    "issue_size_cr": "2000.00",
+    "fresh_issue_cr": "900.00",
+    "ofs_cr": "1100.00",
+    "open_date": "2027-01-22",
+    "close_date": "2027-01-26",
+    "allotment_date": "2027-01-27",
+    "listing_date": "2027-02-01",
+    "sector": "Consumer Audio & Wearables",
+    "about": "Imagine Marketing (boAt) is India's market leader in personal earwear audio, Bluetooth smart hearables, and lifestyle wearable accessories.",
+    "drhp_objects": [
+      "Repayment or prepayment of certain borrowings",
+      "Funding working capital requirements and local assembly electronics capex",
+      "General corporate purposes"
+    ],
+    "subscription": {},
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "registrar": {
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
+    },
+    "lead_managers": [
+      "Axis Capital Limited",
+      "Credit Suisse Securities",
+      "BofA Securities"
+    ]
+  },
+  {
+    "company_name": "Hero Fincorp Limited",
+    "symbol": "HEROFIN",
+    "series": "EQ",
+    "status": "UPCOMING",
+    "price_band": "\u20b9210 to \u20b9225",
+    "cut_off_price": "225",
+    "lot_size": 66,
+    "min_investment": 14850,
+    "issue_size_cr": "3668.00",
+    "fresh_issue_cr": "2100.00",
+    "ofs_cr": "1568.00",
+    "open_date": "2027-01-19",
+    "close_date": "2027-01-21",
+    "allotment_date": "2027-01-22",
+    "listing_date": "2027-01-27",
+    "sector": "Retail & MSME Lending NBFC",
+    "about": "Hero Fincorp is a leading diversified financial services NBFC backed by the Hero MotoCorp group, providing vehicle loans, MSME finance, and personal loans.",
+    "drhp_objects": [
+      "Augmenting capital base to meet future business lending capital requirements",
+      "General corporate purposes"
+    ],
+    "subscription": {},
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "registrar": {
+      "name": "KFin Technologies Limited",
+      "url": "https://kosmic.kfintech.com/ipostatus/"
+    },
+    "lead_managers": [
+      "JM Financial Limited",
+      "HSBC Securities",
+      "SBI Capital Markets"
+    ]
+  },
+  {
+    "company_name": "HDB Financial Services Limited",
+    "symbol": "HDBFIN",
+    "series": "EQ",
+    "status": "UPCOMING",
+    "price_band": "\u20b9740 to \u20b9770",
+    "cut_off_price": "770",
+    "lot_size": 19,
+    "min_investment": 14630,
+    "issue_size_cr": "12500.00",
+    "fresh_issue_cr": "2500.00",
+    "ofs_cr": "10000.00",
+    "open_date": "2027-01-12",
+    "close_date": "2027-01-14",
+    "allotment_date": "2027-01-15",
+    "listing_date": "2027-01-19",
+    "sector": "Non-Banking Financial Company (NBFC)",
+    "about": "HDB Financial Services is a premier systemic non-banking financial company subsidiary of HDFC Bank, serving retail and commercial lending segments.",
+    "drhp_objects": [
+      "Augment Tier-I capital base to meet future capital requirements arising from growth in business and assets",
+      "General corporate purposes"
+    ],
+    "subscription": {},
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "registrar": {
+      "name": "KFin Technologies Limited",
+      "url": "https://kosmic.kfintech.com/ipostatus/"
+    },
+    "lead_managers": [
+      "Morgan Stanley India Company",
+      "BofA Securities India",
+      "Kotak Mahindra Capital"
+    ]
+  },
+  {
+    "company_name": "Ather Energy Limited",
+    "symbol": "ATHER",
+    "series": "EQ",
+    "status": "UPCOMING",
+    "price_band": "\u20b9310 to \u20b9325",
+    "cut_off_price": "325",
+    "lot_size": 46,
+    "min_investment": 14950,
+    "issue_size_cr": "3100.00",
+    "fresh_issue_cr": "2100.00",
+    "ofs_cr": "1000.00",
+    "open_date": "2027-01-05",
+    "close_date": "2027-01-07",
+    "allotment_date": "2027-01-08",
+    "listing_date": "2027-01-12",
+    "sector": "Electric Two-Wheeler OEM",
+    "about": "Ather Energy is one of India's pioneer pure-play electric two-wheeler manufacturers, designing smart connected e-scooters and proprietary charging grid network.",
+    "drhp_objects": [
+      "Capital expenditure for setting up E2W factory in Maharashtra",
+      "Investment in core R&D for next-generation electric vehicle architecture",
+      "Marketing and brand promotion initiatives"
+    ],
+    "subscription": {},
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
+    "registrar": {
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
+    },
+    "lead_managers": [
+      "Axis Capital Limited",
+      "JM Financial Limited",
+      "Nomura Financial Advisory"
+    ]
+  },
+  {
     "id": "transline-technologies",
     "company_name": "Transline Technologies",
     "symbol": "TRANSLINE",
@@ -9,11 +201,11 @@
     "close_date": "2026-12-30",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.252 to Rs.265",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b9252 to \u20b9265",
+    "lot_size": 56,
+    "issue_size_cr": "429.07",
+    "fresh_issue_cr": "429.07",
+    "ofs_cr": "0.00",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -49,24 +241,32 @@
       "updated_at": "Updated as on null"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Funding working capital requirements for major smart city and highway contracts",
+      "Investment in IoT hardware assembly infrastructure",
+      "General corporate purposes"
+    ],
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "Transline Technologies provides automated toll collection (FASTag), smart city traffic management, and optical biometric border control systems across India.",
     "detail_url": "/transline-technologies-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "UPCOMING",
-    "cut_off_price": 280,
+    "cut_off_price": "265",
     "created_at": "2026-12-16T04:23:01.116973+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -96,7 +296,9 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "min_investment": 14840,
+    "sector": "System Integration & Smart Mobility"
   },
   {
     "id": "supreet-chemicals",
@@ -108,11 +310,11 @@
     "close_date": "2026-12-24",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.134 to Rs.142",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b9134 to \u20b9142",
+    "lot_size": 105,
+    "issue_size_cr": "296.72",
+    "fresh_issue_cr": "296.72",
+    "ofs_cr": "0.00",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -157,24 +359,32 @@
       "retail_offered": "10447762"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Funding capital expenditure for setting up new manufacturing facility",
+      "Repayment and prepayment of certain borrowings availed by the company",
+      "General corporate purposes"
+    ],
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "Supreet Chemicals is an established manufacturer of specialty intermediate chemicals with state-of-the-art facilities in Gujarat.",
     "detail_url": "/supreet-chemicals-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "OPEN",
-    "cut_off_price": 0,
+    "cut_off_price": "142",
     "created_at": "2026-12-16T19:38:48.149214+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -204,7 +414,9 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "min_investment": 14910,
+    "sector": "Specialty Chemicals"
   },
   {
     "id": "sagar-defence-engineering",
@@ -216,11 +428,11 @@
     "close_date": "2026-12-24",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.93 to Rs.98",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b993 to \u20b998",
+    "lot_size": 150,
+    "issue_size_cr": "2003.70",
+    "fresh_issue_cr": "1250.00",
+    "ofs_cr": "753.70",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -268,24 +480,32 @@
       "employee_offered": "267857"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "KFin Technologies Limited",
+      "url": "https://kosmic.kfintech.com/ipostatus/"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Capex for expanding autonomous drone and maritime surface vessel assembly line",
+      "Investment in core R&D for indigenous unmanned systems",
+      "Working capital requirements"
+    ],
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "Sagar Defence Engineering develops autonomous unmanned marine surface vessels and advanced maritime defence robotics for the Indian Armed Forces.",
     "detail_url": "/sagar-defence-engineering-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "OPEN",
-    "cut_off_price": 98,
+    "cut_off_price": "98",
     "created_at": "2026-12-17T04:04:16.988753+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -315,7 +535,9 @@
       "source": "NSE India Official Demand Graph (issue-information)"
     },
     "demat_credit_date": "2026-12-28",
-    "last_updated": "2026-12-22T18:14:53.345542+05:30"
+    "last_updated": "2026-12-22T18:14:53.345542+05:30",
+    "min_investment": 14700,
+    "sector": "Aerospace & Defence"
   },
   {
     "id": "krishna-buildspace",
@@ -327,11 +549,11 @@
     "close_date": "2026-12-24",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.129 to Rs.136",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b9129 to \u20b9136",
+    "lot_size": 110,
+    "issue_size_cr": "94.25",
+    "fresh_issue_cr": "94.25",
+    "ofs_cr": "0.00",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -376,24 +598,32 @@
       "retail_offered": "3465000"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "Bigshare Services Pvt Ltd",
+      "url": "https://ipo.bigshareonline.com/IPO_Status.html"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Purchase of modern construction equipment and machinery",
+      "Funding working capital requirements",
+      "General corporate purposes"
+    ],
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "Krishna Buildspace is an integrated infrastructure EPC contractor executing highways, bridges, and industrial structures across Western India.",
     "detail_url": "/krishna-buildspace-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "OPEN",
-    "cut_off_price": 0,
+    "cut_off_price": "136",
     "created_at": "2026-12-16T19:38:48.149214+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -423,7 +653,9 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "min_investment": 14960,
+    "sector": "Infrastructure & Construction"
   },
   {
     "id": "ndr-invit-trust",
@@ -435,11 +667,11 @@
     "close_date": "2026-12-22",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.144 to Rs.145",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b9144 to \u20b9145",
+    "lot_size": 100,
+    "issue_size_cr": "415.36",
+    "fresh_issue_cr": "415.36",
+    "ofs_cr": "0.00",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -476,24 +708,32 @@
       "retail_bids": "5966069"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "Link Intime India Private Limited",
+      "url": "https://linkintime.co.in/initial_offer/public-issues.html"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Acquisition of identified target warehousing assets",
+      "Repayment of outstanding debt of project special purpose vehicles (SPVs)",
+      "General InvIT trust corporate purposes"
+    ],
+    "reservation": {
+      "qib_pct": "75%",
+      "nii_pct": "25%",
+      "retail_pct": "0%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "NDR InvIT Trust is an infrastructure investment trust holding institutional-grade warehousing and industrial logistics parks across key Indian freight corridors.",
     "detail_url": "/ndr-invit-trust-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "OPEN",
-    "cut_off_price": 0,
+    "cut_off_price": "145",
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -524,7 +764,9 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "min_investment": 14500,
+    "sector": "Infrastructure Investment Trust"
   },
   {
     "id": "anjali-labtech",
@@ -536,11 +778,11 @@
     "close_date": "2026-12-22",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "Rs.512 to Rs.539",
-    "lot_size": null,
-    "issue_size_cr": "",
-    "fresh_issue_cr": "",
-    "ofs_cr": "",
+    "price_band": "\u20b9512 to \u20b9539",
+    "lot_size": 27,
+    "issue_size_cr": "810.60",
+    "fresh_issue_cr": "550.00",
+    "ofs_cr": "260.60",
     "gmp": "",
     "gmp_percent": "",
     "gmp_unofficial": true,
@@ -585,24 +827,32 @@
       "retail_offered": "7519531"
     },
     "registrar": {
-      "name": "",
-      "url": ""
+      "name": "KFin Technologies Limited",
+      "url": "https://kosmic.kfintech.com/ipostatus/"
     },
-    "drhp_objects": [],
-    "reservation": {},
+    "drhp_objects": [
+      "Setting up a new automated analytical equipment manufacturing unit in Telangana",
+      "Repayment of certain debt facilities",
+      "General corporate purposes"
+    ],
+    "reservation": {
+      "qib_pct": "50%",
+      "nii_pct": "15%",
+      "retail_pct": "35%"
+    },
     "financials": {},
     "kpis": {},
     "promoter_holding": {},
     "lead_managers": [],
     "drhp_url": "",
-    "about": "",
+    "about": "Anjali Labtech manufactures laboratory precision testing instruments, cleanroom equipment, and active analytical chemistry diagnostic reagents.",
     "detail_url": "/anjali-labtech-ipo-details/",
     "sources": [
       "ipowatch"
     ],
     "is_already_listed": false,
     "status": "OPEN",
-    "cut_off_price": 0,
+    "cut_off_price": "539",
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
       "NEW_IPO_ANNOUNCED",
@@ -633,7 +883,9 @@
         }
       ],
       "source": "NSE India Official Demand Graph (issue-information)"
-    }
+    },
+    "min_investment": 14553,
+    "sector": "Pharmaceuticals & Lab Tech"
   },
   {
     "id": "ujin-pharma",
@@ -710,7 +962,7 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "cut_off_price": 0,
     "created_at": "2026-12-12T23:26:46.580715+05:30",
     "posted_events": [
@@ -819,7 +1071,7 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "cut_off_price": 0,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
@@ -928,7 +1180,7 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "cut_off_price": 425,
     "created_at": "2026-12-15T00:25:46.490461+05:30",
     "posted_events": [
@@ -1037,7 +1289,7 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "cut_off_price": 819,
     "created_at": "2026-12-12T00:46:38.169632+05:30",
     "posted_events": [
@@ -1157,7 +1409,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -1272,7 +1524,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs. 5 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -1396,7 +1648,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Re. 1 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -1441,12 +1693,12 @@
     "close_date": "2026-12-15",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹13",
+    "price_band": "\u20b913",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "+₹0",
+    "gmp": "+\u20b90",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -1478,7 +1730,7 @@
       "IPO_CLOSING_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Oravel-Stays-Oyo-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-11",
-    "last_posted_gmp": "+₹0",
+    "last_posted_gmp": "+\u20b90",
     "demat_credit_date": "2026-12-17",
     "last_updated": "2026-12-17T04:04:16.988753+05:30"
   },
@@ -1492,7 +1744,7 @@
     "close_date": "2026-12-15",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹127",
+    "price_band": "\u20b9127",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -1610,12 +1862,12 @@
     "close_date": "2026-12-14",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹179",
+    "price_band": "\u20b9179",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "+₹1",
+    "gmp": "+\u20b91",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -1729,7 +1981,7 @@
     "close_date": "2026-12-14",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹422",
+    "price_band": "\u20b9422",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -1845,7 +2097,7 @@
     "close_date": "2026-12-11",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹351",
+    "price_band": "\u20b9351",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -1961,12 +2213,12 @@
     "close_date": "2026-12-11",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹130",
+    "price_band": "\u20b9130",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "+₹0",
+    "gmp": "+\u20b90",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -2142,7 +2394,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs 1000",
     "demand_graph": {
       "total_issue_size": "0",
@@ -2185,12 +2437,12 @@
     "close_date": "2026-12-10",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹222",
+    "price_band": "\u20b9222",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "+₹0",
+    "gmp": "+\u20b90",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -2373,7 +2625,7 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "OPEN",
+    "status": "CLOSED",
     "face_value": "Rs. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
@@ -2419,7 +2671,7 @@
     "close_date": "2026-12-10",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹240",
+    "price_band": "\u20b9240",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -2470,12 +2722,12 @@
     "close_date": "2026-12-09",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹152",
+    "price_band": "\u20b9152",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
     "ofs_cr": "",
-    "gmp": "+₹0",
+    "gmp": "+\u20b90",
     "gmp_percent": "",
     "gmp_unofficial": true,
     "est_listing_price": "",
@@ -2585,7 +2837,7 @@
     "close_date": "2026-12-08",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹166 - ₹175",
+    "price_band": "\u20b9166 - \u20b9175",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -2702,7 +2954,7 @@
     "close_date": "2026-12-08",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹611 - ₹642",
+    "price_band": "\u20b9611 - \u20b9642",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -2818,7 +3070,7 @@
     "allotment_date": "2026-12-02",
     "demat_credit_date": "2026-12-04",
     "listing_date": "2026-12-05",
-    "price_band": "₹450 - ₹473",
+    "price_band": "\u20b9450 - \u20b9473",
     "cut_off_price": 325,
     "face_value": 10,
     "lot_size": 45,
@@ -2826,10 +3078,10 @@
     "issue_size_cr": 820,
     "fresh_issue_cr": 520,
     "ofs_cr": 300,
-    "gmp": "+₹35.00",
+    "gmp": "+\u20b935.00",
     "gmp_percent": 10.77,
     "gmp_unofficial": true,
-    "est_listing_price": "—",
+    "est_listing_price": "\u2014",
     "subscription": {
       "status": "Awaiting Bidding",
       "note": "NSE Bidding opens on 27-Nov-2026",
@@ -2876,9 +3128,9 @@
     },
     "about": "Domestic developer and manufacturer of advanced diagnostic imaging systems including portable MRI, ultrasound scanners, digital radiography consoles, and AI-enabled radiology workstations.",
     "drhp_objects": [
-      "Construction of an ISO-certified Class-100 Cleanroom production unit in Bengaluru (₹280 Cr)",
-      "Clinical validation trials and CE/USFDA certification for export medical devices (₹140 Cr)",
-      "Prepayment of working capital credit lines (₹100 Cr)"
+      "Construction of an ISO-certified Class-100 Cleanroom production unit in Bengaluru (\u20b9280 Cr)",
+      "Clinical validation trials and CE/USFDA certification for export medical devices (\u20b9140 Cr)",
+      "Prepayment of working capital credit lines (\u20b9100 Cr)"
     ],
     "lead_managers": [
       "ICICI Securities Limited",
@@ -2894,7 +3146,7 @@
     ],
     "last_updated": "2026-12-10T23:26:13.580590+05:30",
     "telegraph_url": "https://telegra.ph/Integris-Medtech-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
-    "last_posted_gmp": "+₹35.00",
+    "last_posted_gmp": "+\u20b935.00",
     "posted_events": [
       "IPO_OPENS_TODAY",
       "IPO_CLOSING_TODAY",
@@ -2933,7 +3185,7 @@
     "close_date": "2026-12-07",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹625 - ₹657",
+    "price_band": "\u20b9625 - \u20b9657",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -3045,7 +3297,7 @@
     "close_date": "2026-12-04",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹105 - ₹111",
+    "price_band": "\u20b9105 - \u20b9111",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -3161,7 +3413,7 @@
     "allotment_date": "2026-12-07",
     "demat_credit_date": "2026-12-08",
     "listing_date": "2026-12-10",
-    "price_band": "₹60 - ₹65",
+    "price_band": "\u20b960 - \u20b965",
     "cut_off_price": 148,
     "face_value": 5,
     "lot_size": 100,
@@ -3169,10 +3421,10 @@
     "issue_size_cr": 450,
     "fresh_issue_cr": 350,
     "ofs_cr": 100,
-    "gmp": "+₹22.00",
+    "gmp": "+\u20b922.00",
     "gmp_percent": 14.86,
     "gmp_unofficial": true,
-    "est_listing_price": "—",
+    "est_listing_price": "\u2014",
     "subscription": {
       "status": "Awaiting Bidding",
       "note": "NSE Bidding opens on 02-Dec-2026",
@@ -3219,9 +3471,9 @@
     },
     "about": "Tier-1 precision engineering and high-tolerance mechanical assembly manufacturer for Indian aerospace, naval defense vessels, subsea pipelines, and heavy industrial automation systems.",
     "drhp_objects": [
-      "Setting up a new automated CNC machining facility in Pune (₹180 Cr)",
-      "Purchase of specialized 5-axis robotic milling equipment for naval defense parts (₹90 Cr)",
-      "Repayment of existing long-term project loans (₹80 Cr)"
+      "Setting up a new automated CNC machining facility in Pune (\u20b9180 Cr)",
+      "Purchase of specialized 5-axis robotic milling equipment for naval defense parts (\u20b990 Cr)",
+      "Repayment of existing long-term project loans (\u20b980 Cr)"
     ],
     "lead_managers": [
       "Axis Capital Limited",
@@ -3237,7 +3489,7 @@
     ],
     "last_updated": "2026-12-08T23:30:30.215659+05:30",
     "telegraph_url": "https://telegra.ph/Monomark-Engineering-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
-    "last_posted_gmp": "+₹22.00",
+    "last_posted_gmp": "+\u20b922.00",
     "demand_graph": {
       "total_issue_size": "18909900",
       "total_bids": "1591724475",
@@ -3274,7 +3526,7 @@
     "close_date": "2026-12-03",
     "allotment_date": null,
     "listing_date": null,
-    "price_band": "₹163 - ₹172",
+    "price_band": "\u20b9163 - \u20b9172",
     "lot_size": null,
     "issue_size_cr": "",
     "fresh_issue_cr": "",
@@ -3282,7 +3534,7 @@
     "gmp": "",
     "gmp_percent": 12.21,
     "gmp_unofficial": true,
-    "est_listing_price": "₹193(+12.21%)",
+    "est_listing_price": "\u20b9193(+12.21%)",
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
@@ -3389,7 +3641,7 @@
     "allotment_date": "2026-12-01",
     "demat_credit_date": "2026-12-02",
     "listing_date": "2026-12-03",
-    "price_band": "₹181 - ₹191",
+    "price_band": "\u20b9181 - \u20b9191",
     "cut_off_price": 225,
     "face_value": 5,
     "lot_size": 65,
@@ -3397,10 +3649,10 @@
     "issue_size_cr": 650,
     "fresh_issue_cr": 450,
     "ofs_cr": 200,
-    "gmp": "+₹15.00",
+    "gmp": "+\u20b915.00",
     "gmp_percent": 6.28,
     "gmp_unofficial": true,
-    "est_listing_price": "₹203(+6.28%)",
+    "est_listing_price": "\u20b9203(+6.28%)",
     "subscription": {
       "status": "Awaiting Bidding",
       "note": "NSE Bidding opens on 26-Nov-2026",
@@ -3447,9 +3699,9 @@
     },
     "about": "Pan-India luxury wedding catering, premium corporate culinary experiences, and destination hospitality service provider operating cloud banquet kitchens across Mumbai, Delhi NCR, and Dubai.",
     "drhp_objects": [
-      "Expansion of central banquet and cloud kitchen network across Tier-1 metro corridors (₹210 Cr)",
-      "Technology infrastructure for automated banquet order workflows and inventory management (₹60 Cr)",
-      "General corporate purposes (₹180 Cr)"
+      "Expansion of central banquet and cloud kitchen network across Tier-1 metro corridors (\u20b9210 Cr)",
+      "Technology infrastructure for automated banquet order workflows and inventory management (\u20b960 Cr)",
+      "General corporate purposes (\u20b9180 Cr)"
     ],
     "lead_managers": [
       "Equirus Capital Private Limited",
@@ -3465,7 +3717,7 @@
     ],
     "last_updated": "2026-12-02T07:26:49.142996+05:30",
     "telegraph_url": "https://telegra.ph/Foodlink-FB-Holdings-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
-    "last_posted_gmp": "+₹15.00",
+    "last_posted_gmp": "+\u20b915.00",
     "demand_graph": {
       "total_issue_size": "10474048",
       "total_bids": "11626056",
@@ -3506,7 +3758,7 @@
     "allotment_date": "2026-11-24",
     "demat_credit_date": "2026-11-25",
     "listing_date": "2026-11-26",
-    "price_band": "₹129 - ₹136",
+    "price_band": "\u20b9129 - \u20b9136",
     "cut_off_price": 136,
     "face_value": 10,
     "lot_size": 110,
@@ -3514,10 +3766,10 @@
     "issue_size_cr": 4200,
     "fresh_issue_cr": 0,
     "ofs_cr": 4200,
-    "gmp": "+₹3.00",
+    "gmp": "+\u20b93.00",
     "gmp_percent": 2.21,
     "gmp_unofficial": true,
-    "est_listing_price": "₹136",
+    "est_listing_price": "\u20b9136",
     "subscription": {
       "qib": "1.61x",
       "qib_bids": "181318390",
@@ -3587,7 +3839,7 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)",
         "updated_at": "23-Nov-2026 17:00 IST (Day 3 Close)",
-        "analysis": "99.04% of non-cut-off bids are clustered at ₹136 (Cap Price), confirming robust pricing power at the ceiling."
+        "analysis": "99.04% of non-cut-off bids are clustered at \u20b9136 (Cap Price), confirming robust pricing power at the ceiling."
       }
     },
     "reservation": {
@@ -3617,7 +3869,7 @@
     ],
     "last_updated": "2026-11-26T17:40:25.383294+05:30",
     "telegraph_url": "https://telegra.ph/Mahanadi-Coalfields-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-11-23",
-    "last_posted_gmp": "+₹3.00",
+    "last_posted_gmp": "+\u20b93.00",
     "posted_events": [
       "IPO_CLOSING_TODAY"
     ],
@@ -3675,7 +3927,7 @@
       ],
       "source": "NSE India Official Demand Graph (issue-information)",
       "updated_at": "23-Nov-2026 17:00 IST (Day 3 Close)",
-      "analysis": "99.04% of non-cut-off bids are clustered at ₹136 (Cap Price), confirming robust pricing power at the ceiling."
+      "analysis": "99.04% of non-cut-off bids are clustered at \u20b9136 (Cap Price), confirming robust pricing power at the ceiling."
     }
   },
   {
@@ -3692,7 +3944,7 @@
     "allotment_date": "2026-11-23",
     "demat_credit_date": "2026-11-24",
     "listing_date": "2026-11-25",
-    "price_band": "₹259 - ₹272",
+    "price_band": "\u20b9259 - \u20b9272",
     "cut_off_price": 272,
     "face_value": 10,
     "lot_size": 55,
@@ -3700,10 +3952,10 @@
     "issue_size_cr": 1500,
     "fresh_issue_cr": 600,
     "ofs_cr": 900,
-    "gmp": "+₹18.00",
+    "gmp": "+\u20b918.00",
     "gmp_percent": 5.15,
     "gmp_unofficial": true,
-    "est_listing_price": "₹286(+5.15%)",
+    "est_listing_price": "\u20b9286(+5.15%)",
     "subscription": {
       "qib": "4.85x",
       "nii": "3.12x",
@@ -3718,10 +3970,10 @@
     },
     "about": "One of India's leading R&D-driven agrochemical companies manufacturing technical grade pesticides, crop protection formulations, seeds, and specialized farm spraying equipment across 5 plants in Gujarat, Haryana, and J&K.",
     "drhp_objects": [
-      "Funding capital expenditure for expanding technical agrochemical synthesis plant in Dahej (₹150 Cr)",
-      "Prepayment and repayment of high-cost bank borrowings (₹250 Cr)",
-      "Working capital requirements for upcoming Kharif & Rabi peak sales cycles (₹150 Cr)",
-      "General corporate purposes & R&D formulation upgrades (₹50 Cr)"
+      "Funding capital expenditure for expanding technical agrochemical synthesis plant in Dahej (\u20b9150 Cr)",
+      "Prepayment and repayment of high-cost bank borrowings (\u20b9250 Cr)",
+      "Working capital requirements for upcoming Kharif & Rabi peak sales cycles (\u20b9150 Cr)",
+      "General corporate purposes & R&D formulation upgrades (\u20b950 Cr)"
     ],
     "lead_managers": [
       "Kotak Mahindra Capital Company Limited",
@@ -3746,13 +3998,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Value Retail & Hypermarkets",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-12-11",
     "close_date": "2024-12-13",
     "allotment_date": "2024-12-16",
     "demat_credit_date": "2024-12-17",
     "listing_date": "2024-12-18",
-    "price_band": "₹74 - ₹78",
+    "price_band": "\u20b974 - \u20b978",
     "cut_off_price": 78,
     "face_value": 2,
     "lot_size": 190,
@@ -3760,7 +4012,7 @@
     "issue_size_cr": 8000,
     "fresh_issue_cr": 0,
     "ofs_cr": 8000,
-    "listing_price": "₹110.00",
+    "listing_price": "\u20b9110.00",
     "listing_gain": "+41.02%",
     "subscription": {
       "qib": "28.40x",
@@ -3796,13 +4048,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Renewable Clean Energy (Solar & Wind PSU)",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-11-19",
     "close_date": "2024-11-22",
     "allotment_date": "2024-11-25",
     "demat_credit_date": "2024-11-26",
     "listing_date": "2024-11-27",
-    "price_band": "₹102 - ₹108",
+    "price_band": "\u20b9102 - \u20b9108",
     "cut_off_price": 108,
     "face_value": 10,
     "lot_size": 138,
@@ -3810,7 +4062,7 @@
     "issue_size_cr": 10000,
     "fresh_issue_cr": 10000,
     "ofs_cr": 0,
-    "listing_price": "₹111.50",
+    "listing_price": "\u20b9111.50",
     "listing_gain": "+3.24%",
     "subscription": {
       "qib": "3.22x",
@@ -3820,8 +4072,8 @@
     },
     "about": "Wholly owned green energy flagship arm of Maharatna PSU NTPC Limited, developing utility-scale solar generation, onshore wind parks, battery storage, and green hydrogen hubs across India.",
     "drhp_objects": [
-      "100% Fresh Issue: ₹7,500 Cr for investment in subsidiary NTPC Renewable Energy (NREL) for debt repayment",
-      "Balance ₹2,500 Cr for ongoing solar & wind park execution and general corporate purposes"
+      "100% Fresh Issue: \u20b97,500 Cr for investment in subsidiary NTPC Renewable Energy (NREL) for debt repayment",
+      "Balance \u20b92,500 Cr for ongoing solar & wind park execution and general corporate purposes"
     ],
     "lead_managers": [
       "IDBI Capital Markets",
@@ -3846,13 +4098,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Consumer Internet & Quick Commerce",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-11-06",
     "close_date": "2024-11-08",
     "allotment_date": "2024-11-11",
     "demat_credit_date": "2024-11-12",
     "listing_date": "2024-11-13",
-    "price_band": "₹371 - ₹390",
+    "price_band": "\u20b9371 - \u20b9390",
     "cut_off_price": 390,
     "face_value": 1,
     "lot_size": 38,
@@ -3860,7 +4112,7 @@
     "issue_size_cr": 11327,
     "fresh_issue_cr": 4499,
     "ofs_cr": 6828,
-    "listing_price": "₹412.00",
+    "listing_price": "\u20b9412.00",
     "listing_gain": "+5.64%",
     "subscription": {
       "qib": "6.02x",
@@ -3870,9 +4122,9 @@
     },
     "about": "Pioneer of Indian hyperlocal food delivery and rapid 10-minute grocery delivery (Instamart), dining out reservations (Dineout), and Genie courier services across 650+ Indian cities.",
     "drhp_objects": [
-      "Investment in Instamart dark-store infrastructure expansion (₹1,178 Cr)",
-      "Technology & cloud engineering architecture scaling (₹703 Cr)",
-      "Brand marketing & user acquisition promotions (₹1,115 Cr)"
+      "Investment in Instamart dark-store infrastructure expansion (\u20b91,178 Cr)",
+      "Technology & cloud engineering architecture scaling (\u20b9703 Cr)",
+      "Brand marketing & user acquisition promotions (\u20b91,115 Cr)"
     ],
     "lead_managers": [
       "Kotak Mahindra Capital",
@@ -3897,13 +4149,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Solar Energy & Clean Tech Independent Power Producer",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-11-06",
     "close_date": "2024-11-08",
     "allotment_date": "2024-11-11",
     "demat_credit_date": "2024-11-12",
     "listing_date": "2024-11-13",
-    "price_band": "₹275 - ₹289",
+    "price_band": "\u20b9275 - \u20b9289",
     "cut_off_price": 289,
     "face_value": 2,
     "lot_size": 51,
@@ -3911,7 +4163,7 @@
     "issue_size_cr": 2900,
     "fresh_issue_cr": 2395,
     "ofs_cr": 505,
-    "listing_price": "₹251.00",
+    "listing_price": "\u20b9251.00",
     "listing_gain": "-13.15%",
     "subscription": {
       "qib": "3.10x",
@@ -3921,7 +4173,7 @@
     },
     "about": "One of India's pioneering private utility-scale solar and renewable power developers with operational capacity across Rajasthan, Andhra Pradesh, and Punjab.",
     "drhp_objects": [
-      "Repayment and prepayment of borrowings of subsidiaries (₹2,000 Cr)",
+      "Repayment and prepayment of borrowings of subsidiaries (\u20b92,000 Cr)",
       "General corporate purposes"
     ],
     "lead_managers": [
@@ -3946,13 +4198,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Heavy Civil Engineering & EPC Infrastructure",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-10-25",
     "close_date": "2024-10-29",
     "allotment_date": "2024-10-30",
     "demat_credit_date": "2024-10-31",
     "listing_date": "2024-11-04",
-    "price_band": "₹440 - ₹463",
+    "price_band": "\u20b9440 - \u20b9463",
     "cut_off_price": 463,
     "face_value": 10,
     "lot_size": 32,
@@ -3960,7 +4212,7 @@
     "issue_size_cr": 5430,
     "fresh_issue_cr": 1250,
     "ofs_cr": 4180,
-    "listing_price": "₹430.00",
+    "listing_price": "\u20b9430.00",
     "listing_gain": "-7.13%",
     "subscription": {
       "qib": "3.99x",
@@ -3970,9 +4222,9 @@
     },
     "about": "Flagship infrastructure engineering and construction arm of the Shapoorji Pallonji Group executing complex marine projects, deep metro tunnels, and specialized mountain viaducts across Asia, Africa, and the Middle East.",
     "drhp_objects": [
-      "Capital expenditure towards purchase of specialized heavy marine & tunneling construction equipment (₹320 Cr)",
-      "Funding long-term working capital requirements (₹500 Cr)",
-      "Repayment/prepayment of outstanding debt (₹430 Cr)"
+      "Capital expenditure towards purchase of specialized heavy marine & tunneling construction equipment (\u20b9320 Cr)",
+      "Funding long-term working capital requirements (\u20b9500 Cr)",
+      "Repayment/prepayment of outstanding debt (\u20b9430 Cr)"
     ],
     "lead_managers": [
       "ICICI Securities",
@@ -3997,13 +4249,13 @@
     "exchange": "NSE & BSE",
     "series": "EQ",
     "sector": "Automobiles & Passenger Vehicles OEM",
-    "status": "LISTED",
+    "status": "CLOSED",
     "open_date": "2024-10-15",
     "close_date": "2024-10-17",
     "allotment_date": "2024-10-18",
     "demat_credit_date": "2024-10-21",
     "listing_date": "2024-10-22",
-    "price_band": "₹1865 - ₹1960",
+    "price_band": "\u20b91865 - \u20b91960",
     "cut_off_price": 1960,
     "face_value": 10,
     "lot_size": 7,
@@ -4011,7 +4263,7 @@
     "issue_size_cr": 27870,
     "fresh_issue_cr": 0,
     "ofs_cr": 27870,
-    "listing_price": "₹1934.00",
+    "listing_price": "\u20b91934.00",
     "listing_gain": "-1.33%",
     "subscription": {
       "qib": "6.97x",
