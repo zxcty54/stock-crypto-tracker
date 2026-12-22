@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-22 01:24:08 IST",
-  "worthy_count": 6,
-  "skipped_count": 3,
+  "generated_at": "2026-12-22 07:47:11 IST",
+  "worthy_count": 4,
+  "skipped_count": 2,
   "content_feed": [
+    {
+      "hash": "b4441099b8ef",
+      "symbol": "TRAVELPLUS",
+      "company_name": "Travelstack Tech Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "22-Dec-2026 07:07:07",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf",
+      "headline": "Travelstack Tech reports Q2 FY27 revenue from operations at ₹277.3 crore and reported PAT of ₹5.8 crore",
+      "content_worthy": true,
+      "worthiness_reason": "Financial results with explicit revenue and PAT figures for the quarter and half year ended September 30, 2026.",
+      "telegram_post": "📊 <b>#RESULT</b> | <b>Travelstack Tech Limited (NSE: TRAVELPLUS)</b>\n\n<b>Travelstack Tech reports Q2 FY27 revenue from operations at ₹277.3 crore and reported PAT of ₹5.8 crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Q2 FY27 Revenue from Operations:</b> ₹277.3 crore (+26.3% YoY)\n- <b>Q2 FY27 Reported PAT:</b> ₹5.8 crore\n- <b>H1 FY27 Revenue from Operations:</b> ₹510.6 crore (+27.5% YoY)\n- <b>H1 FY27 Reported PAT:</b> ₹8.7 crore\n- <b>H1 FY27 Adjusted EBITDA:</b> ₹20.3 crore (up 2.5x YoY)\n\n📌 <b>What happened:</b>\n↳ Travelstack Tech Limited announced its unaudited financial results for the quarter and half-year ended September 30, 2026, marking its first results since listing on NSE and BSE.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-22 07:47:11 IST"
+    },
     {
       "hash": "6d533050938a",
       "symbol": "REFEX",
@@ -44,48 +58,6 @@
       "worthiness_reason": "Commencement of commercial operations at a new manufacturing unit constitutes a material operational update.",
       "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>LMW Limited (NSE: LMW)</b>\n\n<b>LMW Limited commences commercial operations at Machine Tool Division - Unit III</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Machine Tool Division - Unit III\n- <b>Location:</b> Sangothipalayam, Arasur Village, Sulur Taluk, Coimbatore District\n- <b>Effective Date:</b> 21st December 2026\n\n📌 <b>What happened:</b>\n↳ LMW Limited successfully commenced commercial operations at its new Machine Tool Division - Unit III located in Coimbatore, Tamil Nadu, effective 21st December 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/LAXMIMACH_21122026095507_Commencementofcommericaloperations.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-21 11:29:44 IST"
-    },
-    {
-      "hash": "c54d8015294b",
-      "symbol": "BOSCHLTD",
-      "company_name": "Bosch Limited",
-      "category": "BONUS",
-      "event_type": "BONUS",
-      "broadcast_date": "18-Dec-2026 14:45:51",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf",
-      "headline": "Bosch Limited receives in-principle stock exchange approval for 3:1 bonus issue",
-      "content_worthy": true,
-      "worthiness_reason": "In-principle stock exchange approval received for bonus share issue.",
-      "telegram_post": "🎁 <b>#BONUS</b> | <b>Bosch Limited (NSE: BOSCHLTD)</b>\n\n<b>Bosch Limited receives in-principle stock exchange approval for 3:1 bonus issue</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Bonus Ratio:</b> 3:1 (3 new equity shares for every 1 existing share)\n- <b>Face Value:</b> Rs. 2/- each\n- <b>Max Shares:</b> Not exceeding 44,24,41,500 bonus equity shares\n- <b>Approvals:</b> BSE Limited and National Stock Exchange of India Limited\n\n📌 <b>What happened:</b>\n↳ Bosch Limited announced that both BSE and NSE have granted in-principle approval for the issuance and proposed allotment of bonus equity shares in the ratio of 3:1.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BOSCHLTD2025_18122026144527_letter2SE18122026sign.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-21 01:43:29 IST"
-    },
-    {
-      "hash": "988f2ff66dac",
-      "symbol": "COHANCE",
-      "company_name": "Cohance Lifesciences Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "USFDA_OBSERVATION",
-      "broadcast_date": "18-Dec-2026 16:43:09",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf",
-      "headline": "Cohance Lifesciences Receives OAI Classification From USFDA For Jaggaiahpet Facility",
-      "content_worthy": true,
-      "worthiness_reason": "USFDA inspection classification update (OAI) for manufacturing facility.",
-      "telegram_post": "⚠️ <b>#USFDA_OBSERVATION</b> | <b>Cohance Lifesciences Limited (NSE: COHANCE)</b>\n\n<b>USFDA Classifies Jaggaiahpet API Facility As Official Action Indicated</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Jaggaiahpet, Andhra Pradesh\n- <b>Regulatory Authority:</b> United States Food and Drug Administration (USFDA)\n- <b>Inspection Classification:</b> Official Action Indicated (OAI)\n- <b>Revenue Impact:</b> US sales from this facility were less than 2% of consolidated revenue for FY2025-26\n\n📌 <b>What happened:</b>\n↳ The USFDA has determined the inspection classification of the company's API manufacturing facility at Jaggaiahpet as OAI, following an inspection conducted in September 2026. The facility continues its manufacturing operations.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-21 01:43:07 IST"
-    },
-    {
-      "hash": "de0eb52cd3e5",
-      "symbol": "ABINFRA",
-      "company_name": "A B Infrabuild Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "18-Dec-2026 18:20:06",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/ABINFRA_18122026181952_Intimation.pdf",
-      "headline": "A B Infrabuild Secures Rs 52.70 Crore Order From East Coast Railways",
-      "content_worthy": true,
-      "worthiness_reason": "Material order win worth over Rs 52 crore from Indian Railways.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>A B Infrabuild Limited (NSE: ABINFRA)</b>\n\n<b>A B Infrabuild Bags Rs 52.70 Cr Railway Infrastructure Project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> East Coast Railways, Indian Railways\n- <b>Order Value:</b> Rs 52,70,42,264.50\n- <b>Execution Period:</b> 24 Months\n- <b>Scope:</b> Construction of Road Over Bridge and approach portions in Khurda Road Division\n\n📌 <b>What happened:</b>\n↳ The company has received a letter of acceptance from East Coast Railways for construction works on the Howrah-Visakhapatnam Main Line, valued at over Rs 52.70 crore to be executed within 24 months.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/ABINFRA_18122026181952_Intimation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-21 01:43:07 IST"
     }
   ],
   "skipped_archive": [
@@ -116,20 +88,6 @@
       "worthiness_reason": "Non-financial Memorandum of Understanding for academic collaboration with no financial outlay or project funding.",
       "telegram_post": "",
       "analyzed_at": "2026-12-21 11:29:44 IST"
-    },
-    {
-      "hash": "cb458b3cbbf7",
-      "symbol": "MANINFRA",
-      "company_name": "Man Infraconstruction Limited",
-      "category": "BUYBACK",
-      "event_type": "BUYBACK",
-      "broadcast_date": "18-Dec-2026 14:16:34",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/kunjalparekh_18122026141540_MICL.pdf",
-      "headline": "General Updates",
-      "content_worthy": false,
-      "worthiness_reason": "Post-event closure undertaking notice for an already known buyback process.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-21 01:43:29 IST"
     }
   ]
 }
