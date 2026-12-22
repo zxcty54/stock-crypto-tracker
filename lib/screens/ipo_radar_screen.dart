@@ -29,8 +29,8 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   @override
   void initState() {
     super.initState();
-    // 3 Tabs: Active, Upcoming & Closed / Recent
-    _tabController = TabController(length: 3, vsync: this);
+    // Strictly 2 Tabs: Active Bidding on NSE & Upcoming on NSE
+    _tabController = TabController(length: 2, vsync: this);
     _loadIpoData();
   }
 
@@ -85,17 +85,59 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
     }
   }
 
+  String _computeIpoStatus(Map<String, dynamic> ipo) {
+    final openStr = ipo['open_date']?.toString();
+    final closeStr = ipo['close_date']?.toString();
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+
+    DateTime? openD;
+    DateTime? closeD;
+
+    if (openStr != null && openStr.isNotEmpty) {
+      try {
+        final p = openStr.split('-');
+        if (p.length == 3) {
+          openD = DateTime(int.parse(p[0]), int.parse(p[1]), int.parse(p[2]));
+        }
+      } catch (_) {}
+    }
+
+    if (closeStr != null && closeStr.isNotEmpty) {
+      try {
+        final p = closeStr.split('-');
+        if (p.length == 3) {
+          closeD = DateTime(int.parse(p[0]), int.parse(p[1]), int.parse(p[2]));
+        }
+      } catch (_) {}
+    }
+
+    // Any IPO whose close_date has passed is strictly EXPIRED / CLOSED
+    if (closeD != null && closeD.isBefore(today)) {
+      return 'CLOSED';
+    }
+
+    // If today is strictly before open_date, it is UPCOMING
+    if (openD != null && today.isBefore(openD)) {
+      return 'UPCOMING';
+    }
+
+    // If today is on or between open and close dates, it is OPEN
+    if (openD != null && closeD != null) {
+      if ((today.isAtSameMomentAs(openD) || today.isAfter(openD)) &&
+          (today.isAtSameMomentAs(closeD) || today.isBefore(closeD))) {
+        return 'OPEN';
+      }
+    }
+
+    return (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+  }
+
   List<Map<String, dynamic>> get _openIpos =>
-      _allIpos.where((e) => (e['status'] ?? '').toString().toUpperCase() == 'OPEN').toList();
+      _allIpos.where((e) => _computeIpoStatus(e) == 'OPEN').toList();
 
   List<Map<String, dynamic>> get _upcomingIpos =>
-      _allIpos.where((e) => (e['status'] ?? '').toString().toUpperCase() == 'UPCOMING').toList();
-
-  List<Map<String, dynamic>> get _closedIpos =>
-      _allIpos.where((e) {
-        final s = (e['status'] ?? '').toString().toUpperCase();
-        return s == 'CLOSED' || s == 'LISTED';
-      }).toList();
+      _allIpos.where((e) => _computeIpoStatus(e) == 'UPCOMING').toList();
 
   List<Map<String, dynamic>> _filterBySearch(List<Map<String, dynamic>> list) {
     if (_searchQuery.isEmpty) return list;
@@ -111,7 +153,6 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   Widget build(BuildContext context) {
     final openFiltered = _filterBySearch(_openIpos);
     final upcomingFiltered = _filterBySearch(_upcomingIpos);
-    final closedFiltered = _filterBySearch(_closedIpos);
 
     return Scaffold(
       backgroundColor: const Color(0xFF0A0E17),
@@ -172,9 +213,8 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                 letterSpacing: 0.4,
               ),
               tabs: [
-                Tab(text: "🔥 ACTIVE (${openFiltered.length})"),
-                Tab(text: "⏳ UPCOMING (${upcomingFiltered.length})"),
-                Tab(text: "📁 CLOSED (${closedFiltered.length})"),
+                Tab(text: "🔥 LIVE ON NSE (${openFiltered.length})"),
+                Tab(text: "⏳ UPCOMING ON NSE (${upcomingFiltered.length})"),
               ],
             ),
           ),
@@ -230,14 +270,13 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                 // Regulatory Notice Shield (Play Store Safe)
                 _buildRegulatoryShieldBanner(),
 
-                // 3 Tabs View
+                // Strictly 2 Tabs View: Active & Upcoming on NSE Only
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
                     children: [
-                      _buildIpoList(openFiltered, "Abhi koi Mainboard IPO active bidding me nahi hai."),
-                      _buildIpoList(upcomingFiltered, "Abhi koi Upcoming Mainboard IPO announce nahi hua hai."),
-                      _buildIpoList(closedFiltered, "Koi Closed/Listed Mainboard IPO nahi mila."),
+                      _buildIpoList(openFiltered, "Abhi NSE par koi Mainboard IPO active bidding me nahi hai."),
+                      _buildIpoList(upcomingFiltered, "Abhi NSE par koi Upcoming Mainboard IPO announce nahi hua hai."),
                     ],
                   ),
                 ),
@@ -312,7 +351,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
     final companyName = ipo['company_name'] ?? 'Mainboard Issue';
     final symbol = ipo['symbol'] ?? '';
     final sector = ipo['sector'] ?? 'General Corporate';
-    final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+    final status = _computeIpoStatus(ipo);
     final priceBand = ipo['price_band'] ?? 'TBA';
     final cutOff = ipo['cut_off_price']?.toString() ?? '';
     final lotSize = ipo['lot_size']?.toString() ?? 'TBA';
@@ -621,7 +660,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
     final companyName = ipo['company_name'] ?? 'Mainboard Issue';
     final symbol = ipo['symbol'] ?? '';
     final sector = ipo['sector'] ?? 'General Corporate';
-    final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+    final status = _computeIpoStatus(ipo);
     final priceBand = ipo['price_band'] ?? 'TBA';
     final cutOff = ipo['cut_off_price']?.toString() ?? '';
     final lotSize = ipo['lot_size']?.toString() ?? 'TBA';
@@ -924,7 +963,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   }
 
   Widget _buildOfficialDemandAndAllotmentCard(Map<String, dynamic> ipo) {
-    final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+    final status = _computeIpoStatus(ipo);
     final subscription = (ipo['subscription'] as Map<String, dynamic>?) ?? {};
     final reservation = (ipo['reservation'] as Map<String, dynamic>?) ?? {};
 
@@ -1282,7 +1321,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
     final dematD = _formatShortDate(ipo['demat_credit_date']?.toString());
     final listD = _formatShortDate(ipo['listing_date']?.toString());
 
-    final status = (ipo['status'] ?? '').toString().toUpperCase();
+    final status = _computeIpoStatus(ipo);
 
     final steps = [
       {'title': 'Open', 'date': openD, 'done': true},
@@ -1518,7 +1557,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
 
   // 6. VISUAL BAR 2: SMART MONEY DEMAND (With 'x' Times formatting & NSE Clear Bidding Data)
   Widget _buildSubscriptionDemandMeter(Map<String, dynamic> sub, Map<String, dynamic> ipo, {ValueChanged<int>? onToggleMode}) {
-    final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+    final status = _computeIpoStatus(ipo);
     final openDate = ipo['open_date']?.toString() ?? '';
     final openDateFormatted = _formatShortDate(openDate);
     final reservation = (ipo['reservation'] as Map<String, dynamic>?) ?? {};
