@@ -17,6 +17,8 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   bool _isLoading = true;
   List<Map<String, dynamic>> _allIpos = [];
   final Map<String, int> _demandViewMode = {};
+  String _searchQuery = '';
+  final TextEditingController _searchController = TextEditingController();
 
   final List<String> _dataUrls = [
     'https://raw.githubusercontent.com/zxcty54/stock-crypto-tracker/main/assets/data/ipo_master.json',
@@ -27,14 +29,15 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   @override
   void initState() {
     super.initState();
-    // Strictly 2 tabs: Active & Upcoming (No Listed)
-    _tabController = TabController(length: 2, vsync: this);
+    // 3 Tabs: Active, Upcoming & Closed / Recent
+    _tabController = TabController(length: 3, vsync: this);
     _loadIpoData();
   }
 
   @override
   void dispose() {
     _tabController.dispose();
+    _searchController.dispose();
     super.dispose();
   }
 
@@ -88,8 +91,28 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   List<Map<String, dynamic>> get _upcomingIpos =>
       _allIpos.where((e) => (e['status'] ?? '').toString().toUpperCase() == 'UPCOMING').toList();
 
+  List<Map<String, dynamic>> get _closedIpos =>
+      _allIpos.where((e) {
+        final s = (e['status'] ?? '').toString().toUpperCase();
+        return s == 'CLOSED' || s == 'LISTED';
+      }).toList();
+
+  List<Map<String, dynamic>> _filterBySearch(List<Map<String, dynamic>> list) {
+    if (_searchQuery.isEmpty) return list;
+    return list.where((ipo) {
+      final name = (ipo['company_name'] ?? '').toString().toLowerCase();
+      final sym = (ipo['symbol'] ?? '').toString().toLowerCase();
+      final sec = (ipo['sector'] ?? '').toString().toLowerCase();
+      return name.contains(_searchQuery) || sym.contains(_searchQuery) || sec.contains(_searchQuery);
+    }).toList();
+  }
+
   @override
   Widget build(BuildContext context) {
+    final openFiltered = _filterBySearch(_openIpos);
+    final upcomingFiltered = _filterBySearch(_upcomingIpos);
+    final closedFiltered = _filterBySearch(_closedIpos);
+
     return Scaffold(
       backgroundColor: const Color(0xFF0A0E17),
       appBar: AppBar(
@@ -118,7 +141,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
               ],
             ),
             Text(
-              "Series EQ • Live Bidding Demand • Fresh vs OFS Split",
+              "Series EQ • Verified Order Books • Draw of Lots Probability",
               style: TextStyle(
                 color: Colors.white.withAlpha(150),
                 fontSize: 10,
@@ -145,12 +168,13 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
               unselectedLabelColor: Colors.white60,
               labelStyle: GoogleFonts.robotoCondensed(
                 fontWeight: FontWeight.w700,
-                fontSize: 13,
+                fontSize: 12.5,
                 letterSpacing: 0.4,
               ),
               tabs: [
-                Tab(text: "🔥 ACTIVE BIDDING (${_openIpos.length})"),
-                Tab(text: "⏳ UPCOMING ISSUES (${_upcomingIpos.length})"),
+                Tab(text: "🔥 ACTIVE (${openFiltered.length})"),
+                Tab(text: "⏳ UPCOMING (${upcomingFiltered.length})"),
+                Tab(text: "📁 CLOSED (${closedFiltered.length})"),
               ],
             ),
           ),
@@ -165,16 +189,55 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
             )
           : Column(
               children: [
+                // Quick Search Field
+                Container(
+                  margin: const EdgeInsets.fromLTRB(14, 10, 14, 4),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF131D31),
+                    borderRadius: BorderRadius.circular(8),
+                    border: Border.all(color: const Color(0xFF1E293B)),
+                  ),
+                  child: TextField(
+                    controller: _searchController,
+                    onChanged: (val) {
+                      setState(() {
+                        _searchQuery = val.trim().toLowerCase();
+                      });
+                    },
+                    style: const TextStyle(color: Colors.white, fontSize: 13),
+                    decoration: InputDecoration(
+                      hintText: "Search company name or symbol...",
+                      hintStyle: const TextStyle(color: Colors.white38, fontSize: 12),
+                      prefixIcon: const Icon(Icons.search_rounded, color: Color(0xFF00E5FF), size: 18),
+                      suffixIcon: _searchQuery.isNotEmpty
+                          ? IconButton(
+                              icon: const Icon(Icons.clear_rounded, color: Colors.white54, size: 16),
+                              onPressed: () {
+                                _searchController.clear();
+                                setState(() {
+                                  _searchQuery = '';
+                                });
+                              },
+                            )
+                          : null,
+                      border: InputBorder.none,
+                      isDense: true,
+                      contentPadding: const EdgeInsets.symmetric(vertical: 9, horizontal: 8),
+                    ),
+                  ),
+                ),
+
                 // Regulatory Notice Shield (Play Store Safe)
                 _buildRegulatoryShieldBanner(),
 
-                // Strictly 2 Tabs View
+                // 3 Tabs View
                 Expanded(
                   child: TabBarView(
                     controller: _tabController,
                     children: [
-                      _buildIpoList(_openIpos, "Abhi koi Mainboard IPO open nahi hai."),
-                      _buildIpoList(_upcomingIpos, "Abhi koi Upcoming Mainboard IPO announce nahi hua hai."),
+                      _buildIpoList(openFiltered, "Abhi koi Mainboard IPO active bidding me nahi hai."),
+                      _buildIpoList(upcomingFiltered, "Abhi koi Upcoming Mainboard IPO announce nahi hua hai."),
+                      _buildIpoList(closedFiltered, "Koi Closed/Listed Mainboard IPO nahi mila."),
                     ],
                   ),
                 ),
@@ -236,15 +299,325 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
 
     return ListView.builder(
       physics: const BouncingScrollPhysics(),
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       itemCount: ipos.length,
       itemBuilder: (context, index) {
-        return _buildIpoCard(ipos[index]);
+        return _buildCompactIpoCard(ipos[index]);
       },
     );
   }
 
-  Widget _buildIpoCard(Map<String, dynamic> ipo) {
+  // COMPACT IPO CARD FOR FAST FIRST-GLANCE BROWSING (Pehli Nazar UX)
+  Widget _buildCompactIpoCard(Map<String, dynamic> ipo) {
+    final companyName = ipo['company_name'] ?? 'Mainboard Issue';
+    final symbol = ipo['symbol'] ?? '';
+    final sector = ipo['sector'] ?? 'General Corporate';
+    final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
+    final priceBand = ipo['price_band'] ?? 'TBA';
+    final cutOff = ipo['cut_off_price']?.toString() ?? '';
+    final lotSize = ipo['lot_size']?.toString() ?? 'TBA';
+    final minInvestment = ipo['min_investment']?.toString() ?? '';
+    final issueSizeCr = ipo['issue_size_cr']?.toString() ?? '';
+    final openDate = ipo['open_date']?.toString() ?? '';
+    final closeDate = ipo['close_date']?.toString() ?? '';
+    final subscription = (ipo['subscription'] as Map<String, dynamic>?) ?? {};
+    final reservation = (ipo['reservation'] as Map<String, dynamic>?) ?? {};
+
+    final qibRaw = subscription['qib']?.toString() ?? '';
+    final retRaw = subscription['retail']?.toString() ?? '';
+    final totRaw = subscription['total']?.toString() ?? '';
+    final double qibNum = _parseSubNumber(qibRaw);
+    final double retNum = _parseSubNumber(retRaw);
+    final double totNum = _parseSubNumber(totRaw);
+    final totFormatted = _formatSubscriptionDisplay(totRaw);
+
+    // Allotment probability quick badge
+    String allotmentBadgeText;
+    Color allotmentBadgeColor;
+    if (retNum > 1.0) {
+      final int lotteryDenominator = retNum.round().clamp(2, 999);
+      final double probPct = (100.0 / retNum).clamp(0.1, 99.0);
+      allotmentBadgeText = "~1 in $lotteryDenominator Chance (${probPct.toStringAsFixed(1)}%)";
+      allotmentBadgeColor = probPct < 15.0 ? const Color(0xFFF59E0B) : const Color(0xFF10B981);
+    } else if (retNum > 0.0 && retNum <= 1.0) {
+      allotmentBadgeText = "100% Guaranteed Allotment";
+      allotmentBadgeColor = const Color(0xFF10B981);
+    } else if (status == 'UPCOMING') {
+      final retPct = reservation['retail_pct']?.toString() ?? '35%';
+      allotmentBadgeText = "$retPct Retail Quota";
+      allotmentBadgeColor = const Color(0xFF38BDF8);
+    } else {
+      allotmentBadgeText = "Allotment In Finalization";
+      allotmentBadgeColor = const Color(0xFF94A3B8);
+    }
+
+    // Demand Multiple Pill
+    String demandText;
+    Color demandColor;
+    if (totNum >= 20.0 || qibNum >= 25.0) {
+      demandText = "🔥 $totFormatted Mega Subscribed";
+      demandColor = const Color(0xFF10B981);
+    } else if (totNum >= 1.0) {
+      demandText = "🟢 $totFormatted Subscribed";
+      demandColor = const Color(0xFF10B981);
+    } else if (status == 'OPEN') {
+      demandText = totNum > 0.0 ? "⏳ $totFormatted Bidding" : "⏳ Order Book Open";
+      demandColor = const Color(0xFF00E5FF);
+    } else if (status == 'UPCOMING') {
+      demandText = "🏛️ Anchor Stage";
+      demandColor = const Color(0xFF38BDF8);
+    } else {
+      demandText = totNum > 0.0 ? "🔒 Closed ($totFormatted)" : "🔒 Closed";
+      demandColor = const Color(0xFF94A3B8);
+    }
+
+    // Formatted Date String
+    String dateDisplay;
+    if (openDate.isNotEmpty && closeDate.isNotEmpty) {
+      dateDisplay = "${_formatShortDate(openDate)} – ${_formatShortDate(closeDate)}";
+    } else if (openDate.isNotEmpty) {
+      dateDisplay = "Opens ${_formatShortDate(openDate)}";
+    } else {
+      dateDisplay = "Dates TBA";
+    }
+
+    return Container(
+      margin: const EdgeInsets.only(bottom: 11),
+      decoration: BoxDecoration(
+        color: const Color(0xFF111827),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: const Color(0xFF1E293B)),
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: () => _showIpoDetailModal(ipo),
+          borderRadius: BorderRadius.circular(12),
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // 1. Header: Company Name, Symbol, Sector & Status Badge
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            companyName,
+                            style: GoogleFonts.robotoCondensed(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700,
+                              fontSize: 15.5,
+                              height: 1.2,
+                            ),
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                          const SizedBox(height: 3),
+                          Row(
+                            children: [
+                              if (symbol.isNotEmpty) ...[
+                                Text(
+                                  "NSE: $symbol",
+                                  style: GoogleFonts.robotoMono(
+                                    color: const Color(0xFF00E5FF),
+                                    fontSize: 9.5,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                                const Text(" • ", style: TextStyle(color: Colors.white38, fontSize: 10)),
+                              ],
+                              Flexible(
+                                child: Text(
+                                  sector,
+                                  style: const TextStyle(
+                                    color: Colors.white60,
+                                    fontSize: 9.5,
+                                  ),
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    _buildStatusBadge(status),
+                  ],
+                ),
+                const SizedBox(height: 10),
+
+                // 2. 3-Metric Clean Numerical Grid
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF0C1320),
+                    borderRadius: BorderRadius.circular(8),
+                    border: Border.all(color: const Color(0xFF1E293B)),
+                  ),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: _buildCompactParam(
+                          "PRICE BAND",
+                          priceBand,
+                          cutOff.isNotEmpty ? "Cut: ₹$cutOff" : "Per Share",
+                        ),
+                      ),
+                      Container(width: 1, height: 26, color: const Color(0xFF1E293B)),
+                      Expanded(
+                        child: _buildCompactParam(
+                          "MIN BID",
+                          minInvestment.isNotEmpty ? "₹$minInvestment" : (lotSize != 'TBA' ? "$lotSize Sh" : "TBA"),
+                          lotSize != 'TBA' ? "$lotSize Shares" : "Retail 1 Lot",
+                          alignCenter: true,
+                        ),
+                      ),
+                      Container(width: 1, height: 26, color: const Color(0xFF1E293B)),
+                      Expanded(
+                        child: _buildCompactParam(
+                          "ISSUE SIZE",
+                          issueSizeCr.isNotEmpty ? "₹$issueSizeCr Cr" : "TBA",
+                          "Mainboard EQ",
+                          alignRight: true,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 8),
+
+                // 3. Official Demand & Allotment Indicators Row
+                Row(
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+                      decoration: BoxDecoration(
+                        color: demandColor.withAlpha(20),
+                        borderRadius: BorderRadius.circular(5),
+                        border: Border.all(color: demandColor.withAlpha(80)),
+                      ),
+                      child: Text(
+                        demandText,
+                        style: GoogleFonts.robotoCondensed(
+                          color: demandColor,
+                          fontSize: 9.5,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    Expanded(
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+                        decoration: BoxDecoration(
+                          color: allotmentBadgeColor.withAlpha(20),
+                          borderRadius: BorderRadius.circular(5),
+                          border: Border.all(color: allotmentBadgeColor.withAlpha(80)),
+                        ),
+                        child: Text(
+                          allotmentBadgeText,
+                          style: GoogleFonts.robotoCondensed(
+                            color: allotmentBadgeColor,
+                            fontSize: 9.5,
+                            fontWeight: FontWeight.w700,
+                          ),
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+
+                // 4. Dates & Tap Indicator
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Row(
+                      children: [
+                        const Icon(Icons.event_rounded, size: 11, color: Colors.white54),
+                        const SizedBox(width: 4),
+                        Text(
+                          dateDisplay,
+                          style: const TextStyle(color: Colors.white60, fontSize: 9.5, fontWeight: FontWeight.w500),
+                        ),
+                      ],
+                    ),
+                    Row(
+                      children: [
+                        Text(
+                          "Full Details",
+                          style: GoogleFonts.robotoCondensed(
+                            color: const Color(0xFF00E5FF),
+                            fontSize: 10,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 0.3,
+                          ),
+                        ),
+                        const SizedBox(width: 2),
+                        const Icon(Icons.arrow_forward_ios_rounded, size: 10, color: Color(0xFF00E5FF)),
+                      ],
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildCompactParam(String title, String val, String sub, {bool alignCenter = false, bool alignRight = false}) {
+    final align = alignCenter ? CrossAxisAlignment.center : (alignRight ? CrossAxisAlignment.end : CrossAxisAlignment.start);
+    final textAlign = alignCenter ? TextAlign.center : (alignRight ? TextAlign.right : TextAlign.left);
+
+    return Column(
+      crossAxisAlignment: align,
+      children: [
+        Text(
+          title,
+          style: const TextStyle(
+            color: Colors.white54,
+            fontSize: 7.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: 0.4,
+          ),
+          textAlign: textAlign,
+        ),
+        const SizedBox(height: 1.5),
+        Text(
+          val,
+          style: GoogleFonts.robotoCondensed(
+            color: Colors.white,
+            fontSize: 11.5,
+            fontWeight: FontWeight.w800,
+          ),
+          textAlign: textAlign,
+          overflow: TextOverflow.ellipsis,
+        ),
+        const SizedBox(height: 1),
+        Text(
+          sub,
+          style: const TextStyle(
+            color: Colors.white38,
+            fontSize: 8,
+          ),
+          textAlign: textAlign,
+          overflow: TextOverflow.ellipsis,
+        ),
+      ],
+    );
+  }
+
+  // FULL DETAIL MODAL SHEET (On User Selection)
+  void _showIpoDetailModal(Map<String, dynamic> ipo) {
     final companyName = ipo['company_name'] ?? 'Mainboard Issue';
     final symbol = ipo['symbol'] ?? '';
     final sector = ipo['sector'] ?? 'General Corporate';
@@ -262,207 +635,243 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
     final registrar = (ipo['registrar'] as Map<String, dynamic>?) ?? {};
     final leadManagers = (ipo['lead_managers'] as List<dynamic>?) ?? [];
 
-    return Container(
-      margin: const EdgeInsets.only(bottom: 16),
-      decoration: BoxDecoration(
-        color: const Color(0xFF111827),
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFF1E293B)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // 1. TOP HEADER ROW
-          Padding(
-            padding: const EdgeInsets.fromLTRB(14, 12, 14, 10),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Expanded(
-                      child: Text(
-                        companyName,
-                        style: GoogleFonts.robotoCondensed(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w700,
-                          fontSize: 16,
-                          height: 1.25,
-                        ),
-                      ),
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (modalCtx) {
+        return StatefulBuilder(
+          builder: (modalCtx, setModalState) {
+            return Container(
+              height: MediaQuery.of(modalCtx).size.height * 0.92,
+              decoration: const BoxDecoration(
+                color: Color(0xFF0B111E),
+                borderRadius: BorderRadius.vertical(top: Radius.circular(18)),
+                border: Border(top: BorderSide(color: Color(0xFF1E293B), width: 1.5)),
+              ),
+              child: Column(
+                children: [
+                  // Top drag handle
+                  Container(
+                    margin: const EdgeInsets.only(top: 8, bottom: 4),
+                    width: 38,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: Colors.white24,
+                      borderRadius: BorderRadius.circular(2),
                     ),
-                    const SizedBox(width: 8),
-                    _buildStatusBadge(status),
-                  ],
-                ),
-                const SizedBox(height: 6),
-                Wrap(
-                  spacing: 6,
-                  runSpacing: 4,
-                  children: [
-                    if (symbol.isNotEmpty)
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                        decoration: BoxDecoration(
-                          color: const Color(0xFF0C1320),
-                          borderRadius: BorderRadius.circular(4),
-                          border: Border.all(color: const Color(0xFF00E5FF).withAlpha(80)),
-                        ),
-                        child: Text(
-                          "NSE: $symbol • Series EQ",
-                          style: GoogleFonts.robotoMono(
-                            color: const Color(0xFF00E5FF),
-                            fontSize: 9.5,
-                            fontWeight: FontWeight.w700,
+                  ),
+
+                  // Sticky Modal Header
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 4, 8, 10),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                companyName,
+                                style: GoogleFonts.robotoCondensed(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 16,
+                                ),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                              const SizedBox(height: 2),
+                              Row(
+                                children: [
+                                  if (symbol.isNotEmpty) ...[
+                                    Text(
+                                      "NSE: $symbol • Series EQ",
+                                      style: GoogleFonts.robotoMono(
+                                        color: const Color(0xFF00E5FF),
+                                        fontSize: 9.5,
+                                        fontWeight: FontWeight.w700,
+                                      ),
+                                    ),
+                                    const Text(" • ", style: TextStyle(color: Colors.white38, fontSize: 10)),
+                                  ],
+                                  Flexible(
+                                    child: Text(
+                                      sector,
+                                      style: const TextStyle(color: Colors.white60, fontSize: 9.5),
+                                      overflow: TextOverflow.ellipsis,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                      decoration: BoxDecoration(
-                        color: const Color(0xFF1E293B),
-                        borderRadius: BorderRadius.circular(4),
-                      ),
-                      child: Text(
-                        sector,
-                        style: const TextStyle(
-                          color: Colors.white70,
-                          fontSize: 9.5,
+                        _buildStatusBadge(status),
+                        const SizedBox(width: 4),
+                        IconButton(
+                          icon: const Icon(Icons.close_rounded, color: Colors.white70, size: 20),
+                          onPressed: () => Navigator.pop(modalCtx),
                         ),
-                      ),
+                      ],
                     ),
-                  ],
-                ),
-              ],
-            ),
-          ),
+                  ),
+                  const Divider(height: 1, color: Color(0xFF1E293B)),
 
-          const Divider(height: 1, color: Color(0xFF1E293B)),
+                  // Modal Scrollable Body
+                  Expanded(
+                    child: ListView(
+                      physics: const BouncingScrollPhysics(),
+                      padding: const EdgeInsets.fromLTRB(14, 12, 14, 28),
+                      children: [
+                        // 1. Key Parameters Grid (2x2)
+                        Row(
+                          children: [
+                            Expanded(
+                              child: _buildParamBox(
+                                "PRICE BAND",
+                                priceBand,
+                                cutOff.isNotEmpty ? "Cut-off: ₹$cutOff" : "Book Built",
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: _buildParamBox(
+                                "LOT SIZE & MIN BID",
+                                "$lotSize Shares",
+                                minInvestment.isNotEmpty ? "Min ₹$minInvestment" : "Retail 1 Lot",
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 6),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: _buildParamBox(
+                                "TOTAL ISSUE SIZE",
+                                issueSizeCr.isNotEmpty ? "₹$issueSizeCr Cr" : "TBA",
+                                "NSE & BSE Mainboard",
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: _buildParamBox(
+                                "ISSUE TYPE",
+                                "100% Book Built",
+                                "Series: EQ (Equity)",
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 10),
 
-          // 2. KEY ISSUE PARAMETERS (2x2 Grid - Overflow Proof)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(14, 10, 14, 4),
-            child: Column(
-              children: [
-                Row(
-                  children: [
-                    Expanded(
-                      child: _buildParamBox(
-                        "PRICE BAND",
-                        priceBand,
-                        cutOff.isNotEmpty ? "Cut-off: ₹$cutOff" : "Book Built",
-                      ),
+                        // 2. Official Demand & Allotment Radar
+                        _buildOfficialDemandAndAllotmentCard(ipo),
+                        const SizedBox(height: 10),
+
+                        // 3. Date Flow Stepper
+                        _buildDateFlowStepper(ipo),
+                        const SizedBox(height: 10),
+
+                        // 4. Fresh vs OFS Split
+                        _buildFreshVsOfsBar(freshCr, ofsCr, issueSizeCr),
+                        const SizedBox(height: 10),
+
+                        // 5. Subscription Demand Meter & Bidding Table
+                        if (subscription.isNotEmpty || status == 'UPCOMING') ...[
+                          _buildSubscriptionDemandMeter(
+                            subscription,
+                            ipo,
+                            onToggleMode: (mode) {
+                              setModalState(() {
+                                final ipoKey = (ipo['id'] ?? ipo['symbol'] ?? '').toString();
+                                _demandViewMode[ipoKey] = mode;
+                              });
+                            },
+                          ),
+                          const SizedBox(height: 10),
+                        ],
+
+                        // 6. Business About & DRHP Objects
+                        if (about.isNotEmpty || objects.isNotEmpty) ...[
+                          _buildBusinessAndObjectsCard(about, objects),
+                          const SizedBox(height: 10),
+                        ],
+
+                        // 7. Registrar & Allotment Check
+                        if (registrar.isNotEmpty) ...[
+                          _buildRegistrarActionBar(registrar, leadManagers),
+                          const SizedBox(height: 10),
+                        ],
+                      ],
                     ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: _buildParamBox(
-                        "LOT SIZE & MIN BID",
-                        "$lotSize Shares",
-                        minInvestment.isNotEmpty ? "Min ₹$minInvestment" : "Retail 1 Lot",
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 6),
-                Row(
-                  children: [
-                    Expanded(
-                      child: _buildParamBox(
-                        "TOTAL ISSUE SIZE",
-                        issueSizeCr.isNotEmpty ? "₹$issueSizeCr Cr" : "TBA",
-                        "NSE & BSE Mainboard",
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: _buildParamBox(
-                        "ISSUE TYPE",
-                        "100% Book Built",
-                        "Series: EQ (Equity)",
-                      ),
-                    ),
-                  ],
-                ),
-              ],
-            ),
-          ),
-
-          // 3. OFFICIAL DEMAND & ALLOTMENT RADAR (100% SEBI & Exchange Compliant)
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-            child: _buildOfficialDemandAndAllotmentCard(ipo),
-          ),
-
-          // 4. INTERACTIVE DATE FLOW STEPPER (Horizontal Scroll - Zero Overflow)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(14, 6, 14, 8),
-            child: _buildDateFlowStepper(ipo),
-          ),
-
-          // 5. VISUAL BAR 1: FRESH ISSUE VS OFS SPLIT (Promoter Cashout Reality)
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-            child: _buildFreshVsOfsBar(freshCr, ofsCr, issueSizeCr),
-          ),
-
-          // 6. VISUAL BAR 2: SMART MONEY DEMAND (QIB vs Retail Subscription with 'x')
-          if (subscription.isNotEmpty || status == 'UPCOMING') ...[
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-              child: _buildSubscriptionDemandMeter(subscription, ipo),
-            ),
-          ],
-
-          // 7. CORE BUSINESS & DRHP OBJECTS
-          if (about.isNotEmpty || objects.isNotEmpty) ...[
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-              child: _buildBusinessAndObjectsCard(about, objects),
-            ),
-          ],
-
-          // 8. REGISTRAR & ALLOTMENT CHECK ACTION BAR
-          if (registrar.isNotEmpty) ...[
-            Padding(
-              padding: const EdgeInsets.fromLTRB(14, 4, 14, 12),
-              child: _buildRegistrarActionBar(registrar, leadManagers),
-            ),
-          ],
-        ],
-      ),
+                  ),
+                ],
+              ),
+            );
+          },
+        );
+      },
     );
   }
 
   Widget _buildStatusBadge(String status) {
     Color bg;
     Color fg;
-    String label = status;
+    String label;
+    IconData icon;
 
-    if (status == 'OPEN') {
-      bg = const Color(0xFF064E3B);
-      fg = const Color(0xFF10B981);
-      label = "BIDDING OPEN";
-    } else {
-      bg = const Color(0xFF1E293B);
-      fg = const Color(0xFF38BDF8);
-      label = "UPCOMING";
+    switch (status) {
+      case 'OPEN':
+        bg = const Color(0xFF064E3B);
+        fg = const Color(0xFF10B981);
+        label = "BIDDING OPEN";
+        icon = Icons.bolt_rounded;
+        break;
+      case 'UPCOMING':
+        bg = const Color(0xFF1E293B);
+        fg = const Color(0xFF38BDF8);
+        label = "UPCOMING";
+        icon = Icons.calendar_month_rounded;
+        break;
+      case 'LISTED':
+        bg = const Color(0xFF311042);
+        fg = const Color(0xFFC084FC);
+        label = "LISTED";
+        icon = Icons.trending_up_rounded;
+        break;
+      case 'CLOSED':
+      default:
+        bg = const Color(0xFF1E293B);
+        fg = const Color(0xFF94A3B8);
+        label = "CLOSED";
+        icon = Icons.lock_outline_rounded;
+        break;
     }
 
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3.5),
       decoration: BoxDecoration(
         color: bg,
         borderRadius: BorderRadius.circular(6),
+        border: Border.all(color: fg.withAlpha(80)),
       ),
-      child: Text(
-        label,
-        style: GoogleFonts.robotoCondensed(
-          color: fg,
-          fontWeight: FontWeight.w700,
-          fontSize: 10,
-          letterSpacing: 0.5,
-        ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 11, color: fg),
+          const SizedBox(width: 4),
+          Text(
+            label,
+            style: GoogleFonts.robotoCondensed(
+              color: fg,
+              fontWeight: FontWeight.w700,
+              fontSize: 9.5,
+              letterSpacing: 0.4,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -1108,7 +1517,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   }
 
   // 6. VISUAL BAR 2: SMART MONEY DEMAND (With 'x' Times formatting & NSE Clear Bidding Data)
-  Widget _buildSubscriptionDemandMeter(Map<String, dynamic> sub, Map<String, dynamic> ipo) {
+  Widget _buildSubscriptionDemandMeter(Map<String, dynamic> sub, Map<String, dynamic> ipo, {ValueChanged<int>? onToggleMode}) {
     final status = (ipo['status'] ?? 'UPCOMING').toString().toUpperCase();
     final openDate = ipo['open_date']?.toString() ?? '';
     final openDateFormatted = _formatShortDate(openDate);
@@ -1224,8 +1633,16 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
 
     final ipoKey = (ipo['id'] ?? ipo['symbol'] ?? '').toString();
     final currentViewMode = _demandViewMode[ipoKey] ?? 0;
+
+    // Filter Demand Graph so toggle only shows if real numerical price levels exist (prevents 0 / null rows)
     final demandGraph = (ipo['demand_graph'] ?? sub['demand_graph']) as Map<String, dynamic>?;
-    final hasDemandGraph = demandGraph != null && demandGraph.isNotEmpty;
+    final rawPriceLevels = (demandGraph?['price_levels'] as List<dynamic>?) ?? [];
+    final hasValidPriceLevels = rawPriceLevels.any((lvl) {
+      final p = lvl['price']?.toString() ?? '';
+      final s = lvl['shares']?.toString();
+      return s != null && s.isNotEmpty && s != '0' && !p.toLowerCase().contains('no. of bids') && !p.toLowerCase().contains('confirmed');
+    });
+    final hasDemandGraph = demandGraph != null && hasValidPriceLevels;
 
     final totalBidsStr = _formatShareQuantity(totalBids);
     final totalOfferedStr = _formatShareQuantity(sharesOffered);
@@ -1312,9 +1729,13 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                   Expanded(
                     child: InkWell(
                       onTap: () {
-                        setState(() {
-                          _demandViewMode[ipoKey] = 0;
-                        });
+                        if (onToggleMode != null) {
+                          onToggleMode(0);
+                        } else {
+                          setState(() {
+                            _demandViewMode[ipoKey] = 0;
+                          });
+                        }
                       },
                       borderRadius: BorderRadius.circular(5),
                       child: Container(
@@ -1349,9 +1770,13 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                   Expanded(
                     child: InkWell(
                       onTap: () {
-                        setState(() {
-                          _demandViewMode[ipoKey] = 1;
-                        });
+                        if (onToggleMode != null) {
+                          onToggleMode(1);
+                        } else {
+                          setState(() {
+                            _demandViewMode[ipoKey] = 1;
+                          });
+                        }
                       },
                       borderRadius: BorderRadius.circular(5),
                       child: Container(
@@ -1565,18 +1990,30 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
   }
 
   Widget _buildDemandGraphView(Map<String, dynamic> dg, Map<String, dynamic> ipo) {
-    final issueSizeStr = _formatIndianNumber(dg['total_issue_size'] ?? '493068045');
-    final bidsStr = _formatIndianNumber(dg['total_bids'] ?? '311850220');
-    final cutOffStr = _formatIndianNumber(dg['cut_off_bids'] ?? '74999870');
-    final timesStr = (dg['no_of_times'] ?? '0.63x').toString();
+    final issueSizeRaw = dg['total_issue_size'];
+    final bidsRaw = dg['total_bids'];
+    final cutOffRaw = dg['cut_off_bids'];
+    final timesStr = (dg['no_of_times'] ?? 'TBA').toString();
 
-    final issueSizeCr = _formatShareQuantity(dg['total_issue_size'] ?? '493068045');
-    final bidsCr = _formatShareQuantity(dg['total_bids'] ?? '311850220');
-    final cutOffCr = _formatShareQuantity(dg['cut_off_bids'] ?? '74999870');
+    final issueSizeStr = issueSizeRaw != null ? _formatIndianNumber(issueSizeRaw) : 'TBA';
+    final bidsStr = bidsRaw != null ? _formatIndianNumber(bidsRaw) : 'In Progress';
+    final cutOffStr = cutOffRaw != null ? _formatIndianNumber(cutOffRaw) : 'In Progress';
 
-    final priceLevels = (dg['price_levels'] as List<dynamic>?) ?? [];
+    final issueSizeCr = issueSizeRaw != null ? _formatShareQuantity(issueSizeRaw) : '';
+    final bidsCr = bidsRaw != null ? _formatShareQuantity(bidsRaw) : '';
+    final cutOffCr = cutOffRaw != null ? _formatShareQuantity(cutOffRaw) : '';
+
+    final rawLevels = (dg['price_levels'] as List<dynamic>?) ?? [];
+    final priceLevels = rawLevels.where((lvl) {
+      final p = lvl['price']?.toString() ?? '';
+      final s = lvl['shares']?.toString();
+      return s != null && s.isNotEmpty && s != '0' && !p.toLowerCase().contains('no. of bids') && !p.toLowerCase().contains('confirmed');
+    }).toList();
+
     final source = dg['source']?.toString() ?? 'NSE India Official Demand Graph';
     final updatedAt = dg['updated_at']?.toString() ?? '';
+    final analysis = dg['analysis']?.toString() ??
+        "🎯 Verified price ladder reflects live bids placed on the NSE electronic terminal across valuation bands.";
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -1584,15 +2021,15 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
         // 4 KPI Summary Cards
         Row(
           children: [
-            Expanded(child: _buildDgKpiCard("TOTAL ISSUE SIZE", issueSizeStr, issueSizeCr.isNotEmpty ? issueSizeCr : "49.31 Cr", const Color(0xFF38BDF8))),
+            Expanded(child: _buildDgKpiCard("TOTAL ISSUE SIZE", issueSizeStr, issueSizeCr.isNotEmpty ? issueSizeCr : "TBA", const Color(0xFF38BDF8))),
             const SizedBox(width: 6),
-            Expanded(child: _buildDgKpiCard("TOTAL BIDS RECEIVED", bidsStr, bidsCr.isNotEmpty ? bidsCr : "31.19 Cr", const Color(0xFF00E5FF))),
+            Expanded(child: _buildDgKpiCard("TOTAL BIDS RECEIVED", bidsStr, bidsCr.isNotEmpty ? bidsCr : "In Progress", const Color(0xFF00E5FF))),
           ],
         ),
         const SizedBox(height: 6),
         Row(
           children: [
-            Expanded(child: _buildDgKpiCard("CUT-OFF PRICE BIDS", cutOffStr, cutOffCr.isNotEmpty ? cutOffCr : "7.50 Cr", const Color(0xFF10B981))),
+            Expanded(child: _buildDgKpiCard("CUT-OFF PRICE BIDS", cutOffStr, cutOffCr.isNotEmpty ? cutOffCr : "In Progress", const Color(0xFF10B981))),
             const SizedBox(width: 6),
             Expanded(child: _buildDgKpiCard("TIMES SUBSCRIBED", timesStr.endsWith('x') ? timesStr : "${timesStr}x", "NSE Platform Book", const Color(0xFFF59E0B))),
           ],
@@ -1664,8 +2101,8 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                 final p = lvl['price']?.toString() ?? '';
                 final sRaw = lvl['shares']?.toString() ?? '';
                 final sLakh = lvl['shares_lakh']?.toString() ?? '';
-                final isCap = p.contains('136');
                 final isCutOff = p.toLowerCase().contains('cut');
+                final isCap = !isCutOff && (lvl == priceLevels.last || p.contains('Cap'));
                 return _buildDgTableRow(p, sRaw, sLakh, isCap: isCap, isCutOff: isCutOff);
               }),
             ],
@@ -1682,10 +2119,10 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
             borderRadius: BorderRadius.circular(5),
             border: Border.all(color: const Color(0xFF10B981).withAlpha(80)),
           ),
-          child: const Column(
+          child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
+              const Row(
                 children: [
                   Icon(Icons.gps_fixed_rounded, color: Color(0xFF10B981), size: 12),
                   SizedBox(width: 4),
@@ -1695,10 +2132,10 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
                   ),
                 ],
               ),
-              SizedBox(height: 3),
+              const SizedBox(height: 3),
               Text(
-                "🎯 99.04% of all non-cut-off bids (30.88 Cr shares) are clustered at the Cap Price of ₹136, plus 7.50 Cr shares at Cut-off. Investors are aggressively willing to absorb the issue at the top valuation band.",
-                style: TextStyle(color: Color(0xFFA7F3D0), fontSize: 8.5, height: 1.3),
+                analysis,
+                style: const TextStyle(color: Color(0xFFA7F3D0), fontSize: 8.5, height: 1.3),
               ),
             ],
           ),
@@ -1714,7 +2151,7 @@ class _IpoRadarScreenState extends State<IpoRadarScreen>
             borderRadius: BorderRadius.circular(4),
           ),
           child: const Text(
-            "ℹ️ Demand Graph (0.63x) reflects direct NSE electronic bidding orders. The consolidated 1.52x Category total combines NSE + BSE order books and public bidding quotas.",
+            "ℹ️ Demand Graph reflects direct NSE electronic bidding orders. The consolidated Category total combines verified NSE + BSE order books.",
             style: TextStyle(color: Colors.white54, fontSize: 8, height: 1.25),
           ),
         ),
