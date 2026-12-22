@@ -1,20 +1,20 @@
 {
-  "last_updated": "22-Dec-2026 02:22 IST",
+  "last_updated": "22-Dec-2026 15:02 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_285041",
+      "id": "rss_109289",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Sugarcane share in ethanol supply drops to 24.9% in ESY 2025-26: Suresh Gopi",
-      "summary": "Sugarcane-based feedstocks supplied 291 crore litres of ethanol to public sector oil marketing companies (OMCs) in Ethanol Supply Year (ESY) 2025-26. That was 24.9 per cent of total receipts of 1,164 crore litres, according to provisional figures up to November 30, 2026. Minister of State for Petroleum and Natural Gas Suresh Gopi shared the data [&#8230;] Vivek Waghmode",
-      "published_at": "Mon, 21 Dec 2026 11:19:11",
+      "title": "US launches first commercial ethanol-to-hydrogen plant, targets production cost of $3 per kg",
+      "summary": "The United States has launched its first commercial ethanol-to-hydrogen facility, with PCC Hydrogen beginning operations at its Stardust Plant in Cloverdale, Indiana, on December 11. The technology converts ethanol into fuel-cell-grade hydrogen at customer sites and could offer new opportunities for India’s bio-ethanol and green hydrogen sectors, ET Chemicals reported, citing Chemical Industry Digest. The [&#8230;] C",
+      "published_at": "Tue, 22 Dec 2026 06:30:05",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/sugarcane-share-in-ethanol-supply-drops-to-24-9-in-esy-2025-26-suresh-gopi/",
+      "source_url": "https://www.chinimandi.com/us-launches-first-commercial-ethanol-to-hydrogen-plant-targets-production-cost-of-3-per-kg/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_975221",
+      "id": "rss_229235",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_318835",
+      "id": "rss_300646",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "N.A.N. Silox GreenMet raises Andhra Pradesh investment to Rs. 3,200 Cr",
-      "summary": "The phased project will establish facilities with an ultimate annual capacity of 40,000 tonnes of battery shredding",
-      "published_at": "Mon, 21 Dec 2026 00:00:00",
+      "title": "AMAI to host 12th alkali industry conference in New Delhi, marking 50 years of sector leadership",
+      "summary": "The conference will bring together industry leaders, policymakers, and technology pioneers from India and abroad to chart a safe, efficient, agile and low-carbon roadmap",
+      "published_at": "Tue, 22 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/nan-silox-greenmet-raises-andhra-pradesh-investment-to-rs-3200-cr-33079",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/amai-to-host-12th-alkali-industry-conference-in-new-delhi-marking-50-years-of-sector-leadership-33097",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_631182",
+      "id": "rss_275131",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 15.12.2026",
+      "title": "Weekly Comparative Rate as of 18th Dec 2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Wed, 16 Dec 2026 05:48:08",
+      "published_at": "Fri, 18 Dec 2026 11:36:57",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-15-12-2026/",
+      "source_url": "https://seaofindia.com/weekly-comparative-rate-as-on-3rd-jan-2020/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_063939",
+      "id": "rss_447312",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_615975",
+      "id": "rss_356138",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_003992",
+      "id": "rss_764207",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_003992",
+      "id": "rss_764207",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_318835",
+      "id": "rss_300646",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "N.A.N. Silox GreenMet raises Andhra Pradesh investment to Rs. 3,200 Cr",
-      "summary": "The phased project will establish facilities with an ultimate annual capacity of 40,000 tonnes of battery shredding",
-      "published_at": "Mon, 21 Dec 2026 00:00:00",
+      "title": "AMAI to host 12th alkali industry conference in New Delhi, marking 50 years of sector leadership",
+      "summary": "The conference will bring together industry leaders, policymakers, and technology pioneers from India and abroad to chart a safe, efficient, agile and low-carbon roadmap",
+      "published_at": "Tue, 22 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/nan-silox-greenmet-raises-andhra-pradesh-investment-to-rs-3200-cr-33079",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/amai-to-host-12th-alkali-industry-conference-in-new-delhi-marking-50-years-of-sector-leadership-33097",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_564643",
+      "id": "rss_202279",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_265116",
+      "id": "rss_694729",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Sunmarc Paper Industry Commissions New Film Size Press at Nagpur Plant",
-      "summary": "Sunmarc Paper Industry, Nagpur, has successfully completed and commissioned a new film size press project, achieving paper reel production following the installation. The project involved technology and equipment suppliers SLMC and CTE from China. Dec 21, 2026 Sunmarc Paper Industry has commissioned a new film size press at its Nagpur...",
-      "published_at": "Mon, 21 Dec 2026 04:57:15",
+      "title": "Seshasayee Paper and Boards Commissions Second Calijet CD Caliper Control System",
+      "summary": "Seshasayee Paper and Boards Limited (SPB) has commissioned its second Calijet CD Caliper Control System at its Erode facility, strengthening process control and sheet uniformity on Machine Floor 1 (MF1). Dec 21, 2026 Seshasayee Paper and Boards Limited has commissioned its second Calijet CD Caliper Control System at its Erode...",
+      "published_at": "Mon, 21 Dec 2026 07:08:11",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/sunmarc-paper-industry-commissions/",
+      "source_url": "https://papermart.in/seshasayee-paper-and-boards-3/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_859740",
+      "id": "rss_220254",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_708587",
+      "id": "rss_423957",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_708587",
+      "id": "rss_423957",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_708587",
+      "id": "rss_423957",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_708587",
+      "id": "rss_423957",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_985831",
+      "id": "rss_482082",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_967876",
+      "id": "rss_011489",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Rail Coach Factory awards Rs. 13.33 crore contract to Airfloa Rail Technology for LACCN Amrit Bharat 3.0 Coaches",
-      "summary": "Rail Coach Factory (RCF), Kapurthala, has awarded a Rs. 13.33 crore purchase order to Airfloa Rail Technology Limited&#8230; The post Rail Coach Factory awards Rs. 13.33 crore contract to Airfloa Rail Technology for LACCN Amrit Bharat 3.0 Coaches appeared first on Rail Analysis India .",
-      "published_at": "Mon, 21 Dec 2026 07:06:06",
+      "title": "Gurugram Metro Depot construction begins in Sector-33 with a Rs. 419 Crore investment by Dilip Buildcon Limited",
+      "summary": "Gurugram Metro Rail Limited (GMRL) has performed the Bhoomi Poojan ceremony for its upcoming metro depot at Sector-33,&#8230; The post Gurugram Metro Depot construction begins in Sector-33 with a Rs. 419 Crore investment by Dilip Buildcon Limited appeared first on Rail Analysis India .",
+      "published_at": "Mon, 21 Dec 2026 10:34:34",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/rail-coach-factory-awards-rs-13-33-crore-contract-to-airfloa-rail-technology-for-laccn-amrit-bharat-3-0-coaches/",
+      "source_url": "https://railanalysis.in/metro/gurugram-metro-depot-construction-begins-in-sector-33-with-a-rs-419-crore-investment-by-dilip-buildcon-limited/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_444624",
+      "id": "rss_827811",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Coast Guard Commissions Indigenous Fast Patrol Vessel ‘Aparajit’",
-      "summary": "The Indian Coast Guard (ICG) commissioned its new-generation Fast Patrol Vessel (FPV) Aparajit, built by Goa Shipyard Limited (GSL), on December 21, marking another milestone in India&#8217;s indigenous shipbuilding efforts and the maritime force&#8217;s ongoing capability modernisation. The vessel was formally commissioned by Inspector General Bhisham Sharma, Commander, Coast Guard Region (West), in the presence [&#",
-      "published_at": "Mon, 21 Dec 2026 14:04:01",
+      "title": "India, Egypt Look to Expand Defence Industrial Cooperation, Co-production",
+      "summary": "India and Egypt have agreed to expand defence industrial cooperation, with a particular focus on co-production and supply-chain integration, as the two countries seek to impart greater momentum to their strategic defence partnership. The understanding was reached during bilateral talks between Defence Minister Rajnath Singh and Egypt’s Minister of Defence and Military Production and Commander-in-Chief [&#8230;] The p",
+      "published_at": "Mon, 21 Dec 2026 15:49:37",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/coast-guard-commissions-indigenous-fast-patrol-vessel-aparajit/",
+      "source_url": "https://bharatshakti.in/india-egypt-look-to-expand-defence-industrial-cooperation-co-production/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_918467",
+      "id": "rss_012681",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_205035",
+      "id": "rss_228295",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
-      "summary": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales &amp; Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentation, he discusses Allcargo Logistics' automotive logistics operations, including inbound logistics, line feeding, implant management, finished vehicle logist",
-      "published_at": "Mon, 21 Dec 2026 11:30:48",
+      "title": "AI in automotive supply chains: Production, forecasting & after-sales | Auto SCM Summit 2026",
+      "summary": "How can AI help automotive manufacturers respond faster to supply-chain disruptions, improve production planning and make better decisions? At Auto SCM Summit 2026 in Chennai, Libin Chacko Kurian moderated a panel on The Connected Assembly Line: AI, Digitalisation and the Factory of the Future. The discussion brought together perspectives from automotive manufacturing, plant engineering, supply chain, distribution, a",
+      "published_at": "Tue, 22 Dec 2026 10:42:36",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932054",
+      "source_url": "https://www.itln.in/videos/ai-in-automotive-supply-chains-production-forecasting-after-sales-auto-scm-summit-2026-12935523",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_205035",
+      "id": "rss_228295",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How Allcargo Logistics is Transforming Automotive Supply Chains",
-      "summary": "At the AUTO SCM Summit 2026, Karan Vir Puri, Vice President, Sales &amp; Marketing, Allcargo Logistics presents the company's capabilities in automotive supply chain management, warehousing, transportation and technology-led logistics solutions. In this presentation, he discusses Allcargo Logistics' automotive logistics operations, including inbound logistics, line feeding, implant management, finished vehicle logist",
-      "published_at": "Mon, 21 Dec 2026 11:30:48",
+      "title": "AI in automotive supply chains: Production, forecasting & after-sales | Auto SCM Summit 2026",
+      "summary": "How can AI help automotive manufacturers respond faster to supply-chain disruptions, improve production planning and make better decisions? At Auto SCM Summit 2026 in Chennai, Libin Chacko Kurian moderated a panel on The Connected Assembly Line: AI, Digitalisation and the Factory of the Future. The discussion brought together perspectives from automotive manufacturing, plant engineering, supply chain, distribution, a",
+      "published_at": "Tue, 22 Dec 2026 10:42:36",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/videos/how-allcargo-logistics-is-transforming-automotive-supply-chains-12932054",
+      "source_url": "https://www.itln.in/videos/ai-in-automotive-supply-chains-production-forecasting-after-sales-auto-scm-summit-2026-12935523",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_350573",
+      "id": "rss_314406",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Ensure Mumbai airport redevelopment transition is fair, non-discriminatory: Govt tells operator MIAL",
-      "summary": "The ministry asked MIAL and AAI to explain capacity reductions at Mumbai airport during redevelopment and called for transition plans to limit disruption for passengers and airlines.",
-      "published_at": "Mon, 21 Dec 2026 16:38:52",
+      "title": "India aviation traffic growth likely to turn positive in December as fuel costs ease: Jefferies",
+      "summary": "India’s domestic aviation market may resume growth in December, with lower fuel prices providing support after traffic declined 8-9 per cent year on year in November, Jefferies reported. IndiGo’s traffic and capacity fell after its Norse Atlantic wet-lease operations on international routes ended.",
+      "published_at": "Tue, 22 Dec 2026 13:00:26",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/ensure-mumbai-airport-redevelopment-transition-is-fair-non-discriminatory-govt-tells-operator-mial/136919790",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/india-aviation-traffic-growth-likely-to-turn-positive-in-december-as-fuel-costs-ease-jefferies/136943159",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_776247",
+      "id": "rss_323255",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_459796",
+      "id": "rss_580097",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_776247",
+      "id": "rss_323255",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_776247",
+      "id": "rss_323255",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_776247",
+      "id": "rss_323255",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_776247",
+      "id": "rss_323255",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_011691",
+      "id": "rss_506810",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_767813",
+      "id": "rss_948707",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Malda (West Bengal) by Bharat Sanchar Nigam Ltd",
-      "summary": "Consumer Education Workshop at Malda (West Bengal) by Bharat Sanchar Nigam Ltd nitinkumar Mon, 12/21/2026 - 17:49 Date Wed, 12/23/2026 - 12:00 District Malda Division Consumer Affairs Date &amp; Time Wed, 12/23/2026 - 12:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Md Manaul Hossain Contact person Email manaulhossain@gmail.com Event Category COP By TRAI Venue Details Malda Main Tele",
-      "published_at": "Mon, 21 Dec 2026 12:19:07",
+      "title": "TRAI releases Telecommunication Tariff (73rd Amendment) Order, 2026 regarding Tariffs for Domestic Leased Circuits (DLCs)",
+      "summary": "TRAI releases Telecommunication Tariff (73rd Amendment) Order, 2026 regarding Tariffs for Domestic Leased Circuits (DLCs) nitinkumar Tue, 12/22/2026 - 13:11 File Press Release No. 173 (617.37 KB) Date Tue, 12/22/2026 - 12:00",
+      "published_at": "Tue, 22 Dec 2026 07:41:22",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-malda-west-bengal-bharat-sanchar-nigam-ltd",
+      "source_url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-tariff-73rd-amendment-order-2026",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_073040",
+      "id": "rss_680409",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Trade deals trigger push to overhaul Patent laws, but Patient groups wary of losing hard won safeguards",
-      "summary": "As the initial buzz around the three trade pacts begins to subside, attention is shifting to its implications for India&#039;s pharmaceutical industry, with multinational innovators renewing pushing for stronger patent protection to de-risk R&amp;D investments, while domestic drugmakers and patient groups fear that stringent norms could entend monopolies, delay generic competition and jeopardise access to affordable ",
-      "published_at": "Mon, 21 Dec 2026 12:24:20",
+      "title": "Lupin, Alembic gets FDA nod for blockbuster depression drug",
+      "summary": "The approved generics are therapeutically equivalent to Takeda’s Trintellix, which clocked over $1.3 billion for the twelve-month period ending September this year, according to IQVIA.",
+      "published_at": "Tue, 22 Dec 2026 08:02:21",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/trade-deals-trigger-push-to-overhaul-patent-laws-but-patients-groups-wary-of-losing-hard-won-safeguards/136913463",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/lupin-alembic-gets-fda-nod-for-blockbuster-depression-drug/136936917",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_701291",
+      "id": "rss_567815",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_937410",
+      "id": "rss_959875",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_937410",
+      "id": "rss_959875",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_937410",
+      "id": "rss_959875",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_955236",
+      "id": "rss_580424",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_668959",
+      "id": "rss_354919",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_701930",
+      "id": "rss_613663",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Ferrero deepens India play as it looks to expand its global brand portfolio",
-      "summary": "With India emerging as a key growth market, the confectionery maker is looking to bring more of its global portfolio to the country while strengthening local product development and manufacturing capabilities.",
-      "published_at": "Mon, 21 Dec 2026 08:27:19",
+      "title": "Always-on vs burst campaigns: Which CTV strategy worked better in 2026?",
+      "summary": "As competition for consumer attention intensifies, marketers face a dilemma over how to deploy their CTV budgets. While high-impact campaign bursts can drive immediate gains in brand awareness, can these gains be sustained until consumers are ready to purchase? ETBrandEquity examines the trade-off between concentrated and sustained CTV investments, and the factors that determine which approach delivers better brand o",
+      "published_at": "Tue, 22 Dec 2026 12:40:52",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/ferrero-deepens-india-play-as-it-looks-to-expand-its-global-brand-portfolio/136901976",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/always-on-vs-burst-campaigns-which-ctv-strategy-worked-better-in-2026/136942731",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_185883",
+      "id": "rss_118813",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_631384",
+      "id": "rss_046655",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Don’t push children into medicine for prestige, educationist tells parents",
-      "summary": "At a Srinagar conference on medical education, speakers urged schools to identify students’ interests early and called on families to scrutinise overseas medical programmes before enrolling.",
-      "published_at": "Mon, 21 Dec 2026 17:27:12",
+      "title": "Maharashtra revises teacher training framework; 10 council meetings to be held every year",
+      "summary": "Maharashtra has expanded its education council initiative to include teachers from Classes 1 to 12. The revised system mandates at least 10 annual meetings, with 10 hours counting towards teachers&#039; professional development requirement under NEP 2020.",
+      "published_at": "Tue, 22 Dec 2026 14:10:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/dont-push-children-into-medicine-for-prestige-educationist-tells-parents/136921520",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/maharashtra-revises-teacher-training-framework-10-council-meetings-to-be-held-every-year/136944419",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
