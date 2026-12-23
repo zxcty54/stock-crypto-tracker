@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-23 04:55:54 IST",
+  "generated_at": "2026-12-23 11:52:12 IST",
   "worthy_count": 14,
   "skipped_count": 2,
   "content_feed": [
+    {
+      "hash": "b4441099b8ef",
+      "symbol": "TRAVELPLUS",
+      "company_name": "Travelstack Tech Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "22-Dec-2026 07:07:07",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf",
+      "headline": "Travelstack Tech Limited (TravelPlus) Reports H1 FY27 Financial Results",
+      "content_worthy": true,
+      "worthiness_reason": "Company reported financial results for the quarter and half-year ended September 30, 2026, including revenue and profit figures.",
+      "telegram_post": "📊 <b>#RESULT</b> | <b>Travelstack Tech Limited (NSE: TRAVELPLUS)</b>\n\n<b>Travelstack Tech Limited reports financial results for the quarter and half-year ended September 30, 2026.</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Financials (H1 FY27):</b>\n- <b>Revenue from Operations:</b> ₹510.6 crore (+27.5% YoY)\n- <b>Reported PAT:</b> ₹8.7 crore\n- <b>Adjusted EBITDA:</b> ₹20.3 crore (up 2.5x YoY)\n- <b>GTV:</b> ₹571.6 crore (+32.5% YoY)\n\n🔹 <b>Key Financials (Q2 FY27):</b>\n- <b>Revenue from Operations:</b> ₹277.3 crore (+26.3% YoY)\n- <b>Reported PAT:</b> ₹5.8 crore\n\n📌 <b>What happened:</b>\n↳ The company reported operating profitability for H1 FY27 with a Profit Before Tax of ₹9.3 crore, compared to a loss of ₹5.2 crore in the same period last year. Reported PAT figures for the previous year included a one-time deferred tax credit of ₹37.4 crore.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-23 11:52:12 IST"
+    },
     {
       "hash": "24cdea89c283",
       "symbol": "RPPL",
@@ -184,20 +198,6 @@
       "worthiness_reason": "Strategic partnership for international EPC projects in renewable energy.",
       "telegram_post": "🤝 <b>#CONTRACT</b> | <b>Neueon Corporation (NSE: NEUEON)</b>\n\n<b>Neueon Corporation enters strategic partnership with EDAC Engineering</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> EDAC Engineering Limited\n- <b>Objective:</b> Explore and undertake renewable energy EPC projects\n- <b>Target Markets:</b> East/West Africa, Central/Eastern/Southern Europe, and Central Asian countries\n- <b>Terms:</b> Commercial and contractual terms to be finalized on a project-by-project basis\n\n📌 <b>What happened:</b>\n↳ Neueon Corporation has signed a strategic agreement with EDAC Engineering to pursue renewable energy EPC opportunities across international markets, including Kazakhstan, Uzbekistan, and various African and European regions.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/NTL_22122026135357_NCL_anouncement_signed.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-22 14:49:20 IST"
-    },
-    {
-      "hash": "b4441099b8ef",
-      "symbol": "TRAVELPLUS",
-      "company_name": "Travelstack Tech Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "22-Dec-2026 07:07:07",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf",
-      "headline": "Travelstack Tech reports Q2 FY27 revenue from operations at ₹277.3 crore and reported PAT of ₹5.8 crore",
-      "content_worthy": true,
-      "worthiness_reason": "Financial results with explicit revenue and PAT figures for the quarter and half year ended September 30, 2026.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>Travelstack Tech Limited (NSE: TRAVELPLUS)</b>\n\n<b>Travelstack Tech reports Q2 FY27 revenue from operations at ₹277.3 crore and reported PAT of ₹5.8 crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Q2 FY27 Revenue from Operations:</b> ₹277.3 crore (+26.3% YoY)\n- <b>Q2 FY27 Reported PAT:</b> ₹5.8 crore\n- <b>H1 FY27 Revenue from Operations:</b> ₹510.6 crore (+27.5% YoY)\n- <b>H1 FY27 Reported PAT:</b> ₹8.7 crore\n- <b>H1 FY27 Adjusted EBITDA:</b> ₹20.3 crore (up 2.5x YoY)\n\n📌 <b>What happened:</b>\n↳ Travelstack Tech Limited announced its unaudited financial results for the quarter and half-year ended September 30, 2026, marking its first results since listing on NSE and BSE.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026070130_PRESSRELEASE.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-22 07:47:11 IST"
     }
   ],
   "skipped_archive": [
