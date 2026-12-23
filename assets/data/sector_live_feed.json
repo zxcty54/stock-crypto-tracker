@@ -1,20 +1,20 @@
 {
-  "last_updated": "23-Dec-2026 00:22 IST",
+  "last_updated": "23-Dec-2026 14:34 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_109289",
+      "id": "rss_041637",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "US launches first commercial ethanol-to-hydrogen plant, targets production cost of $3 per kg",
-      "summary": "The United States has launched its first commercial ethanol-to-hydrogen facility, with PCC Hydrogen beginning operations at its Stardust Plant in Cloverdale, Indiana, on December 11. The technology converts ethanol into fuel-cell-grade hydrogen at customer sites and could offer new opportunities for India’s bio-ethanol and green hydrogen sectors, ET Chemicals reported, citing Chemical Industry Digest. The [&#8230;] C",
-      "published_at": "Tue, 22 Dec 2026 06:30:05",
+      "title": "Indonesia targets 2027 start for sugarcane-based bioethanol plant in South Papua",
+      "summary": "Indonesia is planning to develop Merauke in South Papua into a bioethanol production hub, using locally cultivated sugarcane to reduce dependence on imported fuels and strengthen domestic biofuel supplies, Indonesia Businesspost reported. The Energy and Mineral Resources Ministry is targeting the completion and operation of a bioethanol plant currently under construction in Merauke in early [&#8230;] ChiniMandi",
+      "published_at": "Tue, 22 Dec 2026 12:35:32",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/us-launches-first-commercial-ethanol-to-hydrogen-plant-targets-production-cost-of-3-per-kg/",
+      "source_url": "https://www.chinimandi.com/indonesia-targets-2027-start-for-sugarcane-based-bioethanol-plant-in-south-papua/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_231224",
+      "id": "rss_349814",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_476537",
+      "id": "rss_041250",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_887601",
+      "id": "rss_370023",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AMAI to host 12th alkali industry conference in New Delhi, marking 50 years of sector leadership",
-      "summary": "The conference will bring together industry leaders, policymakers, and technology pioneers from India and abroad to chart a safe, efficient, agile and low-carbon roadmap",
-      "published_at": "Tue, 22 Dec 2026 00:00:00",
+      "title": "Juno Joule secures nearly €30 million German grant for Indian green energy",
+      "summary": "The German Federal Ministry for Economic Affairs and Energy (BMWE), through Projektträger Jülich (PtJ), has awarded international hydrogen funding to support Juno Joule’s export-oriented green hydrogen and ammonia facility in Andhra Pradesh",
+      "published_at": "Wed, 23 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/amai-to-host-12th-alkali-industry-conference-in-new-delhi-marking-50-years-of-sector-leadership-33097",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/hydrogen/juno-joule-secures-nearly-30-million-german-grant-for-indian-green-energy-33116",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_820118",
+      "id": "rss_999491",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Weekly Comparative Rate as of 18th Dec 2026",
+      "title": "Press Clips 22.12.2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Fri, 18 Dec 2026 11:36:57",
+      "published_at": "Tue, 22 Dec 2026 05:42:54",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/weekly-comparative-rate-as-on-3rd-jan-2020/",
+      "source_url": "https://seaofindia.com/press-clips-22-12-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_551444",
+      "id": "rss_044743",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_342824",
+      "id": "rss_839163",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_429530",
+      "id": "rss_045632",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_429530",
+      "id": "rss_045632",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_887601",
+      "id": "rss_370023",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AMAI to host 12th alkali industry conference in New Delhi, marking 50 years of sector leadership",
-      "summary": "The conference will bring together industry leaders, policymakers, and technology pioneers from India and abroad to chart a safe, efficient, agile and low-carbon roadmap",
-      "published_at": "Tue, 22 Dec 2026 00:00:00",
+      "title": "Juno Joule secures nearly €30 million German grant for Indian green energy",
+      "summary": "The German Federal Ministry for Economic Affairs and Energy (BMWE), through Projektträger Jülich (PtJ), has awarded international hydrogen funding to support Juno Joule’s export-oriented green hydrogen and ammonia facility in Andhra Pradesh",
+      "published_at": "Wed, 23 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/amai-to-host-12th-alkali-industry-conference-in-new-delhi-marking-50-years-of-sector-leadership-33097",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/hydrogen/juno-joule-secures-nearly-30-million-german-grant-for-indian-green-energy-33116",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_806515",
+      "id": "rss_166278",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_398576",
+      "id": "rss_747630",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_380053",
+      "id": "rss_780943",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,18 +315,18 @@
       ]
     },
     {
-      "id": "rss_768242",
+      "id": "rss_709690",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "IEEMA Grid Equipment",
       "source_type": "ASSOCIATION",
-      "title": "IEEMA Sees Export Boost for Indian Electrical Industry from India-Canada CEPA - Machine Maker",
-      "summary": "IEEMA Sees Export Boost for Indian Electrical Industry from India-Canada CEPA &nbsp;&nbsp; Machine Maker",
-      "published_at": "Mon, 14 Dec 2026 10:19:43",
+      "title": "Wired for growth: India’s electrical-equipment opportunity - McKinsey & Company",
+      "summary": "Wired for growth: India’s electrical-equipment opportunity &nbsp;&nbsp; McKinsey & Company",
+      "published_at": "Thu, 21 May 2026 07:00:00",
       "kya_dekhna_hai": "765kV transformer lead times, CRGO electrical steel imports, PGCIL tenders.",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMVp0bzlheUY5bFpYNnVwQUVtM3hIRU1uWnZXbjk2a19KM3VKdmZnR0ZyRFNzc3hMclB3SFlhV3JoVUpfbXZ1ajlicUVEZ3ozM2RnRDlobHNBR1dFOXRSMEx4QlVmVzBoRFpKeFU2SnBCajU0QW1GdlJ5VTJCWHFXdEt1S05NVFR0aTctRDVGMklnbnpGVEdRMVhXeW5jcFN6OGxQU1F6ZktnWGJZbHJqQg?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNE1VTkY0MGpRWm9yTExTazlvVnlLSlZsc3BucWRlXzBTbXRrSXNYV0NTZzNGeDVDVTJpZGJma3F3bG5ndVhxZ1ptZXFpY01wRVpvSXc4OGNmekZOVkVaMktqU2dvS2ZpdWNuUWtldk1ubHJXRk11RWl2ZTUtTER0dV9veWpUVEVnT2dITW5USVdOZmxWb05xVWlKWlFFUkROSHRjSEhhNHJJdU9YODFTVEZLdllnMWtD?oc=5",
       "key_tickers": [
         "VOLTAMP",
         "ABB",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_024337",
+      "id": "rss_551766",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Turning Laser Data Into Better Fab Decisions",
-      "summary": "Can laser data reveal more about what happens during wafer exposure? Extracting exposure-specific information could help fabs sharpen process analysis and improve yield. Gigaphoton has upgraded its Fabscape software platform to extract laser operational data collected during wafer exposure and deliver analysis-ready information to customers&#8217; Fault Detection and Classification (FDC) systems. The capability, intr",
-      "published_at": "Tue, 22 Dec 2026 08:24:32",
+      "title": "Ultrafast Motion Planning Transforms Robotics",
+      "summary": "A new approach using differential flatness and parallel CPU processing enables robots to calculate smooth, dynamically feasible trajectories in milliseconds, improving agility, coordination and safety. Rice University researchers have demonstrated a way to accelerate robot motion planning from several seconds to milliseconds by combining a mathematical technique called differential flatness with parallel processing o",
+      "published_at": "Wed, 23 Dec 2026 05:36:08",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/turning-laser-data-into-better-fab-decisions",
+      "source_url": "https://www.electronicsforu.com/news/ultrafast-motion-planning-transforms-robotics",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_292784",
+      "id": "rss_804212",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_292784",
+      "id": "rss_804212",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_292784",
+      "id": "rss_804212",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_292784",
+      "id": "rss_804212",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_725833",
+      "id": "rss_908794",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_044843",
+      "id": "rss_532309",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_276715",
+      "id": "rss_588541",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_785408",
+      "id": "rss_677702",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
-      "summary": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to transport clinker and coal across two key logistics corridors in Assam, connecting Umrangso to Lanka and Umrangso to Jagi Road. The routes cover one-way distances",
-      "published_at": "Tue, 22 Dec 2026 19:50:39",
+      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
+      "summary": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its efforts to strengthen its express distribution network across western India. Speaking to Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Ex",
+      "published_at": "Tue, 22 Dec 2026 20:19:47",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
+      "source_url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_785408",
+      "id": "rss_677702",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Montra Electric and Dalmia Cement deploy 110 electric trucks in Assam",
-      "summary": "Montra Electric and Dalmia Cement (Bharat) have deployed their 110th Rhino 5538 (4x2) electric truck in Assam under the PM E-DRIVE Scheme, marking the largest deployment of electric heavy-duty trucks in Northeast India. The electric trucks are being used to transport clinker and coal across two key logistics corridors in Assam, connecting Umrangso to Lanka and Umrangso to Jagi Road. The routes cover one-way distances",
-      "published_at": "Tue, 22 Dec 2026 19:50:39",
+      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
+      "summary": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its efforts to strengthen its express distribution network across western India. Speaking to Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Ex",
+      "published_at": "Tue, 22 Dec 2026 20:19:47",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/montra-electric-and-dalmia-cement-deploy-110-electric-trucks-in-assam-12937549",
+      "source_url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_968446",
+      "id": "rss_639056",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India aviation traffic growth likely to turn positive in December as fuel costs ease: Jefferies",
-      "summary": "India’s domestic aviation market may resume growth in December, with lower fuel prices providing support after traffic declined 8-9 per cent year on year in November, Jefferies reported. IndiGo’s traffic and capacity fell after its Norse Atlantic wet-lease operations on international routes ended.",
-      "published_at": "Tue, 22 Dec 2026 13:00:26",
+      "title": "Akasa Air plans fresh aircraft order within two years",
+      "summary": "Akasa plans new aircraft orders within two years and aims for an IPO by 2030. CEO Vinay Dube said its existing 179-aircraft order book is expected to be fulfilled after 2032.",
+      "published_at": "Wed, 23 Dec 2026 08:42:18",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/india-aviation-traffic-growth-likely-to-turn-positive-in-december-as-fuel-costs-ease-jefferies/136943159",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/akasa-air-plans-fresh-aircraft-order-within-two-years/136967920",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_281565",
+      "id": "rss_180230",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_110231",
+      "id": "rss_805499",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_281565",
+      "id": "rss_180230",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_281565",
+      "id": "rss_180230",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_281565",
+      "id": "rss_180230",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_281565",
+      "id": "rss_180230",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_549277",
+      "id": "rss_823820",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_852655",
+      "id": "rss_218232",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "TRAI releases Telecommunication Tariff (73rd Amendment) Order, 2026 regarding Tariffs for Domestic Leased Circuits (DLCs)",
-      "summary": "TRAI releases Telecommunication Tariff (73rd Amendment) Order, 2026 regarding Tariffs for Domestic Leased Circuits (DLCs) nitinkumar Tue, 12/22/2026 - 13:11 File Press Release No. 173 (617.37 KB) Date Tue, 12/22/2026 - 12:00",
-      "published_at": "Tue, 22 Dec 2026 07:41:22",
+      "title": "Consumer Education Workshop at Sabarkantha (Gujarat) by Bharti Airtel Limited",
+      "summary": "Consumer Education Workshop at Sabarkantha (Gujarat) by Bharti Airtel Limited nitinkumar Wed, 12/23/2026 - 12:44 Date Fri, 01/08/2027 - 12:00 District Sabarkantha Division Consumer Affairs Date &amp; Time Fri, 01/08/2027 - 11:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Smt. Minaxi Soni Contact person Email minaxi.soni@airtel.com Event Category COP By TRAI Venue Details Hotel Payal,",
+      "published_at": "Wed, 23 Dec 2026 07:14:45",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-tariff-73rd-amendment-order-2026",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-sabarkantha-gujarat-bharti-airtel-limited",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_734195",
+      "id": "rss_442276",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
-      "summary": "Development of volrustomig has been halted in late-stage trials in several solid tumours, following an analysis of various data.",
-      "published_at": "Tue, 22 Dec 2026 16:03:03",
+      "title": "CDSCO pulls up Ethics committees over review delays, compliance lapses; sets One-month approval timeline",
+      "summary": "According to senior officials, the move follows concerns raised by several companies over delays in obtaining Ethics Committee approvals, even after securing clearance from the Central Licensing Authority.",
+      "published_at": "Wed, 23 Dec 2026 06:55:34",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/research-and-development/astrazeneca-scraps-experimental-cancer-drug-programme-lupus-drug-succeeds-trial/136948053",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/regulatory-update/cdsco-pulls-up-ethics-committees-over-review-delays-compliance-lapses-sets-one-month-approval-timeline/136966350",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_328172",
+      "id": "rss_125492",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_302859",
+      "id": "rss_623933",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_302859",
+      "id": "rss_623933",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_302859",
+      "id": "rss_623933",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_554418",
+      "id": "rss_249142",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_384307",
+      "id": "rss_894977",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_563156",
+      "id": "rss_176022",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Always-on vs burst campaigns: Which CTV strategy worked better in 2026?",
-      "summary": "As competition for consumer attention intensifies, marketers face a dilemma over how to deploy their CTV budgets. While high-impact campaign bursts can drive immediate gains in brand awareness, can these gains be sustained until consumers are ready to purchase? ETBrandEquity examines the trade-off between concentrated and sustained CTV investments, and the factors that determine which approach delivers better brand o",
-      "published_at": "Tue, 22 Dec 2026 12:40:52",
+      "title": "How Lego builds its toy house brick by brick",
+      "summary": "The Danish toy manufacturer has stayed true to its 90-year-old ideal of playing well, says Claus Kristensen of Lego Asia Pacific",
+      "published_at": "Wed, 23 Dec 2026 07:27:20",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/always-on-vs-burst-campaigns-which-ctv-strategy-worked-better-in-2026/136942731",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/how-lego-builds-its-toy-house-brick-by-brick/136962622",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_368916",
+      "id": "rss_013618",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
-      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
-      "published_at": "Wed, 25 Nov 2026 08:00:00",
+      "title": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? - HR Katha",
+      "summary": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? &nbsp;&nbsp; HR Katha",
+      "published_at": "Wed, 14 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1RNMUpxandGQ2tCRTVaT01ONU5NOEVKZ2o2UFFVYmVuTTdUcUc4emxBSXpYZG5lSDZYMm52dFJHNFhOTDBWYnd6TjJUSG9kNmlhRlhDeHdMSnpmQWJKVXZXRTViRC0xYXpGQWlzQVYtd1MzdHNiQUZMcnBTbDRZZFdZTkxENjVfS0JmQ29XNmp4bHpGQV9nd0o2Z3dZMGhJMktfNGVDMmtQbmRwc1h0SGFiYTdkVGpsZ2Z2Y1RjTVR2a3lMSnlfc29wbw?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_038948",
+      "id": "rss_983457",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Dr Sushil Bhargav announces appointment as President (Vice-Chancellor) of Madhav University",
-      "summary": "Dr Sushil Bhargav has announced a new position as President (Vice Chancellor) of Madhav University, Rajasthan. The announcement follows his earlier appointment as Pro-President, although the university’s website continues to list him in that role.",
-      "published_at": "Tue, 22 Dec 2026 19:50:09",
+      "title": "MP launches portal to regulate coaching centres; 90-day registration deadline",
+      "summary": "Madhya Pradesh has launched an online registration portal for coaching centres with 50 or more students under its 2026 regulatory rules. The guidelines restrict student eligibility, class hours and misleading advertisements while mandating counsellors and safety facilities.",
+      "published_at": "Wed, 23 Dec 2026 13:06:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/dr-sushil-bhargav-announces-appointment-as-president-vice-chancellor-of-madhav-university/136954539",
+      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/mp-launches-portal-to-regulate-coaching-centres-90-day-registration-deadline/136972838",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
