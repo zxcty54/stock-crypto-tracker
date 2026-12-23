@@ -1,5 +1,5 @@
 {
-  "last_updated": "23-Dec-2026 14:34 IST",
+  "last_updated": "24-Dec-2026 00:15 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_041250",
+      "id": "rss_689487",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_370023",
+      "id": "rss_988546",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_999491",
+      "id": "rss_762444",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_044743",
+      "id": "rss_523381",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_839163",
+      "id": "rss_254769",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_045632",
+      "id": "rss_087490",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_045632",
+      "id": "rss_087490",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_370023",
+      "id": "rss_988546",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_166278",
+      "id": "rss_875534",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_747630",
+      "id": "rss_264441",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Guangxi Jianhui Paper Commissions 300,000 TPA PM7 Production Line in China",
+      "summary": "Guangxi Jianhui Paper has commissioned its PM7 paper machine production line in China, adding approximately 300,000 tonnes per annum (TPA) of capacity for lightweight, high-strength corrugating medium. The development is part of the company&#8217;s larger PM7 and PM8 expansion project targeting high-end packaging paper and value-added paper products. Dec 22,...",
+      "published_at": "Tue, 22 Dec 2026 12:07:17",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/guangxi-jianhui-paper-commissions/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_709690",
+      "id": "rss_777294",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_551766",
+      "id": "rss_313295",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Ultrafast Motion Planning Transforms Robotics",
-      "summary": "A new approach using differential flatness and parallel CPU processing enables robots to calculate smooth, dynamically feasible trajectories in milliseconds, improving agility, coordination and safety. Rice University researchers have demonstrated a way to accelerate robot motion planning from several seconds to milliseconds by combining a mathematical technique called differential flatness with parallel processing o",
-      "published_at": "Wed, 23 Dec 2026 05:36:08",
+      "title": "Ultra-Wide Outdoor Displays Improve Information Visibility",
+      "summary": "A stretched LCD display range is designed for outdoor digital signage, offering a wider viewing area for transport information, departure boards and wayfinding applications in space-constrained installations. Outdoor passenger information systems often need to display multiple destinations, schedules and directional instructions within limited installation spaces. Addressing this requirement, Crystal Display Systems ",
+      "published_at": "Wed, 23 Dec 2026 07:52:15",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/ultrafast-motion-planning-transforms-robotics",
+      "source_url": "https://www.electronicsforu.com/news/ultra-wide-outdoor-displays-improve-information-visibility",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_804212",
+      "id": "rss_166027",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_804212",
+      "id": "rss_166027",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_804212",
+      "id": "rss_166027",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_804212",
+      "id": "rss_166027",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_908794",
+      "id": "rss_144487",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_559202",
+      "id": "rss_918602",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ABB wins Rs. 271 crore contract to supply advanced traction systems for 153 locomotives to PLW and CLW",
-      "summary": "ABB has won a Rs. 271 crore contract from Patiala Locomotive Works and Chittaranjan Locomotive Works to supply&#8230; The post ABB wins Rs. 271 crore contract to supply advanced traction systems for 153 locomotives to PLW and CLW appeared first on Rail Analysis India .",
-      "published_at": "Tue, 22 Dec 2026 06:41:49",
+      "title": "e2E Rail bags Southern Railway contract for Signalling and Telecommunication works at Podanur Junction",
+      "summary": "Southern Railway has awarded a contract to e2E Rail for upgrading signalling and telecommunication infrastructure at Podanur Junction&#8230; The post e2E Rail bags Southern Railway contract for Signalling and Telecommunication works at Podanur Junction appeared first on Rail Analysis India .",
+      "published_at": "Wed, 23 Dec 2026 06:32:37",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/abb-wins-rs-271-crore-contract-to-supply-advanced-traction-systems-for-153-locomotives-to-plw-and-clw/",
+      "source_url": "https://railanalysis.in/rail-news/e2e-rail-bags-southern-railway-contract-for-signalling-and-telecommunication-works-at-podanur-junction/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_532309",
+      "id": "rss_225154",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IAF Inducts Indigenous HTT-40 ‘Ankur’ Trainer, Air Chief Eyes More Pilot Graduates",
-      "summary": "The Indian Air Force (IAF) on Tuesday formally inducted the indigenous HTT-40 basic trainer aircraft, christened ‘Ankur’, at Air Force Station Tambaram, marking a significant milestone in India&#8217;s efforts to strengthen indigenous aerospace capabilities and modernise its pilot training infrastructure. Developed by Hindustan Aeronautics Limited (HAL), the HTT-40 will join the IAF&#8217;s existing fleet of [&#8230;",
-      "published_at": "Tue, 22 Dec 2026 13:40:36",
+      "title": "MoD Signs Rs 440-Crore Contract with BEL for Two Shakti Electronic Warfare Systems for Navy",
+      "summary": "The Ministry of Defence (MoD) on Tuesday signed a Rs 440-crore contract with Bharat Electronics Limited (BEL), Hyderabad, for the procurement of two indigenously designed and developed Shakti Electronic Warfare (EW) systems for the Indian Navy. The contract was signed in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh, marking another step [&#8230;] The post MoD Signs Rs 440-Crore Contract with BEL ",
+      "published_at": "Tue, 22 Dec 2026 13:58:51",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/iaf-inducts-indigenous-htt-40-ankur-trainer-air-chief-eyes-more-pilot-graduates/",
+      "source_url": "https://bharatshakti.in/mod-signs-rs-440-crore-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_588541",
+      "id": "rss_117529",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_677702",
+      "id": "rss_268284",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
-      "summary": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its efforts to strengthen its express distribution network across western India. Speaking to Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Ex",
-      "published_at": "Tue, 22 Dec 2026 20:19:47",
+      "title": "DHL Express doubles SAF deal to 500,000 tonnes from India",
+      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Pradesh, India. Under the expanded agreement, DHL Express will purchase 50,000 metric tonnes of unblended SAF annually. The total contracted volume has increased from",
+      "published_at": "Wed, 23 Dec 2026 16:12:19",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
+      "source_url": "https://www.itln.in/aviation/dhl-express-doubles-saf-deal-to-500000-tonnes-from-india-12939904",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_677702",
+      "id": "rss_268284",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Allcargo Logistics starts Kalamboli mini hub, explores new facility in Vasai",
-      "summary": "Allcargo Logistics has started operations at its mini hub in Kalamboli (Navi Mumbai) in Raigad district of Maharashtra, and is exploring the possibility of setting up another hub in Vasai, north of Mumbai in Palghar district of Maharashtra as part of its efforts to strengthen its express distribution network across western India. Speaking to Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Ex",
-      "published_at": "Tue, 22 Dec 2026 20:19:47",
+      "title": "DHL Express doubles SAF deal to 500,000 tonnes from India",
+      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Pradesh, India. Under the expanded agreement, DHL Express will purchase 50,000 metric tonnes of unblended SAF annually. The total contracted volume has increased from",
+      "published_at": "Wed, 23 Dec 2026 16:12:19",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/logistics/allcargo-logistics-starts-kalamboli-mini-hub-explores-new-facility-in-vasai-12937566",
+      "source_url": "https://www.itln.in/aviation/dhl-express-doubles-saf-deal-to-500000-tonnes-from-india-12939904",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_639056",
+      "id": "rss_326604",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_180230",
+      "id": "rss_471411",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
-      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published_at": "22 Dec, 2026 +0530",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "published_at": "23 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_805499",
+      "id": "rss_524879",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_180230",
+      "id": "rss_471411",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
-      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published_at": "22 Dec, 2026 +0530",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "published_at": "23 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_180230",
+      "id": "rss_471411",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
-      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published_at": "22 Dec, 2026 +0530",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "published_at": "23 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_180230",
+      "id": "rss_471411",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
-      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published_at": "22 Dec, 2026 +0530",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "published_at": "23 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_180230",
+      "id": "rss_471411",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregister",
-      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
-      "published_at": "22 Dec, 2026 +0530",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "published_at": "23 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_823820",
+      "id": "rss_822690",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_218232",
+      "id": "rss_836712",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Sabarkantha (Gujarat) by Bharti Airtel Limited",
-      "summary": "Consumer Education Workshop at Sabarkantha (Gujarat) by Bharti Airtel Limited nitinkumar Wed, 12/23/2026 - 12:44 Date Fri, 01/08/2027 - 12:00 District Sabarkantha Division Consumer Affairs Date &amp; Time Fri, 01/08/2027 - 11:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Smt. Minaxi Soni Contact person Email minaxi.soni@airtel.com Event Category COP By TRAI Venue Details Hotel Payal,",
-      "published_at": "Wed, 23 Dec 2026 07:14:45",
+      "title": "Consumer Education Workshop at Purulia (West Bengal) by Vodafone Idea Limited",
+      "summary": "Consumer Education Workshop at Purulia (West Bengal) by Vodafone Idea Limited nitinkumar Wed, 12/23/2026 - 18:48 Date Thu, 12/24/2026 - 12:00 District Purulia Division Consumer Affairs Date &amp; Time Thu, 12/24/2026 - 10:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Debashree Karanjai Contact person Email debashreeKaranjai@vodafoneidea.com Event Category COP By TRAI Venue Details We",
+      "published_at": "Wed, 23 Dec 2026 13:18:46",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-sabarkantha-gujarat-bharti-airtel-limited",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-purulia-west-bengal-vodafone-idea-limited",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_442276",
+      "id": "rss_199988",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
-      "source_name": "ETPharma - Recent Stories",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "CDSCO pulls up Ethics committees over review delays, compliance lapses; sets One-month approval timeline",
-      "summary": "According to senior officials, the move follows concerns raised by several companies over delays in obtaining Ethics Committee approvals, even after securing clearance from the Central Licensing Authority.",
-      "published_at": "Wed, 23 Dec 2026 06:55:34",
+      "source_name": "FDA - FOIA Electronic Reading Room",
+      "source_type": "REGULATOR",
+      "title": "Capricor Inc.",
+      "summary": "Capricor Inc., San Diego, CA, 7/20/26, 3021247180",
+      "published_at": "Thu, 03 Dec 2026 10:11:31",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/regulatory-update/cdsco-pulls-up-ethics-committees-over-review-delays-compliance-lapses-sets-one-month-approval-timeline/136966350",
+      "source_url": "http://www.fda.gov/about-fda/capricor-inc-1",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_125492",
+      "id": "rss_670597",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_623933",
+      "id": "rss_635030",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple launches new repair programs in India",
-      "summary": "&quot;Using Servify&#039;s dedicated portal, customers in India can order the same genuine Apple parts and tools used at Apple Store locations and Apple Authorised Service Providers for repairs such as display and battery replacements on supported iPhone, iPad, Mac, and Studio Display models,&quot; Apple said in a release.",
-      "published_at": "Fri, 18 Dec 2026 08:00:09",
+      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
+      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
+      "published_at": "Fri, 18 Dec 2026 14:19:11",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-launches-new-repair-programs-in-india/136837682",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_623933",
+      "id": "rss_635030",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple launches new repair programs in India",
-      "summary": "&quot;Using Servify&#039;s dedicated portal, customers in India can order the same genuine Apple parts and tools used at Apple Store locations and Apple Authorised Service Providers for repairs such as display and battery replacements on supported iPhone, iPad, Mac, and Studio Display models,&quot; Apple said in a release.",
-      "published_at": "Fri, 18 Dec 2026 08:00:09",
+      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
+      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
+      "published_at": "Fri, 18 Dec 2026 14:19:11",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-launches-new-repair-programs-in-india/136837682",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_623933",
+      "id": "rss_635030",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Apple launches new repair programs in India",
-      "summary": "&quot;Using Servify&#039;s dedicated portal, customers in India can order the same genuine Apple parts and tools used at Apple Store locations and Apple Authorised Service Providers for repairs such as display and battery replacements on supported iPhone, iPad, Mac, and Studio Display models,&quot; Apple said in a release.",
-      "published_at": "Fri, 18 Dec 2026 08:00:09",
+      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
+      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
+      "published_at": "Fri, 18 Dec 2026 14:19:11",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-launches-new-repair-programs-in-india/136837682",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_249142",
+      "id": "rss_772016",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_894977",
+      "id": "rss_142993",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_176022",
+      "id": "rss_476191",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_013618",
+      "id": "rss_554117",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? - HR Katha",
-      "summary": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? &nbsp;&nbsp; HR Katha",
-      "published_at": "Wed, 14 Oct 2026 07:00:00",
+      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
+      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
+      "published_at": "Wed, 25 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1RNMUpxandGQ2tCRTVaT01ONU5NOEVKZ2o2UFFVYmVuTTdUcUc4emxBSXpYZG5lSDZYMm52dFJHNFhOTDBWYnd6TjJUSG9kNmlhRlhDeHdMSnpmQWJKVXZXRTViRC0xYXpGQWlzQVYtd1MzdHNiQUZMcnBTbDRZZFdZTkxENjVfS0JmQ29XNmp4bHpGQV9nd0o2Z3dZMGhJMktfNGVDMmtQbmRwc1h0SGFiYTdkVGpsZ2Z2Y1RjTVR2a3lMSnlfc29wbw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_983457",
+      "id": "rss_634528",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MP launches portal to regulate coaching centres; 90-day registration deadline",
-      "summary": "Madhya Pradesh has launched an online registration portal for coaching centres with 50 or more students under its 2026 regulatory rules. The guidelines restrict student eligibility, class hours and misleading advertisements while mandating counsellors and safety facilities.",
-      "published_at": "Wed, 23 Dec 2026 13:06:00",
+      "title": "Education Ministry reports 49% rise in higher education expenditure over five years",
+      "summary": "The Centre&#039;s higher education expenditure increased nearly 49% between 2021–22 and 2025–26, reaching Rs 50,747.66 crore. The Education Ministry also shared details of PM-USHA funding, five IIT research parks and proposed university townships and girls&#039; hostels.",
+      "published_at": "Wed, 23 Dec 2026 20:40:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/mp-launches-portal-to-regulate-coaching-centres-90-day-registration-deadline/136972838",
+      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/education-ministry-reports-49-rise-in-higher-education-expenditure-over-five-years/136987002",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
