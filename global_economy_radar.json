@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-24T19:36:44.845942+00:00",
-    "last_updated": "24 Dec 2026 \u2022 07:36 PM UTC",
+    "generated_timestamp": "2026-12-24T20:21:34.781312+00:00",
+    "last_updated": "24 Dec 2026 \u2022 08:21 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary USD Bull Regime: US 10Y @ 5.03%, DXY @ 106.06, Brent @ $88.22/bbl, USD/INR @ 84.42",
+    "regime_headline": "Stagflationary US 10Y at 5.03% & Brent at $88.22/bbl compress global risk assets",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 49.2,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Divergent Global Growth: US Services Outperforming (54.9) vs EZ Mfg Contracting (46.0), China Deflationary (-2.9% PPI)",
+    "health_verdict": "US Services resilient at 54.9; EZ/CN manufacturing contraction deepens with PPI at -2.9%",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -158,15 +158,15 @@
     }
   ],
   "market_internals": {
-    "total_stocks_screened": 1670,
-    "advances_count": 911,
-    "declines_count": 747,
-    "unchanged_count": 12,
-    "breadth_thrust_pct": 54.9,
-    "market_regime": "SELECTIVE_STOCK_PICKING",
-    "regime_label": "Bifurcated Mixed Breadth",
-    "regime_truth": "Select pockets of strength; stock-specific delivery accumulation required.",
-    "india_vix": 12.65,
+    "total_stocks_screened": 1677,
+    "advances_count": 644,
+    "declines_count": 1020,
+    "unchanged_count": 13,
+    "breadth_thrust_pct": 38.7,
+    "market_regime": "INDEX_CAMOUFLAGE",
+    "regime_label": "Index Camouflage Trap (Smart Money Distributing)",
+    "regime_truth": "Heavyweights holding headline index while 65%+ broader stocks are in net decline.",
+    "india_vix": 13.07,
     "vix_zone": "HEALTHY_STEADY",
     "vix_label": "Healthy Structural Trend (12.0 - 15.5)",
     "vix_truth": "Balanced volatility; sustainable trend conditions with low speculative drag.",
@@ -182,12 +182,6 @@
         "change_pct": 7.25,
         "delivery_pct": 99.91,
         "volume": 61251
-      },
-      {
-        "symbol": "ITBETA",
-        "change_pct": 1.22,
-        "delivery_pct": 99.75,
-        "volume": 88295
       },
       {
         "symbol": "ENKEIWHEL",
@@ -206,44 +200,50 @@
         "change_pct": 1.91,
         "delivery_pct": 98.26,
         "volume": 85065
+      },
+      {
+        "symbol": "EQUAL50",
+        "change_pct": 0.56,
+        "delivery_pct": 96.89,
+        "volume": 124585
       }
     ],
     "top_churn_distribution_traps": [
       {
-        "symbol": "SWIGGY",
-        "change_pct": -0.51,
-        "delivery_pct": 11.3,
-        "volume": 22987763
+        "symbol": "CGCL",
+        "change_pct": -2.99,
+        "delivery_pct": 5.93,
+        "volume": 43208505
       },
       {
         "symbol": "SHALPAINTS",
-        "change_pct": -0.3,
-        "delivery_pct": 15.16,
-        "volume": 20024487
+        "change_pct": -20.73,
+        "delivery_pct": 21.39,
+        "volume": 41629675
       },
       {
-        "symbol": "MARSONS",
-        "change_pct": -25.46,
-        "delivery_pct": 25.16,
-        "volume": 15325801
+        "symbol": "SWIGGY",
+        "change_pct": -0.99,
+        "delivery_pct": 16.37,
+        "volume": 30745258
       },
       {
-        "symbol": "SCI",
-        "change_pct": -5.0,
-        "delivery_pct": 16.59,
-        "volume": 15025461
+        "symbol": "SHUKRAMED",
+        "change_pct": -7.36,
+        "delivery_pct": 10.22,
+        "volume": 30677133
       },
       {
-        "symbol": "SHANKESH",
-        "change_pct": -0.02,
-        "delivery_pct": 21.11,
-        "volume": 4942482
+        "symbol": "ATOMBERG",
+        "change_pct": -0.35,
+        "delivery_pct": 24.26,
+        "volume": 11872173
       },
       {
-        "symbol": "WIPRO",
-        "change_pct": -1.21,
-        "delivery_pct": 27.91,
-        "volume": 4149462
+        "symbol": "JBMA",
+        "change_pct": -5.24,
+        "delivery_pct": 8.65,
+        "volume": 11148958
       }
     ]
   },
@@ -581,7 +581,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent Crude at $88.22/bbl compounded by USD/INR at 84.42 driving imported energy inflation",
+        "trigger": "Brent Crude elevated at $88.22/bbl pushing import bills higher alongside DXY at 106.06",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$34.8B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
@@ -1196,54 +1196,54 @@
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Low raw material import dependency vs strong domestic Composite PMI at 58.6",
-      "transmission_channel": "Robust domestic demand absorption offsets 5.03% US 10Y sovereign yield pressures",
+      "cost_sensitivity": "Raw material metals input cost exposure at 35-40% of COGS",
+      "transmission_channel": "India Composite PMI at 58.6 drives localized capex override of global headwinds",
       "exposed_segments": [
         "Heavy Machinery",
         "Industrial Automation",
-        "Defense Equipment"
+        "Defense Electronics"
       ],
       "stocks": []
     },
     {
-      "theme": "Crude Derivative Consumers & Aviation",
+      "theme": "Crude Derivative Consumers & Logistics",
       "benchmark_index": "Nifty Consumption / FMCG",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Petrochemical derivative raw materials (titania, emulsions) surge with Brent @ $88.22",
-      "transmission_channel": "Input cost inflation squeezes gross margins despite resilient urban demand",
+      "cost_sensitivity": "Petrochemical/Crude derivatives account for 50-60% of raw material basket",
+      "transmission_channel": "Brent at $88.22/bbl directly inflates packaging and input costs, eroding EBITDA",
       "exposed_segments": [
         "Decorative Paints",
         "Aviation Turbine Fuel Carriers",
-        "Specialty Chemicals"
+        "FMCG Packaging"
       ],
       "stocks": []
     },
     {
-      "theme": "Tier-1 Global IT & Digital Engineering Services",
+      "theme": "Global Technology & Digital Services",
       "benchmark_index": "Nifty IT",
-      "impact_direction": "BENEFICIARY",
-      "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "High offshore wage cost base denominated in INR against USD invoicing",
-      "transmission_channel": "USD/INR at 84.42 and DXY at 106.06 drive strong realization tailwinds for dollar-denominated export revenues",
+      "impact_direction": "PRESSURE_FACING",
+      "status": "HEADWIND",
+      "cost_sensitivity": "US Wage inflation and USD/INR at 84.42 volatility exposure",
+      "transmission_channel": "US 10Y Treasury Yield at 5.03% drives enterprise software spending cuts and valuation multiples contraction",
       "exposed_segments": [
-        "Enterprise Cloud Migration",
-        "BFSI Tech Consulting",
-        "Engineering R&D Services"
+        "Tier-1 IT Services",
+        "Enterprise SaaS",
+        "Global In-House Centers"
       ],
       "stocks": []
     },
     {
-      "theme": "Metals, Mining & China-Exposed Commodities",
+      "theme": "Metals & Industrial Commodities",
       "benchmark_index": "Nifty Metal / Commodities",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Directly impacted by China PPI deflation (-2.9%) and Property YoY contraction (-10.3%)",
-      "transmission_channel": "Global oversupply dumping from China depresses realization prices across industrial metals",
+      "cost_sensitivity": "Energy and coking coal input costs at 45% of production cost",
+      "transmission_channel": "China Property YoY at -10.3% and PPI at -2.9% spur cheap steel dumping into emerging markets",
       "exposed_segments": [
         "Primary Steel Producers",
-        "Non-Ferrous Smelters",
-        "Mining Infrastructure"
+        "Aluminum Smelters",
+        "Crop Protection Chemicals"
       ],
       "stocks": []
     }
