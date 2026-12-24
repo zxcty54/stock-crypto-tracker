@@ -1,20 +1,20 @@
 {
-  "last_updated": "24-Dec-2026 00:15 IST",
+  "last_updated": "24-Dec-2026 14:50 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_041637",
+      "id": "rss_425108",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indonesia targets 2027 start for sugarcane-based bioethanol plant in South Papua",
-      "summary": "Indonesia is planning to develop Merauke in South Papua into a bioethanol production hub, using locally cultivated sugarcane to reduce dependence on imported fuels and strengthen domestic biofuel supplies, Indonesia Businesspost reported. The Energy and Mineral Resources Ministry is targeting the completion and operation of a bioethanol plant currently under construction in Merauke in early [&#8230;] ChiniMandi",
-      "published_at": "Tue, 22 Dec 2026 12:35:32",
+      "title": "India saves Rs 2.32 lakh crore in forex on achieving 20% ethanol blending, MoS for Petroleum Suresh Gopi tells Lok Sabha",
+      "summary": "India achieved its target of blending 20% ethanol with petrol in December 2025, with the programme generating foreign exchange savings of more than Rs 2.32 lakh crore and replacing around 351 lakh metric tonnes of crude oil, Minister of State for Petroleum and Natural Gas Suresh Gopi provided the information in a written reply to [&#8230;] Jose Kottanani",
+      "published_at": "Thu, 24 Dec 2026 08:56:22",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/indonesia-targets-2027-start-for-sugarcane-based-bioethanol-plant-in-south-papua/",
+      "source_url": "https://www.chinimandi.com/india-saves-rs-2-32-lakh-crore-in-forex-on-achieving-20-ethanol-blending-mos-for-petroleum-suresh-gopi-tells-lok-sabha/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_349814",
+      "id": "rss_409436",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Shiv Gupta: Protective clothing is no longer simply a uniform",
-      "summary": "Industrial workwear is evolving from conventional uniforms into engineered protective garments as workplace safety standards and industrial risks become increasingly complex. Shiv Gupta, Head – Domestic Sales, PERF, in an interview with Divya Shetty, discusses the company’s journey, advancements in fibre and garment engineering, and the introduction of biogenic inherent flame-resistant and arc flash protective [...] ",
-      "published_at": "Mon, 21 Dec 2026 14:14:12",
+      "title": "ITME: Threads of Transformation",
+      "summary": "I’ve long been a supporter of India’s textile industry. I think India can eventually overtake China as a textile and apparel exporter writes Robert Antoshak The six-day exhibition witnessed numerous machinery and technology launches, MoU signings, business deals, international collaborations, leadership discussions and knowledge-sharing sessions. The 12th edition of the India International Textile Machinery Exhibitio",
+      "published_at": "Wed, 23 Dec 2026 13:47:04",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/shiv-gupta-protective-clothing-is-no-longer-simply-a-uniform/",
+      "source_url": "https://indiantextilejournal.com/itme-threads-of-transformation/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_689487",
+      "id": "rss_799229",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_988546",
+      "id": "rss_547259",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Juno Joule secures nearly €30 million German grant for Indian green energy",
-      "summary": "The German Federal Ministry for Economic Affairs and Energy (BMWE), through Projektträger Jülich (PtJ), has awarded international hydrogen funding to support Juno Joule’s export-oriented green hydrogen and ammonia facility in Andhra Pradesh",
+      "title": "How India's semiconductor ambitions depend on electronic-grade chemicals: Dr. Amitt Nenwani, MD, Shivtek Spechemi Industries",
+      "summary": "Electronic-grade chemicals are not ordinary industrial chemicals with a new label",
       "published_at": "Wed, 23 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/hydrogen/juno-joule-secures-nearly-30-million-german-grant-for-indian-green-energy-33116",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/how-indias-semiconductor-ambitions-depend-on-electronic-grade-chemicals-dr-amitt-nenwani-md-shivtek-spechemi-industries-33115",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_762444",
+      "id": "rss_518490",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_523381",
+      "id": "rss_525230",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_254769",
+      "id": "rss_007962",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_087490",
+      "id": "rss_269726",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_087490",
+      "id": "rss_269726",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_988546",
+      "id": "rss_547259",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Juno Joule secures nearly €30 million German grant for Indian green energy",
-      "summary": "The German Federal Ministry for Economic Affairs and Energy (BMWE), through Projektträger Jülich (PtJ), has awarded international hydrogen funding to support Juno Joule’s export-oriented green hydrogen and ammonia facility in Andhra Pradesh",
+      "title": "How India's semiconductor ambitions depend on electronic-grade chemicals: Dr. Amitt Nenwani, MD, Shivtek Spechemi Industries",
+      "summary": "Electronic-grade chemicals are not ordinary industrial chemicals with a new label",
       "published_at": "Wed, 23 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/hydrogen/juno-joule-secures-nearly-30-million-german-grant-for-indian-green-energy-33116",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/how-indias-semiconductor-ambitions-depend-on-electronic-grade-chemicals-dr-amitt-nenwani-md-shivtek-spechemi-industries-33115",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_875534",
+      "id": "rss_530989",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_264441",
+      "id": "rss_250512",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Guangxi Jianhui Paper Commissions 300,000 TPA PM7 Production Line in China",
-      "summary": "Guangxi Jianhui Paper has commissioned its PM7 paper machine production line in China, adding approximately 300,000 tonnes per annum (TPA) of capacity for lightweight, high-strength corrugating medium. The development is part of the company&#8217;s larger PM7 and PM8 expansion project targeting high-end packaging paper and value-added paper products. Dec 22,...",
-      "published_at": "Tue, 22 Dec 2026 12:07:17",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/guangxi-jianhui-paper-commissions/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,18 +294,18 @@
       ]
     },
     {
-      "id": "rss_780943",
+      "id": "rss_873941",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Cement Review - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Inside High-AFR Cement Kilns",
-      "summary": "Avishek Mitra, Ankita Das and Dr Saumen Sinha of Calderys investigate how magnesia quality influences the performance of magnesia spinel refractory bricks under alkali-sulphur exposure. The post Inside High-AFR Cement Kilns appeared first on Indian Cement Reviews .",
-      "published_at": "Fri, 18 Dec 2026 11:14:08",
+      "title": "ABB selected to supply measurement systems for Protos carbon capture project",
+      "summary": "ABB will provide analytical measurement technologies for the Protos project, the UK’s first full-scale carbon capture plant at a waste-to-energy facility. The post ABB selected to supply measurement systems for Protos carbon capture project appeared first on Indian Cement Reviews .",
+      "published_at": "Fri, 18 Dec 2026 11:25:25",
       "kya_dekhna_hai": "Regional 50kg bag prices (East/South/North/West), delivered petcoke fuel costs.",
-      "source_url": "https://indiancementreview.com/2026/12/inside-high-afr-cement-kilns/",
+      "source_url": "https://indiancementreview.com/2026/12/abb-selected-to-supply-measurement-systems-for-protos-carbon-capture-project/",
       "key_tickers": [
         "ULTRACEMCO",
         "AMBUJACEM",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_777294",
+      "id": "rss_656447",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_313295",
+      "id": "rss_457565",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Ultra-Wide Outdoor Displays Improve Information Visibility",
-      "summary": "A stretched LCD display range is designed for outdoor digital signage, offering a wider viewing area for transport information, departure boards and wayfinding applications in space-constrained installations. Outdoor passenger information systems often need to display multiple destinations, schedules and directional instructions within limited installation spaces. Addressing this requirement, Crystal Display Systems ",
-      "published_at": "Wed, 23 Dec 2026 07:52:15",
+      "title": "Medical Power Supplies Target Compact, High-Power Equipment",
+      "summary": "Four power supply families spanning 40 W to 750 W combine medical-grade isolation, low leakage current, flexible output configurations and improved thermal management for healthcare equipment, diagnostic systems and patient-care applications. Medical equipment manufacturers can now choose from four power supply families offering output ratings between 40 W and 750 W, with features such as [&#8230;]",
+      "published_at": "Thu, 24 Dec 2026 06:15:34",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/ultra-wide-outdoor-displays-improve-information-visibility",
+      "source_url": "https://www.electronicsforu.com/news/medical-power-supplies-target-compact-high-power-equipment",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_166027",
+      "id": "rss_551646",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_166027",
+      "id": "rss_551646",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_166027",
+      "id": "rss_551646",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_166027",
+      "id": "rss_551646",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_144487",
+      "id": "rss_244346",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_918602",
+      "id": "rss_801037",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "e2E Rail bags Southern Railway contract for Signalling and Telecommunication works at Podanur Junction",
-      "summary": "Southern Railway has awarded a contract to e2E Rail for upgrading signalling and telecommunication infrastructure at Podanur Junction&#8230; The post e2E Rail bags Southern Railway contract for Signalling and Telecommunication works at Podanur Junction appeared first on Rail Analysis India .",
-      "published_at": "Wed, 23 Dec 2026 06:32:37",
+      "title": "K-RIDE MD inspects Mallige Line, Hebbal BSTP and YPR–CSDR Railway Doubling progress",
+      "summary": "K-RIDE Managing Director Shri Lakshman Singh inspected the ongoing Mallige Line, Hebbal BSTP Package-2 and YPR–CSDR Railway Doubling&#8230; The post K-RIDE MD inspects Mallige Line, Hebbal BSTP and YPR–CSDR Railway Doubling progress appeared first on Rail Analysis India .",
+      "published_at": "Thu, 24 Dec 2026 06:39:54",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/e2e-rail-bags-southern-railway-contract-for-signalling-and-telecommunication-works-at-podanur-junction/",
+      "source_url": "https://railanalysis.in/rail-news/k-ride-md-inspects-mallige-line-hebbal-bstp-and-ypr-csdr-railway-doubling-progress/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_225154",
+      "id": "rss_146739",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_117529",
+      "id": "rss_005742",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_268284",
+      "id": "rss_137569",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_268284",
+      "id": "rss_137569",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_326604",
+      "id": "rss_764352",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Akasa Air plans fresh aircraft order within two years",
-      "summary": "Akasa plans new aircraft orders within two years and aims for an IPO by 2030. CEO Vinay Dube said its existing 179-aircraft order book is expected to be fulfilled after 2032.",
-      "published_at": "Wed, 23 Dec 2026 08:42:18",
+      "title": "Dense fog disrupts air and rail traffic across Delhi-NCR; 70 flights cancelled, 67 trains delayed",
+      "summary": "Dense fog disrupted air and rail traffic across Delhi-NCR on Thursday, with 70 domestic flights cancelled and 16 delayed at Delhi Airport, while 67 trains arriving at Delhi railway stations were running behind schedule by up to nearly 11 hours, affecting passenger movement across the region.",
+      "published_at": "Thu, 24 Dec 2026 11:15:08",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/akasa-air-plans-fresh-aircraft-order-within-two-years/136967920",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/dense-fog-disrupts-air-and-rail-traffic-across-delhi-ncr-70-flights-cancelled-67-trains-delayed/137004261",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_471411",
+      "id": "rss_744929",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_524879",
+      "id": "rss_149513",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_471411",
+      "id": "rss_744929",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_471411",
+      "id": "rss_744929",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_471411",
+      "id": "rss_744929",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_471411",
+      "id": "rss_744929",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_822690",
+      "id": "rss_033381",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_836712",
+      "id": "rss_387292",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Purulia (West Bengal) by Vodafone Idea Limited",
-      "summary": "Consumer Education Workshop at Purulia (West Bengal) by Vodafone Idea Limited nitinkumar Wed, 12/23/2026 - 18:48 Date Thu, 12/24/2026 - 12:00 District Purulia Division Consumer Affairs Date &amp; Time Thu, 12/24/2026 - 10:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Debashree Karanjai Contact person Email debashreeKaranjai@vodafoneidea.com Event Category COP By TRAI Venue Details We",
-      "published_at": "Wed, 23 Dec 2026 13:18:46",
+      "title": "Consumer Outreach Program at Haveri (Karnataka) by RO BENGALURU",
+      "summary": "Consumer Outreach Program at Haveri (Karnataka) by RO BENGALURU nitinkumar Thu, 12/24/2026 - 10:59 Date Tue, 12/29/2026 - 12:00 District Haveri Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 10:30 Programme Category COP By TRAI Event Status In progress Contact Person Name MURALIDHARA K Contact person Email sro2.bengaluru@trai.gov.in Event Category COP By TRAI Venue Details Meeting Hall, Zilla Panchayat, ",
+      "published_at": "Thu, 24 Dec 2026 05:29:39",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-purulia-west-bengal-vodafone-idea-limited",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-outreach-program-haveri-karnataka-ro-bengaluru",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_199988",
+      "id": "rss_095873",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
-      "source_name": "FDA - FOIA Electronic Reading Room",
-      "source_type": "REGULATOR",
-      "title": "Capricor Inc.",
-      "summary": "Capricor Inc., San Diego, CA, 7/20/26, 3021247180",
-      "published_at": "Thu, 03 Dec 2026 10:11:31",
+      "source_name": "ETPharma - Recent Stories",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
+      "summary": "The move cements an interim policy introduced by Health Secretary Robert F. Kennedy Jr. in October that allowed the compounding of six peptides, including BPC-157 and TB-500, under specified conditions.",
+      "published_at": "Thu, 24 Dec 2026 14:25:16",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "http://www.fda.gov/about-fda/capricor-inc-1",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/us-finalizes-policy-easing-curbs-on-compounding-of-unapproved-peptides/137009002",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_670597",
+      "id": "rss_976954",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_635030",
+      "id": "rss_214755",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_635030",
+      "id": "rss_214755",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_635030",
+      "id": "rss_214755",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_772016",
+      "id": "rss_470648",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_142993",
+      "id": "rss_461495",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Major OTA consolidation: ixigo to acquire controlling stake in Yatra",
-      "summary": "Under the proposed deal, ixigo will take control of listed Yatra Online, paying ₹959.55 crore for an initial 55.59% stake and offering to buy a further 26%. The transaction could reach ₹1,081.49 crore, with 7.06% potentially acquired depending on results and conditions before the April 2027 closing. Yatra adds corporate travel scale—1,300 clients and 80,000 hotel listings—and the companies expect AI-led collaboration",
-      "published_at": "Tue, 15 Dec 2026 00:21:30",
+      "title": "Centre proposes airport slot shake-up to help new airlines as Adani eyes entry",
+      "summary": "The proposal could benefit future entrants such as billionaire Gautam Adani, whose group is exploring a move into India&#039;s airline market, while weakening the advantages enjoyed by IndiGo and Air India, which together control about 90% of domestic air traffic.",
+      "published_at": "Fri, 18 Dec 2026 18:32:00",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/travel-agents/domestic-tourism/major-ota-consolidation-ixigo-to-acquire-controlling-stake-in-yatra/136738573",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/centre-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-eyes-entry/136852148",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_476191",
+      "id": "rss_061002",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "How Lego builds its toy house brick by brick",
-      "summary": "The Danish toy manufacturer has stayed true to its 90-year-old ideal of playing well, says Claus Kristensen of Lego Asia Pacific",
-      "published_at": "Wed, 23 Dec 2026 07:27:20",
+      "title": "New-age parents are driving India&#039;s babycare brands to rethink their marketing playbook",
+      "summary": "Parents are spending more time researching ingredients, comparing products and seeking recommendations even before bringing a newborn home. As digital platforms change how families discover and evaluate products, babycare brands are looking to reach parents earlier in their buying journey, build credibility and remain relevant as children grow.",
+      "published_at": "Thu, 24 Dec 2026 08:31:13",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/how-lego-builds-its-toy-house-brick-by-brick/136962622",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/new-age-parents-are-driving-indias-babycare-brands-to-rethink-their-marketing-playbook/137001007",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_554117",
+      "id": "rss_041360",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "Share of flexi workforce down to 51% in 2026: ISF - The Economic Times",
-      "summary": "Share of flexi workforce down to 51% in 2026: ISF &nbsp;&nbsp; The Economic Times",
-      "published_at": "Wed, 25 Nov 2026 08:00:00",
+      "title": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? - HR Katha",
+      "summary": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? &nbsp;&nbsp; HR Katha",
+      "published_at": "Wed, 14 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzhnbm5GeHRtYUVaR1NFdEMwam01SERsZ1JLTVpQVGRjdl9sUWpBR2FZOG9EdTNqVVFVZVA0Qjlua0hQeF9Ba2ppOU5NUjZZNGRUTnhYMTZNb09aM1VrYU9pdE5uM3JpVFIxMW4ycV9wLUpqVkFSMXZaNTdlUWZTbVNlLV9sNTFGYXgtMks0NG5YVmEzTk5qb2Y2My1aX3cyUzVpTnF5dTJ4T0JGZDFfN1NudHlibWVMVFMzbXF5UXEyaUnSAcgBQVVfeXFMUGZZWnNKMXU0bTBIU3RPNm1mRUxtSF85cTVCUlJSb1VWdHlWWnhxbVo0bi1PV3ZHTTNqdEpmcFJnTUM3alAyejVtYXY0V2k2UTVzQU9EMHVQZTBHSHJBNUpyeTNaMGpqbzBERnlxanhDSFZMRVl2SGFVcXBFMUlQVFZ4LUpqSm5pMjZOR2VLQlhRRUx2bmd6OW84MFlqcDhjVU94dVp1YktmWFdiTWNuZlpqNkw3Y2xCOGM4SXhIcTN4UE5vamdzNWk?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1RNMUpxandGQ2tCRTVaT01ONU5NOEVKZ2o2UFFVYmVuTTdUcUc4emxBSXpYZG5lSDZYMm52dFJHNFhOTDBWYnd6TjJUSG9kNmlhRlhDeHdMSnpmQWJKVXZXRTViRC0xYXpGQWlzQVYtd1MzdHNiQUZMcnBTbDRZZFdZTkxENjVfS0JmQ29XNmp4bHpGQV9nd0o2Z3dZMGhJMktfNGVDMmtQbmRwc1h0SGFiYTdkVGpsZ2Z2Y1RjTVR2a3lMSnlfc29wbw?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_634528",
+      "id": "rss_099869",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Education Ministry reports 49% rise in higher education expenditure over five years",
-      "summary": "The Centre&#039;s higher education expenditure increased nearly 49% between 2021–22 and 2025–26, reaching Rs 50,747.66 crore. The Education Ministry also shared details of PM-USHA funding, five IIT research parks and proposed university townships and girls&#039; hostels.",
-      "published_at": "Wed, 23 Dec 2026 20:40:00",
+      "title": "Maharashtra plans student internships to improve school education, learning outcomes",
+      "summary": "Maharashtra&#039;s school education department is considering student internships and a stronger role for cluster coordinators in monitoring classroom teaching. The proposals were discussed at a workshop in Pune, where officials also stressed academic timetables, learning outcomes and infrastructure.",
+      "published_at": "Thu, 24 Dec 2026 13:15:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/government-policies/education-ministry-reports-49-rise-in-higher-education-expenditure-over-five-years/136987002",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/maharashtra-plans-student-internships-to-improve-school-education-learning-outcomes/137006456",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
