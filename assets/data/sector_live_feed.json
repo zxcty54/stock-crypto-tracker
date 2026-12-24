@@ -1,20 +1,20 @@
 {
-  "last_updated": "24-Dec-2026 14:50 IST",
+  "last_updated": "24-Dec-2026 23:54 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_425108",
+      "id": "rss_397569",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India saves Rs 2.32 lakh crore in forex on achieving 20% ethanol blending, MoS for Petroleum Suresh Gopi tells Lok Sabha",
-      "summary": "India achieved its target of blending 20% ethanol with petrol in December 2025, with the programme generating foreign exchange savings of more than Rs 2.32 lakh crore and replacing around 351 lakh metric tonnes of crude oil, Minister of State for Petroleum and Natural Gas Suresh Gopi provided the information in a written reply to [&#8230;] Jose Kottanani",
-      "published_at": "Thu, 24 Dec 2026 08:56:22",
+      "title": "Government rules out return to E0, E10 petrol; only E20 sold at retail outlets, MoS for Petroleum Gopi tells Lok Sabha",
+      "summary": "Minister of State for Petroleum and Natural Gas Suresh Gopi clarified in the Lok Sabha during Question Hour on December 24 that there is no proposal to restore E0 or E10 petrol, adding that public sector oil marketing companies (OMCs) currently sell only E20 petrol at retail outlets across the country. The minister said E0 [&#8230;] Jose Kottanani",
+      "published_at": "Thu, 24 Dec 2026 09:15:20",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/india-saves-rs-2-32-lakh-crore-in-forex-on-achieving-20-ethanol-blending-mos-for-petroleum-suresh-gopi-tells-lok-sabha/",
+      "source_url": "https://www.chinimandi.com/government-rules-out-return-to-e0-e10-petrol-only-e20-sold-at-retail-outlets-mos-for-petroleum-gopi-tells-lok-sabha/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_409436",
+      "id": "rss_360516",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_799229",
+      "id": "rss_959624",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_547259",
+      "id": "rss_125535",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How India's semiconductor ambitions depend on electronic-grade chemicals: Dr. Amitt Nenwani, MD, Shivtek Spechemi Industries",
-      "summary": "Electronic-grade chemicals are not ordinary industrial chemicals with a new label",
-      "published_at": "Wed, 23 Dec 2026 00:00:00",
+      "title": "UPL bags two CII Industrial IP Awards 2026 for patent excellence and trademark portfolio",
+      "summary": "The recognition underscores the strategic importance of intellectual property in UPL’s research and innovation activities",
+      "published_at": "Thu, 24 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/how-indias-semiconductor-ambitions-depend-on-electronic-grade-chemicals-dr-amitt-nenwani-md-shivtek-spechemi-industries-33115",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/upl-bags-two-cii-industrial-ip-awards-2026-for-patent-excellence-and-trademark-portfolio-33132",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_518490",
+      "id": "rss_001744",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_525230",
+      "id": "rss_126886",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_007962",
+      "id": "rss_469672",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_269726",
+      "id": "rss_130092",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_269726",
+      "id": "rss_130092",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_547259",
+      "id": "rss_125535",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "How India's semiconductor ambitions depend on electronic-grade chemicals: Dr. Amitt Nenwani, MD, Shivtek Spechemi Industries",
-      "summary": "Electronic-grade chemicals are not ordinary industrial chemicals with a new label",
-      "published_at": "Wed, 23 Dec 2026 00:00:00",
+      "title": "UPL bags two CII Industrial IP Awards 2026 for patent excellence and trademark portfolio",
+      "summary": "The recognition underscores the strategic importance of intellectual property in UPL’s research and innovation activities",
+      "published_at": "Thu, 24 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/opinion/how-indias-semiconductor-ambitions-depend-on-electronic-grade-chemicals-dr-amitt-nenwani-md-shivtek-spechemi-industries-33115",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/upl-bags-two-cii-industrial-ip-awards-2026-for-patent-excellence-and-trademark-portfolio-33132",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_530989",
+      "id": "rss_861153",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_250512",
+      "id": "rss_871584",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Voith Paper Outlines Strategic Roadmap Through 2031 for the Global Paper Industry",
+      "summary": "Voith Paper has outlined five strategic priorities through 2031, focusing on customer success, operational excellence, innovation, smart mills and global collaboration to help papermakers improve efficiency, reliability and sustainability Dec 21, 2026 In line with Voith’s Group-wide strategic direction, Voith Paper has defined its priorities through 2031 to support papermakers...",
+      "published_at": "Thu, 24 Dec 2026 06:42:16",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/voith-paper-outlines-strategic-roadmap/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_873941",
+      "id": "rss_328559",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_656447",
+      "id": "rss_775254",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_457565",
+      "id": "rss_215467",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_551646",
+      "id": "rss_632863",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/L",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects. admin Fri, 12/18/2026 - 14:50 Attachment File 18-12-2026a-wn.pdf (101.35 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:20:27",
+      "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 18 Dec 2026 09:21:05",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-under-round-i-rs37500-crore-financial-incentive-scheme",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_551646",
+      "id": "rss_632863",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/L",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects. admin Fri, 12/18/2026 - 14:50 Attachment File 18-12-2026a-wn.pdf (101.35 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:20:27",
+      "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 18 Dec 2026 09:21:05",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-under-round-i-rs37500-crore-financial-incentive-scheme",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_551646",
+      "id": "rss_632863",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/L",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects. admin Fri, 12/18/2026 - 14:50 Attachment File 18-12-2026a-wn.pdf (101.35 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:20:27",
+      "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 18 Dec 2026 09:21:05",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-under-round-i-rs37500-crore-financial-incentive-scheme",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_551646",
+      "id": "rss_632863",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/L",
-      "summary": "Notice Regarding Issuance of Letter of Award (LoA) under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects. admin Fri, 12/18/2026 - 14:50 Attachment File 18-12-2026a-wn.pdf (101.35 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:20:27",
+      "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
+      "published_at": "Fri, 18 Dec 2026 09:21:05",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-issuance-letter-award-loa-under-round-i-rs37500-crore-financial-incentive-scheme",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_244346",
+      "id": "rss_469554",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "HMWSSB plans to tap farm, private borewells to meet water demand in western Hyderabad",
-      "summary": "The urgency of the situation is underscored by critically low levels in Singur and Manjeera reservoirs, which have reserves sufficient to meet demand for another 15 days.",
-      "published_at": "Fri, 18 Dec 2026 19:48:53",
+      "title": "MMRDA commits ₹3,767 crore for two dams to boost Mumbai water supply",
+      "summary": "The two dams are part of MMRDA’s wider strategy to secure water resources alongside expanding transport and urban infrastructure.",
+      "published_at": "Thu, 24 Dec 2026 16:33:13",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/hmwssb-plans-to-tap-farm-private-borewells-to-meet-water-demand-in-western-hyderabad/136854899",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/mmrda-commits-3767-crore-for-two-dams-to-boost-mumbai-water-supply/137012537",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_801037",
+      "id": "rss_093409",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_146739",
+      "id": "rss_623163",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_005742",
+      "id": "rss_405180",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_137569",
+      "id": "rss_874249",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_137569",
+      "id": "rss_874249",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_764352",
+      "id": "rss_348254",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Dense fog disrupts air and rail traffic across Delhi-NCR; 70 flights cancelled, 67 trains delayed",
-      "summary": "Dense fog disrupted air and rail traffic across Delhi-NCR on Thursday, with 70 domestic flights cancelled and 16 delayed at Delhi Airport, while 67 trains arriving at Delhi railway stations were running behind schedule by up to nearly 11 hours, affecting passenger movement across the region.",
-      "published_at": "Thu, 24 Dec 2026 11:15:08",
+      "title": "No international flight will be shifted from Mumbai airport; T1 redevelopment to be done in phases: Fadnavis",
+      "summary": "Fadnavis said international flights would remain at Mumbai airport, rejecting a proposed shift to Navi Mumbai. Foreign carriers will continue operating there after Adani Airport Holdings agreed to provide slots.",
+      "published_at": "Thu, 24 Dec 2026 16:16:42",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/dense-fog-disrupts-air-and-rail-traffic-across-delhi-ncr-70-flights-cancelled-67-trains-delayed/137004261",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/no-international-flight-will-be-shifted-from-mumbai-airport-t1-redevelopment-to-be-done-in-phases-fadnavis/137012399",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_744929",
+      "id": "rss_386915",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "published_at": "23 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "published_at": "24 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_149513",
+      "id": "rss_224172",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_744929",
+      "id": "rss_386915",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "published_at": "23 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "published_at": "24 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_744929",
+      "id": "rss_386915",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "published_at": "23 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "published_at": "24 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_744929",
+      "id": "rss_386915",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "published_at": "23 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "published_at": "24 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_744929",
+      "id": "rss_386915",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Framework for deployment of funds by Clearing Corporations",
-      "summary": "Framework for deployment of funds by Clearing Corporations",
-      "published_at": "23 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "published_at": "24 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_033381",
+      "id": "rss_031821",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_387292",
+      "id": "rss_987450",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Outreach Program at Haveri (Karnataka) by RO BENGALURU",
-      "summary": "Consumer Outreach Program at Haveri (Karnataka) by RO BENGALURU nitinkumar Thu, 12/24/2026 - 10:59 Date Tue, 12/29/2026 - 12:00 District Haveri Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 10:30 Programme Category COP By TRAI Event Status In progress Contact Person Name MURALIDHARA K Contact person Email sro2.bengaluru@trai.gov.in Event Category COP By TRAI Venue Details Meeting Hall, Zilla Panchayat, ",
-      "published_at": "Thu, 24 Dec 2026 05:29:39",
+      "title": "Consumer Education Workshop at Patna (Bihar) by Bharat Sanchar Nigam Ltd.",
+      "summary": "Consumer Education Workshop at Patna (Bihar) by Bharat Sanchar Nigam Ltd. nitinkumar Thu, 12/24/2026 - 16:25 Date Mon, 12/28/2026 - 12:00 District Patna Division Consumer Affairs Date &amp; Time Mon, 12/28/2026 - 15:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Sunil Kumar Contact person Email oahead_brktr@bsnl.co.in Event Category COP By TRAI Venue Details Rajendra Nagar Telephone E",
+      "published_at": "Thu, 24 Dec 2026 10:55:48",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-outreach-program-haveri-karnataka-ro-bengaluru",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-patna-bihar-bharat-sanchar-nigam-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_095873",
+      "id": "rss_235915",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
-      "summary": "The move cements an interim policy introduced by Health Secretary Robert F. Kennedy Jr. in October that allowed the compounding of six peptides, including BPC-157 and TB-500, under specified conditions.",
-      "published_at": "Thu, 24 Dec 2026 14:25:16",
+      "title": "Matrix Pharmacorp earns a place on CDP’s A List in its very first assessment; also secures SBTi validation",
+      "summary": "Updated On Dec 24, 2026 at 02:40 PM IST Share Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook",
+      "published_at": "Thu, 24 Dec 2026 14:39:02",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/us-finalizes-policy-easing-curbs-on-compounding-of-unapproved-peptides/137009002",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/matrix-pharmacorp-earns-a-place-on-cdps-a-list-in-its-very-first-assessment-also-secures-sbti-validation/137009443",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_976954",
+      "id": "rss_887117",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_214755",
+      "id": "rss_897640",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_214755",
+      "id": "rss_897640",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_214755",
+      "id": "rss_897640",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_470648",
+      "id": "rss_507544",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "GJEPC launches Unnati, to empower women in the gems & jewellery industry to drive growth - The Retail Jeweller India",
-      "summary": "GJEPC launches Unnati, to empower women in the gems & jewellery industry to drive growth &nbsp;&nbsp; The Retail Jeweller India",
-      "published_at": "Fri, 18 Dec 2026 08:00:00",
+      "title": "Canada to Remove Duties on Indian Jewelry Imports - Rapaport",
+      "summary": "Canada to Remove Duties on Indian Jewelry Imports &nbsp;&nbsp; Rapaport",
+      "published_at": "Tue, 15 Dec 2026 08:18:56",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkctTzgtbzFQNF9TR3RfcWZDczV6THNXN1cxT1plOUZDd21MRkFIdEtLclo5TXBYdDhnNGc3MEozTHV4RUZJbTJsVkpzRUxreVVyMzdNU0w1YUM4UFhPODlBRVBKQ1dESGlTanFOa19oSTFOelZFVUFPS2txcHpOOFhrRFlEeUxLQTY1VnZVZHhoOTJZNEhua0pTRHA4RURnR2duS3JQTEh0cVI4OUctQjBlN0JiUy1mV1E?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHBWN01weENRdGNaYUZVdU1faFE3Xzk5NklNUXEwd0pwYmlCMFA2cFpsSm9Nc2NOVGV1X2szNVNldHBRSXc1LWJ3Y2MySV9zcnBmeUFpdHNWYXpldXgycDRZTU9uUmFrUXgxUDhSclVRWWxHVTFBWGc3ZkFXcUZxdEpn?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_461495",
+      "id": "rss_226581",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_061002",
+      "id": "rss_866227",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_041360",
+      "id": "rss_610553",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_099869",
+      "id": "rss_130824",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Maharashtra plans student internships to improve school education, learning outcomes",
-      "summary": "Maharashtra&#039;s school education department is considering student internships and a stronger role for cluster coordinators in monitoring classroom teaching. The proposals were discussed at a workshop in Pune, where officials also stressed academic timetables, learning outcomes and infrastructure.",
-      "published_at": "Thu, 24 Dec 2026 13:15:00",
+      "title": "Over 7,000 teaching posts vacant in Eklavya schools; 189 schools non-functional: Ministry",
+      "summary": "More than 7,000 teaching posts remain vacant across Eklavya Model Residential Schools, while 189 of 728 approved schools are yet to become functional. The government cited construction delays, land availability and difficult terrain as implementation challenges.",
+      "published_at": "Thu, 24 Dec 2026 19:00:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/maharashtra-plans-student-internships-to-improve-school-education-learning-outcomes/137006456",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/over-7000-teaching-posts-vacant-in-eklavya-schools-189-schools-non-functional-ministry/137015958",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
