@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 19:19:35 IST",
+  "last_updated": "2026-12-25 19:07:32 IST",
   "total_anchors_discovered": 33,
   "prime_discount_opportunities": 17,
   "buffer_safe_entries": 4,
@@ -10,7 +10,7 @@
       "deal_type": "Preferential Equity Allotment",
       "institutional_floor_price": 1166.0,
       "capital_raised_cr": 300.0,
-      "market_cap_cr": 172.64,
+      "market_cap_cr": 172.5,
       "allottees": [
         {
           "name": "SBI Mutual Fund",
@@ -21,11 +21,11 @@
       "filing_context": "Preferential allotment of 2,572,898 equity shares at Rs 1,166 per share to SBI-managed mutual funds raising Rs 300 crore.",
       "cmp": 45.98,
       "delta_to_floor_pct": -96.06,
-      "deal_size_pct_mcap": 173.77,
+      "deal_size_pct_mcap": 173.91,
       "tier1_backed": true,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "96.06% Below Anchor",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 96.06% BELOW ANCHOR\n\n📌 Rossell Techsys Limited (NSE: ROSSELLIND)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,166.00\n📊 Current CMP:          ₹45.98 (-96.06% vs Anchor)\n📦 Capital Infused:      ₹300.00 Cr\n🏢 Dilution / MCap:      ~173.77% Dilution (MCap: ₹173 Cr)\n\n🏦 Key Marquee Allottees:\n- SBI Mutual Fund (Tier-1 DII / MF)\n📄 Official Filing: https://nsearchives.nseindia.com/corporate/ROSSELL_Preferential.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 96.06% BELOW ANCHOR\n\n📌 Rossell Techsys Limited (NSE: ROSSELLIND)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,166.00\n📊 Current CMP:          ₹45.98 (-96.06% vs Anchor)\n📦 Capital Infused:      ₹300.00 Cr\n🏢 Dilution / MCap:      ~173.91% Dilution (MCap: ₹172 Cr)\n\n🏦 Key Marquee Allottees:\n- SBI Mutual Fund (Tier-1 DII / MF)\n📄 Official Filing: https://nsearchives.nseindia.com/corporate/ROSSELL_Preferential.pdf"
     },
     {
       "symbol": "IMAGICAA",
@@ -34,7 +34,7 @@
       "cmp": 37.65,
       "institutional_floor_price": 73.5,
       "capital_raised_cr": 0.0,
-      "market_cap_cr": 2285.48,
+      "market_cap_cr": 2236.56,
       "deal_size_pct_mcap": 0.0,
       "delta_to_floor_pct": -48.78,
       "zone": "PRIME_DISCOUNT",
@@ -43,7 +43,7 @@
       "allottees": [],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf",
       "filing_context": "Preferential issue Imagicaaworld Entertainment Limited has informed the Exchange about Preferential issue of Convertible Warrants",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 48.78% BELOW ANCHOR\n\n📌 Imagicaaworld Entertainment Limited (NSE: IMAGICAA)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹73.50\n📊 Current CMP:          ₹37.65 (-48.78% vs Anchor)\n📦 Capital Infused:      ₹0.00 Cr\n🏢 Dilution / MCap:      MCap: ₹2,285 Cr\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 48.78% BELOW ANCHOR\n\n📌 Imagicaaworld Entertainment Limited (NSE: IMAGICAA)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹73.50\n📊 Current CMP:          ₹37.65 (-48.78% vs Anchor)\n📦 Capital Infused:      ₹0.00 Cr\n🏢 Dilution / MCap:      MCap: ₹2,237 Cr\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf"
     },
     {
       "symbol": "HUBTOWN",
@@ -151,8 +151,8 @@
       "cmp": 23.64,
       "institutional_floor_price": 29.0,
       "capital_raised_cr": 38.28,
-      "market_cap_cr": 662.55,
-      "deal_size_pct_mcap": 5.78,
+      "market_cap_cr": 661.62,
+      "deal_size_pct_mcap": 5.79,
       "delta_to_floor_pct": -18.48,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "18.48% Below Anchor",
@@ -160,7 +160,7 @@
       "allottees": [],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf",
       "filing_context": "Allotment of Securities Allcargo Terminals Limited has informed the Exchange regarding allotment of 13200000 securities pursuant to Preferential Issue at its me",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 18.48% BELOW ANCHOR\n\n📌 Allcargo Terminals Limited (NSE: ATL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹29.00\n📊 Current CMP:          ₹23.64 (-18.48% vs Anchor)\n📦 Capital Infused:      ₹38.28 Cr\n🏢 Dilution / MCap:      ~5.78% Dilution (MCap: ₹663 Cr)\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 18.48% BELOW ANCHOR\n\n📌 Allcargo Terminals Limited (NSE: ATL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹29.00\n📊 Current CMP:          ₹23.64 (-18.48% vs Anchor)\n📦 Capital Infused:      ₹38.28 Cr\n🏢 Dilution / MCap:      ~5.79% Dilution (MCap: ₹662 Cr)\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf"
     },
     {
       "symbol": "UJJIVANSFB",
@@ -264,8 +264,8 @@
       "cmp": 213.8,
       "institutional_floor_price": 220.0,
       "capital_raised_cr": 3500.0,
-      "market_cap_cr": 17618.31,
-      "deal_size_pct_mcap": 19.87,
+      "market_cap_cr": 24252.09,
+      "deal_size_pct_mcap": 14.43,
       "delta_to_floor_pct": -2.82,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "2.82% Below Anchor",
@@ -286,7 +286,7 @@
       ],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf",
       "filing_context": "Committee Meeting Updates Capri Global Capital Limited has informed the exchange about Outcome of the QIP Committee Meeting held on December 17, 2026 - Allotmen",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 2.82% BELOW ANCHOR\n\n📌 Capri Global Capital Limited (NSE: CGCL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹220.00\n📊 Current CMP:          ₹213.80 (-2.82% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~19.87% Dilution (MCap: ₹17,618 Cr)\n\n🏦 Key Marquee Allottees:\n- Quant Mutual (Tier-1 DII / MF)\n- Gqg Partners (Marquee FII / Sovereign)\n- Societe Generale (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 2.82% BELOW ANCHOR\n\n📌 Capri Global Capital Limited (NSE: CGCL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹220.00\n📊 Current CMP:          ₹213.80 (-2.82% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~14.43% Dilution (MCap: ₹24,252 Cr)\n\n🏦 Key Marquee Allottees:\n- Quant Mutual (Tier-1 DII / MF)\n- Gqg Partners (Marquee FII / Sovereign)\n- Societe Generale (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf"
     },
     {
       "symbol": "MAXESTATES",
@@ -434,7 +434,7 @@
       "deal_type": "Preferential Equity Allotment",
       "institutional_floor_price": 1166.0,
       "capital_raised_cr": 300.0,
-      "market_cap_cr": 172.64,
+      "market_cap_cr": 172.5,
       "allottees": [
         {
           "name": "SBI Mutual Fund",
@@ -445,11 +445,11 @@
       "filing_context": "Preferential allotment of 2,572,898 equity shares at Rs 1,166 per share to SBI-managed mutual funds raising Rs 300 crore.",
       "cmp": 45.98,
       "delta_to_floor_pct": -96.06,
-      "deal_size_pct_mcap": 173.77,
+      "deal_size_pct_mcap": 173.91,
       "tier1_backed": true,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "96.06% Below Anchor",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 96.06% BELOW ANCHOR\n\n📌 Rossell Techsys Limited (NSE: ROSSELLIND)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,166.00\n📊 Current CMP:          ₹45.98 (-96.06% vs Anchor)\n📦 Capital Infused:      ₹300.00 Cr\n🏢 Dilution / MCap:      ~173.77% Dilution (MCap: ₹173 Cr)\n\n🏦 Key Marquee Allottees:\n- SBI Mutual Fund (Tier-1 DII / MF)\n📄 Official Filing: https://nsearchives.nseindia.com/corporate/ROSSELL_Preferential.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 96.06% BELOW ANCHOR\n\n📌 Rossell Techsys Limited (NSE: ROSSELLIND)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,166.00\n📊 Current CMP:          ₹45.98 (-96.06% vs Anchor)\n📦 Capital Infused:      ₹300.00 Cr\n🏢 Dilution / MCap:      ~173.91% Dilution (MCap: ₹172 Cr)\n\n🏦 Key Marquee Allottees:\n- SBI Mutual Fund (Tier-1 DII / MF)\n📄 Official Filing: https://nsearchives.nseindia.com/corporate/ROSSELL_Preferential.pdf"
     },
     {
       "symbol": "IMAGICAA",
@@ -458,7 +458,7 @@
       "cmp": 37.65,
       "institutional_floor_price": 73.5,
       "capital_raised_cr": 0.0,
-      "market_cap_cr": 2285.48,
+      "market_cap_cr": 2236.56,
       "deal_size_pct_mcap": 0.0,
       "delta_to_floor_pct": -48.78,
       "zone": "PRIME_DISCOUNT",
@@ -467,7 +467,7 @@
       "allottees": [],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf",
       "filing_context": "Preferential issue Imagicaaworld Entertainment Limited has informed the Exchange about Preferential issue of Convertible Warrants",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 48.78% BELOW ANCHOR\n\n📌 Imagicaaworld Entertainment Limited (NSE: IMAGICAA)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹73.50\n📊 Current CMP:          ₹37.65 (-48.78% vs Anchor)\n📦 Capital Infused:      ₹0.00 Cr\n🏢 Dilution / MCap:      MCap: ₹2,285 Cr\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 48.78% BELOW ANCHOR\n\n📌 Imagicaaworld Entertainment Limited (NSE: IMAGICAA)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹73.50\n📊 Current CMP:          ₹37.65 (-48.78% vs Anchor)\n📦 Capital Infused:      ₹0.00 Cr\n🏢 Dilution / MCap:      MCap: ₹2,237 Cr\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/IMAGICAA_13112026172903_Outcome_of_Board_Meeting.pdf"
     },
     {
       "symbol": "HUBTOWN",
@@ -575,8 +575,8 @@
       "cmp": 23.64,
       "institutional_floor_price": 29.0,
       "capital_raised_cr": 38.28,
-      "market_cap_cr": 662.55,
-      "deal_size_pct_mcap": 5.78,
+      "market_cap_cr": 661.62,
+      "deal_size_pct_mcap": 5.79,
       "delta_to_floor_pct": -18.48,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "18.48% Below Anchor",
@@ -584,7 +584,7 @@
       "allottees": [],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf",
       "filing_context": "Allotment of Securities Allcargo Terminals Limited has informed the Exchange regarding allotment of 13200000 securities pursuant to Preferential Issue at its me",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 18.48% BELOW ANCHOR\n\n📌 Allcargo Terminals Limited (NSE: ATL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹29.00\n📊 Current CMP:          ₹23.64 (-18.48% vs Anchor)\n📦 Capital Infused:      ₹38.28 Cr\n🏢 Dilution / MCap:      ~5.78% Dilution (MCap: ₹663 Cr)\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 18.48% BELOW ANCHOR\n\n📌 Allcargo Terminals Limited (NSE: ATL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹29.00\n📊 Current CMP:          ₹23.64 (-18.48% vs Anchor)\n📦 Capital Infused:      ₹38.28 Cr\n🏢 Dilution / MCap:      ~5.79% Dilution (MCap: ₹662 Cr)\n\n🏦 Key Marquee Allottees:\n- Qualified Institutional Buyers (QIB)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/ALLCARGOTERMINALS_14122026142621_Outcome_SE_upload_final.pdf"
     },
     {
       "symbol": "UJJIVANSFB",
@@ -688,8 +688,8 @@
       "cmp": 213.8,
       "institutional_floor_price": 220.0,
       "capital_raised_cr": 3500.0,
-      "market_cap_cr": 17618.31,
-      "deal_size_pct_mcap": 19.87,
+      "market_cap_cr": 24252.09,
+      "deal_size_pct_mcap": 14.43,
       "delta_to_floor_pct": -2.82,
       "zone": "PRIME_DISCOUNT",
       "zone_label": "2.82% Below Anchor",
@@ -710,7 +710,7 @@
       ],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf",
       "filing_context": "Committee Meeting Updates Capri Global Capital Limited has informed the exchange about Outcome of the QIP Committee Meeting held on December 17, 2026 - Allotmen",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | 2.82% BELOW ANCHOR\n\n📌 Capri Global Capital Limited (NSE: CGCL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹220.00\n📊 Current CMP:          ₹213.80 (-2.82% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~19.87% Dilution (MCap: ₹17,618 Cr)\n\n🏦 Key Marquee Allottees:\n- Quant Mutual (Tier-1 DII / MF)\n- Gqg Partners (Marquee FII / Sovereign)\n- Societe Generale (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | 2.82% BELOW ANCHOR\n\n📌 Capri Global Capital Limited (NSE: CGCL)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹220.00\n📊 Current CMP:          ₹213.80 (-2.82% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~14.43% Dilution (MCap: ₹24,252 Cr)\n\n🏦 Key Marquee Allottees:\n- Quant Mutual (Tier-1 DII / MF)\n- Gqg Partners (Marquee FII / Sovereign)\n- Societe Generale (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/CGCL_17122026233626_SEIntimationforAllotmentClean.pdf"
     },
     {
       "symbol": "MAXESTATES",
@@ -1073,8 +1073,8 @@
       "cmp": 1570.1,
       "institutional_floor_price": 1210.0,
       "capital_raised_cr": 3500.0,
-      "market_cap_cr": 54920.95,
-      "deal_size_pct_mcap": 6.37,
+      "market_cap_cr": 59899.08,
+      "deal_size_pct_mcap": 5.84,
       "delta_to_floor_pct": 29.76,
       "zone": "EXTENDED",
       "zone_label": "+29.76% Extended",
@@ -1087,7 +1087,7 @@
       ],
       "filing_pdf": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_16112026235212_ALL_SEintimation_Allotment_Signed.pdf",
       "filing_context": "Allotment of Securities Aegis Logistics Limited has informed the Exchange regarding allotment of 28925619 equity shares pursuant to Qualified Institution Placem",
-      "alert_card": "🚨 FRESH CAPITAL RADAR | +29.76% EXTENDED\n\n📌 Aegis Logistics Limited (NSE: AEGISLOG)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,210.00\n📊 Current CMP:          ₹1,570.10 (+29.76% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~6.37% Dilution (MCap: ₹54,921 Cr)\n\n🏦 Key Marquee Allottees:\n- Nomura (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/AEGISCHEM_16112026235212_ALL_SEintimation_Allotment_Signed.pdf"
+      "alert_card": "🚨 FRESH CAPITAL RADAR | +29.76% EXTENDED\n\n📌 Aegis Logistics Limited (NSE: AEGISLOG)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n💰 Issue Price:         ₹1,210.00\n📊 Current CMP:          ₹1,570.10 (+29.76% vs Anchor)\n📦 Capital Infused:      ₹3,500.00 Cr\n🏢 Dilution / MCap:      ~5.84% Dilution (MCap: ₹59,899 Cr)\n\n🏦 Key Marquee Allottees:\n- Nomura (Marquee FII / Sovereign)\n📄 Official Filing: https://nsearchives.nseindia.in/corporate/AEGISCHEM_16112026235212_ALL_SEintimation_Allotment_Signed.pdf"
     },
     {
       "symbol": "ASAHIINDIA",
