@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-25T22:00:02.860735+00:00",
-    "last_updated": "25 Dec 2026 \u2022 10:00 PM UTC",
+    "generated_timestamp": "2026-12-25T23:09:40.161310+00:00",
+    "last_updated": "25 Dec 2026 \u2022 11:09 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary US Yield Shock at 5.03% with Brent at $88.22/bbl and DXY at 106.06",
+    "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 49.2,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "US Divergent (Services PMI 54.9 vs Mfg 48.5), China Contraction (PPI -2.9%), India Outperforming (Composite PMI 58.6)",
+    "health_verdict": "Global health index at 49.2/100. Resilient US Tech Capex (54.9 PMI) and Indian domestic manufacturing (58.6 PMI) offset European de-industrialization (46.0 PMI) and Chinese property deflation (-10.3% YoY).",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -580,20 +580,20 @@
         "id": "crude_shortage_shock",
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
-        "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent Crude at $88.22/bbl driving imported inflation into non-oil emerging markets with USD/INR at 84.42",
+        "severity": "CRITICAL CRUDE SHOCK ALERT",
+        "trigger": "US-Iran military friction and maritime risk along Strait of Hormuz tanker routes. Brent trading at $88.22/bbl.",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$34.8B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
         "margin_winners": [
           "Upstream Oil & Gas (E&P)",
-          "Pipeline Transmission",
-          "Renewables EPC"
+          "Domestic Gas Producers",
+          "Refinery Exporters"
         ],
         "margin_losers": [
-          "Paints & Coatings",
-          "Commercial Airlines (ATF)",
-          "Downstream Marketing OMCs"
+          "Aviation Logistics",
+          "Decorative Paints",
+          "Downstream Fuel Retailers"
         ]
       },
       {
@@ -1192,58 +1192,101 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Industrial Manufacturing & Defence",
+      "theme": "Electronics Manufacturing (EMS) & Defence Assemblies",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Input metal costs 45% of COGS; localized supply chains insulate against DXY at 106.06",
-      "transmission_channel": "India Composite PMI at 58.6 drives robust domestic capex cycles despite US 10Y Treasury Yield at 5.03%",
+      "cost_sensitivity": "15-20% component import reliance cushioned by domestic PLI schemes and value-add localization",
+      "transmission_channel": "Global China+1 relocation & high global fab utilization (94.5%) driving multi-year export order backlogs",
       "exposed_segments": [
-        "Heavy Electrical Equipment",
-        "Defence Aerospace",
-        "Industrial Machinery"
+        "Mobile & PCB Contract Assembly",
+        "Defence Avionics & OSAT Packaging",
+        "Consumer Electronics ODM"
+      ],
+      "representative_tickers": [
+        "DIXON",
+        "KAYNES",
+        "PGEL",
+        "BEL"
       ],
       "stocks": []
     },
     {
-      "theme": "Domestic Consumption & Rural FMCG",
-      "benchmark_index": "Nifty Consumption / FMCG",
+      "theme": "Power Transmission & Heavy Electrical Equipment",
+      "benchmark_index": "Nifty Energy & Infrastructure",
       "impact_direction": "BENEFICIARY",
-      "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "Crude derivative input costs face 10-15% inflation pressure due to Brent at $88.22/bbl",
-      "transmission_channel": "Strong domestic volume growth (Composite PMI 58.6) offsets raw material headwinds via pricing power",
+      "status": "EXPANDING",
+      "cost_sensitivity": "Copper & CRGO electrical steel input costs offset by robust multi-year fixed escalation contracts",
+      "transmission_channel": "Global data center AI compute loads & grid modernisation creating unprecedented transformer equipment shortages",
       "exposed_segments": [
-        "Packaged Foods",
-        "Personal Care",
-        "Quick Service Restaurants"
+        "High-Voltage Power Transformers",
+        "Gas-Insulated Switchgear",
+        "Grid Substation EPC"
+      ],
+      "representative_tickers": [
+        "VOLTAMP",
+        "ABB",
+        "SIEMENS",
+        "SCHNEIDER"
       ],
       "stocks": []
     },
     {
-      "theme": "Tier-1 IT Services & Digital Transformation",
+      "theme": "Upstream Oil & Gas Exploration (E&P)",
+      "benchmark_index": "Nifty Oil & Gas",
+      "impact_direction": "BENEFICIARY",
+      "status": "CASH FLOW EXPANSION",
+      "cost_sensitivity": "Exploration lifting costs fixed; revenue directly proportional to international dollar oil realizations",
+      "transmission_channel": "Elevated crude ($88.22/bbl) boosts gross dollar realizations and upstream drilling operating cash flows",
+      "exposed_segments": [
+        "Offshore Crude Drilling",
+        "Domestic Natural Gas Extraction",
+        "Cross-Country Pipeline Transmission"
+      ],
+      "representative_tickers": [
+        "ONGC",
+        "OIL",
+        "GAIL"
+      ],
+      "stocks": []
+    },
+    {
+      "theme": "Tier-1 IT & Enterprise Software Services",
       "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "Wage inflation sensitivity at 55-60% of total operating expenses",
-      "transmission_channel": "US 10Y Treasury Yield spike to 5.03% delays discretionary enterprise tech spending budgets",
+      "cost_sensitivity": "High revenue dependence on US & European BFSI tech budgets (50-60% of top-line revenue)",
+      "transmission_channel": "High US 10Y Treasury yield (5.03%) prompts US enterprise CFOs to freeze non-critical discretionary consulting projects",
       "exposed_segments": [
-        "BFSI Tech Solutions",
-        "Cloud Migration Services",
-        "Enterprise Software"
+        "BFSI Discretionary Consulting",
+        "Legacy Enterprise IT Maintenance",
+        "ERP Implementation Deals"
+      ],
+      "representative_tickers": [
+        "TCS",
+        "INFY",
+        "WIPRO",
+        "COFORGE"
       ],
       "stocks": []
     },
     {
-      "theme": "Primary Metals & Base Materials",
-      "benchmark_index": "Nifty Metal",
+      "theme": "Primary Steel & Crop Protection Agrochemicals",
+      "benchmark_index": "Nifty Metal / Commodities",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Coking coal and energy input costs constitute 40% of smelting expenditures",
-      "transmission_channel": "China Property sector contraction (-10.3% YoY) and deflationary PPI (-2.9%) drive cheap metal dumping",
+      "cost_sensitivity": "High vulnerability to distressed Chinese dumping and generic active ingredient imports",
+      "transmission_channel": "Distressed Chinese factory exports (-2.9% PPI) undercut domestic steel realization spreads and chemical export pricing",
       "exposed_segments": [
-        "Flat Steel",
-        "Aluminium Smelting",
-        "Copper Refining"
+        "Hot-Rolled Steel Coils",
+        "Generic Agrochemical Off-Patents",
+        "Commodity Base Chemicals"
+      ],
+      "representative_tickers": [
+        "TATASTEEL",
+        "JSWSTEEL",
+        "APLAPOLLO",
+        "UPL"
       ],
       "stocks": []
     }
