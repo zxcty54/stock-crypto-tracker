@@ -1,20 +1,20 @@
 {
-  "last_updated": "24-Dec-2026 23:54 IST",
+  "last_updated": "25-Dec-2026 14:59 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_397569",
+      "id": "rss_688806",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Government rules out return to E0, E10 petrol; only E20 sold at retail outlets, MoS for Petroleum Gopi tells Lok Sabha",
-      "summary": "Minister of State for Petroleum and Natural Gas Suresh Gopi clarified in the Lok Sabha during Question Hour on December 24 that there is no proposal to restore E0 or E10 petrol, adding that public sector oil marketing companies (OMCs) currently sell only E20 petrol at retail outlets across the country. The minister said E0 [&#8230;] Jose Kottanani",
-      "published_at": "Thu, 24 Dec 2026 09:15:20",
+      "title": "EIA weekly data: US fuel ethanol production slips 1.2%, exports drop 22.4% in week ended December 18",
+      "summary": "US fuel ethanol production averaged 1.19 million barrels per day in the week ended December 18, 2026, down 15,000 barrels per day from 1.205 million barrels per day in the previous week, according to the latest data released by the US Energy Information Administration (EIA). Despite the weekly decline of around 1.2%, production was 95,000 [&#8230;] Jose Kottanani",
+      "published_at": "Thu, 24 Dec 2026 10:38:17",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/government-rules-out-return-to-e0-e10-petrol-only-e20-sold-at-retail-outlets-mos-for-petroleum-gopi-tells-lok-sabha/",
+      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-fuel-ethanol-production-slips-1-2-exports-drop-22-4-in-week-ended-december-18/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_360516",
+      "id": "rss_869099",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_959624",
+      "id": "rss_342787",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_125535",
+      "id": "rss_220361",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_001744",
+      "id": "rss_204236",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_126886",
+      "id": "rss_576697",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_469672",
+      "id": "rss_743740",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_130092",
+      "id": "rss_897019",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_130092",
+      "id": "rss_897019",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_125535",
+      "id": "rss_220361",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_861153",
+      "id": "rss_324594",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_871584",
+      "id": "rss_062741",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Voith Paper Outlines Strategic Roadmap Through 2031 for the Global Paper Industry",
-      "summary": "Voith Paper has outlined five strategic priorities through 2031, focusing on customer success, operational excellence, innovation, smart mills and global collaboration to help papermakers improve efficiency, reliability and sustainability Dec 21, 2026 In line with Voith’s Group-wide strategic direction, Voith Paper has defined its priorities through 2031 to support papermakers...",
-      "published_at": "Thu, 24 Dec 2026 06:42:16",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/voith-paper-outlines-strategic-roadmap/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_328559",
+      "id": "rss_204146",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_775254",
+      "id": "rss_875870",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_215467",
+      "id": "rss_570327",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Medical Power Supplies Target Compact, High-Power Equipment",
-      "summary": "Four power supply families spanning 40 W to 750 W combine medical-grade isolation, low leakage current, flexible output configurations and improved thermal management for healthcare equipment, diagnostic systems and patient-care applications. Medical equipment manufacturers can now choose from four power supply families offering output ratings between 40 W and 750 W, with features such as [&#8230;]",
-      "published_at": "Thu, 24 Dec 2026 06:15:34",
+      "title": "Flexible Devices Target Earlier Cancer Detection And Drug Delivery",
+      "summary": "What if electronic devices could conform to body surfaces to detect disease or deliver treatment? Research at MIT is exploring flexible systems for applications ranging from breast cancer screening to brain stimulation. The Massachusetts Institute of Technology (MIT) is developing flexible and stretchable electronic devices that conform to the human body to support disease diagnosis, [&#8230;]",
+      "published_at": "Thu, 24 Dec 2026 08:29:53",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/medical-power-supplies-target-compact-high-power-equipment",
+      "source_url": "https://www.electronicsforu.com/news/flexible-devices-target-earlier-cancer-detection-and-drug-delivery",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_632863",
+      "id": "rss_792635",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_632863",
+      "id": "rss_792635",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_632863",
+      "id": "rss_792635",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_632863",
+      "id": "rss_792635",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_469554",
+      "id": "rss_604438",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_623163",
+      "id": "rss_632750",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MoD Signs Rs 440-Crore Contract with BEL for Two Shakti Electronic Warfare Systems for Navy",
-      "summary": "The Ministry of Defence (MoD) on Tuesday signed a Rs 440-crore contract with Bharat Electronics Limited (BEL), Hyderabad, for the procurement of two indigenously designed and developed Shakti Electronic Warfare (EW) systems for the Indian Navy. The contract was signed in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh, marking another step [&#8230;] The post MoD Signs Rs 440-Crore Contract with BEL ",
-      "published_at": "Tue, 22 Dec 2026 13:58:51",
+      "title": "PAC Seeks BRO Overhaul, Flags Delays and Quality Lapses in China Border Roads",
+      "summary": "The Parliamentary Public Accounts Committee (PAC) has called for a structural overhaul of the Border Roads Organisation (BRO), including the possibility of corporatising it as a wholly owned Defence Public Sector Undertaking (DPSU), citing prolonged delays, quality deficiencies, manpower shortages and inadequate maintenance of strategic roads along the Line of Actual Control (LAC) with China. [&#8230;] The post PAC S",
+      "published_at": "Wed, 23 Dec 2026 14:31:07",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/mod-signs-rs-440-crore-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/",
+      "source_url": "https://bharatshakti.in/pac-seeks-bro-overhaul-flags-delays-and-quality-lapses-in-china-border-roads/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_405180",
+      "id": "rss_441225",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_874249",
+      "id": "rss_180287",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_874249",
+      "id": "rss_180287",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_348254",
+      "id": "rss_918955",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "No international flight will be shifted from Mumbai airport; T1 redevelopment to be done in phases: Fadnavis",
-      "summary": "Fadnavis said international flights would remain at Mumbai airport, rejecting a proposed shift to Navi Mumbai. Foreign carriers will continue operating there after Adani Airport Holdings agreed to provide slots.",
-      "published_at": "Thu, 24 Dec 2026 16:16:42",
+      "title": "Govt plans to cut pilot notice period to three months to ease airline entry",
+      "summary": "The government plans to shorten pilots’ exit notice periods to three months and reserve up to five per cent of annual airport capacity for new airlines, replacing the current five-slot allocation.",
+      "published_at": "Fri, 25 Dec 2026 08:17:09",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/no-international-flight-will-be-shifted-from-mumbai-airport-t1-redevelopment-to-be-done-in-phases-fadnavis/137012399",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/govt-plans-to-cut-pilot-notice-period-to-three-months-to-ease-airline-entry/137031102",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_386915",
+      "id": "rss_703583",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_224172",
+      "id": "rss_725822",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_386915",
+      "id": "rss_703583",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_386915",
+      "id": "rss_703583",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_386915",
+      "id": "rss_703583",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_386915",
+      "id": "rss_703583",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_031821",
+      "id": "rss_907152",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
-      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
-      "published_at": "Mon, 02 Feb 2026 08:00:00",
+      "title": "The economics of India's biggest export industry go topsy-turvy - The Economic Times",
+      "summary": "The economics of India's biggest export industry go topsy-turvy &nbsp;&nbsp; The Economic Times",
+      "published_at": "Tue, 06 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV2hPSTZwaElNdmduSWdFaVZjNldPeDc1TWdrWk5zY0d1dkMxSlhsOU1UOUtELXN4TlIwS3pkVGkza0dKbk82WWhoNlduM0s5Snc2b1Q5d1VwdU9DVnlTajFabGpCOWZ2OHV6YnNyNVN6bE5IRkF0VE1TakRoSEswSlRLQXNjTDJVNE1NTnVSZGpGS1otWDNfXzMxQk00V3FUbGVWdEFsUm04eS1qWTc2bUJUMnY2ZklSeGFQakg1eTBYUXVLZXZvVkJRNlhiQVlWb3lfc2hEQXdlZGhmSWtuUVIyWWZQemJBTjlsR0tkR1lEZ9IB9wFBVV95cUxNTFNlWHhNemwxZC13RUpxQXlhLU8wZXJ2Y0Nsc243YmVLQ2NfNlJRRkhyOHNUT25qN2Juc3FTYUFzMTZOMlN2MWVpeFVVY1RlaG5XVzdYd0k4MVFjdEU0MUhtcnZSX2tPUzJzenBLVHpWQy1uWG8wcGZBVWpaRTNmY0k5QWxpWkNQVGVoSkhEYkVpbFYtYk9GUU56d0NQQ0F4WldNbDJ3SHZnNGpRTzB0RFpma29PeWliQ3dFSmVkYVRtOEp3OXZmSG9HTm54T295Y3RBdE9TWmxLY05YYjJZZXZfM0swSTBzakdMOHBDam92VF9nRlgw?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_987450",
+      "id": "rss_170267",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_235915",
+      "id": "rss_702669",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Matrix Pharmacorp earns a place on CDP’s A List in its very first assessment; also secures SBTi validation",
-      "summary": "Updated On Dec 24, 2026 at 02:40 PM IST Share Icon Copy Link Share on Whatsapp Share on Linkedin Share on X Share on Telegram Share on Facebook",
-      "published_at": "Thu, 24 Dec 2026 14:39:02",
+      "title": "Panacea Biotec bags ₹350 crore infant vaccine contract from UNICEF",
+      "summary": "The company has received a Letter of Arrangement from UNICEF to supply vaccines against orders placed over a three-year period, from January, 2028, to December, 2030.",
+      "published_at": "Fri, 25 Dec 2026 07:34:14",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/matrix-pharmacorp-earns-a-place-on-cdps-a-list-in-its-very-first-assessment-also-secures-sbti-validation/137009443",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/panacea-biotec-bags-350-crore-infant-vaccine-contract-from-unicef/137030882",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_887117",
+      "id": "rss_139666",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Healthium secures US patent for orthopaedic sports medicine implant",
-      "summary": "T-Button addresses the limited availability of adjustable-loop fixation options designed specifically for the tibial side of fixation, the medical devices company explained.",
-      "published_at": "Thu, 17 Dec 2026 12:52:14",
+      "title": "Wearable devices move beyond step counts with push into women&#039;s health",
+      "summary": "In a survey of 2,138 US consumers conducted by eMarketer in January, 26.4% of women said they used wearables, compared with 23.9% of men.",
+      "published_at": "Fri, 25 Dec 2026 07:40:28",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/healthium-secures-us-patent-for-orthopaedic-sports-medicine-implant/136813111",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/wearable-devices-move-beyond-step-counts-with-push-into-womens-health/137030838",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_897640",
+      "id": "rss_584496",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
-      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
-      "published_at": "Fri, 18 Dec 2026 14:19:11",
+      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
+      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
+      "published_at": "Fri, 25 Dec 2026 08:36:54",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_897640",
+      "id": "rss_584496",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
-      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
-      "published_at": "Fri, 18 Dec 2026 14:19:11",
+      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
+      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
+      "published_at": "Fri, 25 Dec 2026 08:36:54",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_897640",
+      "id": "rss_584496",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indian appliance maker Atomberg valued at over $1 billion in strong market debut",
-      "summary": "The company competes primarily with legacy players such as Crompton Greaves and V-Guard. India&#039;s consumer appliances market is valued at around $4.69 billion and is set to expand further as household incomes rise, according to strategy consulting firm Redseer.",
-      "published_at": "Fri, 18 Dec 2026 14:19:11",
+      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
+      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
+      "published_at": "Fri, 25 Dec 2026 08:36:54",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/update-1-indian-appliance-maker-atomberg-valued-at-over-1-billion-in-strong-market-debut/136845076",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_507544",
+      "id": "rss_854416",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_226581",
+      "id": "rss_591198",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_866227",
+      "id": "rss_624829",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_610553",
+      "id": "rss_743099",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_130824",
+      "id": "rss_522531",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Over 7,000 teaching posts vacant in Eklavya schools; 189 schools non-functional: Ministry",
-      "summary": "More than 7,000 teaching posts remain vacant across Eklavya Model Residential Schools, while 189 of 728 approved schools are yet to become functional. The government cited construction delays, land availability and difficult terrain as implementation challenges.",
-      "published_at": "Thu, 24 Dec 2026 19:00:00",
+      "title": "Tamil Nadu schools to get new uniforms, free sportswear for Classes 9th-12th from 2027-28",
+      "summary": "Tamil Nadu will introduce redesigned school uniforms and provide free sportswear to 23.40 lakh students in Classes 9 to 12 from 2027-28. Students in Classes 1 to 8 will also receive redesigned uniforms, with four sets distributed free.",
+      "published_at": "Fri, 25 Dec 2026 13:10:17",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/over-7000-teaching-posts-vacant-in-eklavya-schools-189-schools-non-functional-ministry/137015958",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/tamil-nadu-schools-to-get-new-uniforms-free-sportswear-for-classes-9th-12th-from-2027-28/137035291",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
