@@ -1,9 +1,9 @@
 {
-  "last_updated": "25-Dec-2026 14:59 IST",
+  "last_updated": "25-Dec-2026 23:56 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_688806",
+      "id": "rss_601200",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_869099",
+      "id": "rss_540023",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_342787",
+      "id": "rss_452296",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_220361",
+      "id": "rss_226993",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "UPL bags two CII Industrial IP Awards 2026 for patent excellence and trademark portfolio",
-      "summary": "The recognition underscores the strategic importance of intellectual property in UPL’s research and innovation activities",
+      "title": "The end of the chemical conglomerate: What 2026’s dealbook really tells",
+      "summary": "Mega-mergers and sponsor carve-outs consolidated businesses where procurement clout, feedstock advantage, or customer switching costs create real moats",
       "published_at": "Thu, 24 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/upl-bags-two-cii-industrial-ip-awards-2026-for-patent-excellence-and-trademark-portfolio-33132",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/the-end-of-the-chemical-conglomerate-what-2026s-dealbook-really-tells-33131",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_204236",
+      "id": "rss_908228",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 22.12.2026",
+      "title": "Press Clips 23.12.2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Tue, 22 Dec 2026 05:42:54",
+      "published_at": "Wed, 23 Dec 2026 06:51:07",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-22-12-2026/",
+      "source_url": "https://seaofindia.com/press-clips-23-12-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_576697",
+      "id": "rss_779831",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_743740",
+      "id": "rss_240749",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_897019",
+      "id": "rss_050160",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_897019",
+      "id": "rss_050160",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_220361",
+      "id": "rss_226993",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "UPL bags two CII Industrial IP Awards 2026 for patent excellence and trademark portfolio",
-      "summary": "The recognition underscores the strategic importance of intellectual property in UPL’s research and innovation activities",
+      "title": "The end of the chemical conglomerate: What 2026’s dealbook really tells",
+      "summary": "Mega-mergers and sponsor carve-outs consolidated businesses where procurement clout, feedstock advantage, or customer switching costs create real moats",
       "published_at": "Thu, 24 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/general/upl-bags-two-cii-industrial-ip-awards-2026-for-patent-excellence-and-trademark-portfolio-33132",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/the-end-of-the-chemical-conglomerate-what-2026s-dealbook-really-tells-33131",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_324594",
+      "id": "rss_777873",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_062741",
+      "id": "rss_312175",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Voith Paper Outlines Strategic Roadmap Through 2031 for the Global Paper Industry",
+      "summary": "Voith Paper has outlined five strategic priorities through 2031, focusing on customer success, operational excellence, innovation, smart mills and global collaboration to help papermakers improve efficiency, reliability and sustainability Dec 21, 2026 In line with Voith’s Group-wide strategic direction, Voith Paper has defined its priorities through 2031 to support papermakers...",
+      "published_at": "Thu, 24 Dec 2026 06:42:16",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/voith-paper-outlines-strategic-roadmap/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_204146",
+      "id": "rss_120755",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_875870",
+      "id": "rss_255961",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_570327",
+      "id": "rss_149348",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_792635",
+      "id": "rss_625397",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_792635",
+      "id": "rss_625397",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_792635",
+      "id": "rss_625397",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_792635",
+      "id": "rss_625397",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_604438",
+      "id": "rss_766050",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MMRDA commits ₹3,767 crore for two dams to boost Mumbai water supply",
-      "summary": "The two dams are part of MMRDA’s wider strategy to secure water resources alongside expanding transport and urban infrastructure.",
-      "published_at": "Thu, 24 Dec 2026 16:33:13",
+      "title": "Centre releases ₹8,322 crore for Andhra Pradesh&#039;s Polavaram project in 2024-26",
+      "summary": "The Centre released 8,322.62 crore rupees for Polavaram between 2024 and 2026, following earlier grants of more than 15,146 crore.",
+      "published_at": "Thu, 24 Dec 2026 22:37:23",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/mmrda-commits-3767-crore-for-two-dams-to-boost-mumbai-water-supply/137012537",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/centre-releases-8322-crore-for-andhra-pradeshs-polavaram-project-in-2024-26/137022849",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_632750",
+      "id": "rss_988485",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "PAC Seeks BRO Overhaul, Flags Delays and Quality Lapses in China Border Roads",
-      "summary": "The Parliamentary Public Accounts Committee (PAC) has called for a structural overhaul of the Border Roads Organisation (BRO), including the possibility of corporatising it as a wholly owned Defence Public Sector Undertaking (DPSU), citing prolonged delays, quality deficiencies, manpower shortages and inadequate maintenance of strategic roads along the Line of Actual Control (LAC) with China. [&#8230;] The post PAC S",
-      "published_at": "Wed, 23 Dec 2026 14:31:07",
+      "title": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
+      "summary": "The Defence Research and Development Organisation (DRDO) has completed three-day deep-dive trials of its High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea, marking a significant milestone in India&#8217;s efforts to develop indigenous autonomous underwater capabilities. Conducted by DRDO&#8217;s Naval Science &#38; Technological Laboratory (NSTL) during December 2026, the trials involved multipl",
+      "published_at": "Fri, 25 Dec 2026 08:07:30",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/pac-seeks-bro-overhaul-flags-delays-and-quality-lapses-in-china-border-roads/",
+      "source_url": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_441225",
+      "id": "rss_171950",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_180287",
+      "id": "rss_533283",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_180287",
+      "id": "rss_533283",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_918955",
+      "id": "rss_232060",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Govt plans to cut pilot notice period to three months to ease airline entry",
-      "summary": "The government plans to shorten pilots’ exit notice periods to three months and reserve up to five per cent of annual airport capacity for new airlines, replacing the current five-slot allocation.",
-      "published_at": "Fri, 25 Dec 2026 08:17:09",
+      "title": "Turbulence for SpiceJet as AAI asks it to vacate airport offices",
+      "summary": "The airline&#039;s scheduled flights are suspended until December 31, and employees have called another protest for January 2.",
+      "published_at": "Fri, 25 Dec 2026 14:54:21",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/govt-plans-to-cut-pilot-notice-period-to-three-months-to-ease-airline-entry/137031102",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/turbulence-for-spicejet-as-aai-asks-it-to-vacate-airport-offices/137036913",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_703583",
+      "id": "rss_474058",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_725822",
+      "id": "rss_505554",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_703583",
+      "id": "rss_474058",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_703583",
+      "id": "rss_474058",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_703583",
+      "id": "rss_474058",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_703583",
+      "id": "rss_474058",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_907152",
+      "id": "rss_595552",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_170267",
+      "id": "rss_808078",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_702669",
+      "id": "rss_316426",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_139666",
+      "id": "rss_690908",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_584496",
+      "id": "rss_181917",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_584496",
+      "id": "rss_181917",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_584496",
+      "id": "rss_181917",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_854416",
+      "id": "rss_805876",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_591198",
+      "id": "rss_045636",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_624829",
+      "id": "rss_624327",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_743099",
+      "id": "rss_847668",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_522531",
+      "id": "rss_662748",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Tamil Nadu schools to get new uniforms, free sportswear for Classes 9th-12th from 2027-28",
-      "summary": "Tamil Nadu will introduce redesigned school uniforms and provide free sportswear to 23.40 lakh students in Classes 9 to 12 from 2027-28. Students in Classes 1 to 8 will also receive redesigned uniforms, with four sets distributed free.",
-      "published_at": "Fri, 25 Dec 2026 13:10:17",
+      "title": "TET exemption for pre-2001 teachers: Madhya Pradesh HC cites Supreme Court ruling",
+      "summary": "The Madhya Pradesh High Court has quashed state orders requiring all government school teachers to clear TET, ruling that those appointed under recruitment rules before September 3, 2001, are exempt from the eligibility test under an earlier Supreme Court directive.",
+      "published_at": "Fri, 25 Dec 2026 16:53:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/tamil-nadu-schools-to-get-new-uniforms-free-sportswear-for-classes-9th-12th-from-2027-28/137035291",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/tet-exemption-for-pre-2001-teachers-madhya-pradesh-hc-cites-supreme-court-ruling/137036112",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
