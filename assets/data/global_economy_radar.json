@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-24T23:12:16.119136+00:00",
-    "last_updated": "24 Dec 2026 \u2022 11:12 PM UTC",
+    "generated_timestamp": "2026-12-25T06:41:56.956916+00:00",
+    "last_updated": "25 Dec 2026 \u2022 06:41 AM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
     "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
@@ -118,7 +118,7 @@
       "impact": "HIGH",
       "focus": "Steel, Cement & Electricity Growth",
       "event_date": "31 Dec 2026",
-      "days_remaining": 7
+      "days_remaining": 6
     },
     {
       "id": "opec_review",
@@ -127,7 +127,7 @@
       "impact": "HIGH",
       "focus": "Crude Production Quotas & Supply Cuts",
       "event_date": "01 Jan 2027",
-      "days_remaining": 8
+      "days_remaining": 7
     },
     {
       "id": "india_cpi",
@@ -136,7 +136,7 @@
       "impact": "HIGH",
       "focus": "Food Basket & Core CPI Print",
       "event_date": "12 Jan 2027",
-      "days_remaining": 19
+      "days_remaining": 18
     },
     {
       "id": "fed_fomc",
@@ -145,7 +145,7 @@
       "impact": "CRITICAL",
       "focus": "Fed Funds Rate & Dot Plot Guidance",
       "event_date": "18 Jan 2027",
-      "days_remaining": 25
+      "days_remaining": 24
     },
     {
       "id": "rbi_mpc",
@@ -154,7 +154,7 @@
       "impact": "CRITICAL",
       "focus": "Repo Rate & Domestic Liquidity",
       "event_date": "06 Feb 2027",
-      "days_remaining": 44
+      "days_remaining": 43
     }
   ],
   "market_internals": {
@@ -993,9 +993,9 @@
       "name": "US Dollar Index (DXY)",
       "current_value": 106.06,
       "unit": "points",
-      "change": -0.3,
-      "change_pct": -0.28,
-      "prev_close": 106.365,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 106.064,
       "day_high": 106.356,
       "day_low": 105.974,
       "fifty_two_week_high": 106.65,
@@ -1031,9 +1031,9 @@
       "name": "Brent Crude Oil",
       "current_value": 88.22,
       "unit": "USD/bbl",
-      "change": -0.23,
-      "change_pct": -0.26,
-      "prev_close": 88.45,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 88.22,
       "day_high": 88.51,
       "day_low": 87.41,
       "fifty_two_week_high": 126.1,
