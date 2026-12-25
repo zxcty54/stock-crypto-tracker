@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-25T19:23:40.081944+00:00",
-    "last_updated": "25 Dec 2026 \u2022 07:23 PM UTC",
+    "generated_timestamp": "2026-12-25T20:18:30.837684+00:00",
+    "last_updated": "25 Dec 2026 \u2022 08:18 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary US Yield Spike (US10Y 5.03%, DXY 106.06, Crude $88.22/bbl) squeezes EM FX (USDINR 84.42)",
+    "regime_headline": "Stagflationary Global Divergence: US 10Y @ 5.03%, DXY @ 106.06, Brent @ $88.22/bbl, India PMI @ 58.6",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 49.2,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Global growth bifurcated: US/India resilient (PMI 54.9/58.6), Eurozone/China mired in contraction/deflation (PMI 46.0/Property -10.3%)",
+    "health_verdict": "US Services resilient @ 54.9 offset by Eurozone Mfg @ 46.0 and China Property contraction @ -10.3%",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -581,7 +581,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent Crude at $88.22/bbl breaches domestic refining margins and pushes import bills higher amid USD/INR at 84.42",
+        "trigger": "Brent Crude elevated at $88.22/bbl combining with USD/INR at 84.42 to spike imported energy cost baselines",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$34.8B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
@@ -1192,58 +1192,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Manufacturing & Capital Goods Infrastructure",
+      "theme": "Domestic Industrial Capex & Manufacturing",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Low raw material import dependency; shielded by domestic capex cycle with Composite PMI at 58.6",
-      "transmission_channel": "Robust domestic order inflows offset global commodity headwinds via government capex thrust",
+      "cost_sensitivity": "COGS protected by robust domestic demand despite USD/INR at 84.42 import cost pressures",
+      "transmission_channel": "India Composite PMI at 58.6 drives localized capacity utilization above 78% threshold",
       "exposed_segments": [
-        "Capital Goods",
-        "Heavy Machinery",
-        "Industrial Automation"
+        "Heavy Capital Goods",
+        "Defense Avionics",
+        "Rail Infrastructure"
       ],
       "stocks": []
     },
     {
-      "theme": "Crude Derivative Sensitive Consumer & Logistics Baskets",
-      "benchmark_index": "Nifty Consumption / FMCG",
-      "impact_direction": "PRESSURE_FACING",
-      "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Petrochemical/Crude derivatives form 15-20% of total COGS; impacted by Brent at $88.22/bbl",
-      "transmission_channel": "Higher crude pricing directly erodes gross margins across packaging, formulation, and fleet operating costs",
-      "exposed_segments": [
-        "Decorative Paints",
-        "Aviation ATF",
-        "FMCG Packaging"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Export-Oriented Tech & Enterprise Digital Services",
-      "benchmark_index": "Nifty IT",
+      "theme": "Upstream Energy Extraction & Exploration",
+      "benchmark_index": "Nifty Oil & Gas",
       "impact_direction": "BENEFICIARY",
-      "status": "RESILIENT",
-      "cost_sensitivity": "Wage inflation offset by USD/INR depreciation to 84.42 supporting offshore margin realization",
-      "transmission_channel": "US Services PMI at 54.9 sustains tech discretionary spending despite US 10Y Treasury Yield at 5.03%",
+      "status": "MARGIN EXPANSION",
+      "cost_sensitivity": "Direct realization uplift pegged to Brent Crude at $88.22/bbl price realizations",
+      "transmission_channel": "Higher global crude baselines expand EBITDA per barrel metrics for domestic upstream operators",
       "exposed_segments": [
-        "Tier-1 IT Services",
-        "Digital Engineering",
-        "Enterprise SaaS"
+        "Onshore Drilling",
+        "Offshore Rigs",
+        "Natural Gas Producers"
       ],
       "stocks": []
     },
     {
-      "theme": "Global Metals, Steel & China Deflation Exposed Commodities",
-      "benchmark_index": "Nifty Metal / Commodities",
+      "theme": "Export-Oriented Information Technology Services",
+      "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "Input costs hit by Chinese PPI contraction (-2.9%) triggering cheap finished-steel dumping into EM economies",
-      "transmission_channel": "China Property YoY decline (-10.3%) suppresses global metal demand while DXY at 106.06 strengthens dollar-denominated debt burdens",
+      "cost_sensitivity": "Wage inflation relative to US dollar revenue realization against DXY at 106.06",
+      "transmission_channel": "US 10Y Yield at 5.03% compresses enterprise SaaS valuations and delays tech discretionary spending budgets",
       "exposed_segments": [
-        "Primary Steel",
-        "Non-Ferrous Smelters",
-        "Mining Extraction"
+        "Enterprise Cloud Consulting",
+        "BFSI IT Outsourcing",
+        "Digital Engineering"
+      ],
+      "stocks": []
+    },
+    {
+      "theme": "Metals, Mining & China Deflation Input Sectors",
+      "benchmark_index": "Nifty Metal",
+      "impact_direction": "PRESSURE_FACING",
+      "status": "MARGIN COMPRESSION",
+      "cost_sensitivity": "Severe top-line pressure from China PPI at -2.9% and Property YoY drop of -10.3% dumping cheap surplus",
+      "transmission_channel": "Weak global industrial demand and surplus dumping depress domestic primary metal realization prices by 8-12%",
+      "exposed_segments": [
+        "Primary Steel Producers",
+        "Aluminium Smelters",
+        "Industrial Copper"
       ],
       "stocks": []
     }
