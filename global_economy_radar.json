@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-25T20:18:30.837684+00:00",
-    "last_updated": "25 Dec 2026 \u2022 08:18 PM UTC",
+    "generated_timestamp": "2026-12-25T22:00:02.860735+00:00",
+    "last_updated": "25 Dec 2026 \u2022 10:00 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary Global Divergence: US 10Y @ 5.03%, DXY @ 106.06, Brent @ $88.22/bbl, India PMI @ 58.6",
+    "regime_headline": "Stagflationary US Yield Shock at 5.03% with Brent at $88.22/bbl and DXY at 106.06",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 49.2,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "US Services resilient @ 54.9 offset by Eurozone Mfg @ 46.0 and China Property contraction @ -10.3%",
+    "health_verdict": "US Divergent (Services PMI 54.9 vs Mfg 48.5), China Contraction (PPI -2.9%), India Outperforming (Composite PMI 58.6)",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -581,7 +581,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent Crude elevated at $88.22/bbl combining with USD/INR at 84.42 to spike imported energy cost baselines",
+        "trigger": "Brent Crude at $88.22/bbl driving imported inflation into non-oil emerging markets with USD/INR at 84.42",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$34.8B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
@@ -1192,58 +1192,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Industrial Capex & Manufacturing",
+      "theme": "Domestic Industrial Manufacturing & Defence",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "COGS protected by robust domestic demand despite USD/INR at 84.42 import cost pressures",
-      "transmission_channel": "India Composite PMI at 58.6 drives localized capacity utilization above 78% threshold",
+      "cost_sensitivity": "Input metal costs 45% of COGS; localized supply chains insulate against DXY at 106.06",
+      "transmission_channel": "India Composite PMI at 58.6 drives robust domestic capex cycles despite US 10Y Treasury Yield at 5.03%",
       "exposed_segments": [
-        "Heavy Capital Goods",
-        "Defense Avionics",
-        "Rail Infrastructure"
+        "Heavy Electrical Equipment",
+        "Defence Aerospace",
+        "Industrial Machinery"
       ],
       "stocks": []
     },
     {
-      "theme": "Upstream Energy Extraction & Exploration",
-      "benchmark_index": "Nifty Oil & Gas",
+      "theme": "Domestic Consumption & Rural FMCG",
+      "benchmark_index": "Nifty Consumption / FMCG",
       "impact_direction": "BENEFICIARY",
       "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "Direct realization uplift pegged to Brent Crude at $88.22/bbl price realizations",
-      "transmission_channel": "Higher global crude baselines expand EBITDA per barrel metrics for domestic upstream operators",
+      "cost_sensitivity": "Crude derivative input costs face 10-15% inflation pressure due to Brent at $88.22/bbl",
+      "transmission_channel": "Strong domestic volume growth (Composite PMI 58.6) offsets raw material headwinds via pricing power",
       "exposed_segments": [
-        "Onshore Drilling",
-        "Offshore Rigs",
-        "Natural Gas Producers"
+        "Packaged Foods",
+        "Personal Care",
+        "Quick Service Restaurants"
       ],
       "stocks": []
     },
     {
-      "theme": "Export-Oriented Information Technology Services",
+      "theme": "Tier-1 IT Services & Digital Transformation",
       "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "Wage inflation relative to US dollar revenue realization against DXY at 106.06",
-      "transmission_channel": "US 10Y Yield at 5.03% compresses enterprise SaaS valuations and delays tech discretionary spending budgets",
+      "cost_sensitivity": "Wage inflation sensitivity at 55-60% of total operating expenses",
+      "transmission_channel": "US 10Y Treasury Yield spike to 5.03% delays discretionary enterprise tech spending budgets",
       "exposed_segments": [
-        "Enterprise Cloud Consulting",
-        "BFSI IT Outsourcing",
-        "Digital Engineering"
+        "BFSI Tech Solutions",
+        "Cloud Migration Services",
+        "Enterprise Software"
       ],
       "stocks": []
     },
     {
-      "theme": "Metals, Mining & China Deflation Input Sectors",
+      "theme": "Primary Metals & Base Materials",
       "benchmark_index": "Nifty Metal",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Severe top-line pressure from China PPI at -2.9% and Property YoY drop of -10.3% dumping cheap surplus",
-      "transmission_channel": "Weak global industrial demand and surplus dumping depress domestic primary metal realization prices by 8-12%",
+      "cost_sensitivity": "Coking coal and energy input costs constitute 40% of smelting expenditures",
+      "transmission_channel": "China Property sector contraction (-10.3% YoY) and deflationary PPI (-2.9%) drive cheap metal dumping",
       "exposed_segments": [
-        "Primary Steel Producers",
-        "Aluminium Smelters",
-        "Industrial Copper"
+        "Flat Steel",
+        "Aluminium Smelting",
+        "Copper Refining"
       ],
       "stocks": []
     }
