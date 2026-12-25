@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-25T18:27:00.576198+00:00",
-    "last_updated": "25 Dec 2026 \u2022 06:27 PM UTC",
+    "generated_timestamp": "2026-12-25T19:23:40.081944+00:00",
+    "last_updated": "25 Dec 2026 \u2022 07:23 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
+    "regime_headline": "Stagflationary US Yield Spike (US10Y 5.03%, DXY 106.06, Crude $88.22/bbl) squeezes EM FX (USDINR 84.42)",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.03%) and King Dollar (DXY 106.06) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 49.2,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Global health index at 49.2/100. Resilient US Tech Capex (54.9 PMI) and Indian domestic manufacturing (58.6 PMI) offset European de-industrialization (46.0 PMI) and Chinese property deflation (-10.3% YoY).",
+    "health_verdict": "Global growth bifurcated: US/India resilient (PMI 54.9/58.6), Eurozone/China mired in contraction/deflation (PMI 46.0/Property -10.3%)",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -82,15 +82,15 @@
     ]
   },
   "fii_dii_flows": {
-    "fii_net_crores": -2927.0,
-    "dii_net_crores": 3392.0,
-    "net_pulse_crores": 465.0,
-    "absorption_ratio": 1.16,
+    "fii_net_crores": -1855.2,
+    "dii_net_crores": 2211.2,
+    "net_pulse_crores": 356.0,
+    "absorption_ratio": 1.19,
     "fii_action": "NET_SELLER",
     "dii_action": "NET_BUYER",
-    "trade_date": "25 Dec 2026",
-    "data_source": "MACRO_TELEMETRY_CORRELATION",
-    "regime_verdict": "DII Absorption Moat (1.16x SIP Cushion)",
+    "trade_date": "24-Dec-2026",
+    "data_source": "NSE_OFFICIAL_PROVISIONAL",
+    "regime_verdict": "DII Absorption Moat (1.19x SIP Cushion)",
     "dxy_correlation_note": "DXY at 106.06 & US 10Y at 5.03% create FII outflow pressure, absorbed by domestic SIP liquidity."
   },
   "fii_dii_derivatives": {
@@ -580,20 +580,20 @@
         "id": "crude_shortage_shock",
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
-        "severity": "CRITICAL CRUDE SHOCK ALERT",
-        "trigger": "US-Iran military friction and maritime risk along Strait of Hormuz tanker routes. Brent trading at $88.22/bbl.",
+        "severity": "CRITICAL SHOCK ALERT",
+        "trigger": "Brent Crude at $88.22/bbl breaches domestic refining margins and pushes import bills higher amid USD/INR at 84.42",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$34.8B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
         "margin_winners": [
           "Upstream Oil & Gas (E&P)",
-          "Domestic Gas Producers",
-          "Refinery Exporters"
+          "Pipeline Transmission",
+          "Renewables EPC"
         ],
         "margin_losers": [
-          "Aviation Logistics",
-          "Decorative Paints",
-          "Downstream Fuel Retailers"
+          "Paints & Coatings",
+          "Commercial Airlines (ATF)",
+          "Downstream Marketing OMCs"
         ]
       },
       {
@@ -1192,101 +1192,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Electronics Manufacturing (EMS) & Defence Assemblies",
+      "theme": "Domestic Manufacturing & Capital Goods Infrastructure",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "15-20% component import reliance cushioned by domestic PLI schemes and value-add localization",
-      "transmission_channel": "Global China+1 relocation & high global fab utilization (94.5%) driving multi-year export order backlogs",
+      "cost_sensitivity": "Low raw material import dependency; shielded by domestic capex cycle with Composite PMI at 58.6",
+      "transmission_channel": "Robust domestic order inflows offset global commodity headwinds via government capex thrust",
       "exposed_segments": [
-        "Mobile & PCB Contract Assembly",
-        "Defence Avionics & OSAT Packaging",
-        "Consumer Electronics ODM"
-      ],
-      "representative_tickers": [
-        "DIXON",
-        "KAYNES",
-        "PGEL",
-        "BEL"
+        "Capital Goods",
+        "Heavy Machinery",
+        "Industrial Automation"
       ],
       "stocks": []
     },
     {
-      "theme": "Power Transmission & Heavy Electrical Equipment",
-      "benchmark_index": "Nifty Energy & Infrastructure",
-      "impact_direction": "BENEFICIARY",
-      "status": "EXPANDING",
-      "cost_sensitivity": "Copper & CRGO electrical steel input costs offset by robust multi-year fixed escalation contracts",
-      "transmission_channel": "Global data center AI compute loads & grid modernisation creating unprecedented transformer equipment shortages",
-      "exposed_segments": [
-        "High-Voltage Power Transformers",
-        "Gas-Insulated Switchgear",
-        "Grid Substation EPC"
-      ],
-      "representative_tickers": [
-        "VOLTAMP",
-        "ABB",
-        "SIEMENS",
-        "SCHNEIDER"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Upstream Oil & Gas Exploration (E&P)",
-      "benchmark_index": "Nifty Oil & Gas",
-      "impact_direction": "BENEFICIARY",
-      "status": "CASH FLOW EXPANSION",
-      "cost_sensitivity": "Exploration lifting costs fixed; revenue directly proportional to international dollar oil realizations",
-      "transmission_channel": "Elevated crude ($88.22/bbl) boosts gross dollar realizations and upstream drilling operating cash flows",
-      "exposed_segments": [
-        "Offshore Crude Drilling",
-        "Domestic Natural Gas Extraction",
-        "Cross-Country Pipeline Transmission"
-      ],
-      "representative_tickers": [
-        "ONGC",
-        "OIL",
-        "GAIL"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Tier-1 IT & Enterprise Software Services",
-      "benchmark_index": "Nifty IT",
-      "impact_direction": "PRESSURE_FACING",
-      "status": "HEADWIND",
-      "cost_sensitivity": "High revenue dependence on US & European BFSI tech budgets (50-60% of top-line revenue)",
-      "transmission_channel": "High US 10Y Treasury yield (5.03%) prompts US enterprise CFOs to freeze non-critical discretionary consulting projects",
-      "exposed_segments": [
-        "BFSI Discretionary Consulting",
-        "Legacy Enterprise IT Maintenance",
-        "ERP Implementation Deals"
-      ],
-      "representative_tickers": [
-        "TCS",
-        "INFY",
-        "WIPRO",
-        "COFORGE"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Primary Steel & Crop Protection Agrochemicals",
-      "benchmark_index": "Nifty Metal / Commodities",
+      "theme": "Crude Derivative Sensitive Consumer & Logistics Baskets",
+      "benchmark_index": "Nifty Consumption / FMCG",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "High vulnerability to distressed Chinese dumping and generic active ingredient imports",
-      "transmission_channel": "Distressed Chinese factory exports (-2.9% PPI) undercut domestic steel realization spreads and chemical export pricing",
+      "cost_sensitivity": "Petrochemical/Crude derivatives form 15-20% of total COGS; impacted by Brent at $88.22/bbl",
+      "transmission_channel": "Higher crude pricing directly erodes gross margins across packaging, formulation, and fleet operating costs",
       "exposed_segments": [
-        "Hot-Rolled Steel Coils",
-        "Generic Agrochemical Off-Patents",
-        "Commodity Base Chemicals"
+        "Decorative Paints",
+        "Aviation ATF",
+        "FMCG Packaging"
       ],
-      "representative_tickers": [
-        "TATASTEEL",
-        "JSWSTEEL",
-        "APLAPOLLO",
-        "UPL"
+      "stocks": []
+    },
+    {
+      "theme": "Export-Oriented Tech & Enterprise Digital Services",
+      "benchmark_index": "Nifty IT",
+      "impact_direction": "BENEFICIARY",
+      "status": "RESILIENT",
+      "cost_sensitivity": "Wage inflation offset by USD/INR depreciation to 84.42 supporting offshore margin realization",
+      "transmission_channel": "US Services PMI at 54.9 sustains tech discretionary spending despite US 10Y Treasury Yield at 5.03%",
+      "exposed_segments": [
+        "Tier-1 IT Services",
+        "Digital Engineering",
+        "Enterprise SaaS"
+      ],
+      "stocks": []
+    },
+    {
+      "theme": "Global Metals, Steel & China Deflation Exposed Commodities",
+      "benchmark_index": "Nifty Metal / Commodities",
+      "impact_direction": "PRESSURE_FACING",
+      "status": "HEADWIND",
+      "cost_sensitivity": "Input costs hit by Chinese PPI contraction (-2.9%) triggering cheap finished-steel dumping into EM economies",
+      "transmission_channel": "China Property YoY decline (-10.3%) suppresses global metal demand while DXY at 106.06 strengthens dollar-denominated debt burdens",
+      "exposed_segments": [
+        "Primary Steel",
+        "Non-Ferrous Smelters",
+        "Mining Extraction"
       ],
       "stocks": []
     }
