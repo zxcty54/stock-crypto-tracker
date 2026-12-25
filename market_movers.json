@@ -1,7 +1,16 @@
 {
-  "last_updated": "2026-12-25 01:08 AM IST",
+  "last_updated": "2026-12-26 12:54 AM IST",
   "total_stocks_screened": 1677,
   "weekly_gainers": [
+    {
+      "symbol": "TRUALT",
+      "cmp": 337.7,
+      "ref_price": 226.35,
+      "change_pct": 49.19,
+      "volume": 4887586,
+      "delivery_pct": 11.71,
+      "period": "1-Week (5 Sessions)"
+    },
     {
       "symbol": "SASKEN",
       "cmp": 2333.6,
@@ -9,15 +18,6 @@
       "change_pct": 43.26,
       "volume": 105488,
       "delivery_pct": 37.86,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "TRUALT",
-      "cmp": 337.7,
-      "ref_price": 236.8,
-      "change_pct": 42.61,
-      "volume": 4887586,
-      "delivery_pct": 11.71,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -57,21 +57,21 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "FINEORG",
-      "cmp": 7271.5,
-      "ref_price": 5519.0,
-      "change_pct": 31.75,
-      "volume": 241773,
-      "delivery_pct": 20.23,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "BPLPHARMA",
       "cmp": 2556.1,
       "ref_price": 2029.9,
       "change_pct": 25.92,
       "volume": 171423,
       "delivery_pct": 9.55,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "FINEORG",
+      "cmp": 7271.5,
+      "ref_price": 5803.0,
+      "change_pct": 25.31,
+      "volume": 241773,
+      "delivery_pct": 20.23,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -90,33 +90,6 @@
       "change_pct": 24.89,
       "volume": 73569,
       "delivery_pct": 73.8,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "SMT",
-      "cmp": 653.7,
-      "ref_price": 530.75,
-      "change_pct": 23.17,
-      "volume": 617408,
-      "delivery_pct": 24.21,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "JSWHL",
-      "cmp": 13734.0,
-      "ref_price": 11269.0,
-      "change_pct": 21.87,
-      "volume": 60322,
-      "delivery_pct": 10.67,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "BELRISE",
-      "cmp": 294.64,
-      "ref_price": 242.23,
-      "change_pct": 21.64,
-      "volume": 21343184,
-      "delivery_pct": 16.86,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -156,21 +129,30 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "AJAXENGG",
-      "cmp": 753.2,
-      "ref_price": 645.1,
-      "change_pct": 16.76,
-      "volume": 513672,
-      "delivery_pct": 36.94,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "SHREECEM",
       "cmp": 25475.0,
       "ref_price": 21900.0,
       "change_pct": 16.32,
       "volume": 87715,
       "delivery_pct": 74.88,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "BBL",
+      "cmp": 2815.0,
+      "ref_price": 2435.1,
+      "change_pct": 15.6,
+      "volume": 746623,
+      "delivery_pct": 18.65,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "AJAXENGG",
+      "cmp": 753.2,
+      "ref_price": 652.05,
+      "change_pct": 15.51,
+      "volume": 513672,
+      "delivery_pct": 36.94,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -183,39 +165,21 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "LINCOLN",
-      "cmp": 657.6,
-      "ref_price": 571.0,
-      "change_pct": 15.17,
-      "volume": 541481,
-      "delivery_pct": 26.72,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "INTEGRIS",
-      "cmp": 558.85,
-      "ref_price": 485.85,
-      "change_pct": 15.03,
-      "volume": 2997004,
-      "delivery_pct": 26.76,
+      "symbol": "LALBABA",
+      "cmp": 566.95,
+      "ref_price": 492.6,
+      "change_pct": 15.09,
+      "volume": 3502965,
+      "delivery_pct": 27.67,
       "period": "1-Week (5 Sessions)"
     },
     {
       "symbol": "JUBLINGREA",
       "cmp": 662.4,
-      "ref_price": 576.7,
-      "change_pct": 14.86,
+      "ref_price": 579.95,
+      "change_pct": 14.22,
       "volume": 33410196,
       "delivery_pct": 6.58,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "ZIMLAB",
-      "cmp": 172.79,
-      "ref_price": 150.64,
-      "change_pct": 14.7,
-      "volume": 839182,
-      "delivery_pct": 17.71,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -230,10 +194,28 @@
     {
       "symbol": "HARSHA",
       "cmp": 509.8,
-      "ref_price": 448.05,
-      "change_pct": 13.78,
+      "ref_price": 448.75,
+      "change_pct": 13.6,
       "volume": 1130497,
       "delivery_pct": 24.83,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "LINCOLN",
+      "cmp": 657.6,
+      "ref_price": 580.1,
+      "change_pct": 13.36,
+      "volume": 541481,
+      "delivery_pct": 26.72,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "SMT",
+      "cmp": 653.7,
+      "ref_price": 576.8,
+      "change_pct": 13.33,
+      "volume": 617408,
+      "delivery_pct": 24.21,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -257,10 +239,28 @@
     {
       "symbol": "MILEGEARS",
       "cmp": 259.04,
-      "ref_price": 229.41,
-      "change_pct": 12.92,
+      "ref_price": 229.92,
+      "change_pct": 12.67,
       "volume": 1568685,
       "delivery_pct": 29.92,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "JBMA",
+      "cmp": 480.45,
+      "ref_price": 427.25,
+      "change_pct": 12.45,
+      "volume": 11148958,
+      "delivery_pct": 8.65,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "ZIMLAB",
+      "cmp": 172.79,
+      "ref_price": 153.71,
+      "change_pct": 12.41,
+      "volume": 839182,
+      "delivery_pct": 17.71,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -270,15 +270,6 @@
       "change_pct": 12.31,
       "volume": 62212,
       "delivery_pct": 41.43,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "JBMA",
-      "cmp": 480.45,
-      "ref_price": 429.2,
-      "change_pct": 11.94,
-      "volume": 11148958,
-      "delivery_pct": 8.65,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -300,6 +291,24 @@
       "period": "1-Week (5 Sessions)"
     },
     {
+      "symbol": "KSCL",
+      "cmp": 781.3,
+      "ref_price": 700.0,
+      "change_pct": 11.61,
+      "volume": 361060,
+      "delivery_pct": 32.48,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "INDOCO",
+      "cmp": 250.39,
+      "ref_price": 224.68,
+      "change_pct": 11.44,
+      "volume": 11231032,
+      "delivery_pct": 6.49,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
       "symbol": "BHAGYANGR",
       "cmp": 454.55,
       "ref_price": 408.1,
@@ -307,23 +316,14 @@
       "volume": 601005,
       "delivery_pct": 53.04,
       "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "HCG",
-      "cmp": 656.55,
-      "ref_price": 589.65,
-      "change_pct": 11.35,
-      "volume": 153224,
-      "delivery_pct": 49.27,
-      "period": "1-Week (5 Sessions)"
     }
   ],
   "weekly_losers": [
     {
       "symbol": "BOSCHLTD",
       "cmp": 2900.0,
-      "ref_price": 59100.0,
-      "change_pct": -95.09,
+      "ref_price": 56600.0,
+      "change_pct": -94.88,
       "volume": 6163594,
       "delivery_pct": 21.31,
       "period": "1-Week (5 Sessions)"
@@ -340,62 +340,62 @@
     {
       "symbol": "SBCL",
       "cmp": 385.4,
-      "ref_price": 1259.9,
-      "change_pct": -69.41,
+      "ref_price": 1134.0,
+      "change_pct": -66.01,
       "volume": 493262,
       "delivery_pct": 58.47,
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "COMSYN",
-      "cmp": 141.7,
-      "ref_price": 248.25,
-      "change_pct": -42.92,
-      "volume": 102682,
-      "delivery_pct": 99.64,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "HUBTOWN",
-      "cmp": 159.47,
-      "ref_price": 278.54,
-      "change_pct": -42.75,
-      "volume": 903495,
-      "delivery_pct": 71.08,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "RATNAVEER",
-      "cmp": 296.45,
-      "ref_price": 513.2,
-      "change_pct": -42.23,
-      "volume": 224954,
-      "delivery_pct": 100.0,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "MARSONS",
-      "cmp": 118.35,
-      "ref_price": 203.59,
-      "change_pct": -41.87,
-      "volume": 8464877,
-      "delivery_pct": 37.65,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "AGIIL",
       "cmp": 220.65,
-      "ref_price": 378.9,
-      "change_pct": -41.77,
+      "ref_price": 383.0,
+      "change_pct": -42.39,
       "volume": 139668,
       "delivery_pct": 100.0,
       "period": "1-Week (5 Sessions)"
     },
     {
+      "symbol": "HUBTOWN",
+      "cmp": 159.47,
+      "ref_price": 276.83,
+      "change_pct": -42.39,
+      "volume": 903495,
+      "delivery_pct": 71.08,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "MARSONS",
+      "cmp": 118.35,
+      "ref_price": 205.44,
+      "change_pct": -42.39,
+      "volume": 8464877,
+      "delivery_pct": 37.65,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "RATNAVEER",
+      "cmp": 296.45,
+      "ref_price": 514.55,
+      "change_pct": -42.39,
+      "volume": 224954,
+      "delivery_pct": 100.0,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "COMSYN",
+      "cmp": 141.7,
+      "ref_price": 245.9,
+      "change_pct": -42.37,
+      "volume": 102682,
+      "delivery_pct": 99.64,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
       "symbol": "MOMSBELIEF",
       "cmp": 190.85,
-      "ref_price": 290.75,
-      "change_pct": -34.36,
+      "ref_price": 294.45,
+      "change_pct": -35.18,
       "volume": 2083898,
       "delivery_pct": 28.0,
       "period": "1-Week (5 Sessions)"
@@ -403,8 +403,8 @@
     {
       "symbol": "SHALPAINTS",
       "cmp": 105.03,
-      "ref_price": 150.6,
-      "change_pct": -30.26,
+      "ref_price": 155.29,
+      "change_pct": -32.37,
       "volume": 41629675,
       "delivery_pct": 21.39,
       "period": "1-Week (5 Sessions)"
@@ -412,8 +412,8 @@
     {
       "symbol": "MANAKCOAT",
       "cmp": 143.03,
-      "ref_price": 204.87,
-      "change_pct": -30.18,
+      "ref_price": 200.39,
+      "change_pct": -28.62,
       "volume": 6025593,
       "delivery_pct": 35.15,
       "period": "1-Week (5 Sessions)"
@@ -425,15 +425,6 @@
       "change_pct": -28.6,
       "volume": 101471,
       "delivery_pct": 74.5,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "INDOTECH",
-      "cmp": 2338.2,
-      "ref_price": 3254.1,
-      "change_pct": -28.15,
-      "volume": 113571,
-      "delivery_pct": 34.07,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -457,8 +448,8 @@
     {
       "symbol": "SHRINGARMS",
       "cmp": 212.05,
-      "ref_price": 270.05,
-      "change_pct": -21.48,
+      "ref_price": 267.75,
+      "change_pct": -20.8,
       "volume": 627743,
       "delivery_pct": 41.85,
       "period": "1-Week (5 Sessions)"
@@ -518,15 +509,6 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "CGCL",
-      "cmp": 216.1,
-      "ref_price": 257.74,
-      "change_pct": -16.16,
-      "volume": 43208505,
-      "delivery_pct": 5.93,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "KOTIC",
       "cmp": 136.65,
       "ref_price": 162.99,
@@ -542,15 +524,6 @@
       "change_pct": -15.96,
       "volume": 97840,
       "delivery_pct": 64.67,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "JARO",
-      "cmp": 353.95,
-      "ref_price": 420.9,
-      "change_pct": -15.91,
-      "volume": 59297,
-      "delivery_pct": 45.81,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -578,15 +551,6 @@
       "change_pct": -15.18,
       "volume": 52620,
       "delivery_pct": 30.84,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "RML",
-      "cmp": 1139.9,
-      "ref_price": 1336.4,
-      "change_pct": -14.7,
-      "volume": 1084068,
-      "delivery_pct": 2.72,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -626,12 +590,48 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "PERNIASPOP",
-      "cmp": 475.15,
-      "ref_price": 553.55,
-      "change_pct": -14.16,
-      "volume": 135587,
-      "delivery_pct": 75.41,
+      "symbol": "MANAKSTEEL",
+      "cmp": 161.91,
+      "ref_price": 188.84,
+      "change_pct": -14.26,
+      "volume": 86719,
+      "delivery_pct": 62.02,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "MEIL",
+      "cmp": 211.67,
+      "ref_price": 246.4,
+      "change_pct": -14.09,
+      "volume": 55073,
+      "delivery_pct": 60.61,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "CHEMCON",
+      "cmp": 193.24,
+      "ref_price": 224.72,
+      "change_pct": -14.01,
+      "volume": 68023,
+      "delivery_pct": 61.6,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "BOSCH-HCIL",
+      "cmp": 1672.1,
+      "ref_price": 1943.8,
+      "change_pct": -13.98,
+      "volume": 101233,
+      "delivery_pct": 55.74,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "TRANSWORLD",
+      "cmp": 204.58,
+      "ref_price": 237.39,
+      "change_pct": -13.82,
+      "volume": 110087,
+      "delivery_pct": 61.52,
       "period": "1-Week (5 Sessions)"
     }
   ],
@@ -659,8 +659,8 @@
     {
       "symbol": "SETL",
       "cmp": 559.55,
-      "ref_price": 344.2,
-      "change_pct": 62.57,
+      "ref_price": 346.15,
+      "change_pct": 61.65,
       "volume": 651281,
       "delivery_pct": 58.9,
       "days_tracked": 22,
@@ -717,26 +717,6 @@
       "period": "16-Session Month"
     },
     {
-      "symbol": "CHEMPLASTS",
-      "cmp": 347.55,
-      "ref_price": 244.35,
-      "change_pct": 42.23,
-      "volume": 2004300,
-      "delivery_pct": 38.64,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
-      "symbol": "AVALON",
-      "cmp": 2375.5,
-      "ref_price": 1674.5,
-      "change_pct": 41.86,
-      "volume": 107014,
-      "delivery_pct": 33.31,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
       "symbol": "SASKEN",
       "cmp": 2333.6,
       "ref_price": 1647.2,
@@ -753,8 +733,28 @@
       "change_pct": 41.18,
       "volume": 75418,
       "delivery_pct": 48.83,
-      "days_tracked": 19,
-      "period": "19-Session Month"
+      "days_tracked": 20,
+      "period": "20-Session Month"
+    },
+    {
+      "symbol": "AVALON",
+      "cmp": 2375.5,
+      "ref_price": 1688.2,
+      "change_pct": 40.71,
+      "volume": 107014,
+      "delivery_pct": 33.31,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
+      "symbol": "NELCAST",
+      "cmp": 205.86,
+      "ref_price": 146.46,
+      "change_pct": 40.56,
+      "volume": 394220,
+      "delivery_pct": 46.62,
+      "days_tracked": 22,
+      "period": "22-Session Month"
     },
     {
       "symbol": "SONA",
@@ -767,12 +767,12 @@
       "period": "22-Session Month"
     },
     {
-      "symbol": "GREAVESCOT",
-      "cmp": 371.15,
-      "ref_price": 269.13,
-      "change_pct": 37.91,
-      "volume": 2966932,
-      "delivery_pct": 38.59,
+      "symbol": "CHEMPLASTS",
+      "cmp": 347.55,
+      "ref_price": 250.45,
+      "change_pct": 38.77,
+      "volume": 2004300,
+      "delivery_pct": 38.64,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -797,36 +797,6 @@
       "period": "5-Session Month"
     },
     {
-      "symbol": "GMMPFAUDLR",
-      "cmp": 1608.5,
-      "ref_price": 1180.4,
-      "change_pct": 36.27,
-      "volume": 192649,
-      "delivery_pct": 45.77,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
-      "symbol": "AEGISLOG",
-      "cmp": 1576.6,
-      "ref_price": 1158.6,
-      "change_pct": 36.08,
-      "volume": 970211,
-      "delivery_pct": 33.55,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
-      "symbol": "CARRARO",
-      "cmp": 639.8,
-      "ref_price": 470.6,
-      "change_pct": 35.95,
-      "volume": 378804,
-      "delivery_pct": 47.44,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
       "symbol": "VINYLINDIA",
       "cmp": 325.51,
       "ref_price": 240.07,
@@ -847,22 +817,32 @@
       "period": "5-Session Month"
     },
     {
-      "symbol": "ZETWERK",
-      "cmp": 245.06,
-      "ref_price": 181.92,
-      "change_pct": 34.71,
-      "volume": 2329641,
-      "delivery_pct": 45.22,
+      "symbol": "KITEX",
+      "cmp": 167.76,
+      "ref_price": 124.39,
+      "change_pct": 34.87,
+      "volume": 608385,
+      "delivery_pct": 29.2,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
     {
-      "symbol": "NELCAST",
-      "cmp": 205.86,
-      "ref_price": 153.02,
-      "change_pct": 34.53,
-      "volume": 394220,
-      "delivery_pct": 46.62,
+      "symbol": "GMMPFAUDLR",
+      "cmp": 1608.5,
+      "ref_price": 1196.9,
+      "change_pct": 34.39,
+      "volume": 192649,
+      "delivery_pct": 45.77,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
+      "symbol": "TONBO",
+      "cmp": 1780.9,
+      "ref_price": 1327.0,
+      "change_pct": 34.2,
+      "volume": 546615,
+      "delivery_pct": 25.71,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -877,12 +857,22 @@
       "period": "22-Session Month"
     },
     {
-      "symbol": "AKUMS",
-      "cmp": 960.8,
-      "ref_price": 721.7,
-      "change_pct": 33.13,
-      "volume": 312156,
-      "delivery_pct": 44.4,
+      "symbol": "SHAILY",
+      "cmp": 3868.3,
+      "ref_price": 2905.1,
+      "change_pct": 33.16,
+      "volume": 100195,
+      "delivery_pct": 60.79,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
+      "symbol": "ZETWERK",
+      "cmp": 245.06,
+      "ref_price": 184.05,
+      "change_pct": 33.15,
+      "volume": 2329641,
+      "delivery_pct": 45.22,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -897,22 +887,32 @@
       "period": "6-Session Month"
     },
     {
-      "symbol": "ACI",
-      "cmp": 559.85,
-      "ref_price": 423.65,
-      "change_pct": 32.15,
-      "volume": 202882,
-      "delivery_pct": 32.16,
+      "symbol": "AEGISLOG",
+      "cmp": 1576.6,
+      "ref_price": 1188.4,
+      "change_pct": 32.67,
+      "volume": 970211,
+      "delivery_pct": 33.55,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
     {
-      "symbol": "FORCEMOT",
-      "cmp": 26525.0,
-      "ref_price": 20098.0,
-      "change_pct": 31.98,
-      "volume": 107909,
-      "delivery_pct": 20.96,
+      "symbol": "AJAXENGG",
+      "cmp": 753.2,
+      "ref_price": 571.25,
+      "change_pct": 31.85,
+      "volume": 513672,
+      "delivery_pct": 36.94,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
+      "symbol": "CARRARO",
+      "cmp": 639.8,
+      "ref_price": 485.95,
+      "change_pct": 31.66,
+      "volume": 378804,
+      "delivery_pct": 47.44,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -927,30 +927,30 @@
       "period": "10-Session Month"
     },
     {
-      "symbol": "AETHER",
-      "cmp": 2084.8,
-      "ref_price": 1596.9,
-      "change_pct": 30.55,
-      "volume": 713123,
-      "delivery_pct": 34.69,
+      "symbol": "AKUMS",
+      "cmp": 960.8,
+      "ref_price": 732.75,
+      "change_pct": 31.12,
+      "volume": 312156,
+      "delivery_pct": 44.4,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
     {
-      "symbol": "ONIXSOLAR",
-      "cmp": 325.75,
-      "ref_price": 250.2,
-      "change_pct": 30.2,
-      "volume": 177400,
-      "delivery_pct": 59.0,
+      "symbol": "ACI",
+      "cmp": 559.85,
+      "ref_price": 428.95,
+      "change_pct": 30.52,
+      "volume": 202882,
+      "delivery_pct": 32.16,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
     {
       "symbol": "MTARTECH",
       "cmp": 7366.5,
-      "ref_price": 5659.0,
-      "change_pct": 30.17,
+      "ref_price": 5646.5,
+      "change_pct": 30.46,
       "volume": 89571,
       "delivery_pct": 49.78,
       "days_tracked": 22,
@@ -959,10 +959,20 @@
     {
       "symbol": "IVALUE",
       "cmp": 306.11,
-      "ref_price": 235.52,
-      "change_pct": 29.97,
+      "ref_price": 235.02,
+      "change_pct": 30.25,
       "volume": 1389074,
       "delivery_pct": 23.33,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
+      "symbol": "FORCEMOT",
+      "cmp": 26525.0,
+      "ref_price": 20392.0,
+      "change_pct": 30.08,
+      "volume": 107909,
+      "delivery_pct": 20.96,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -973,18 +983,8 @@
       "change_pct": 29.26,
       "volume": 241773,
       "delivery_pct": 20.23,
-      "days_tracked": 6,
-      "period": "6-Session Month"
-    },
-    {
-      "symbol": "MIDWESTLTD",
-      "cmp": 1130.7,
-      "ref_price": 877.0,
-      "change_pct": 28.93,
-      "volume": 146996,
-      "delivery_pct": 74.69,
-      "days_tracked": 10,
-      "period": "10-Session Month"
+      "days_tracked": 7,
+      "period": "7-Session Month"
     }
   ],
   "monthly_losers": [
@@ -995,14 +995,14 @@
       "change_pct": -94.16,
       "volume": 6163594,
       "delivery_pct": 21.31,
-      "days_tracked": 15,
-      "period": "15-Session Month"
+      "days_tracked": 16,
+      "period": "16-Session Month"
     },
     {
       "symbol": "INTERARCH",
       "cmp": 297.2,
-      "ref_price": 1541.3,
-      "change_pct": -80.72,
+      "ref_price": 1708.9,
+      "change_pct": -82.61,
       "volume": 275862,
       "delivery_pct": 75.86,
       "days_tracked": 22,
@@ -1011,8 +1011,8 @@
     {
       "symbol": "SPAL",
       "cmp": 230.15,
-      "ref_price": 895.2,
-      "change_pct": -74.29,
+      "ref_price": 922.85,
+      "change_pct": -75.06,
       "volume": 350210,
       "delivery_pct": 34.71,
       "days_tracked": 22,
@@ -1031,8 +1031,8 @@
     {
       "symbol": "SBCL",
       "cmp": 385.4,
-      "ref_price": 933.3,
-      "change_pct": -58.71,
+      "ref_price": 936.6,
+      "change_pct": -58.85,
       "volume": 493262,
       "delivery_pct": 58.47,
       "days_tracked": 22,
@@ -1041,8 +1041,8 @@
     {
       "symbol": "CHOICEIN",
       "cmp": 366.15,
-      "ref_price": 747.9,
-      "change_pct": -51.04,
+      "ref_price": 748.3,
+      "change_pct": -51.07,
       "volume": 551705,
       "delivery_pct": 27.51,
       "days_tracked": 22,
@@ -1051,8 +1051,8 @@
     {
       "symbol": "TECHM",
       "cmp": 890.7,
-      "ref_price": 1777.5,
-      "change_pct": -49.89,
+      "ref_price": 1801.2,
+      "change_pct": -50.55,
       "volume": 4369800,
       "delivery_pct": 41.6,
       "days_tracked": 22,
@@ -1099,6 +1099,16 @@
       "period": "22-Session Month"
     },
     {
+      "symbol": "MOMSBELIEF",
+      "cmp": 190.85,
+      "ref_price": 283.2,
+      "change_pct": -32.61,
+      "volume": 2083898,
+      "delivery_pct": 28.0,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
       "symbol": "UNIDT",
       "cmp": 164.33,
       "ref_price": 239.65,
@@ -1107,16 +1117,6 @@
       "delivery_pct": 63.66,
       "days_tracked": 4,
       "period": "4-Session Month"
-    },
-    {
-      "symbol": "MOMSBELIEF",
-      "cmp": 190.85,
-      "ref_price": 276.13,
-      "change_pct": -30.88,
-      "volume": 2083898,
-      "delivery_pct": 28.0,
-      "days_tracked": 22,
-      "period": "22-Session Month"
     },
     {
       "symbol": "IVP",
@@ -1135,18 +1135,8 @@
       "change_pct": -30.15,
       "volume": 113571,
       "delivery_pct": 34.07,
-      "days_tracked": 7,
-      "period": "7-Session Month"
-    },
-    {
-      "symbol": "AGIIL",
-      "cmp": 220.65,
-      "ref_price": 313.0,
-      "change_pct": -29.5,
-      "volume": 139668,
-      "delivery_pct": 100.0,
-      "days_tracked": 22,
-      "period": "22-Session Month"
+      "days_tracked": 8,
+      "period": "8-Session Month"
     },
     {
       "symbol": "INDOKEM",
@@ -1169,14 +1159,24 @@
       "period": "10-Session Month"
     },
     {
+      "symbol": "AGIIL",
+      "cmp": 220.65,
+      "ref_price": 307.16,
+      "change_pct": -28.16,
+      "volume": 139668,
+      "delivery_pct": 100.0,
+      "days_tracked": 22,
+      "period": "22-Session Month"
+    },
+    {
       "symbol": "CRYSTALCP",
       "cmp": 199.79,
       "ref_price": 277.85,
       "change_pct": -28.09,
       "volume": 186177,
       "delivery_pct": 49.39,
-      "days_tracked": 20,
-      "period": "20-Session Month"
+      "days_tracked": 21,
+      "period": "21-Session Month"
     },
     {
       "symbol": "MOSILVER",
@@ -1191,8 +1191,8 @@
     {
       "symbol": "PATANJALI",
       "cmp": 297.35,
-      "ref_price": 407.0,
-      "change_pct": -26.94,
+      "ref_price": 407.05,
+      "change_pct": -26.95,
       "volume": 5501271,
       "delivery_pct": 29.81,
       "days_tracked": 22,
@@ -1201,8 +1201,8 @@
     {
       "symbol": "RATNAVEER",
       "cmp": 296.45,
-      "ref_price": 403.3,
-      "change_pct": -26.49,
+      "ref_price": 404.55,
+      "change_pct": -26.72,
       "volume": 224954,
       "delivery_pct": 100.0,
       "days_tracked": 22,
@@ -1215,26 +1215,16 @@
       "change_pct": -26.07,
       "volume": 60744,
       "delivery_pct": 63.14,
-      "days_tracked": 20,
-      "period": "20-Session Month"
+      "days_tracked": 21,
+      "period": "21-Session Month"
     },
     {
       "symbol": "RATEGAIN",
       "cmp": 503.15,
-      "ref_price": 677.0,
-      "change_pct": -25.68,
+      "ref_price": 680.55,
+      "change_pct": -26.07,
       "volume": 582870,
       "delivery_pct": 51.21,
-      "days_tracked": 22,
-      "period": "22-Session Month"
-    },
-    {
-      "symbol": "MARSONS",
-      "cmp": 118.35,
-      "ref_price": 158.69,
-      "change_pct": -25.42,
-      "volume": 8464877,
-      "delivery_pct": 37.65,
       "days_tracked": 22,
       "period": "22-Session Month"
     },
@@ -1257,6 +1247,16 @@
       "delivery_pct": 78.24,
       "days_tracked": 9,
       "period": "9-Session Month"
+    },
+    {
+      "symbol": "STYL",
+      "cmp": 249.85,
+      "ref_price": 329.95,
+      "change_pct": -24.28,
+      "volume": 64516,
+      "delivery_pct": 59.02,
+      "days_tracked": 22,
+      "period": "22-Session Month"
     },
     {
       "symbol": "SHREEPUSHK",
@@ -1295,18 +1295,8 @@
       "change_pct": -23.65,
       "volume": 55073,
       "delivery_pct": 60.61,
-      "days_tracked": 12,
-      "period": "12-Session Month"
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "cmp": 1072.2,
-      "ref_price": 1391.0,
-      "change_pct": -22.92,
-      "volume": 4832537,
-      "delivery_pct": 21.55,
-      "days_tracked": 22,
-      "period": "22-Session Month"
+      "days_tracked": 13,
+      "period": "13-Session Month"
     },
     {
       "symbol": "3BBLACKBIO",
@@ -1329,12 +1319,22 @@
       "period": "6-Session Month"
     },
     {
-      "symbol": "IIFL",
-      "cmp": 474.95,
-      "ref_price": 615.0,
-      "change_pct": -22.77,
-      "volume": 4786755,
-      "delivery_pct": 24.67,
+      "symbol": "VALIANTORG",
+      "cmp": 323.15,
+      "ref_price": 418.2,
+      "change_pct": -22.73,
+      "volume": 659056,
+      "delivery_pct": 10.51,
+      "days_tracked": 13,
+      "period": "13-Session Month"
+    },
+    {
+      "symbol": "INDIACEM",
+      "cmp": 251.25,
+      "ref_price": 323.95,
+      "change_pct": -22.44,
+      "volume": 346758,
+      "delivery_pct": 42.63,
       "days_tracked": 22,
       "period": "22-Session Month"
     }
@@ -1476,15 +1476,6 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "ONIXSOLAR",
-      "cmp": 325.75,
-      "ref_price": 300.35,
-      "change_pct": 8.46,
-      "volume": 177400,
-      "delivery_pct": 59.0,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "BOROSCI",
       "cmp": 118.23,
       "ref_price": 109.08,
@@ -1494,21 +1485,21 @@
       "period": "1-Week (5 Sessions)"
     },
     {
+      "symbol": "ABDL",
+      "cmp": 848.1,
+      "ref_price": 784.35,
+      "change_pct": 8.13,
+      "volume": 242645,
+      "delivery_pct": 53.5,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
       "symbol": "VETO",
       "cmp": 138.14,
       "ref_price": 128.35,
       "change_pct": 7.63,
       "volume": 79860,
       "delivery_pct": 62.05,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "TEXINFRA",
-      "cmp": 130.35,
-      "ref_price": 121.14,
-      "change_pct": 7.6,
-      "volume": 582429,
-      "delivery_pct": 66.43,
       "period": "1-Week (5 Sessions)"
     },
     {
@@ -1566,33 +1557,6 @@
       "period": "1-Week (5 Sessions)"
     },
     {
-      "symbol": "ABDL",
-      "cmp": 848.1,
-      "ref_price": 797.2,
-      "change_pct": 6.38,
-      "volume": 242645,
-      "delivery_pct": 53.5,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "MAHSEAMLES",
-      "cmp": 534.15,
-      "ref_price": 502.2,
-      "change_pct": 6.36,
-      "volume": 244883,
-      "delivery_pct": 57.01,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
-      "symbol": "JAGSNPHARM",
-      "cmp": 216.76,
-      "ref_price": 203.89,
-      "change_pct": 6.31,
-      "volume": 61834,
-      "delivery_pct": 64.95,
-      "period": "1-Week (5 Sessions)"
-    },
-    {
       "symbol": "SANOFI",
       "cmp": 3398.5,
       "ref_price": 3204.1,
@@ -1608,6 +1572,42 @@
       "change_pct": 5.95,
       "volume": 67384,
       "delivery_pct": 53.13,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "SONA",
+      "cmp": 148.32,
+      "ref_price": 140.11,
+      "change_pct": 5.86,
+      "volume": 262272,
+      "delivery_pct": 53.61,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "TIL",
+      "cmp": 202.69,
+      "ref_price": 191.52,
+      "change_pct": 5.83,
+      "volume": 57141,
+      "delivery_pct": 61.77,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "NESCO",
+      "cmp": 1086.7,
+      "ref_price": 1029.45,
+      "change_pct": 5.56,
+      "volume": 54358,
+      "delivery_pct": 59.13,
+      "period": "1-Week (5 Sessions)"
+    },
+    {
+      "symbol": "VOEPL",
+      "cmp": 480.15,
+      "ref_price": 454.95,
+      "change_pct": 5.54,
+      "volume": 64803,
+      "delivery_pct": 61.25,
       "period": "1-Week (5 Sessions)"
     }
   ]
