@@ -1,8 +1,64 @@
 {
-  "generated_at": "2026-12-27 22:33:15 IST",
+  "generated_at": "2026-12-28 04:04:14 IST",
   "worthy_count": 22,
   "skipped_count": 8,
   "content_feed": [
+    {
+      "hash": "25fe67fef127",
+      "symbol": "BFUTILITIE",
+      "company_name": "BF Utilities Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "25-Dec-2026 13:55:31",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
+      "headline": "BF Utilities Reports Q1 FY27 Consolidated Revenue at Rs 23,967.91 Lakhs and PAT at Rs 11,714.56 Lakhs",
+      "content_worthy": true,
+      "worthiness_reason": "Financial results with explicit numeric Revenue and PAT.",
+      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities Reports Q1 FY27 Consolidated Revenue at Rs 23,967.91 Lakhs and PAT at Rs 11,714.56 Lakhs</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> Rs 23,967.91 Lakhs\n- <b>Net Profit (PAT):</b> Rs 11,714.56 Lakhs\n- <b>Total Revenue:</b> Rs 25,126.90 Lakhs\n- <b>Profit Before Tax (PBT):</b> Rs 15,874.91 Lakhs\n\n📌 <b>What happened:</b>\n↳ BF Utilities Limited announced its unaudited consolidated financial results for the quarter ended June 30, 2026, reporting a net profit of Rs 11,714.56 Lakhs.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-28 04:04:14 IST"
+    },
+    {
+      "hash": "4f5c07094e29",
+      "symbol": "BFUTILITIE",
+      "company_name": "BF Utilities Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "25-Dec-2026 13:57:27",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
+      "headline": "BF Utilities reports consolidated financial results for quarter ended June 30, 2026",
+      "content_worthy": true,
+      "worthiness_reason": "Financial results disclosure with explicit revenue and PAT figures.",
+      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities reports June 2026 quarter consolidated results</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> Rs. 23,967.91 Lakhs (vs Rs. 21,157.13 Lakhs YoY)\n- <b>Total Revenue:</b> Rs. 25,126.90 Lakhs (vs Rs. 21,780.33 Lakhs YoY)\n- <b>Profit After Tax (PAT):</b> Rs. 11,714.56 Lakhs (vs Rs. 9,658.96 Lakhs YoY)\n- <b>Profit Before Tax:</b> Rs. 15,874.91 Lakhs\n\n📌 <b>What happened:</b>\n↳ The board considered and approved the unaudited consolidated financial results for the quarter ended June 30, 2026, alongside results for the quarter and half year ended September 30, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-28 04:03:53 IST"
+    },
+    {
+      "hash": "320ecc5e97e7",
+      "symbol": "MINDACORP",
+      "company_name": "Minda Corporation Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "JOINT_VENTURE",
+      "broadcast_date": "25-Dec-2026 15:00:51",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf",
+      "headline": "Minda Corporation enters into agreement with Beijing Jingwei Hirain Technologies",
+      "content_worthy": true,
+      "worthiness_reason": "Strategic international business agreement for commercial cooperation in automotive electronics.",
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Minda Corporation Limited (NSE: MINDACORP)</b>\n\n<b>Minda Corp partners with Beijing Jingwei Hirain Technologies for automotive electronics</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner Entity:</b> Beijing Jingwei Hirain Technologies Co. Inc. (Hirain), China\n- <b>Scope of Cooperation:</b> Advanced automotive electronics including vehicle connectivity, body/comfort electronics, ADAS, and EV tech for passenger and commercial vehicles in India\n- <b>Geography:</b> International\n- <b>Consideration:</b> NA\n\n📌 <b>What happened:</b>\n↳ The company entered into an agreement to jointly pursue commercial cooperation in India for advanced automotive electronics and EV technologies, aiming to accelerate product localization and address OEM requirements.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-28 04:03:53 IST"
+    },
+    {
+      "hash": "d23e27cc7b1b",
+      "symbol": "IOLCP",
+      "company_name": "IOL Chemicals and Pharmaceuticals Limited",
+      "category": "CAPACITY_EXPANSION",
+      "event_type": "USFDA_OBSERVATION",
+      "broadcast_date": "25-Dec-2026 16:37:36",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf",
+      "headline": "IOL Chemicals receives USFDA inspection report for Punjab facility",
+      "content_worthy": true,
+      "worthiness_reason": "USFDA inspection update with Form 483 issuance at the manufacturing facility.",
+      "telegram_post": "⚠️ <b>#USFDA_OBSERVATION</b> | <b>IOL Chemicals and Pharmaceuticals Limited (NSE: IOLCP)</b>\n\n<b>USFDA inspection concluded at Barnala facility with Form 483</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Barnala, Punjab\n- <b>Inspection Dates:</b> December 21, 2026 to December 25, 2026\n- <b>Outcome:</b> Form 483 issued with 1 inspectional observation\n- <b>Observation Nature:</b> Procedural, not related to data integrity\n\n📌 <b>What happened:</b>\n↳ The United States Food and Drug Administration conducted an inspection at the company's manufacturing facility in Barnala, Punjab, issuing a Form 483 containing a single observation.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-28 04:03:31 IST"
+    },
     {
       "hash": "9588256d33eb",
       "symbol": "ETERNAL",
@@ -254,65 +310,23 @@
       "worthiness_reason": "Consummation of a joint venture transaction and execution of multiple definitive agreements.",
       "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Gabriel India Limited (NSE: GABRIEL)</b>\n\n<b>Gabriel India Consummates Joint Venture Transaction with Faurecia Automotive Seating</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Transaction Status:</b> Consummated on December 24, 2026\n- <b>Joint Venture Entity:</b> Faurecia Anand Seating India Private Limited\n- <b>Executed Agreements:</b> Joinder Agreement, TIPLA, Management & Corporate Service Agreements, and Business Transfer Agreement\n- <b>Partner:</b> Faurecia Automotive Seating India Private Limited\n\n📌 <b>What happened:</b>\n↳ Gabriel India Limited announced the completion of conditions precedents for its joint venture with Faurecia Automotive Seating India Private Limited, marking the official closing of the transaction on December 24, 2026, alongside the execution of several key operational and technical agreements.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GABRIEL_24122026220442_SE_Intimation_JVA_execution_signed.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-27 07:15:24 IST"
-    },
-    {
-      "hash": "25fe67fef127",
-      "symbol": "BFUTILITIE",
-      "company_name": "BF Utilities Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 13:55:31",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
-      "headline": "BF Utilities Reports Q1 FY27 Consolidated Results",
-      "content_worthy": true,
-      "worthiness_reason": "Company reported quarterly financial results with revenue and PAT figures.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities reports financial results for the quarter ended June 30, 2026.</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details (Q1 FY27):</b>\n- <b>Revenue from Operations:</b> Rs 239.68 Cr\n- <b>Total Revenue:</b> Rs 251.27 Cr\n- <b>Profit After Tax (PAT):</b> Rs 117.15 Cr\n\n📌 <b>What happened:</b>\n↳ The company declared its unaudited consolidated financial results for the quarter ended June 30, 2026, showing a profit after tax of Rs 117.15 crore on revenue from operations of Rs 239.68 crore.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-27 03:43:45 IST"
-    },
-    {
-      "hash": "4f5c07094e29",
-      "symbol": "BFUTILITIE",
-      "company_name": "BF Utilities Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 13:57:27",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
-      "headline": "BF Utilities Reports Consolidated Financial Results For June 2026 Quarter",
-      "content_worthy": true,
-      "worthiness_reason": "Financial results with explicit quarterly revenue and PAT numbers disclosed.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities Reports Consolidated Financial Results For June 2026 Quarter</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> Rs. 23,967.91 Lakhs (Q1 FY27)\n- <b>Profit After Tax (PAT):</b> Rs. 11,714.56 Lakhs (Q1 FY27)\n- <b>Total Revenue:</b> Rs. 25,126.90 Lakhs (Q1 FY27)\n- <b>Profit Before Tax:</b> Rs. 15,874.91 Lakhs (Q1 FY27)\n\n📌 <b>What happened:</b>\n↳ BF Utilities Limited has announced its unaudited consolidated financial results for the quarter ended June 30, 2026, reporting an operational revenue of Rs. 23,967.91 Lakhs and a net profit of Rs. 11,714.56 Lakhs.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-27 03:43:23 IST"
-    },
-    {
-      "hash": "320ecc5e97e7",
-      "symbol": "MINDACORP",
-      "company_name": "Minda Corporation Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "STRATEGIC_PARTNERSHIP",
-      "broadcast_date": "25-Dec-2026 15:00:51",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf",
-      "headline": "Minda Corporation Enters Into Strategic Agreement With China's Hirain",
-      "content_worthy": true,
-      "worthiness_reason": "Strategic international business agreement for commercial cooperation in automotive electronics and EV technologies.",
-      "telegram_post": "🤝 <b>#STRATEGIC_PARTNERSHIP</b> | <b>Minda Corporation Limited (NSE: MINDACORP)</b>\n\n<b>Minda Corporation Enters Into Strategic Agreement With China's Hirain</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner Entity:</b> Beijing Jingwei Hirain Technologies Co. Inc. (Hirain), China\n- <b>Area of Cooperation:</b> Advanced automotive electronics, vehicle connectivity, body/comfort electronics, ADAS, and EV technologies\n- <b>Geography:</b> Indian market for passenger and commercial vehicles\n- <b>Scope:</b> Joint commercial cooperation and product localization\n\n📌 <b>What happened:</b>\n↳ Minda Corporation has entered into an agreement with Beijing Jingwei Hirain Technologies Co. Inc. to jointly pursue commercial cooperation in India for passenger and commercial vehicle electronics and EV technologies.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-27 03:43:23 IST"
-    },
-    {
-      "hash": "d23e27cc7b1b",
-      "symbol": "IOLCP",
-      "company_name": "IOL Chemicals and Pharmaceuticals Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "USFDA_OBSERVATION",
-      "broadcast_date": "25-Dec-2026 16:37:36",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf",
-      "headline": "USFDA Inspection Completed at Barnala Facility",
-      "content_worthy": true,
-      "worthiness_reason": "USFDA inspection outcome with Form 483 issuance for a manufacturing facility.",
-      "telegram_post": "⚠️ <b>#USFDA_OBSERVATION</b> | <b>IOL Chemicals and Pharmaceuticals Limited (NSE: IOLCP)</b>\n\n<b>USFDA Inspection Completed at Barnala Facility with 1 Observation</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Barnala, Punjab\n- <b>Inspection Dates:</b> 21st December 2026 to 25th December 2026\n- <b>Outcome:</b> Form 483 issued with 1 inspectional observation\n- <b>Observation Nature:</b> Procedural, not related to data integrity\n\n📌 <b>What happened:</b>\n↳ The United States Food and Drug Administration conducted an inspection at the company's manufacturing facility in Barnala, Punjab, concluding with a single procedural observation.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-27 03:43:01 IST"
     }
   ],
   "skipped_archive": [
+    {
+      "hash": "9ead4f1ce95e",
+      "symbol": "MEHTAHITEC",
+      "company_name": "Mehta Hitech Industries Limited",
+      "category": "RESULT",
+      "event_type": "RESULT",
+      "broadcast_date": "25-Dec-2026 17:37:00",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf",
+      "headline": "Outcome of Board Meeting",
+      "content_worthy": false,
+      "worthiness_reason": "Financial results filing lacks explicit numeric values for Revenue and PAT in the summary text.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-28 04:03:31 IST"
+    },
     {
       "hash": "3f677b308b46",
       "symbol": "ENDURANCE",
@@ -410,20 +424,6 @@
       "worthiness_reason": "Submission of certified copies of board resolutions for a previously announced buyback, which is a procedural compliance filing.",
       "telegram_post": "",
       "analyzed_at": "2026-12-27 07:15:47 IST"
-    },
-    {
-      "hash": "9ead4f1ce95e",
-      "symbol": "MEHTAHITEC",
-      "company_name": "Mehta Hitech Industries Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 17:37:00",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf",
-      "headline": "Outcome of Board Meeting",
-      "content_worthy": false,
-      "worthiness_reason": "Financial results filing lacks the mandatory numeric Revenue and PAT details in the text payload.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-27 03:43:01 IST"
     }
   ]
 }
