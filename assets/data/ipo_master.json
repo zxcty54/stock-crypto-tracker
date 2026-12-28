@@ -234,13 +234,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "11334050",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "11334050",
-        "total_bids": null,
+        "total_bids": "13868624",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "1.22x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -257,9 +257,18 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "1.51x",
+      "total_bids": "17137792",
+      "updated_at": "Updated as on 28-Dec-2026 16:30:00",
+      "qib": "0.66x",
+      "qib_bids": "2137856",
+      "qib_offered": "3238300",
+      "nii": "1.14x",
+      "nii_bids": "926184",
+      "nii_offered": "809575",
+      "retail_bids": "3465168",
+      "retail": "0.61x",
+      "retail_offered": "5667025"
     },
     "registrar": {
       "name": "Link Intime India Private Limited",
@@ -286,7 +295,7 @@
       "ipowatch"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "cut_off_price": "265",
     "created_at": "2026-12-16T04:23:01.116973+05:30",
     "posted_events": [
@@ -296,12 +305,12 @@
     "telegraph_url": "https://telegra.ph/Transline-Technologies-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-15",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-25",
-    "last_updated": "2026-12-27T22:49:24.322301+05:30",
+    "last_updated": "2026-12-28T16:36:32.960011+05:30",
     "demand_graph": {
       "total_issue_size": "11334050",
-      "total_bids": null,
+      "total_bids": "13868624",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "1.22x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -345,13 +354,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "26400000",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "26400000",
-        "total_bids": null,
+        "total_bids": "58970860",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "2.23x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -368,9 +377,21 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "2.65x",
+      "total_bids": "70086900",
+      "updated_at": "Updated as on 28-Dec-2026 16:30:00",
+      "qib": "15.54x",
+      "qib_bids": "4086420",
+      "qib_offered": "263000",
+      "nii": "1.03x",
+      "nii_bids": "2610920",
+      "nii_offered": "2542333",
+      "retail_bids": "8506160",
+      "retail": "0.46x",
+      "retail_offered": "18410000",
+      "employee": "1.28x",
+      "employee_bids": "127920",
+      "employee_offered": "100000"
     },
     "registrar": {
       "name": "\"C-101, 1st Floor, 247 Park, Lal Bhadur Shastri Marg, Vikhroli West, Mumbai 400 083, Maharashtra, India \"",
@@ -391,14 +412,14 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "face_value": "Rs. 10 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "26400000",
-      "total_bids": null,
+      "total_bids": "58970860",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "2.23x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -418,12 +439,13 @@
     "cut_off_price": 57,
     "created_at": "2026-12-23T23:19:02.385033+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Shriram-Food-Industry-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2027-01-01",
-    "last_updated": "2026-12-27T22:49:24.322301+05:30"
+    "last_updated": "2026-12-28T16:36:32.960011+05:30"
   },
   {
     "id": "oswal-cables",
@@ -449,13 +471,13 @@
     "kostak": "",
     "sub2sauda": "",
     "subscription": {
-      "shares_offered": "0",
+      "shares_offered": "29685953",
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "29685953",
-        "total_bids": null,
+        "total_bids": "7074534",
         "cut_off_bids": null,
-        "no_of_times": null,
+        "no_of_times": "0.24x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -472,9 +494,18 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.00x",
-      "total_bids": "0",
-      "updated_at": "Updated as on null"
+      "total": "0.41x",
+      "total_bids": "12176478",
+      "updated_at": "Updated as on 28-Dec-2026 16:30:00",
+      "qib": "0.17x",
+      "qib_bids": "1420434",
+      "qib_offered": "8317953",
+      "nii": "0.50x",
+      "nii_bids": "1075830",
+      "nii_offered": "2136800",
+      "retail_bids": "8172360",
+      "retail": "0.55x",
+      "retail_offered": "14957600"
     },
     "registrar": {
       "name": "\"C-101, 247 Park, 1st Floor, L B S Marg, Vikhroli (West) Mumbai 400083 Maharashtra, India \"",
@@ -495,14 +526,14 @@
       "nse_official"
     ],
     "is_already_listed": false,
-    "status": "UPCOMING",
+    "status": "OPEN",
     "face_value": "Rs. 5 per Equity Share",
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "29685953",
-      "total_bids": null,
+      "total_bids": "7074534",
       "cut_off_bids": null,
-      "no_of_times": null,
+      "no_of_times": "0.24x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -522,12 +553,13 @@
     "cut_off_price": 106,
     "created_at": "2026-12-23T23:19:02.385033+05:30",
     "posted_events": [
-      "NEW_IPO_ANNOUNCED"
+      "NEW_IPO_ANNOUNCED",
+      "IPO_OPENS_TODAY"
     ],
     "telegraph_url": "https://telegra.ph/Oswal-Cables-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2027-01-01",
-    "last_updated": "2026-12-27T22:49:24.322301+05:30"
+    "last_updated": "2026-12-28T16:36:32.960011+05:30"
   },
   {
     "id": "supreet-chemicals",
