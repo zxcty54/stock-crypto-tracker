@@ -1,20 +1,20 @@
 {
-  "last_updated": "28-Dec-2026 15:51 IST",
+  "last_updated": "29-Dec-2026 03:33 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_571960",
+      "id": "rss_802667",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Fuel for the Sky, Without Emptying the Sugar Bowl",
-      "summary": "Some journeys are measured in kilometres, while others are measured by the progress a nation has made before the wheels ever leave the ground. When an Air India aircraft departed from New Delhi for London on 18 December 2026, it belonged to the latter category. On board was sustainable aviation fuel (SAF) produced indigenously by [&#8230;] Uppal Shah",
-      "published_at": "Sun, 27 Dec 2026 08:47:31",
+      "title": "Maize-based ethanol producers face Rs 9.36 per litre shortfall as costs exceed OMC price: GEMA",
+      "summary": "Grain-based ethanol producers in India are facing financial pressure as rising maize prices have pushed the estimated cost of production above the procurement price offered by Oil Marketing Companies (OMCs), according to estimates by the Grain Ethanol Manufacturers Association (GEMA), moneycontrol reported. GEMA estimates the cost of producing maize-based ethanol at Rs 78.22 per litre, [&#8230;] ChiniMandi",
+      "published_at": "Mon, 28 Dec 2026 10:49:46",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/fuel-for-the-sky-without-emptying-the-sugar-bowl/",
+      "source_url": "https://www.chinimandi.com/maize-based-ethanol-producers-face-rs-9-36-per-litre-shortfall-as-costs-exceed-omc-price-gema/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_392757",
+      "id": "rss_401679",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_603255",
+      "id": "rss_356620",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_168612",
+      "id": "rss_224102",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_297573",
+      "id": "rss_307324",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_806703",
+      "id": "rss_778015",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_943962",
+      "id": "rss_278779",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_540129",
+      "id": "rss_317014",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_540129",
+      "id": "rss_317014",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_168612",
+      "id": "rss_224102",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_629612",
+      "id": "rss_938131",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_055431",
+      "id": "rss_195161",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Taison Adds 200,000 Tonnes of Annual Tissue Capacity in China",
-      "summary": "Taison (Guizhou) Bamboo Resources Development has completed the commissioning of all eight tissue machines at its 200,000-tonne-per-year expansion project in Chishui, Guizhou, China, marking the completion of a phased commissioning programme that began in 2025. Dec 24, 2026 Taison (Guizhou) Bamboo Resources Development, part of China&#8217;s Taison Group, has completed...",
-      "published_at": "Mon, 28 Dec 2026 07:26:03",
+      "title": "Global Paper Chemicals Market Projected to Reach USD 51.51 Billion by 2031",
+      "summary": "The global paper chemicals market is projected to grow from USD 48.36 billion in 2026 to USD 51.51 billion by 2031, at a CAGR of 1.3%, driven by rising demand for recyclable paper-based packaging and high-performance paper products. Dec 24, 2026 The global paper chemicals market is expected to witness...",
+      "published_at": "Mon, 28 Dec 2026 07:34:52",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/taison-adds/",
+      "source_url": "https://papermart.in/global-paper-chemicals-market-projected/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_342202",
+      "id": "rss_050445",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_429368",
+      "id": "rss_648592",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_288338",
+      "id": "rss_696900",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_147531",
+      "id": "rss_612349",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_147531",
+      "id": "rss_612349",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_147531",
+      "id": "rss_612349",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_147531",
+      "id": "rss_612349",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_311554",
+      "id": "rss_154988",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_129764",
+      "id": "rss_961395",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Delhi Metro Magenta Line: Delhi CM flags off trial runs on the Krishna Park Extension–Deepali Chowk section",
-      "summary": "Delhi Chief Minister Smt. Rekha Gupta flagged off trial runs on the Krishna Park Extension–Deepali Chowk section of&#8230; The post Delhi Metro Magenta Line: Delhi CM flags off trial runs on the Krishna Park Extension–Deepali Chowk section appeared first on Rail Analysis India .",
-      "published_at": "Mon, 28 Dec 2026 06:42:33",
+      "title": "SYSTRA-led consortium secures NHSRCL Mandate for High-Speed Rail infrastructure design",
+      "summary": "A consortium led by SYSTRA, in partnership with DOHWA Engineering Co., Ltd. and SMC Infrastructure Pvt. Ltd. (SMCIPL),&#8230; The post SYSTRA-led consortium secures NHSRCL Mandate for High-Speed Rail infrastructure design appeared first on Rail Analysis India .",
+      "published_at": "Mon, 28 Dec 2026 09:49:04",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/delhi-metro-magenta-line-delhi-cm-flags-off-trial-runs-on-the-krishna-park-extension-deepali-chowk-section/",
+      "source_url": "https://railanalysis.in/high-speed-rail/systra-led-consortium-secures-nhsrcl-mandate-for-high-speed-rail-infrastructure-design/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_316738",
+      "id": "rss_892227",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "DRDO Completes Deep-Dive Trials of Indigenous High-Endurance Autonomous Underwater Vehicle",
-      "summary": "The Defence Research and Development Organisation (DRDO) has completed three-day deep-dive trials of its High Endurance Autonomous Underwater Vehicle (HEAUV) in the Arabian Sea, marking a significant milestone in India&#8217;s efforts to develop indigenous autonomous underwater capabilities. Conducted by DRDO&#8217;s Naval Science &#38; Technological Laboratory (NSTL) during December 2026, the trials involved multipl",
-      "published_at": "Fri, 25 Dec 2026 08:07:30",
+      "title": "Indigenous Drones to Equip 20 Coast Guard Patrol Vessels Under MDL Programmes",
+      "summary": "Indian defence technology company Sagar Defence Engineering has been selected to supply maritime drone systems for 14 Fast Patrol Vessels (FPVs) and a training ship being built by Mazagon Dock Shipbuilders Limited (MDL) for the Indian Coast Guard (ICG). The development expands the company&#8217;s footprint in the Coast Guard&#8217;s ongoing fleet modernisation programme, following its [&#8230;] The post Indigenous Dr",
+      "published_at": "Mon, 28 Dec 2026 16:58:55",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle/",
+      "source_url": "https://bharatshakti.in/indigenous-drones-to-equip-20-coast-guard-patrol-vessels-under-mdl-programmes/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_545971",
+      "id": "rss_491933",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_825440",
+      "id": "rss_132178",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
-      "summary": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a focus on providing supply-chain services to the global automotive industry. According to a stock exchange disclosure dated 24 December, MHSCL JVC Logistics Servi",
-      "published_at": "Mon, 28 Dec 2026 14:00:50",
+      "title": "India-US trade deal: The door is opening, can the cargo get through?",
+      "summary": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number being welcomed? The answer lies in what could have happened instead. In November, Washington proposed an additional duty of up to 25% on Indian goods, and said 1",
+      "published_at": "Mon, 28 Dec 2026 17:13:34",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
+      "source_url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_825440",
+      "id": "rss_132178",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
-      "summary": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a focus on providing supply-chain services to the global automotive industry. According to a stock exchange disclosure dated 24 December, MHSCL JVC Logistics Servi",
-      "published_at": "Mon, 28 Dec 2026 14:00:50",
+      "title": "India-US trade deal: The door is opening, can the cargo get through?",
+      "summary": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number being welcomed? The answer lies in what could have happened instead. In November, Washington proposed an additional duty of up to 25% on Indian goods, and said 1",
+      "published_at": "Mon, 28 Dec 2026 17:13:34",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
+      "source_url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_172523",
+      "id": "rss_188761",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Light rain, dense fog in Delhi; several flights delayed at IGI Airport",
-      "summary": "Light rain swept across Delhi on Monday, and fog at Indira Gandhi International Airport delayed several flights. Safdarjung recorded a temperature of 14.1 degrees Celsius, while the morning air quality index reached 326.",
-      "published_at": "Mon, 28 Dec 2026 12:28:14",
+      "title": "FAA bars US airlines from Cuban airspace, cites risks from ongoing military activity",
+      "summary": "The FAA barred US carriers from Cuban airspace until 2 pm, citing military activity. The order triggered diversions, while foreign airlines continued flying over Cuba, according to monitoring reports.",
+      "published_at": "Mon, 28 Dec 2026 17:04:57",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/light-rain-dense-fog-in-delhi-several-flights-delayed-at-igi-airport/137100414",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/faa-bars-us-airlines-from-cuban-airspace-cites-risks-from-ongoing-military-activity/137108500",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_183724",
+      "id": "rss_332880",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_592240",
+      "id": "rss_853668",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_183724",
+      "id": "rss_332880",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_183724",
+      "id": "rss_332880",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_183724",
+      "id": "rss_332880",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_183724",
+      "id": "rss_332880",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_706786",
+      "id": "rss_789645",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_443023",
+      "id": "rss_088704",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at South 24 Parganas (West Bengal) by Bharat Sanchar Nigam Ltd",
-      "summary": "Consumer Education Workshop at South 24 Parganas (West Bengal) by Bharat Sanchar Nigam Ltd nitinkumar Thu, 12/24/2026 - 16:59 Date Tue, 12/29/2026 - 12:00 District South 24 Parganas Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name Nirmal Kumar Paul Contact person Email abhishek_h@bsnl.co.in Event Category COP By TRAI Venue D",
-      "published_at": "Thu, 24 Dec 2026 11:29:19",
+      "title": "Consumer Education Workshop at Mathura (Uttar Pradesh) by Bharat Sanchar Nigam Ltd",
+      "summary": "Consumer Education Workshop at Mathura (Uttar Pradesh) by Bharat Sanchar Nigam Ltd nitinkumar Mon, 12/28/2026 - 15:50 Date Sat, 12/26/2026 - 12:00 District Mathura Division Consumer Affairs Date &amp; Time Sat, 12/26/2026 - 12:10 Programme Category CEW By TSP's Event Status In progress Contact Person Name Shri Manoj Kumar Contact person Email fm.mathura@gmail.com Event Category COP By TRAI Venue Details Dampier Nagar",
+      "published_at": "Mon, 28 Dec 2026 10:20:50",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-south-24-parganas-west-bengal-bharat-sanchar-nigam-ltd",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-mathura-uttar-pradesh-bharat-sanchar-nigam-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_527121",
+      "id": "rss_093529",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_227822",
+      "id": "rss_054009",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_706416",
+      "id": "rss_013416",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_706416",
+      "id": "rss_013416",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_706416",
+      "id": "rss_013416",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_654162",
+      "id": "rss_605183",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_311776",
+      "id": "rss_550229",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Centre proposes airport slot shake-up to help new airlines as Adani eyes entry",
-      "summary": "The proposal could benefit future entrants such as billionaire Gautam Adani, whose group is exploring a move into India&#039;s airline market, while weakening the advantages enjoyed by IndiGo and Air India, which together control about 90% of domestic air traffic.",
-      "published_at": "Fri, 18 Dec 2026 18:32:00",
+      "title": "Delhi Assembly passes tourism bill, monitor projects through PPP model",
+      "summary": "Under the bill, the board will meet at least once every three months, while committees dealing with areas, such as heritage, branding, night economy and tourist safety, will meet at least once every two months. The board will also publish an annual report, the statement said.",
+      "published_at": "Thu, 24 Dec 2026 13:29:58",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/aviation/domestic/centre-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-eyes-entry/136852148",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/destination/states/delhi-assembly-passes-tourism-bill-monitor-projects-through-ppp-model/137007643",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_866850",
+      "id": "rss_409189",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_540046",
+      "id": "rss_105144",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_483391",
+      "id": "rss_189924",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "From protein bars to AI classrooms: Haryana considers 10 major school reforms",
-      "summary": "Haryana is considering major reforms across more than 14,000 government schools, including AI education, experiential learning, reduced examination weightage and foreign language instruction. The proposals also focus on student nutrition, mental well-being, vocational education, accessibility and improvements in school infrastructure.",
-      "published_at": "Mon, 28 Dec 2026 15:11:00",
+      "title": "After eight years, Delhi govt hikes school excursion allocation by 75 per cent",
+      "summary": "The Delhi government has increased educational excursion funding from Rs 200 to Rs 350 per student and extended the facility to Classes 1 to 12. The initiative aims to benefit nearly 15 lakh students, requiring an estimated Rs 52.50 crore annually.",
+      "published_at": "Mon, 28 Dec 2026 20:13:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/from-protein-bars-to-ai-classrooms-haryana-considers-10-major-school-reforms/137104195",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/after-eight-years-delhi-govt-hikes-school-excursion-allocation-by-75-per-cent/137113248",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
