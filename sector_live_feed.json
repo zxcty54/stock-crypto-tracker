@@ -1,20 +1,20 @@
 {
-  "last_updated": "25-Dec-2026 23:56 IST",
+  "last_updated": "28-Dec-2026 15:51 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_601200",
+      "id": "rss_571960",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "EIA weekly data: US fuel ethanol production slips 1.2%, exports drop 22.4% in week ended December 18",
-      "summary": "US fuel ethanol production averaged 1.19 million barrels per day in the week ended December 18, 2026, down 15,000 barrels per day from 1.205 million barrels per day in the previous week, according to the latest data released by the US Energy Information Administration (EIA). Despite the weekly decline of around 1.2%, production was 95,000 [&#8230;] Jose Kottanani",
-      "published_at": "Thu, 24 Dec 2026 10:38:17",
+      "title": "Fuel for the Sky, Without Emptying the Sugar Bowl",
+      "summary": "Some journeys are measured in kilometres, while others are measured by the progress a nation has made before the wheels ever leave the ground. When an Air India aircraft departed from New Delhi for London on 18 December 2026, it belonged to the latter category. On board was sustainable aviation fuel (SAF) produced indigenously by [&#8230;] Uppal Shah",
+      "published_at": "Sun, 27 Dec 2026 08:47:31",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/eia-weekly-data-us-fuel-ethanol-production-slips-1-2-exports-drop-22-4-in-week-ended-december-18/",
+      "source_url": "https://www.chinimandi.com/fuel-for-the-sky-without-emptying-the-sugar-bowl/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_540023",
+      "id": "rss_392757",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ITME: Threads of Transformation",
-      "summary": "I’ve long been a supporter of India’s textile industry. I think India can eventually overtake China as a textile and apparel exporter writes Robert Antoshak The six-day exhibition witnessed numerous machinery and technology launches, MoU signings, business deals, international collaborations, leadership discussions and knowledge-sharing sessions. The 12th edition of the India International Textile Machinery Exhibitio",
-      "published_at": "Wed, 23 Dec 2026 13:47:04",
+      "title": "Madhu Sudhan Bhageria: India still leans heavily on cotton, and that gap is the opportunity",
+      "summary": "With evolving global trade dynamics, rising demand for man-made fibres and increasing emphasis on sustainability, India’s textile industry is poised for significant opportunities in 2027. The India–EU FTA could further strengthen export competitiveness, while rising input costs and international competition remain key concerns. In an interview with Divya Shetty, Madhu Sudhan Bhageria, Chairman and Managing [...] The ",
+      "published_at": "Sat, 26 Dec 2026 06:11:44",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/itme-threads-of-transformation/",
+      "source_url": "https://indiantextilejournal.com/madhu-sudhan-bhageria-india-still-leans-heavily-on-cotton-and-that-gap-is-the-opportunity/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_452296",
+      "id": "rss_603255",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_226993",
+      "id": "rss_168612",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "The end of the chemical conglomerate: What 2026’s dealbook really tells",
-      "summary": "Mega-mergers and sponsor carve-outs consolidated businesses where procurement clout, feedstock advantage, or customer switching costs create real moats",
-      "published_at": "Thu, 24 Dec 2026 00:00:00",
+      "title": "CIPET trains over 100 safety officers in industrial accident prevention and emergency preparedness",
+      "summary": "The programme aimed to strengthen technical capabilities, improve safety awareness and promote best practices across industrial establishments",
+      "published_at": "Mon, 28 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/the-end-of-the-chemical-conglomerate-what-2026s-dealbook-really-tells-33131",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/cipet-trains-over-100-safety-officers-in-industrial-accident-prevention-and-emergency-preparedness-33162",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_908228",
+      "id": "rss_297573",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "Press Clips 23.12.2026",
+      "title": "International Symposium on Regenerative Agriculture at Indore- 17th -18th Dec, 2026",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Wed, 23 Dec 2026 06:51:07",
+      "published_at": "Mon, 28 Dec 2026 06:41:21",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/press-clips-23-12-2026/",
+      "source_url": "https://seaofindia.com/international-symposium-on-regenerative-agriculture-at-indore-17th-18th-dec-2026/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_779831",
+      "id": "rss_806703",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_240749",
+      "id": "rss_943962",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_050160",
+      "id": "rss_540129",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_050160",
+      "id": "rss_540129",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_226993",
+      "id": "rss_168612",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "The end of the chemical conglomerate: What 2026’s dealbook really tells",
-      "summary": "Mega-mergers and sponsor carve-outs consolidated businesses where procurement clout, feedstock advantage, or customer switching costs create real moats",
-      "published_at": "Thu, 24 Dec 2026 00:00:00",
+      "title": "CIPET trains over 100 safety officers in industrial accident prevention and emergency preparedness",
+      "summary": "The programme aimed to strengthen technical capabilities, improve safety awareness and promote best practices across industrial establishments",
+      "published_at": "Mon, 28 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/the-end-of-the-chemical-conglomerate-what-2026s-dealbook-really-tells-33131",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/cipet-trains-over-100-safety-officers-in-industrial-accident-prevention-and-emergency-preparedness-33162",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_777873",
+      "id": "rss_629612",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_312175",
+      "id": "rss_055431",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Paper Mart - News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Voith Paper Outlines Strategic Roadmap Through 2031 for the Global Paper Industry",
-      "summary": "Voith Paper has outlined five strategic priorities through 2031, focusing on customer success, operational excellence, innovation, smart mills and global collaboration to help papermakers improve efficiency, reliability and sustainability Dec 21, 2026 In line with Voith’s Group-wide strategic direction, Voith Paper has defined its priorities through 2031 to support papermakers...",
-      "published_at": "Thu, 24 Dec 2026 06:42:16",
+      "title": "Taison Adds 200,000 Tonnes of Annual Tissue Capacity in China",
+      "summary": "Taison (Guizhou) Bamboo Resources Development has completed the commissioning of all eight tissue machines at its 200,000-tonne-per-year expansion project in Chishui, Guizhou, China, marking the completion of a phased commissioning programme that began in 2025. Dec 24, 2026 Taison (Guizhou) Bamboo Resources Development, part of China&#8217;s Taison Group, has completed...",
+      "published_at": "Mon, 28 Dec 2026 07:26:03",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/voith-paper-outlines-strategic-roadmap/",
+      "source_url": "https://papermart.in/taison-adds/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_120755",
+      "id": "rss_342202",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_255961",
+      "id": "rss_429368",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_149348",
+      "id": "rss_288338",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Flexible Devices Target Earlier Cancer Detection And Drug Delivery",
-      "summary": "What if electronic devices could conform to body surfaces to detect disease or deliver treatment? Research at MIT is exploring flexible systems for applications ranging from breast cancer screening to brain stimulation. The Massachusetts Institute of Technology (MIT) is developing flexible and stretchable electronic devices that conform to the human body to support disease diagnosis, [&#8230;]",
-      "published_at": "Thu, 24 Dec 2026 08:29:53",
+      "title": "Optimising EV Charger Placement Through Data",
+      "summary": "A mathematical optimisation model uses commuter travel patterns and charging access data to identify EV charging locations, helping cities expand infrastructure while improving accessibility without compromising commuter coverage. Electric vehicle (EV) charging networks could serve more commuters without requiring proportionately more charging stations by using mathematical optimisation to determine where chargers sh",
+      "published_at": "Mon, 28 Dec 2026 06:15:33",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/flexible-devices-target-earlier-cancer-detection-and-drug-delivery",
+      "source_url": "https://www.electronicsforu.com/news/optimising-ev-charger-placement-through-data",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_625397",
+      "id": "rss_147531",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_625397",
+      "id": "rss_147531",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_625397",
+      "id": "rss_147531",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_625397",
+      "id": "rss_147531",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,18 +442,18 @@
       ]
     },
     {
-      "id": "rss_766050",
+      "id": "rss_311554",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Water",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Centre releases ₹8,322 crore for Andhra Pradesh&#039;s Polavaram project in 2024-26",
-      "summary": "The Centre released 8,322.62 crore rupees for Polavaram between 2024 and 2026, following earlier grants of more than 15,146 crore.",
-      "published_at": "Thu, 24 Dec 2026 22:37:23",
+      "title": "Water budgeting should become part of development planning, just as financial budgeting: Murmu",
+      "summary": "President Droupadi Murmu called for water budgeting to align consumption with available supplies and build water prosperity.",
+      "published_at": "Mon, 28 Dec 2026 15:04:28",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/centre-releases-8322-crore-for-andhra-pradeshs-polavaram-project-in-2024-26/137022849",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/water-budgeting-should-become-part-of-development-planning-just-as-financial-budgeting-murmu/137105074",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_093409",
+      "id": "rss_129764",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "K-RIDE MD inspects Mallige Line, Hebbal BSTP and YPR–CSDR Railway Doubling progress",
-      "summary": "K-RIDE Managing Director Shri Lakshman Singh inspected the ongoing Mallige Line, Hebbal BSTP Package-2 and YPR–CSDR Railway Doubling&#8230; The post K-RIDE MD inspects Mallige Line, Hebbal BSTP and YPR–CSDR Railway Doubling progress appeared first on Rail Analysis India .",
-      "published_at": "Thu, 24 Dec 2026 06:39:54",
+      "title": "Delhi Metro Magenta Line: Delhi CM flags off trial runs on the Krishna Park Extension–Deepali Chowk section",
+      "summary": "Delhi Chief Minister Smt. Rekha Gupta flagged off trial runs on the Krishna Park Extension–Deepali Chowk section of&#8230; The post Delhi Metro Magenta Line: Delhi CM flags off trial runs on the Krishna Park Extension–Deepali Chowk section appeared first on Rail Analysis India .",
+      "published_at": "Mon, 28 Dec 2026 06:42:33",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/k-ride-md-inspects-mallige-line-hebbal-bstp-and-ypr-csdr-railway-doubling-progress/",
+      "source_url": "https://railanalysis.in/metro/delhi-metro-magenta-line-delhi-cm-flags-off-trial-runs-on-the-krishna-park-extension-deepali-chowk-section/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_988485",
+      "id": "rss_316738",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_171950",
+      "id": "rss_545971",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_533283",
+      "id": "rss_825440",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "DHL Express doubles SAF deal to 500,000 tonnes from India",
-      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Pradesh, India. Under the expanded agreement, DHL Express will purchase 50,000 metric tonnes of unblended SAF annually. The total contracted volume has increased from",
-      "published_at": "Wed, 23 Dec 2026 16:12:19",
+      "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
+      "summary": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a focus on providing supply-chain services to the global automotive industry. According to a stock exchange disclosure dated 24 December, MHSCL JVC Logistics Servi",
+      "published_at": "Mon, 28 Dec 2026 14:00:50",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/aviation/dhl-express-doubles-saf-deal-to-500000-tonnes-from-india-12939904",
+      "source_url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_533283",
+      "id": "rss_825440",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "DHL Express doubles SAF deal to 500,000 tonnes from India",
-      "summary": "DHL Express has doubled its sustainable aviation fuel (SAF) offtake agreement with Dubai-based SAF producer SAF One to 500,000 metric tonnes over ten years. The entire volume will be sourced from SAF One's planned production facility in Kakinada, Andhra Pradesh, India. Under the expanded agreement, DHL Express will purchase 50,000 metric tonnes of unblended SAF annually. The total contracted volume has increased from",
-      "published_at": "Wed, 23 Dec 2026 16:12:19",
+      "title": "Hellmann-Motherson JV incorporates new logistics subsidiary in Dubai",
+      "summary": "Samvardhana Motherson International has incorporated a new logistics subsidiary, MHSCL JVC Logistics Services FZE, in Jebel Ali Free Zone, Dubai, United Arab Emirates, on 24 December 2026. The new entity will operate in the logistics solutions sector, with a focus on providing supply-chain services to the global automotive industry. According to a stock exchange disclosure dated 24 December, MHSCL JVC Logistics Servi",
+      "published_at": "Mon, 28 Dec 2026 14:00:50",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/aviation/dhl-express-doubles-saf-deal-to-500000-tonnes-from-india-12939904",
+      "source_url": "https://www.itln.in/latest-news/hellmann-motherson-jv-incorporates-new-logistics-subsidiary-in-dubai-12956510",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_232060",
+      "id": "rss_172523",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Turbulence for SpiceJet as AAI asks it to vacate airport offices",
-      "summary": "The airline&#039;s scheduled flights are suspended until December 31, and employees have called another protest for January 2.",
-      "published_at": "Fri, 25 Dec 2026 14:54:21",
+      "title": "Light rain, dense fog in Delhi; several flights delayed at IGI Airport",
+      "summary": "Light rain swept across Delhi on Monday, and fog at Indira Gandhi International Airport delayed several flights. Safdarjung recorded a temperature of 14.1 degrees Celsius, while the morning air quality index reached 326.",
+      "published_at": "Mon, 28 Dec 2026 12:28:14",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/turbulence-for-spicejet-as-aai-asks-it-to-vacate-airport-offices/137036913",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/light-rain-dense-fog-in-delhi-several-flights-delayed-at-igi-airport/137100414",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_474058",
+      "id": "rss_183724",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,18 +610,18 @@
       ]
     },
     {
-      "id": "rss_505554",
+      "id": "rss_592240",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "MFIN Micrometer",
       "source_type": "ASSOCIATION",
-      "title": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows - CNBC TV18",
-      "summary": "Microfinance loan portfolio expands for first time in seven quarters, MFIN data shows &nbsp;&nbsp; CNBC TV18",
-      "published_at": "Mon, 15 Jun 2026 07:00:00",
+      "title": "BFSI Insight Summit: PAN, CKYC norms for lenders in 10-15 days, says MFIN - Business Standard",
+      "summary": "BFSI Insight Summit: PAN, CKYC norms for lenders in 10-15 days, says MFIN &nbsp;&nbsp; Business Standard",
+      "published_at": "Mon, 26 Oct 2026 07:00:00",
       "kya_dekhna_hai": "PAR 30 and PAR 90 delinquency buckets, rural collection efficiency %.",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnpRb21SX0FLZFlXOWJjcmNGQUcteEptNER4OGd2bDFMVmRTT1NHUFpoVlo5V1A3bjItbzVMWUpjekxvcXRUR3FCZmVYUGZKUFBSMDhfMVAycGpGUlRLV2pGQlpPTWpMTGVObDFhWEIxTk9aUWhJRmt5eTVueHJ2eTA4dkVSVE1ZWURTSTk5N3ZydjZZaEE3Uk84djlzaVhsWTZ6NFFRQ0dNYVB1b0Z4R2I1V1BPUDRuaW5jNVp6UFNZcDVpLXNlNE5wTzjSAdIBQVVfeXFMTUx6T0FaZjZ6X1RfdXphWUJLX2NPdmM1RnM5YWwwN0w5TmgyZmRhRGp6ZnJYLW95VFhsR0RJYk9kSmtfQlBsMm4tcklhemk1V3lZWW54WTBrMDlBRldleURCYkRZRmtFZ1F3bl9zZl93NXRWMlRRaGpjNnNTdVBxTVFvQlVlR1RRVGVPSldpbDRYdkc2QWRMMjhvZDVwN0JxQ0dnQTZQbk1LVGs1cmlNcFB1a2lKVjE3OWYtMGVVWktBSkJnU3ZFMGtyajRWUUxLU2Zn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaTVDQ3pac2pGWlBOWndQMWp5ZVJmUXlWc1ZEczc0MUR1ejhJVEhOem0yQjJ2WGpfdWR6Q0RTeXRvRk5MUXZZaTd3RVVzMkM5QVhicWgwVDJhU0xPQWllU2JWVzNPXzZmcGdMT0lSR2NwWUtXX0VGNXpOVDZpaUJPY1RKRGQ1bDI3RVJnUk0wSzFLQXh5MFFJU3U1RS1peXBEY3ZZNGd5V096LVBYZ0hTd1B2dElzbG01eU53V1VLdEd4MUNUbXFRekdud2dleENEODF5OWRUbWNUOFc0VEHSAeMBQVVfeXFMTkpiXzM3ZnNNUGRNRXRFWlRldXk4TUFycUFXTjZtZ185VFhZeTJRcnI2SFhFTlRQZUxQMEpITXJQWVVyYnJoVXZDQ1VsQnNpaFdDQXpEa0NOTG9ScXRGRkgzcHFqZVJiODJDdmF2Uk9kVkVsUk9lNzZSQklXYTVkV3FzRU04bWZjd1dIbmJLaXhFUEZUZGk3cWhsTENpN2tuUXBLNEkxY3dVYTh2bmdtX2Z6Z1YwOS13MEtmQXRjU2tUNzRQUG1yYk5vczBCbU1JRDkzeWxwU0tseDhEUDNOUGxnUFU?oc=5",
       "key_tickers": [
         "CREDITACC",
         "FUSION",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_474058",
+      "id": "rss_183724",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_474058",
+      "id": "rss_183724",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_474058",
+      "id": "rss_183724",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_474058",
+      "id": "rss_183724",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_595552",
+      "id": "rss_706786",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_808078",
+      "id": "rss_443023",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Patna (Bihar) by Bharat Sanchar Nigam Ltd.",
-      "summary": "Consumer Education Workshop at Patna (Bihar) by Bharat Sanchar Nigam Ltd. nitinkumar Thu, 12/24/2026 - 16:25 Date Mon, 12/28/2026 - 12:00 District Patna Division Consumer Affairs Date &amp; Time Mon, 12/28/2026 - 15:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name Sunil Kumar Contact person Email oahead_brktr@bsnl.co.in Event Category COP By TRAI Venue Details Rajendra Nagar Telephone E",
-      "published_at": "Thu, 24 Dec 2026 10:55:48",
+      "title": "Consumer Education Workshop at South 24 Parganas (West Bengal) by Bharat Sanchar Nigam Ltd",
+      "summary": "Consumer Education Workshop at South 24 Parganas (West Bengal) by Bharat Sanchar Nigam Ltd nitinkumar Thu, 12/24/2026 - 16:59 Date Tue, 12/29/2026 - 12:00 District South 24 Parganas Division Consumer Affairs Date &amp; Time Tue, 12/29/2026 - 11:30 Programme Category CEW By TSP's Event Status In progress Contact Person Name Nirmal Kumar Paul Contact person Email abhishek_h@bsnl.co.in Event Category COP By TRAI Venue D",
+      "published_at": "Thu, 24 Dec 2026 11:29:19",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-patna-bihar-bharat-sanchar-nigam-ltd",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-south-24-parganas-west-bengal-bharat-sanchar-nigam-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_316426",
+      "id": "rss_527121",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Panacea Biotec bags ₹350 crore infant vaccine contract from UNICEF",
-      "summary": "The company has received a Letter of Arrangement from UNICEF to supply vaccines against orders placed over a three-year period, from January, 2028, to December, 2030.",
-      "published_at": "Fri, 25 Dec 2026 07:34:14",
+      "title": "Health Canada warns against unauthorized peptides after bacteria found in samples",
+      "summary": "Products seized contained semax, which is used to improve focus, tirzepatide, retatrutide, among other unauthorized injectable peptides and non-peptide drugs, Health Canada said",
+      "published_at": "Mon, 28 Dec 2026 07:40:07",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/panacea-biotec-bags-350-crore-infant-vaccine-contract-from-unicef/137030882",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/health-canada-warns-against-unauthorized-peptides-after-bacteria-found-in-samples/137094552",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_690908",
+      "id": "rss_227822",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_181917",
+      "id": "rss_706416",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
-      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
-      "published_at": "Fri, 25 Dec 2026 08:36:54",
+      "title": "Phones take 28 per cent Of Flipkart’s AI order value",
+      "summary": "Smartphones accounted for 28 per cent of the value of orders through Flipkart’s AI Mode in 2026, the company said on 24 December. It also recorded substantial participation from smaller cities. Zepto’s year-end report reveals a different side of the same digital shopping habit, with 44,000-plus searches for petrol despite its absence from the catalogue.",
+      "published_at": "Sat, 26 Dec 2026 09:43:13",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_181917",
+      "id": "rss_706416",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
-      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
-      "published_at": "Fri, 25 Dec 2026 08:36:54",
+      "title": "Phones take 28 per cent Of Flipkart’s AI order value",
+      "summary": "Smartphones accounted for 28 per cent of the value of orders through Flipkart’s AI Mode in 2026, the company said on 24 December. It also recorded substantial participation from smaller cities. Zepto’s year-end report reveals a different side of the same digital shopping habit, with 44,000-plus searches for petrol despite its absence from the catalogue.",
+      "published_at": "Sat, 26 Dec 2026 09:43:13",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_181917",
+      "id": "rss_706416",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Chinese Phone Cases Face Duty Triple Their Average Import Cost",
-      "summary": "India has placed a five-year anti-dumping duty of 72 US dollars on every 1,000 phone covers from China. The charge works out at about Rs 6.70 a cover, small beside an expensive case and large beside the typical Chinese import, which landed at an average of Rs 2.14 in the year to March 2025.",
-      "published_at": "Fri, 25 Dec 2026 08:36:54",
+      "title": "Phones take 28 per cent Of Flipkart’s AI order value",
+      "summary": "Smartphones accounted for 28 per cent of the value of orders through Flipkart’s AI Mode in 2026, the company said on 24 December. It also recorded substantial participation from smaller cities. Zepto’s year-end report reveals a different side of the same digital shopping habit, with 44,000-plus searches for petrol despite its absence from the catalogue.",
+      "published_at": "Sat, 26 Dec 2026 09:43:13",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/chinese-phone-cases-face-duty-triple-their-average-import-cost/137031299",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_805876",
+      "id": "rss_654162",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "Canada to Remove Duties on Indian Jewelry Imports - Rapaport",
-      "summary": "Canada to Remove Duties on Indian Jewelry Imports &nbsp;&nbsp; Rapaport",
-      "published_at": "Tue, 15 Dec 2026 08:18:56",
+      "title": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC - Rediff MoneyWiz",
+      "summary": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC &nbsp;&nbsp; Rediff MoneyWiz",
+      "published_at": "Mon, 14 Dec 2026 08:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHBWN01weENRdGNaYUZVdU1faFE3Xzk5NklNUXEwd0pwYmlCMFA2cFpsSm9Nc2NOVGV1X2szNVNldHBRSXc1LWJ3Y2MySV9zcnBmeUFpdHNWYXpldXgycDRZTU9uUmFrUXgxUDhSclVRWWxHVTFBWGc3ZkFXcUZxdEpn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnJ4Q0pZRl9HRExENktDMFZ6alpRWUVNMXdUZk9nSmF3N2dLaHR6S0c5SzVWMHZtRm4xR2lYVTAwYmcyR2pKZ3lXaEdKZkpHSk02a1N6aTY1TFhKSWQ5VW1qT0VPaDdkczBkSkRSdEJfbWdsRmdaQlFRUlFYeVl5VTRlcklTVHFDZmhXZ3BkeDRaWWVrSjk3TDR3MnNnS1FoZlFyNNIBqgFBVV95cUxNTEZ5MTBhR3ZDZVRpOWpvMjVLZmprZlVRX080RmFpU0dSMDJmZGRqX1FxZkk5ZTdqVjZMUFVfOGZxcms0NGFUUVBfQzBCVVc5dkJzR1ZCUWg0UE0tZjhveF9KTnM3Q1BjakpqZm5McHczaXJJMDJhVENaZVlBYkU0aWNIVW9tRG96aXcyQ2tsc1lJd1E4c09TYkRuVWU4Vk1UelkxNDNyYTN3Zw?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_045636",
+      "id": "rss_311776",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_624327",
+      "id": "rss_866850",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "New-age parents are driving India&#039;s babycare brands to rethink their marketing playbook",
-      "summary": "Parents are spending more time researching ingredients, comparing products and seeking recommendations even before bringing a newborn home. As digital platforms change how families discover and evaluate products, babycare brands are looking to reach parents earlier in their buying journey, build credibility and remain relevant as children grow.",
-      "published_at": "Thu, 24 Dec 2026 08:31:13",
+      "title": "Why Rose Audio Visuals is expanding its bets on branded content and regional markets",
+      "summary": "With OTT contributing 70 percent of its revenue and television accounting for 30 percent, the production house is looking to build new revenue streams through branded content, podcasts and regional programming. It has seven projects planned for 2027.",
+      "published_at": "Mon, 28 Dec 2026 09:07:44",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/new-age-parents-are-driving-indias-babycare-brands-to-rethink-their-marketing-playbook/137001007",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/why-rose-audio-visuals-is-expanding-its-bets-on-branded-content-and-regional-markets/137088738",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,18 +924,18 @@
       ]
     },
     {
-      "id": "rss_847668",
+      "id": "rss_540046",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "Staffing Federation Wire",
       "source_type": "ASSOCIATION",
-      "title": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? - HR Katha",
-      "summary": "India’s staffing industry claims 40 to 45% of formal payroll additions. What does that mean? &nbsp;&nbsp; HR Katha",
-      "published_at": "Wed, 14 Oct 2026 07:00:00",
+      "title": "Flexi staffing's share of new jobs drops to 51% from 79% in 2025: Report - Business Standard",
+      "summary": "Flexi staffing's share of new jobs drops to 51% from 79% in 2025: Report &nbsp;&nbsp; Business Standard",
+      "published_at": "Wed, 25 Nov 2026 08:00:00",
       "kya_dekhna_hai": "Quarterly flexi-staffing associate headcount additions, EPFO payroll metrics.",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1RNMUpxandGQ2tCRTVaT01ONU5NOEVKZ2o2UFFVYmVuTTdUcUc4emxBSXpYZG5lSDZYMm52dFJHNFhOTDBWYnd6TjJUSG9kNmlhRlhDeHdMSnpmQWJKVXZXRTViRC0xYXpGQWlzQVYtd1MzdHNiQUZMcnBTbDRZZFdZTkxENjVfS0JmQ29XNmp4bHpGQV9nd0o2Z3dZMGhJMktfNGVDMmtQbmRwc1h0SGFiYTdkVGpsZ2Z2Y1RjTVR2a3lMSnlfc29wbw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT0toMG52ZEhocFFETHlKN0VTRWQwM0lVX1pYdHZfc1lIQ25nN1YwQjVCbDRzVjNVZDhUUmtVZlR3RkQ5WjhCdk93VTRrN2J1TE03V1J6bnVvMmF2cnlueVFoSHJHRGZuX000eUxMek4yaFBFc1lmdHN6UEdPUEtLdnNvU1lWamlNZ3RhZmRKeEt2a3o3U2wtUnB5VGVSVWdSTWJGdXlJWUpCOFFMNXZ5NFlwZFdGMGliUGUyRVpmb213RlNIcXZrVS1KTXMxcml5M3kw0gHYAUFVX3lxTE9EMnE3aERFTDhTWTBKN1NfcFdLb2RJS2Q5WjBqbmxZNkxkcjJISlJ5eE15WjR0ZXU5MWFUT3djeHZLR2xkRXdTbHRuSGJYdzhyZm5YTmw1TjQwWG5wS1V6ZzJobWdaWFhPR2F5UXdYckVMRF96anBpeGRORWQtQk5lQzhQS29VNHhIUzZncjhhZWhCU1ZIaDZsSWtNRzRqUV93Nm1yZzRnRFVXYmpUWVdNTlVkNGxMY3RFQ0IxZGp1ZzZqUGQ2SFd0NmJ3RGFGSnpXVF9hMXloUg?oc=5",
       "key_tickers": [
         "QUESS",
         "TEAMLEASE",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_662748",
+      "id": "rss_483391",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "TET exemption for pre-2001 teachers: Madhya Pradesh HC cites Supreme Court ruling",
-      "summary": "The Madhya Pradesh High Court has quashed state orders requiring all government school teachers to clear TET, ruling that those appointed under recruitment rules before September 3, 2001, are exempt from the eligibility test under an earlier Supreme Court directive.",
-      "published_at": "Fri, 25 Dec 2026 16:53:00",
+      "title": "From protein bars to AI classrooms: Haryana considers 10 major school reforms",
+      "summary": "Haryana is considering major reforms across more than 14,000 government schools, including AI education, experiential learning, reduced examination weightage and foreign language instruction. The proposals also focus on student nutrition, mental well-being, vocational education, accessibility and improvements in school infrastructure.",
+      "published_at": "Mon, 28 Dec 2026 15:11:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/tet-exemption-for-pre-2001-teachers-madhya-pradesh-hc-cites-supreme-court-ruling/137036112",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/from-protein-bars-to-ai-classrooms-haryana-considers-10-major-school-reforms/137104195",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
