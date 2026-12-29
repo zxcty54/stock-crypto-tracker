@@ -1,8 +1,106 @@
 {
-  "generated_at": "2026-12-29 09:48:23 IST",
-  "worthy_count": 8,
-  "skipped_count": 0,
+  "generated_at": "2026-12-29 23:43:57 IST",
+  "worthy_count": 15,
+  "skipped_count": 4,
   "content_feed": [
+    {
+      "hash": "09e9ad99d355",
+      "symbol": "BANARBEADS",
+      "company_name": "Banaras Beads Limited",
+      "category": "ORDER",
+      "event_type": "LITIGATION",
+      "broadcast_date": "29-Dec-2026 13:32:18",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/BANARBEADS_29122026133152_NCLT.pdf",
+      "headline": "Banaras Beads Limited: Update on NCLT Litigation",
+      "content_worthy": true,
+      "worthiness_reason": "Disclosure of material litigation/legal proceedings involving the company and an ex-director.",
+      "telegram_post": "⚖️ <b>#LITIGATION</b> | <b>Banaras Beads Limited (NSE: BANARBEADS)</b>\n\n<b>Update on NCLT proceedings regarding CA No. 47/2026</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Authority:</b> NCLT, Allahabad Bench\n- <b>Applicant:</b> Raj Kumar Gupta (Ex-director)\n- <b>Nature of Application:</b> Clarification application (CA No. 47/2026) in CP No. 14/1999\n- <b>Claim:</b> Demand for two properties in Greater Noida\n- <b>Status:</b> Company has not received formal notice; information sourced via NCLT website search\n\n📌 <b>What happened:</b>\n↳ The company disclosed that an ex-director has filed a new application with the NCLT seeking additional property claims. The company states it has not yet received formal notice or copies of the application from the tribunal or the applicant.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BANARBEADS_29122026133152_NCLT.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:43:33 IST"
+    },
+    {
+      "hash": "140fd3066ba4",
+      "symbol": "UTLSOLAR",
+      "company_name": "Fujiyama Power Systems Limited",
+      "category": "COMMERCIAL_PRODUCTION",
+      "event_type": "COMMERCIAL_PRODUCTION",
+      "broadcast_date": "29-Dec-2026 15:56:33",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/UTLSOLAR2024_29122026155204_BSE_NSE_Ratlam_intimation_Signed.pdf",
+      "headline": "Fujiyama Power Systems commissions 2 GWh Lithium-ion battery plant in Ratlam",
+      "content_worthy": true,
+      "worthiness_reason": "Commissioning of a new 2 GWh manufacturing facility is a material operational development.",
+      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Fujiyama Power Systems Limited (NSE: UTLSOLAR)</b>\n\n<b>Fujiyama Power Systems commissions 2 GWh Lithium-ion battery plant in Ratlam</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Lithium-ion Battery Manufacturing Division\n- <b>Capacity:</b> 2 GWh\n- <b>Location:</b> Ratlam, Madhya Pradesh\n- <b>Commissioning Date:</b> December 29, 2026\n\n📌 <b>What happened:</b>\n↳ The company has officially commissioned its new 2 GWh lithium-ion battery manufacturing facility in Ratlam, Madhya Pradesh. The plant is intended to support the company's growth in the Energy Storage Segment (ESS).\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/UTLSOLAR2024_29122026155204_BSE_NSE_Ratlam_intimation_Signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:43:12 IST"
+    },
+    {
+      "hash": "6460a734962f",
+      "symbol": "SAATVIKGL",
+      "company_name": "Saatvik Green Energy Limited",
+      "category": "COMMERCIAL_PRODUCTION",
+      "event_type": "COMMERCIAL_PRODUCTION",
+      "broadcast_date": "29-Dec-2026 18:34:57",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SAATVIK_29122026182659_Reg_30_intimation_commencement_cell_signed.pdf",
+      "headline": "Saatvik Green Energy commences commercial production of solar cells",
+      "content_worthy": true,
+      "worthiness_reason": "Company has commenced commercial production at its new solar cell manufacturing facility.",
+      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Saatvik Green Energy Limited (NSE: SAATVIKGL)</b>\n\n<b>Saatvik Green Energy commences commercial production of solar cells</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> Solar cell manufacturing unit\n- <b>Location:</b> Gopalpur Industrial Park, Odisha\n- <b>Capacity:</b> 2.4 GW (N-type TOPCon)\n- <b>Investment:</b> Rs 1,225 crore\n- <b>Effective Date:</b> December 29, 2026\n\n📌 <b>What happened:</b>\n↳ Saatvik Solar Industries Private Limited, a wholly owned subsidiary, has started commercial production at its new solar cell manufacturing facility in Odisha. This marks the group's first entry into solar cell production, serving as backward integration for its existing module manufacturing operations.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/SAATVIK_29122026182659_Reg_30_intimation_commencement_cell_signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:42:51 IST"
+    },
+    {
+      "hash": "497934bf31f4",
+      "symbol": "DIXON",
+      "company_name": "Dixon Technologies (India) Limited",
+      "category": "JV",
+      "event_type": "JOINT_VENTURE",
+      "broadcast_date": "29-Dec-2026 19:16:29",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf",
+      "headline": "Dixon Technologies terminates proposed JV with HKC Overseas",
+      "content_worthy": true,
+      "worthiness_reason": "Cessation of a previously announced material joint venture.",
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Dixon Technologies (India) Limited (NSE: DIXON)</b>\n\n<b>Cessation of proposed joint venture arrangement with HKC Overseas Limited</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Action:</b> Termination of Share Subscription and Shareholders’ Agreement (SSHA)\n- <b>Reason:</b> Conditions precedent not met by Long Stop Date (Dec 31, 2026)\n- <b>Operational Impact:</b> Business to be carried out independently by subsidiary DDTPL\n- <b>Financial Impact:</b> None\n\n📌 <b>What happened:</b>\n↳ Dixon Technologies and HKC Overseas have mutually decided to conclude their proposed JV agreement. The manufacturing operations for display modules and end products will now be undertaken independently by Dixon's wholly-owned subsidiary, DDTPL.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:42:29 IST"
+    },
+    {
+      "hash": "549ec31cdd46",
+      "symbol": "ETERNAL",
+      "company_name": "ETERNAL LIMITED",
+      "category": "ORDER",
+      "event_type": "LITIGATION",
+      "broadcast_date": "29-Dec-2026 19:24:49",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/ZOMATO_29122026192351_newSignedEternalTaxfiling29Dec2026__1_.pdf",
+      "headline": "Eternal Limited receives GST demand order of INR 30.88 crore",
+      "content_worthy": true,
+      "worthiness_reason": "Material tax litigation involving a significant demand amount.",
+      "telegram_post": "⚖️ <b>#LITIGATION</b> | <b>ETERNAL LIMITED (NSE: ETERNAL)</b>\n\n<b>Company receives GST demand order from CGST Gurugram Commissionerate</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Authority:</b> Additional Commissioner, CGST Gurugram\n- <b>Tax Demand:</b> INR 15.44 crore\n- <b>Penalty:</b> INR 15.44 crore\n- <b>Period:</b> April 2022 to March 2023\n- <b>Status:</b> Company to file an appeal\n\n📌 <b>What happened:</b>\n↳ The company received an adjudication order under the CGST Act for alleged short payment of output tax. Management stated they have a strong case on merits and do not expect a financial impact.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/ZOMATO_29122026192351_newSignedEternalTaxfiling29Dec2026__1_.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:42:29 IST"
+    },
+    {
+      "hash": "d516980ea4ff",
+      "symbol": "WAAREEENER",
+      "company_name": "Waaree Energies Limited",
+      "category": "JV",
+      "event_type": "CAPEX",
+      "broadcast_date": "29-Dec-2026 20:20:06",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/WAAREE_29122026201912_OutcomeofBM_Signed.pdf",
+      "headline": "Waaree Energies Approves Additional Capex and Joint Venture",
+      "content_worthy": true,
+      "worthiness_reason": "Major capital expenditure plans, joint venture agreement, and subsidiary restructuring.",
+      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Waaree Energies Limited (NSE: WAAREEENER)</b>\n\n<b>Waaree Energies Approves Additional Capex and Joint Venture</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Data Center Capex:</b> Up to Rs. 400 crores via Waaree Green Data Centers Private Limited\n- <b>Semiconductor Unit Capex:</b> Rs. 60 crores via Waaree Semicon Private Limited\n- <b>Joint Venture:</b> JV Agreement with Vishakha Renewables Limited for a Solar Glass Manufacturing Unit\n- <b>Project Revision:</b> Decided not to pursue ~Rs. 3,900 crores capex for 2500 TPD Greenfield Project\n\n📌 <b>What happened:</b>\n↳ Waaree Energies announced board approval for additional capital expenditures, a joint venture for solar glass manufacturing, and the restructuring of a step-down subsidiary stake.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/WAAREE_29122026201912_OutcomeofBM_Signed.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:42:03 IST"
+    },
+    {
+      "hash": "7226e68882ff",
+      "symbol": "JNPR",
+      "company_name": "Juniper Green Energy Limited",
+      "category": "COMMERCIAL_PRODUCTION",
+      "event_type": "COMMERCIAL_PRODUCTION",
+      "broadcast_date": "29-Dec-2026 22:12:51",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/JGEL2025_29122026221200_2026_12_29_Reg_30_Comm_Stellar.pdf",
+      "headline": "Juniper Green Energy Commissions 6.60 MW Wind Power Capacity",
+      "content_worthy": true,
+      "worthiness_reason": "Commencement of commercial renewable energy capacity commissioning.",
+      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Juniper Green Energy Limited (NSE: JNPR)</b>\n\n<b>Juniper Green Energy Commissions 6.60 MW Wind Power Capacity</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Commissioned Capacity:</b> 6.60 MW Wind Power\n- <b>Project:</b> Part of 200 MW Firm and Dispatchable Renewable Energy Project\n- <b>Subsidiary:</b> Juniper Green Stellar Private Limited\n- <b>Aggregate Operational Capacity:</b> ~3,068 MWp and ~698 MWh BESS\n\n📌 <b>What happened:</b>\n↳ Juniper Green Energy announced that its wholly owned subsidiary has commissioned 6.60 MW of wind power capacity at its project site on December 29, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JGEL2025_29122026221200_2026_12_29_Reg_30_Comm_Stellar.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 23:42:03 IST"
+    },
     {
       "hash": "c128017ae5a0",
       "symbol": "INA",
@@ -116,5 +214,62 @@
       "analyzed_at": "2026-12-29 02:28:09 IST"
     }
   ],
-  "skipped_archive": []
+  "skipped_archive": [
+    {
+      "hash": "3a182118f1bb",
+      "symbol": "PFS",
+      "company_name": "PTC India Financial Services Limited",
+      "category": "RESULT",
+      "event_type": "OTHER",
+      "broadcast_date": "29-Dec-2026 12:55:10",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/PFS_29122026125209_4thfeb2021.pdf",
+      "headline": "Updates",
+      "content_worthy": false,
+      "worthiness_reason": "This is a procedural compliance filing regarding the submission of machine-readable financial results for a historical period (Q3 FY21), not a current material event.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-29 23:43:57 IST"
+    },
+    {
+      "hash": "c6a02c997228",
+      "symbol": "DBOL",
+      "company_name": "Dhampur Bio Organics Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "29-Dec-2026 14:04:10",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026140306_UndertakingNSE_DBOtoSE.pdf",
+      "headline": "Buyback",
+      "content_worthy": false,
+      "worthiness_reason": "Procedural filing regarding buyback compliance and undertaking; no new material financial terms disclosed.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-29 23:43:33 IST"
+    },
+    {
+      "hash": "b0174b431203",
+      "symbol": "SUDARSCHEM",
+      "company_name": "Sudarshan Chemical Industries Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "29-Dec-2026 15:09:40",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/SUDARSCHEM_29122026150903_SEIntimationPAsubmission29122026Signed.pdf",
+      "headline": "Public Announcement - Buyback of Shares",
+      "content_worthy": false,
+      "worthiness_reason": "Routine post-event disclosure of a public announcement for a previously approved buyback.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-29 23:43:12 IST"
+    },
+    {
+      "hash": "f7ad9cf414bb",
+      "symbol": "DBOL",
+      "company_name": "Dhampur Bio Organics Limited",
+      "category": "BUYBACK",
+      "event_type": "OTHER",
+      "broadcast_date": "29-Dec-2026 17:43:52",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/DBOLTD_29122026174100_Email_DBOtoSE.pdf",
+      "headline": "General Updates",
+      "content_worthy": false,
+      "worthiness_reason": "Routine post-approval communication to shareholders regarding an already announced buyback.",
+      "telegram_post": "",
+      "analyzed_at": "2026-12-29 23:42:51 IST"
+    }
+  ]
 }
