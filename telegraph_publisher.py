@@ -400,8 +400,10 @@ class TelegraphPublisher:
                 if data.get("ok"):
                     url = data.get("result", {}).get("url")
                     if url:
-                        logger.info(f"✅ Telegraph article published successfully: {url}")
-                        return url
+                        # Convert to unblocked official Telegram mirror graph.org (India ISP safe)
+                        unblocked_url = url.replace("https://telegra.ph/", "https://graph.org/")
+                        logger.info(f"✅ Telegraph article published successfully: {unblocked_url}")
+                        return unblocked_url
                 else:
                     logger.error(f"Telegraph createPage failed: {data.get('error')}")
             else:

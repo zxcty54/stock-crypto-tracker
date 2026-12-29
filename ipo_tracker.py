@@ -158,7 +158,7 @@ def send_telegram_message(
     text: str,
     bot_token: str | None = None,
     chat_id: str | None = None,
-    disable_web_page_preview: bool = True,
+    disable_web_page_preview: bool | None = None,
 ) -> tuple[bool, str]:
     """Dispatch an HTML formatted message to Telegram channel."""
     token = bot_token or BOT_TOKEN
@@ -171,12 +171,17 @@ def send_telegram_message(
     if not token:
         return False, "Missing TELEGRAM_BOT_TOKEN"
 
+    # Automatically enable web page preview for messages containing Instant View links (graph.org / telegra.ph)
+    # so Telegram renders the native ⚡ Instant View card. Disable for other messages to keep chat clean.
+    has_instant_view = "graph.org" in text or "telegra.ph" in text
+    preview_disabled = disable_web_page_preview if disable_web_page_preview is not None else (not has_instant_view)
+
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     payload = {
         "chat_id": target,
         "text": text,
         "parse_mode": "HTML",
-        "disable_web_page_preview": disable_web_page_preview,
+        "disable_web_page_preview": preview_disabled,
     }
 
     try:

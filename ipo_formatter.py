@@ -416,8 +416,9 @@ def format_new_ipo_alert(ipo: dict) -> str:
     drhp_link = ipo.get("drhp_url")
     drhp_line = f'\n\n📄 <b>Official Prospectus:</b> <a href="{html.escape(drhp_link, quote=True)}">Download Official SEBI DRHP / RHP PDF</a>' if drhp_link else ""
 
-    telegraph_url = ipo.get("telegraph_url")
-    telegraph_banner = f"📖 <b>Full DRHP Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">Read on Telegraph (⚡ Instant View)</a>\n\n" if telegraph_url else ""
+    telegraph_raw = ipo.get("telegraph_url")
+    telegraph_url = telegraph_raw.replace("https://telegra.ph/", "https://graph.org/") if telegraph_raw else ""
+    telegraph_banner = f"📖 <b>Full DRHP Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">⚡ Read on Instant View (graph.org)</a>\n\n" if telegraph_url else ""
 
     return (
         f"📢 <b>NEW MAINBOARD IPO ALERT (DRHP DETAILS)</b>\n"
@@ -507,8 +508,9 @@ def format_opens_today_alert(ipo: dict) -> str:
 
     reg_html = get_registrar_link_html(ipo.get("registrar"))
 
-    telegraph_url = ipo.get("telegraph_url")
-    telegraph_line = f"• <b>Full Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">Telegraph (⚡ Instant View)</a>\n" if telegraph_url else ""
+    telegraph_raw = ipo.get("telegraph_url")
+    telegraph_url = telegraph_raw.replace("https://telegra.ph/", "https://graph.org/") if telegraph_raw else ""
+    telegraph_line = f"• <b>Full Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">⚡ Read on Instant View</a>\n" if telegraph_url else ""
 
     return (
         f"🟢 <b>IPO OPENS TODAY: BIDDING IS LIVE</b>\n"
@@ -701,8 +703,9 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
     sub_summary = format_subscription_summary(sub)
     demand_line = f"• <b>NSE Demand:</b> {sub_summary}\n" if sub_summary else ""
 
-    telegraph_url = ipo.get("telegraph_url")
-    telegraph_line = f"• <b>Full Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">Telegraph (⚡ Instant View)</a>\n" if telegraph_url else ""
+    telegraph_raw = ipo.get("telegraph_url")
+    telegraph_url = telegraph_raw.replace("https://telegra.ph/", "https://graph.org/") if telegraph_raw else ""
+    telegraph_line = f"• <b>Full Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">⚡ Read on Instant View</a>\n" if telegraph_url else ""
 
     return (
         f"⚡ <b>LIVE GMP MOVEMENT ALERT</b>\n"
@@ -828,8 +831,9 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
         sub_summary = format_subscription_summary(sub)
         demand_line = f"\n• <b>NSE Demand:</b> {sub_summary}" if sub_summary else ""
 
-        tg_url = ipo.get("telegraph_url")
-        tg_line = f"\n• <b>Full Review:</b> <a href=\"{html.escape(tg_url, quote=True)}\">Telegraph (⚡ Instant View)</a>" if tg_url else ""
+        tg_raw = ipo.get("telegraph_url")
+        tg_url = tg_raw.replace("https://telegra.ph/", "https://graph.org/") if tg_raw else ""
+        tg_line = f"\n• <b>Full Review:</b> <a href=\"{html.escape(tg_url, quote=True)}\">⚡ Read on Instant View</a>" if tg_url else ""
 
         lines.append(
             f"🔹 <b>{name}</b>\n"
