@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-29 23:43:57 IST",
-  "worthy_count": 15,
+  "worthy_count": 8,
   "skipped_count": 4,
   "content_feed": [
     {
@@ -114,104 +114,6 @@
       "worthiness_reason": "Material update regarding capacity expansion and regulatory certification for a subsidiary.",
       "telegram_post": "🏭 <b>#CAPEX</b> | <b>Insolation Energy Limited (NSE: INA)</b>\n\n<b>Insolation Energy subsidiary receives BIS license for new aluminium frames facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiary:</b> Insolation Green Energy Private Limited\n- <b>Facility:</b> INA-5 (Narmadapuram, Madhya Pradesh)\n- <b>Capacity:</b> 18,000 MTPA\n- <b>License:</b> BIS License No. CM/L-8200232911\n- <b>Status:</b> Trial-run operations commenced\n- <b>Commercial Production:</b> Expected by January 2027\n\n📌 <b>What happened:</b>\n↳ The company's wholly-owned subsidiary has received a Bureau of Indian Standards (BIS) license for its new aluminium frames manufacturing unit. Trial runs have begun, with full commercial production targeted for January 2027.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-29 09:48:23 IST"
-    },
-    {
-      "hash": "bccee0631f15",
-      "symbol": "RMC",
-      "company_name": "RMC Switchgears Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Dec-2026 11:20:17",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/RMC_26122026112001_LETTER_OFAWARD_INTIMATION_26122026.pdf",
-      "headline": "RMC Switchgears Secures Domestic Order Worth ₹2.01 Crore",
-      "content_worthy": true,
-      "worthiness_reason": "Material order win disclosure with specific financial value and execution timeline.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>RMC Switchgears Limited (NSE: RMC)</b>\n\n<b>RMC Switchgears Secures Domestic Order Worth ₹2.01 Crore</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Order Value:</b> ₹2,01,01,385\n- <b>Scope:</b> Supply of electrical products (Fuse Section Pillers, Mini Section Pillers, SMC Meter Boxes, Switch Fuse Units)\n- <b>Execution Period:</b> 4 Months\n- <b>Entity Type:</b> Domestic\n\n📌 <b>What happened:</b>\n↳ RMC Switchgears Limited has received Letters of Award (LOA) amounting to ₹2.01 crore for supplying various electrical products to a domestic entity.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/RMC_26122026112001_LETTER_OFAWARD_INTIMATION_26122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:29:17 IST"
-    },
-    {
-      "hash": "d5ecc46fcdef",
-      "symbol": "GLOBAL",
-      "company_name": "Global Education Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Dec-2026 11:45:59",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/GLOBAL_26122026114503_General_Business_Update261220261.pdf",
-      "headline": "Global Education Places Purchase Order Worth ₹1.09 Crores for AI-Enabled Interactive Flat Panels",
-      "content_worthy": true,
-      "worthiness_reason": "Order placement worth over ₹1 crore.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Global Education Limited (NSE: GLOBAL)</b>\n\n<b>Global Education Places Purchase Order Worth ₹1.09 Crores for AI-Enabled Interactive Flat Panels</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Candour India Services, Pune, Maharashtra\n- <b>Order Value:</b> ₹1,09,90,000/- excluding GST (₹1,29,68,200/- including GST)\n- <b>Scope:</b> Procurement of 140 units of Teachmint X 75-inch ED Series AI-enabled Interactive Flat Panels\n- <b>Execution Period:</b> Within 30 days\n\n📌 <b>What happened:</b>\n↳ Global Education Limited has placed a purchase order for connected classroom technology and interactive flat panels to be executed within 30 days.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GLOBAL_26122026114503_General_Business_Update261220261.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:53 IST"
-    },
-    {
-      "hash": "031cbd68e7c1",
-      "symbol": "MATANGI",
-      "company_name": "Matangi Rubber Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "26-Dec-2026 12:27:29",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MATANGI_26122026122712_Matangi_Rubber_Limited_Letterhead_v2.pdf",
-      "headline": "Matangi Rubber Reports H1 FY27 Total Income at ₹10,105.37 Lakhs and Net Profit at ₹1,458.26 Lakhs",
-      "content_worthy": true,
-      "worthiness_reason": "Financial results with numeric Revenue and PAT.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>Matangi Rubber Limited (NSE: MATANGI)</b>\n\n<b>Matangi Rubber Reports H1 FY27 Total Income at ₹10,105.37 Lakhs and Net Profit at ₹1,458.26 Lakhs</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Q2 FY27 Total Income:</b> ₹5,312.31 Lakhs (up 88.54% YoY)\n- <b>Q2 FY27 Net Profit:</b> ₹851.46 Lakhs (up 86.35% YoY)\n- <b>H1 FY27 Total Income:</b> ₹10,105.37 Lakhs (up 74.03% YoY)\n- <b>H1 FY27 Net Profit:</b> ₹1,458.26 Lakhs (up 43.06% YoY)\n- <b>Q2 FY27 EBITDA:</b> ₹1,536.01 Lakhs (up 108.19% YoY)\n\n📌 <b>What happened:</b>\n↳ Matangi Rubber Limited announced its unaudited standalone and consolidated financial results for the quarter and half-year ended September 30, 2026, marking its first results since BSE and NSE listing.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MATANGI_26122026122712_Matangi_Rubber_Limited_Letterhead_v2.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:53 IST"
-    },
-    {
-      "hash": "d0d89f3eea80",
-      "symbol": "GLOBAL",
-      "company_name": "Global Education Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Dec-2026 15:07:04",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/GLOBAL_26122026150636_GBUpdate1.pdf",
-      "headline": "Global Education revises order value upward to Rs. 1.18 Cr for AI-enabled interactive flat panels",
-      "content_worthy": true,
-      "worthiness_reason": "Global Education Limited announced an upward revision in purchase order quantity and value.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>Global Education Limited (NSE: GLOBAL)</b>\n\n<b>Global Education revises purchase order quantity and value for interactive flat panels</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Counterparty:</b> Candour India Services, Pune, Maharashtra\n- <b>Product:</b> Teachmint X 75-inch ED Series AI-enabled Interactive Flat Panels\n- <b>Order Quantity:</b> Increased from 140 units to 150 units\n- <b>Revised Value:</b> ₹1,17,75,000 excluding GST (₹1,38,94,500 including GST)\n\n📌 <b>What happened:</b>\n↳ The company increased the purchase order quantity and corresponding aggregate value for the supply of AI-enabled interactive flat panels to Candour India Services.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/GLOBAL_26122026150636_GBUpdate1.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:31 IST"
-    },
-    {
-      "hash": "45608f8bace4",
-      "symbol": "RMC",
-      "company_name": "RMC Switchgears Limited",
-      "category": "ORDER",
-      "event_type": "ORDER_WIN",
-      "broadcast_date": "26-Dec-2026 15:29:32",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/RMC_26122026152905_PRESS_RELEASE_26122026.pdf",
-      "headline": "RMC Switchgears bags Rs. 2.01 Cr order for electrical products in TN-MGVCL project",
-      "content_worthy": true,
-      "worthiness_reason": "Company received a material purchase order worth approximately Rs. 2.01 crore for electrical products.",
-      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>RMC Switchgears Limited (NSE: RMC)</b>\n\n<b>RMC Switchgears receives purchase order for electrical products for TN-MGVCL project</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client/Project:</b> TN-MGVCL project in Dakor, Gujarat\n- <b>Order Value:</b> Approximately ₹2.01 crore, excluding GST\n- <b>Products:</b> Fuse section pillars, mini section pillars, SMC meter boxes, and switch fuse units\n- <b>Order Book:</b> Estimated order book stands at approximately ₹1,225 crore as of December 26, 2026\n\n📌 <b>What happened:</b>\n↳ The company secured a purchase order for supplying electrical products intended for the Wire Free City Mission modernization project in Dakor, Gujarat.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/RMC_26122026152905_PRESS_RELEASE_26122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:31 IST"
-    },
-    {
-      "hash": "f6eaf0d3a40f",
-      "symbol": "PGEL",
-      "company_name": "PG Electroplast Limited",
-      "category": "COMMERCIAL_PRODUCTION",
-      "event_type": "COMMERCIAL_PRODUCTION",
-      "broadcast_date": "26-Dec-2026 16:37:41",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/PGEL_26122026163724_DisclosureReg30PGTLNGM26122026.pdf",
-      "headline": "PG Electroplast subsidiaries commence manufacturing of refrigerator and AC compressors",
-      "content_worthy": true,
-      "worthiness_reason": "Commencement of commercial production at new manufacturing facilities with specified capacity.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>PG Electroplast Limited (NSE: PGEL)</b>\n\n<b>PG Electroplast subsidiaries commence manufacturing of refrigerator and AC compressors</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiaries:</b> PG Technoplast (PGTL) & Next Generation Manufacturers (NGM)\n- <b>Locations:</b> Sri City (Andhra Pradesh) & Supa (Maharashtra)\n- <b>Compressor Capacity:</b> 2 million per annum\n- <b>Refrigerator Capacity:</b> 1.2 million per annum\n\n📌 <b>What happened:</b>\n↳ PG Electroplast announced that its wholly-owned and step-down subsidiaries have commenced commercial operations for manufacturing refrigerator and AC compressors at newly established facilities in Andhra Pradesh and Maharashtra.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/PGEL_26122026163724_DisclosureReg30PGTLNGM26122026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:09 IST"
-    },
-    {
-      "hash": "a5307246eee9",
-      "symbol": "TANFACIND",
-      "company_name": "Tanfac Industries Limited",
-      "category": "COMMERCIAL_PRODUCTION",
-      "event_type": "COMMERCIAL_PRODUCTION",
-      "broadcast_date": "26-Dec-2026 21:00:38",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/TANFAC_26122026210007_Intimation.pdf",
-      "headline": "Tanfac Industries commences commercial operations of new downstream fluorinated chemical facility",
-      "content_worthy": true,
-      "worthiness_reason": "Commencement of commercial operations of a new manufacturing facility.",
-      "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Tanfac Industries Limited (NSE: TANFACIND)</b>\n\n<b>Tanfac Industries commences commercial operations of new downstream fluorinated chemical facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> New Downstream Fluorinated Chemical Manufacturing Facility\n- <b>Phase Commenced:</b> Phase-I\n- <b>Installed Capacity:</b> 20,000 TPA\n- <b>Location:</b> Cuddalore, Tamil Nadu\n\n📌 <b>What happened:</b>\n↳ Tanfac Industries announced the commencement of commercial operations for Phase-I of its new downstream fluorinated chemical manufacturing facility at Cuddalore. The remaining capacity will be commissioned in a phased manner.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TANFAC_26122026210007_Intimation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 02:28:09 IST"
     }
   ],
   "skipped_archive": [
