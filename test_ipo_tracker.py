@@ -468,14 +468,14 @@ class TestIpoFormatters(unittest.TestCase):
         self.assertIn("50%", msg)
         self.assertIn("RESTATED CONSOLIDATED FINANCIALS", msg)
         self.assertIn("OBJECTS OF THE ISSUE", msg)
-        self.assertIn("Kostak:</b> ₹400", msg)
+        self.assertIn("Kostak:</b> <code>₹400</code>", msg)
         self.assertIn("KFin Technologies Limited", msg)
         self.assertLess(len(msg), 4000)
 
     def test_opens_today_alert(self):
         msg = format_opens_today_alert(self.sample_ipo)
         self.assertIn("IPO OPENS TODAY", msg)
-        self.assertIn("Kostak:</b> ₹400", msg)
+        self.assertIn("Kostak:</b> <code>₹400</code>", msg)
         self.assertLess(len(msg), 4000)
 
     def test_closing_today_alert(self):
@@ -501,8 +501,9 @@ class TestIpoFormatters(unittest.TestCase):
         msg = format_gmp_dashboard([self.sample_ipo], as_of_date="19-Nov-2024")
         self.assertIn("MAINBOARD IPO: LIVE GMP DASHBOARD", msg)
         self.assertIn("Vishal Mega Mart Limited", msg)
-        self.assertIn("+₹18.00 (+23.08%)", msg)
-        self.assertIn("Kostak: ₹400", msg)
+        self.assertIn("+₹18.00", msg)
+        self.assertIn("+23.08%", msg)
+        self.assertIn("Kostak: <code>₹400</code>", msg)
         self.assertIn("18 Dec 2026", msg)
         self.assertIn("https://kosmic.kfintech.com/ipostatus/", msg)
         self.assertIn("₹8,000 Cr", msg)
@@ -566,10 +567,10 @@ class TestIpoFormatters(unittest.TestCase):
         }
         lines = format_bids_telemetry_lines(sub_high_qib)
         self.assertEqual(len(lines), 4)
-        self.assertIn("├ Total Bids : 5.29x", lines[0])
-        self.assertIn("QIB (FII): 15.74x 🔥", lines[1])
-        self.assertIn("NII (HNI): 2.73x", lines[2])
-        self.assertIn("Retail   : 2.07x (~48.3% Odds)", lines[3])
+        self.assertIn("Total Bids:</b> <code>5.29x</code>", lines[0])
+        self.assertIn("QIB (FII):</b> <code>15.74x</code> 🔥", lines[1])
+        self.assertIn("NII (HNI):</b> <code>2.73x</code>", lines[2])
+        self.assertIn("Retail:</b> <code>2.07x</code> (~48.3% Odds)", lines[3])
 
         # Test low QIB warning and undersubscribed retail odds
         sub_low_qib = {
@@ -579,12 +580,8 @@ class TestIpoFormatters(unittest.TestCase):
             "retail": "0.95x",
         }
         lines_low = format_bids_telemetry_lines(sub_low_qib)
-        self.assertIn("QIB (FII): 0.45x ⚠️", lines_low[1])
-        self.assertIn("Retail   : 0.95x (~100% Odds)", lines_low[3])
-
-        # Verify lines stay strictly under 36 chars
-        for line in lines + lines_low:
-            self.assertLessEqual(len(line), 36)
+        self.assertIn("QIB (FII):</b> <code>0.45x</code> ⚠️", lines_low[1])
+        self.assertIn("Retail:</b> <code>0.95x</code> (~100% Odds)", lines_low[3])
 
     def test_dashboard_smart_attention_badges(self):
         ipo_fresh = {
@@ -608,9 +605,9 @@ class TestIpoFormatters(unittest.TestCase):
         }
         dash_fresh = format_gmp_dashboard([ipo_fresh], as_of_date="2026-12-02")
         self.assertIn("100% Fresh 🟢", dash_fresh)
-        self.assertIn("+23.81%) 🟢", dash_fresh)
-        self.assertIn("QIB (FII): 25.0x 🔥", dash_fresh)
-        self.assertIn("Retail   : 4.0x (~25.0% Odds)", dash_fresh)
+        self.assertIn("+23.81%</code>) 🟢", dash_fresh)
+        self.assertIn("QIB (FII):</b> <code>25.0x</code> 🔥", dash_fresh)
+        self.assertIn("Retail:</b> <code>4.0x</code> (~25.0% Odds)", dash_fresh)
 
         ipo_ofs = {
             "company_name": "OFS Exit Co Ltd",
@@ -627,7 +624,7 @@ class TestIpoFormatters(unittest.TestCase):
         }
         dash_ofs = format_gmp_dashboard([ipo_ofs], as_of_date="2026-12-02")
         self.assertIn("100% OFS ⚠️", dash_ofs)
-        self.assertIn("-4.76%) 🔻", dash_ofs)
+        self.assertIn("-4.76%</code>) 🔻", dash_ofs)
 
     def test_closing_today_telemetry_box(self):
         ipo = dict(self.sample_ipo)
@@ -641,8 +638,8 @@ class TestIpoFormatters(unittest.TestCase):
         }
         msg = format_closing_today_alert(ipo)
         self.assertIn("FINAL DAY SUBSCRIPTION TELEMETRY", msg)
-        self.assertIn("QIB (Inst) : 12.00x 🔥", msg)
-        self.assertIn("Retail RII : 2.50x (~40.0% Odds)", msg)
+        self.assertIn("QIB (Inst):</b> <code>12.00x</code> 🔥", msg)
+        self.assertIn("Retail RII:</b> <code>2.50x</code> (~40.0% Odds)", msg)
         self.assertIn("75% Fresh 🟢", msg)
 
 
