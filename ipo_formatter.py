@@ -418,48 +418,101 @@ def format_new_ipo_alert(ipo: dict) -> str:
 
     telegraph_raw = ipo.get("telegraph_url")
     telegraph_url = telegraph_raw.replace("https://telegra.ph/", "https://graph.org/") if telegraph_raw else ""
-    telegraph_banner = f"📖 <b>Full DRHP Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">⚡ Read on Instant View (graph.org)</a>\n\n" if telegraph_url else ""
+    telegraph_banner = f"📖 <b>Full In-Depth Analysis:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\"><b>⚡ Read DRHP Review (Instant View)</b></a>\n\n" if telegraph_url else ""
+
+    if fresh_issue and ofs:
+        size_summary_compact = f"Fresh: ₹{fresh_issue} Cr | OFS: ₹{ofs} Cr"
+    elif fresh_issue:
+        size_summary_compact = f"100% Fresh Issue (₹{fresh_issue} Cr)"
+    elif ofs:
+        size_summary_compact = f"100% OFS (₹{ofs} Cr)"
+    else:
+        size_summary_compact = "Book Built"
+
+    snapshot_box = (
+        f"⚡ <b>2-SECOND EXECUTIVE SNAPSHOT</b>\n"
+        f"<code>┌ Price Band  : {price_band} (FV: ₹{face_val})\n"
+        f"├ Minimum Lot : {lot_size} Shares ({min_inv_str})\n"
+        f"├ Issue Size  : {issue_size} ({size_summary_compact})\n"
+        f"├ Bidding     : {open_d} – {close_d}\n"
+        f"└ Listing Day : {list_d} (NSE / BSE)</code>\n\n"
+    )
+
+    timetable_box = (
+        f"📅 <b>COMPLETE ISSUE TIMETABLE</b>\n"
+        f"<code>• Bidding Opens    : {open_d} (10:00 AM IST)\n"
+        f"• Bidding Closes   : {close_d} (05:00 PM IST)\n"
+        f"• Basis of Allot   : {allot_d}\n"
+        f"• Refunds Initiate : {refund_d}\n"
+        f"• Demat Credit     : {demat_d}\n"
+        f"• Listing Debut    : {list_d} (Mainboard EQ)</code>\n\n"
+    )
+
+    retail_min_line = f"• Retail Min (1 Lot)  : {str(lot_size):>3} Sh · {min_inv_str}"
+    if lot_int and cut_off_num:
+        retail_max_line = f"• Retail Max (13 Lots): {str(ret_max_lots * lot_int):>3} Sh · ₹{ret_max_amt:,.0f}"
+        snii_line = f"• sNII Min  (14 Lots) : {str(snii_lots * lot_int):>3} Sh · ₹{snii_amt:,.0f}"
+        bnii_line = f"• bNII Min  (68 Lots) : {str(bnii_lots * lot_int):>3} Sh · ₹{bnii_amt:,.0f}"
+    else:
+        retail_max_line = f"• Retail Max (13 Lots): {retail_max_str}"
+        snii_line = f"• sNII Min  (14 Lots) : {snii_str}"
+        bnii_line = f"• bNII Min  (68 Lots) : {bnii_str}"
+
+    tiers_box = (
+        f"💰 <b>BIDDING TIERS &amp; APPLICATION SIZES</b>\n"
+        f"<code>{retail_min_line}\n"
+        f"{retail_max_line}\n"
+        f"{snii_line}\n"
+        f"{bnii_line}</code>\n\n"
+    )
+
+    if fresh_issue or ofs:
+        fresh_txt = f"₹{fresh_issue} Cr" if fresh_issue and not fresh_issue.startswith("₹") else (fresh_issue or "TBA")
+        ofs_txt = f"₹{ofs} Cr" if ofs and not ofs.startswith("₹") else (ofs or "TBA")
+        structure_box = (
+            f"📊 <b>ISSUE STRUCTURE &amp; CAPITAL REALITY</b>\n"
+            f"<code>• Total Issue Size : {issue_size}\n"
+            f"  ├ Fresh Issue    : {fresh_txt} (Company balance sheet growth)\n"
+            f"  └ Offer for Sale : {ofs_txt} (Promoter / PE Exit)</code>\n\n"
+        )
+    else:
+        structure_box = (
+            f"📊 <b>ISSUE STRUCTURE &amp; CAPITAL REALITY</b>\n"
+            f"<code>• Total Issue Size : {issue_size} (100% Book Built Mainboard EQ)</code>\n\n"
+        )
+
+    quota_box = (
+        f"📊 <b>SEBI DRHP ISSUE ALLOCATION</b>\n"
+        f"<code>• QIB Quota   : {qib_q} (Anchor: up to 60% of QIB)\n"
+        f"• NII / HNI   : {nii_q} (bNII: 10% | sNII: 5%)\n"
+        f"• Retail (RII): {ret_q} Reserved for Individual Bidders</code>"
+    )
 
     return (
-        f"📢 <b>NEW MAINBOARD IPO ALERT (DRHP DETAILS)</b>\n"
+        f"📢 <b>NEW MAINBOARD IPO ALERT · DRHP OVERVIEW</b>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
-        f"🏷️ <i>Mainboard IPO · NSE &amp; BSE Listing</i>\n"
-        f"🏭 <b>Sector:</b> {sector}\n\n"
+        f"🏭 <b>Sector:</b> {sector} · <i>Mainboard Issue (NSE &amp; BSE)</i>\n\n"
+        f"{snapshot_box}"
         f"{telegraph_banner}"
-        f"📅 <b>ISSUE TIMETABLE</b>\n"
-        f"• <b>Bidding Opens:</b> {open_d} (10:00 AM IST)\n"
-        f"• <b>Bidding Closes:</b> {close_d} (5:00 PM IST)\n"
-        f"• <b>Basis of Allotment:</b> {allot_d}\n"
-        f"• <b>Initiation of Refunds:</b> {refund_d}\n"
-        f"• <b>Credit to Demat Accounts:</b> {demat_d}\n"
-        f"• <b>Exchange Listing Date:</b> {list_d}\n\n"
-        f"💰 <b>PRICE BAND &amp; TICKET SIZES</b>\n"
-        f"• <b>Price Band:</b> {price_band} (Face Value: ₹{face_val})\n"
-        f"• <b>Market Lot Size:</b> {lot_size} Shares\n"
-        f"• <b>Retail Min. (1 Lot):</b> {min_inv_str} ({lot_size} Shares)\n"
-        f"• <b>Retail Max. (13 Lots):</b> {retail_max_str}\n"
-        f"• <b>sNII Min. (14 Lots):</b> {snii_str}\n"
-        f"• <b>bNII Min. (68 Lots):</b> {bnii_str}\n\n"
-        f"📊 <b>ISSUE SIZE BREAKDOWN</b>\n"
-        f"• <b>Total Issue Size:</b> {issue_size}{size_breakdown}\n\n"
+        f"{timetable_box}"
+        f"{tiers_box}"
+        f"{structure_box}"
         f"🔥 <b>GREY MARKET PREMIUM (GMP)</b>\n"
         f"• <b>Current GMP:</b> {gmp_text}{est_list_line}{rate_line}\n\n"
-        f"📊 <b>SEBI DRHP ISSUE ALLOCATION</b>\n"
-        f"• <b>QIB Quota:</b> {qib_q} (Anchor: up to 60% of QIB)\n"
-        f"• <b>NII / HNI Quota:</b> {nii_q} (bNII: 10% | sNII: 5%)\n"
-        f"• <b>Retail (RII) Quota:</b> {ret_q}"
+        f"{quota_box}"
         f"{fin_section}"
         f"{kpi_section}"
         f"{obj_section}"
         f"{promo_section}\n\n"
         f"🏛️ <b>INTERMEDIARIES &amp; REGISTRAR</b>\n"
-        f"• <b>Registrar:</b> {reg_name} (<a href=\"{html.escape(reg_url, quote=True)}\">Allotment Portal</a>)"
+        f"• <b>Registrar:</b> {reg_name}\n"
+        f"  👉 <a href=\"{html.escape(reg_url, quote=True)}\"><b>1-Click Allotment Status Link ({reg_name})</b></a>"
         f"{lm_line}"
         f"{about_section}"
         f"{drhp_line}\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Channel:</b> {CHANNEL_HANDLE}\n"
+        f"📡 <b>Official Channel:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
 
@@ -473,6 +526,7 @@ def format_opens_today_alert(ipo: dict) -> str:
     open_d = ipo.get("open_date")
     close_d = ipo.get("close_date")
     bidding_d = format_date_range_display(open_d, close_d)
+    close_d_str = format_short_date(close_d)
     allot_d = format_short_date(ipo.get("allotment_date"))
     demat_d = format_short_date(
         ipo.get("demat_credit_date")
@@ -510,32 +564,41 @@ def format_opens_today_alert(ipo: dict) -> str:
 
     telegraph_raw = ipo.get("telegraph_url")
     telegraph_url = telegraph_raw.replace("https://telegra.ph/", "https://graph.org/") if telegraph_raw else ""
-    telegraph_line = f"• <b>Full Review:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\">⚡ Read on Instant View</a>\n" if telegraph_url else ""
+    telegraph_banner = f"📖 <b>Full In-Depth Analysis:</b> <a href=\"{html.escape(telegraph_url, quote=True)}\"><b>⚡ Read DRHP Review (Instant View)</b></a>\n\n" if telegraph_url else ""
+
+    snapshot_box = (
+        f"⚡ <b>2-SECOND EXECUTIVE SNAPSHOT</b>\n"
+        f"<code>┌ Price Band  : {price_band}\n"
+        f"├ Minimum Lot : {lot_size} Shares ({min_inv_str})\n"
+        f"├ Issue Size  : {issue_size}\n"
+        f"├ Retail Quota: {retail_q} Reserved\n"
+        f"└ Bidding Ends: {close_d_str} (05:00 PM IST)</code>\n\n"
+    )
+
+    timeline_box = (
+        f"📅 <b>CONFIRMED TIMELINE &amp; DATES</b>\n"
+        f"<code>• Bidding Window : {bidding_d} (Daily 10 AM - 5 PM)\n"
+        f"• Basis of Allot : {allot_d}\n"
+        f"• Demat Credit   : {demat_d}\n"
+        f"• Exchange Debut : {list_d} (NSE &amp; BSE)</code>\n\n"
+    )
 
     return (
         f"🟢 <b>IPO OPENS TODAY: BIDDING IS LIVE</b>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
-        f"🏷️ <i>Mainboard IPO · NSE &amp; BSE Listing</i>\n\n"
-        f"💰 <b>ISSUE &amp; TICKET DETAILS</b>\n"
-        f"• <b>IPO Issue Size:</b> <b>{issue_size}</b>\n"
-        f"• <b>Price Band:</b> {price_band}\n"
-        f"• <b>Market Lot:</b> {lot_size} Shares (Min: {min_inv_str})\n"
-        f"• <b>Retail Quota:</b> {retail_q}\n\n"
+        f"🏷️ <i>Mainboard IPO · NSE &amp; BSE Live Order Book</i>\n\n"
+        f"{snapshot_box}"
+        f"{telegraph_banner}"
+        f"{timeline_box}"
         f"🔥 <b>LATEST GREY MARKET PREMIUM (GMP)</b>\n"
         f"• <b>Current GMP:</b> {gmp_text}\n"
         f"• <b>Expected Listing:</b> {est_list}{rate_line}\n\n"
-        f"📅 <b>CONFIRMED TIMELINE</b>\n"
-        f"• <b>Bidding Window:</b> {bidding_d} (Daily 10 AM - 5 PM)\n"
-        f"• <b>Basis of Allotment:</b> {allot_d}\n"
-        f"• <b>Demat Credit Date:</b> <b>{demat_d}</b>\n"
-        f"• <b>IPO Listing Date:</b> <b>{list_d}</b> (NSE &amp; BSE)\n"
-        f"• <b>Registrar Portal:</b> {reg_html}\n"
-        f"{telegraph_line}\n"
-        f"💡 <i>Tip: Retail investors applying at Cut-off price have maximum allocation probability in oversubscribed issues.</i>\n"
+        f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n"
+        f"👉 {reg_html}\n\n"
+        f"💡 <i>Pro Tip: Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Real-time IPO Updates:</b> {CHANNEL_HANDLE}\n"
-        f"🏷️ <i>#IPO #MainboardIPO #IPOGMP #IPOOpening #IPOCentral</i>\n"
+        f"📡 <b>Real-time Bidding Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
 
@@ -590,26 +653,38 @@ def format_closing_today_alert(ipo: dict) -> str:
 
     reg_html = get_registrar_link_html(ipo.get("registrar"))
 
+    snapshot_box = (
+        f"⚡ <b>2-SECOND CLOSING SNAPSHOT</b>\n"
+        f"<code>┌ Bidding Closes : Today by 05:00 PM IST\n"
+        f"├ UPI Mandate    : Approve by 05:00 PM IST\n"
+        f"├ Cut-off Price  : {cut_off_str}\n"
+        f"├ Minimum Lot    : {lot_size} Shares ({min_inv_str})\n"
+        f"└ Total Issue    : {issue_size}</code>\n\n"
+    )
+
+    timeline_box = (
+        f"📅 <b>NEXT ALLOTMENT MILESTONES</b>\n"
+        f"<code>• Basis of Allot : {allot_d}\n"
+        f"• Demat Credit   : {demat_d}\n"
+        f"• Exchange Debut : {list_d} (NSE &amp; BSE)</code>\n\n"
+    )
+
     return (
-        f"🔴 <b>IPO CLOSING TODAY: LAST CHANCE TO APPLY</b>\n"
+        f"🔴 <b>IPO CLOSING TODAY: FINAL BIDDING CALL</b>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO · Final Bidding Day!</i>\n\n"
-        f"⏳ <b>Deadline:</b> Today by 5:00 PM IST (UPI Mandate: 5:00 PM)\n"
-        f"💰 <b>IPO Issue Size:</b> <b>{issue_size}</b> | <b>Cut-off:</b> {cut_off_str}\n"
-        f"📦 <b>Market Lot:</b> {lot_size} Shares (Min: {min_inv_str})\n\n"
+        f"{snapshot_box}"
         f"{sub_section}"
         f"🔥 <b>LATEST GREY MARKET PREMIUM (GMP)</b>\n"
         f"• <b>Current GMP:</b> {gmp_text}\n"
         f"• <b>Expected Listing:</b> {est_list}\n\n"
-        f"📅 <b>NEXT STEPS &amp; TIMELINE</b>\n"
-        f"• <b>Basis of Allotment:</b> {allot_d}\n"
-        f"• <b>Demat Credit Date:</b> <b>{demat_d}</b>\n"
-        f"• <b>IPO Listing Date:</b> <b>{list_d}</b> (NSE &amp; BSE)\n"
-        f"• <b>Registrar Portal:</b> {reg_html}\n"
+        f"{timeline_box}"
+        f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n"
+        f"👉 {reg_html}\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Instant Allotment Alerts:</b> {CHANNEL_HANDLE}\n"
-        f"🏷️ <i>#IPOClosing #MainboardIPO #IPOGMP #IPOAllotment #StockMarket</i>"
+        f"📡 <b>Instant Allotment Alerts:</b> {CHANNEL_HANDLE}\n"
+        f"{DISCLAIMER}"
     )
 
 
@@ -640,30 +715,35 @@ def format_allotment_out_alert(ipo: dict) -> str:
     reg_name = clean_registrar_name(reg.get("name") if isinstance(reg, dict) else reg) or "Registrar Portal"
     reg_html = get_registrar_link_html(reg)
 
+    snapshot_box = (
+        f"⚡ <b>2-SECOND STATUS SNAPSHOT</b>\n"
+        f"<code>┌ Issue Price    : {issue_price}\n"
+        f"├ Total Issue    : {issue_size}\n"
+        f"├ Demat Credit   : {demat_d}\n"
+        f"└ Listing Debut  : {list_d} (NSE &amp; BSE)</code>\n\n"
+    )
+
     return (
         f"🎯 <b>IPO ALLOTMENT OUT: CHECK STATUS NOW</b>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO Allotment Finalized</i>\n\n"
+        f"{snapshot_box}"
         f"Basis of allotment has been finalized. Investors can verify status using PAN, Application Number, or DP Client ID.\n\n"
-        f"🔗 <b>DIRECT ALLOTMENT CHECK LINKS:</b>\n"
+        f"🔗 <b>DIRECT 1-CLICK ALLOTMENT VERIFICATION</b>\n"
         f"• <b>Official Registrar ({reg_name}):</b>\n"
         f"  👉 {reg_html}\n\n"
-        f"• <b>BSE Allotment Portal:</b>\n"
-        f"  👉 <a href=\"https://www.bseindia.com/investors/appli_check.aspx\">Check on BSE India</a>\n\n"
-        f"• <b>NSE Allotment Verification:</b>\n"
-        f"  👉 <a href=\"https://www.nseindia.com/products/dynaContent/equities/ipos/ipo_login.jsp\">Check on NSE India</a>\n\n"
+        f"• <b>BSE India Official Portal:</b>\n"
+        f"  👉 <a href=\"https://www.bseindia.com/investors/appli_check.aspx\"><b>Check Application on BSE India</b></a>\n\n"
+        f"• <b>NSE India Allotment Portal:</b>\n"
+        f"  👉 <a href=\"https://www.nseindia.com/products/dynaContent/equities/ipos/ipo_login.jsp\"><b>Verify Bids on NSE India</b></a>\n\n"
         f"💰 <b>PRE-LISTING METRICS</b>\n"
-        f"• <b>IPO Issue Size:</b> {issue_size} | <b>Issue Price:</b> {issue_price}\n"
-        f"• <b>Current GMP:</b> <b>{gmp_text}</b>\n"
-        f"• <b>Estimated Listing Price:</b> {est_list}\n\n"
-        f"📅 <b>UPCOMING DATES</b>\n"
-        f"• <b>Demat Credit Date:</b> <b>{demat_d}</b>\n"
-        f"• <b>IPO Listing Date:</b> <b>{list_d}</b> (NSE &amp; BSE)\n\n"
+        f"<code>• Current GMP    : {gmp_text}\n"
+        f"• Est. Listing   : {est_list}</code>\n\n"
         f"<i>Note: If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically.</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Stay Tuned for Listing Day Updates:</b> {CHANNEL_HANDLE}\n"
-        f"🏷️ <i>#IPOAllotment #AllotmentOut #MainboardIPO #IPOCentral</i>"
+        f"📡 <b>Stay Tuned for Listing Day Updates:</b> {CHANNEL_HANDLE}\n"
+        f"{DISCLAIMER}"
     )
 
 
@@ -757,23 +837,25 @@ def format_listing_today_alert(ipo: dict) -> str:
     reg_html = get_registrar_link_html(ipo.get("registrar"))
     reg_line = f"• <b>Registrar:</b> {reg_html}\n" if reg_html else ""
 
+    snapshot_box = (
+        f"⚡ <b>2-SECOND LISTING SNAPSHOT</b>\n"
+        f"<code>┌ Issue Price   : {issue_p}\n"
+        f"├ Listing Price : {list_p}{gain_str}\n"
+        f"├ Total Issue   : {issue_size}\n"
+        f"├ Overall Bids  : {total_sub}\n"
+        f"└ Exchanges     : NSE &amp; BSE Mainboard</code>\n\n"
+    )
+
     return (
         f"🚀 <b>IPO LISTING TODAY: MARKET DEBUT</b>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard Listing · Trading Commences at 10:00 AM IST</i>\n\n"
-        f"🔔 <b>LISTING SUMMARY</b>\n"
-        f"• <b>Issue Price:</b> {issue_p}\n"
-        f"• <b>Listing Price:</b> <b>{list_p}</b>{gain_str}\n"
-        f"• <b>Exchanges:</b> NSE &amp; BSE\n\n"
-        f"📊 <b>ISSUE RECAP</b>\n"
-        f"• <b>IPO Issue Size:</b> {issue_size}\n"
-        f"• <b>Overall Subscription:</b> {total_sub}\n"
+        f"{snapshot_box}"
         f"{reg_line}\n"
         f"💡 <i>Post-listing strategy: Long-term allottees can review quarterly earnings; listing gain seekers can maintain trailing stop-loss.</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Real-time IPO Performance:</b> {CHANNEL_HANDLE}\n"
-        f"🏷️ <i>#IPOListing #StockMarket #ListingGains #MainboardIPO</i>\n"
+        f"📡 <b>Real-time Debut Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
 
@@ -837,13 +919,12 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
 
         lines.append(
             f"🔹 <b>{name}</b>\n"
-            f"• <b>Issue Size:</b> {issue_size}\n"
-            f"• <b>Price Band:</b> {price}\n"
-            f"• <b>Bidding Window:</b> {bidding_d}\n"
-            f"• <b>IPO Listing Date:</b> <b>{list_d}</b>\n"
-            f"• <b>Demat Credit:</b> {demat_d}\n"
-            f"• <b>Registrar:</b> {reg_html}\n"
-            f"• <b>Live GMP:</b> <b>{gmp_display}</b>{rate_info}"
+            f"<code>┌ Issue Size : {issue_size}\n"
+            f"├ Price Band : {price}\n"
+            f"├ Bidding    : {bidding_d}\n"
+            f"├ Listing    : {list_d}\n"
+            f"└ Live GMP   : {gmp_display}{rate_info}</code>\n"
+            f"• <b>Registrar:</b> {reg_html}"
             f"{demand_line}"
             f"{tg_line}\n"
         )
@@ -858,7 +939,7 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
         f"<i>*GMP is unofficial market sentiment &amp; subject to rapid fluctuations.</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📢 <b>Join {CHANNEL_HANDLE} for Fastest Mainboard IPO Alerts</b>\n"
-        f"🏷️ <i>#MainboardIPO #IPOGMP #IPOAllotment #IPOCentral #StockMarketIndia</i>"
+        f"{DISCLAIMER}"
     )
 
 
