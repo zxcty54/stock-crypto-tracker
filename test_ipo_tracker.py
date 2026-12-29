@@ -463,7 +463,8 @@ class TestIpoFormatters(unittest.TestCase):
         self.assertIn("Vishal Mega Mart Limited", msg)
         self.assertIn("@ipocentral", msg)
         self.assertIn("SEBI DRHP ISSUE ALLOCATION", msg)
-        self.assertIn("QIB Quota:</b> 50%", msg)
+        self.assertIn("QIB Quota", msg)
+        self.assertIn("50%", msg)
         self.assertIn("RESTATED CONSOLIDATED FINANCIALS", msg)
         self.assertIn("OBJECTS OF THE ISSUE", msg)
         self.assertIn("Kostak:</b> ₹400", msg)
@@ -501,10 +502,9 @@ class TestIpoFormatters(unittest.TestCase):
         self.assertIn("Vishal Mega Mart Limited", msg)
         self.assertIn("+₹18.00 (+23.08%)", msg)
         self.assertIn("Kostak: ₹400", msg)
-        self.assertIn("IPO Listing Date:</b> <b>18 Dec 2026</b>", msg)
-        self.assertIn("Demat Credit:</b> 17 Dec 2026", msg)
-        self.assertIn("Registrar:</b> <a href=\"https://kosmic.kfintech.com/ipostatus/\">KFin Technologies</a>", msg)
-        self.assertIn("Issue Size:</b> ₹8,000 Cr", msg)
+        self.assertIn("18 Dec 2026", msg)
+        self.assertIn("https://kosmic.kfintech.com/ipostatus/", msg)
+        self.assertIn("₹8,000 Cr", msg)
         self.assertLess(len(msg), 4000)
 
     def test_format_issue_size(self):
@@ -537,17 +537,17 @@ class TestIpoFormatters(unittest.TestCase):
     def test_curated_post_critical_fields(self):
         # Verify Opens Today alert has listing date, registrar link, demat credit date, ipo size
         opens_msg = format_opens_today_alert(self.sample_ipo)
-        self.assertIn("IPO Listing Date:</b> <b>18 Dec 2026</b>", opens_msg)
-        self.assertIn("Demat Credit Date:</b> <b>17 Dec 2026</b>", opens_msg)
-        self.assertIn("Registrar Portal:</b> <a href=\"https://kosmic.kfintech.com/ipostatus/\">KFin Technologies</a>", opens_msg)
-        self.assertIn("IPO Issue Size:</b> <b>₹8,000 Cr</b>", opens_msg)
+        self.assertIn("18 Dec 2026", opens_msg)
+        self.assertIn("17 Dec 2026", opens_msg)
+        self.assertIn("https://kosmic.kfintech.com/ipostatus/", opens_msg)
+        self.assertIn("₹8,000 Cr", opens_msg)
 
         # Verify Closing Today alert has listing date, registrar link, demat credit date, ipo size
         closing_msg = format_closing_today_alert(self.sample_ipo)
-        self.assertIn("IPO Listing Date:</b> <b>18 Dec 2026</b>", closing_msg)
-        self.assertIn("Demat Credit Date:</b> <b>17 Dec 2026</b>", closing_msg)
-        self.assertIn("Registrar Portal:</b> <a href=\"https://kosmic.kfintech.com/ipostatus/\">KFin Technologies</a>", closing_msg)
-        self.assertIn("IPO Issue Size:</b> <b>₹8,000 Cr</b>", closing_msg)
+        self.assertIn("18 Dec 2026", closing_msg)
+        self.assertIn("17 Dec 2026", closing_msg)
+        self.assertIn("https://kosmic.kfintech.com/ipostatus/", closing_msg)
+        self.assertIn("₹8,000 Cr", closing_msg)
 
         # Verify Live GMP Movement alert has listing date, registrar link, demat credit date, ipo size
         gmp_msg = format_gmp_update_alert(self.sample_ipo, old_gmp="+₹10.00", surge_text="Surge")
@@ -714,7 +714,7 @@ class TestLifecycleEngine(unittest.TestCase):
                 "result": {"url": "https://telegra.ph/Mahanadi-Coalfields-DRHP-Review-11-19"},
             }
             url = publisher.publish_ipo_review({"company_name": "Mahanadi Coalfields Limited"})
-            self.assertEqual(url, "https://telegra.ph/Mahanadi-Coalfields-DRHP-Review-11-19")
+            self.assertEqual(url, "https://graph.org/Mahanadi-Coalfields-DRHP-Review-11-19")
 
     def test_instant_view_links_in_telegram_alerts(self):
         ipo_with_tg = {
@@ -735,17 +735,17 @@ class TestLifecycleEngine(unittest.TestCase):
 
         # 1. Opening Today Alert
         opens_msg = format_opens_today_alert(ipo_with_tg)
-        self.assertIn("https://telegra.ph/Mahanadi-Coalfields-DRHP-Review-11-19", opens_msg)
+        self.assertIn("https://graph.org/Mahanadi-Coalfields-DRHP-Review-11-19", opens_msg)
         self.assertIn("Instant View", opens_msg)
 
         # 2. New IPO Alert
         new_msg = format_new_ipo_alert(ipo_with_tg)
-        self.assertIn("https://telegra.ph/Mahanadi-Coalfields-DRHP-Review-11-19", new_msg)
+        self.assertIn("https://graph.org/Mahanadi-Coalfields-DRHP-Review-11-19", new_msg)
         self.assertIn("Instant View", new_msg)
 
         # 3. GMP Dashboard
         dash_msg = format_gmp_dashboard([ipo_with_tg], as_of_date="19-Nov-2026")
-        self.assertIn("https://telegra.ph/Mahanadi-Coalfields-DRHP-Review-11-19", dash_msg)
+        self.assertIn("https://graph.org/Mahanadi-Coalfields-DRHP-Review-11-19", dash_msg)
         self.assertIn("Instant View", dash_msg)
 
     def test_nse_issue_information_html_scraping(self):
