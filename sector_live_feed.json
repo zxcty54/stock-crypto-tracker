@@ -1,20 +1,20 @@
 {
-  "last_updated": "29-Dec-2026 03:33 IST",
+  "last_updated": "29-Dec-2026 15:29 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_802667",
+      "id": "rss_436461",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Maize-based ethanol producers face Rs 9.36 per litre shortfall as costs exceed OMC price: GEMA",
-      "summary": "Grain-based ethanol producers in India are facing financial pressure as rising maize prices have pushed the estimated cost of production above the procurement price offered by Oil Marketing Companies (OMCs), according to estimates by the Grain Ethanol Manufacturers Association (GEMA), moneycontrol reported. GEMA estimates the cost of producing maize-based ethanol at Rs 78.22 per litre, [&#8230;] ChiniMandi",
-      "published_at": "Mon, 28 Dec 2026 10:49:46",
+      "title": "Sugar industry faces financial crisis without stable ethanol policy: Pasha Patel",
+      "summary": "Pune: Maharashtra State Agricultural Price Commission Chairman Pasha Patel warned that the sugar industry would face severe financial problems in the future unless a stable, long-term policy on ethanol production is adopted. Patel said that without such a policy its difficult to resolve the industry&#8217;s financial troubles. He also called for an immediate increase in [&#8230;] Vivek Waghmode",
+      "published_at": "Tue, 29 Dec 2026 06:37:23",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/maize-based-ethanol-producers-face-rs-9-36-per-litre-shortfall-as-costs-exceed-omc-price-gema/",
+      "source_url": "https://www.chinimandi.com/sugar-industry-faces-financial-crisis-without-stable-ethanol-policy-pasha-patel/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "rss_401679",
+      "id": "rss_744698",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Textile Journal - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Madhu Sudhan Bhageria: India still leans heavily on cotton, and that gap is the opportunity",
-      "summary": "With evolving global trade dynamics, rising demand for man-made fibres and increasing emphasis on sustainability, India’s textile industry is poised for significant opportunities in 2027. The India–EU FTA could further strengthen export competitiveness, while rising input costs and international competition remain key concerns. In an interview with Divya Shetty, Madhu Sudhan Bhageria, Chairman and Managing [...] The ",
-      "published_at": "Sat, 26 Dec 2026 06:11:44",
+      "title": "Centre approves Rs 106 billion PLI scheme for technical textiles",
+      "summary": "The scheme aims to accelerate technical textile manufacturing in India. Union Textiles Minister Giriraj Singh recently announced that the Centre has approved a Rs 10,600 crore Production Linked Incentive (PLI) Scheme to accelerate the growth of India’s technical textiles sector. The announcement was made during his visit to SRF’s manufacturing facility at SIPCOT Industrial Park [...] The post Centre approves Rs 106 b",
+      "published_at": "Mon, 28 Dec 2026 06:18:14",
       "kya_dekhna_hai": "CAI crop estimates, Shankar-6 raw cotton spot prices, spinning mill spreads.",
-      "source_url": "https://indiantextilejournal.com/madhu-sudhan-bhageria-india-still-leans-heavily-on-cotton-and-that-gap-is-the-opportunity/",
+      "source_url": "https://indiantextilejournal.com/centre-approves-rs-106-billion-pli-scheme-for-technical-textiles/",
       "key_tickers": [
         "PAGEIND",
         "KPRMILL",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_356620",
+      "id": "rss_427144",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_224102",
+      "id": "rss_292353",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CIPET trains over 100 safety officers in industrial accident prevention and emergency preparedness",
-      "summary": "The programme aimed to strengthen technical capabilities, improve safety awareness and promote best practices across industrial establishments",
-      "published_at": "Mon, 28 Dec 2026 00:00:00",
+      "title": "L&T’s Vyoma.AI launches NVIDIA-backed LTN Compute as it plans AI factory in India",
+      "summary": "The company plans to establish a gigawatt-scale AI factory in India",
+      "published_at": "Tue, 29 Dec 2026 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/cipet-trains-over-100-safety-officers-in-industrial-accident-prevention-and-emergency-preparedness-33162",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/digitization/lts-vyomaai-launches-nvidia-backed-ltn-compute-as-it-plans-ai-factory-in-india-33171",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_307324",
+      "id": "rss_759105",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_778015",
+      "id": "rss_580817",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_278779",
+      "id": "rss_860821",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_317014",
+      "id": "rss_452416",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_317014",
+      "id": "rss_452416",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_224102",
+      "id": "rss_292353",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "CIPET trains over 100 safety officers in industrial accident prevention and emergency preparedness",
-      "summary": "The programme aimed to strengthen technical capabilities, improve safety awareness and promote best practices across industrial establishments",
-      "published_at": "Mon, 28 Dec 2026 00:00:00",
+      "title": "L&T’s Vyoma.AI launches NVIDIA-backed LTN Compute as it plans AI factory in India",
+      "summary": "The company plans to establish a gigawatt-scale AI factory in India",
+      "published_at": "Tue, 29 Dec 2026 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/policy/cipet-trains-over-100-safety-officers-in-industrial-accident-prevention-and-emergency-preparedness-33162",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/digitization/lts-vyomaai-launches-nvidia-backed-ltn-compute-as-it-plans-ai-factory-in-india-33171",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_938131",
+      "id": "rss_895019",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_195161",
+      "id": "rss_960251",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Global Paper Chemicals Market Projected to Reach USD 51.51 Billion by 2031",
-      "summary": "The global paper chemicals market is projected to grow from USD 48.36 billion in 2026 to USD 51.51 billion by 2031, at a CAGR of 1.3%, driven by rising demand for recyclable paper-based packaging and high-performance paper products. Dec 24, 2026 The global paper chemicals market is expected to witness...",
-      "published_at": "Mon, 28 Dec 2026 07:34:52",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/global-paper-chemicals-market-projected/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,18 +294,18 @@
       ]
     },
     {
-      "id": "rss_050445",
+      "id": "rss_511881",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Cement Review - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "ABB selected to supply measurement systems for Protos carbon capture project",
-      "summary": "ABB will provide analytical measurement technologies for the Protos project, the UK’s first full-scale carbon capture plant at a waste-to-energy facility. The post ABB selected to supply measurement systems for Protos carbon capture project appeared first on Indian Cement Reviews .",
-      "published_at": "Fri, 18 Dec 2026 11:25:25",
+      "title": "Nuvoco Launches Zero M IWC CorroShield for Enhanced Concrete Durability",
+      "summary": "Nuvoco Vistas has launched Zero M IWC CorroShield, an integral waterproofing compound designed to reduce water penetration and enhance the corrosion resistance of steel reinforcement.Nuvoco Vistas has launched Zero M IWC CorroShield, an integral waterproofing compound designed to reduce water penetration and enhance the corrosion resistance of steel reinforcement. Nuvoco Vistas Corp. Ltd., an Indian [&#8230;] The pos",
+      "published_at": "Thu, 24 Dec 2026 07:02:26",
       "kya_dekhna_hai": "Regional 50kg bag prices (East/South/North/West), delivered petcoke fuel costs.",
-      "source_url": "https://indiancementreview.com/2026/12/abb-selected-to-supply-measurement-systems-for-protos-carbon-capture-project/",
+      "source_url": "https://indiancementreview.com/2026/12/nuvoco-launches-zero-m-iwc-corroshield-for-enhanced-concrete-durability/",
       "key_tickers": [
         "ULTRACEMCO",
         "AMBUJACEM",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_648592",
+      "id": "rss_017125",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_696900",
+      "id": "rss_184199",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Optimising EV Charger Placement Through Data",
-      "summary": "A mathematical optimisation model uses commuter travel patterns and charging access data to identify EV charging locations, helping cities expand infrastructure while improving accessibility without compromising commuter coverage. Electric vehicle (EV) charging networks could serve more commuters without requiring proportionately more charging stations by using mathematical optimisation to determine where chargers sh",
-      "published_at": "Mon, 28 Dec 2026 06:15:33",
+      "title": "eSync v2.3 Brings Standardized OTA to Two-Wheelers and Low-Compute ECUs",
+      "summary": "A specification designed for the smallest component of the vehicle is quietly rewriting who gets to participate in the software-defined era. The eSync Alliance has launched version 2.3 of its specification for microcontroller-based automotive devices, providing standardised over-the-air (OTA) updates for vehicles with limited computational resources. In an exclusive interaction, Shrikant Acharya, Chair of the [&#8230",
+      "published_at": "Tue, 29 Dec 2026 06:16:57",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/optimising-ev-charger-placement-through-data",
+      "source_url": "https://www.electronicsforu.com/news/esync-v2-3-brings-standardized-ota-to-two-wheelers-and-low-compute-ecus",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_612349",
+      "id": "rss_589044",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_612349",
+      "id": "rss_589044",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_612349",
+      "id": "rss_589044",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_612349",
+      "id": "rss_589044",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_154988",
+      "id": "rss_032756",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_961395",
+      "id": "rss_361858",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "SYSTRA-led consortium secures NHSRCL Mandate for High-Speed Rail infrastructure design",
-      "summary": "A consortium led by SYSTRA, in partnership with DOHWA Engineering Co., Ltd. and SMC Infrastructure Pvt. Ltd. (SMCIPL),&#8230; The post SYSTRA-led consortium secures NHSRCL Mandate for High-Speed Rail infrastructure design appeared first on Rail Analysis India .",
-      "published_at": "Mon, 28 Dec 2026 09:49:04",
+      "title": "Delhi Metro: DMRC achieves twin tunnel breakthrough at Mahipalpur on the Golden Line",
+      "summary": "The Delhi Metro Rail Corporation (DMRC) has successfully completed a simultaneous twin tunnel breakthrough at Mahipalpur on the&#8230; The post Delhi Metro: DMRC achieves twin tunnel breakthrough at Mahipalpur on the Golden Line appeared first on Rail Analysis India .",
+      "published_at": "Tue, 29 Dec 2026 06:00:16",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/high-speed-rail/systra-led-consortium-secures-nhsrcl-mandate-for-high-speed-rail-infrastructure-design/",
+      "source_url": "https://railanalysis.in/metro/delhi-metro-dmrc-achieves-twin-tunnel-breakthrough-at-mahipalpur-on-the-golden-line/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_892227",
+      "id": "rss_310218",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Indigenous Drones to Equip 20 Coast Guard Patrol Vessels Under MDL Programmes",
-      "summary": "Indian defence technology company Sagar Defence Engineering has been selected to supply maritime drone systems for 14 Fast Patrol Vessels (FPVs) and a training ship being built by Mazagon Dock Shipbuilders Limited (MDL) for the Indian Coast Guard (ICG). The development expands the company&#8217;s footprint in the Coast Guard&#8217;s ongoing fleet modernisation programme, following its [&#8230;] The post Indigenous Dr",
-      "published_at": "Mon, 28 Dec 2026 16:58:55",
+      "title": "Gujarat to Develop Defence Drone Manufacturing Hub",
+      "summary": "Gujarat is set to strengthen its position in India&#8217;s indigenous defence manufacturing ecosystem, with Surat-based defence technology company InsideFPV signing a Rs 50-crore Memorandum of Understanding (MoU) with the state government to establish a new drone manufacturing facility on Monday. The proposed 1-lakh-sq-ft facility, to be developed in phases over three years, will expand the [&#8230;] The post Gujarat",
+      "published_at": "Mon, 28 Dec 2026 17:28:14",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/indigenous-drones-to-equip-20-coast-guard-patrol-vessels-under-mdl-programmes/",
+      "source_url": "https://bharatshakti.in/gujarat-to-develop-defence-drone-manufacturing-hub/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_491933",
+      "id": "rss_108121",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_132178",
+      "id": "rss_437399",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_132178",
+      "id": "rss_437399",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_188761",
+      "id": "rss_455130",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "FAA bars US airlines from Cuban airspace, cites risks from ongoing military activity",
-      "summary": "The FAA barred US carriers from Cuban airspace until 2 pm, citing military activity. The order triggered diversions, while foreign airlines continued flying over Cuba, according to monitoring reports.",
-      "published_at": "Mon, 28 Dec 2026 17:04:57",
+      "title": "IndiGo shares snap 7-day losing streak despite weak market sentiment. Here’s why",
+      "summary": "Sentiment improved after Emkay Global upgraded the stock, and reports emerged that airlines are seeking urgent government intervention to avert another collapse amid SpiceJet&#039;s woes.",
+      "published_at": "Tue, 29 Dec 2026 11:17:20",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/faa-bars-us-airlines-from-cuban-airspace-cites-risks-from-ongoing-military-activity/137108500",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-shares-snap-7-day-losing-streak-despite-weak-market-sentiment-heres-why/137128889",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_332880",
+      "id": "rss_754820",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_853668",
+      "id": "rss_105593",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_332880",
+      "id": "rss_754820",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_332880",
+      "id": "rss_754820",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_332880",
+      "id": "rss_754820",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_332880",
+      "id": "rss_754820",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_789645",
+      "id": "rss_238434",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_088704",
+      "id": "rss_028272",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Education Workshop at Mathura (Uttar Pradesh) by Bharat Sanchar Nigam Ltd",
-      "summary": "Consumer Education Workshop at Mathura (Uttar Pradesh) by Bharat Sanchar Nigam Ltd nitinkumar Mon, 12/28/2026 - 15:50 Date Sat, 12/26/2026 - 12:00 District Mathura Division Consumer Affairs Date &amp; Time Sat, 12/26/2026 - 12:10 Programme Category CEW By TSP's Event Status In progress Contact Person Name Shri Manoj Kumar Contact person Email fm.mathura@gmail.com Event Category COP By TRAI Venue Details Dampier Nagar",
-      "published_at": "Mon, 28 Dec 2026 10:20:50",
+      "title": "Consumer Awareness Program at Jodhpur (Rajasthan) by Rajasthan Information Technology Organization",
+      "summary": "Consumer Awareness Program at Jodhpur (Rajasthan) by Rajasthan Information Technology Organization nitinkumar Tue, 12/29/2026 - 13:25 Date Wed, 12/30/2026 - 12:00 District Jodhpur Division Consumer Affairs Date &amp; Time Wed, 12/30/2026 - 17:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Sh. Khushagra Taunk Contact person Email info@rito.org.in Event Category COP By TRAI Venue Detail",
+      "published_at": "Tue, 29 Dec 2026 07:55:10",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-mathura-uttar-pradesh-bharat-sanchar-nigam-ltd",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-jodhpur-rajasthan-rajasthan-information-technology",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_093529",
+      "id": "rss_667686",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Health Canada warns against unauthorized peptides after bacteria found in samples",
-      "summary": "Products seized contained semax, which is used to improve focus, tirzepatide, retatrutide, among other unauthorized injectable peptides and non-peptide drugs, Health Canada said",
-      "published_at": "Mon, 28 Dec 2026 07:40:07",
+      "title": "Over 300 drug samples fail CDSCO quality test in Nov",
+      "summary": "The list features several common medicines such as paracetamol, metformin combos (for diabetes), amoxicillin formulations (antibiotic), vitamin supplements, and cough syrups.",
+      "published_at": "Tue, 29 Dec 2026 07:40:52",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/health-canada-warns-against-unauthorized-peptides-after-bacteria-found-in-samples/137094552",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/regulatory-update/over-300-drug-samples-fail-cdsco-quality-test-in-nov/137125626",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,18 +777,18 @@
       ]
     },
     {
-      "id": "rss_054009",
+      "id": "rss_782517",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETHealthworld - Medical Devices",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Wearable devices move beyond step counts with push into women&#039;s health",
-      "summary": "In a survey of 2,138 US consumers conducted by eMarketer in January, 26.4% of women said they used wearables, compared with 23.9% of men.",
-      "published_at": "Fri, 25 Dec 2026 07:40:28",
+      "title": "Integris posts ₹776 in Q2 FY27, profit rise 33%",
+      "summary": "When broken down by segments, clinical diagnostics revenue was at Rs 368 crore, up 33.3 per cent and cardiovascular revenue at Rs 218 crore, up 13.4 per cent, during the same period.",
+      "published_at": "Fri, 25 Dec 2026 13:46:06",
       "kya_dekhna_hai": "Average ARPOB per occupied bed, bed additions, medical tourism volume.",
-      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/wearable-devices-move-beyond-step-counts-with-push-into-womens-health/137030838",
+      "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/integris-posts-776-in-q2-fy27-profit-rise-33/137035871",
       "key_tickers": [
         "APOLLOHOSP",
         "MAXHEALTH",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_013416",
+      "id": "rss_992369",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_013416",
+      "id": "rss_992369",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_013416",
+      "id": "rss_992369",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_605183",
+      "id": "rss_896242",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC - Rediff MoneyWiz",
-      "summary": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC &nbsp;&nbsp; Rediff MoneyWiz",
-      "published_at": "Mon, 14 Dec 2026 08:00:00",
+      "title": "Canada to Remove Duties on Indian Jewelry Imports - Rapaport",
+      "summary": "Canada to Remove Duties on Indian Jewelry Imports &nbsp;&nbsp; Rapaport",
+      "published_at": "Tue, 15 Dec 2026 08:18:56",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnJ4Q0pZRl9HRExENktDMFZ6alpRWUVNMXdUZk9nSmF3N2dLaHR6S0c5SzVWMHZtRm4xR2lYVTAwYmcyR2pKZ3lXaEdKZkpHSk02a1N6aTY1TFhKSWQ5VW1qT0VPaDdkczBkSkRSdEJfbWdsRmdaQlFRUlFYeVl5VTRlcklTVHFDZmhXZ3BkeDRaWWVrSjk3TDR3MnNnS1FoZlFyNNIBqgFBVV95cUxNTEZ5MTBhR3ZDZVRpOWpvMjVLZmprZlVRX080RmFpU0dSMDJmZGRqX1FxZkk5ZTdqVjZMUFVfOGZxcms0NGFUUVBfQzBCVVc5dkJzR1ZCUWg0UE0tZjhveF9KTnM3Q1BjakpqZm5McHczaXJJMDJhVENaZVlBYkU0aWNIVW9tRG96aXcyQ2tsc1lJd1E4c09TYkRuVWU4Vk1UelkxNDNyYTN3Zw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHBWN01weENRdGNaYUZVdU1faFE3Xzk5NklNUXEwd0pwYmlCMFA2cFpsSm9Nc2NOVGV1X2szNVNldHBRSXc1LWJ3Y2MySV9zcnBmeUFpdHNWYXpldXgycDRZTU9uUmFrUXgxUDhSclVRWWxHVTFBWGc3ZkFXcUZxdEpn?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_550229",
+      "id": "rss_852522",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Delhi Assembly passes tourism bill, monitor projects through PPP model",
-      "summary": "Under the bill, the board will meet at least once every three months, while committees dealing with areas, such as heritage, branding, night economy and tourist safety, will meet at least once every two months. The board will also publish an annual report, the statement said.",
-      "published_at": "Thu, 24 Dec 2026 13:29:58",
+      "title": "Noor Mahal looks beyond destination weddings as Marriott partnership opens new growth avenues",
+      "summary": "With Noor Mahal Palace becoming Marriott International’s first Autograph Collection hotel in India, Colonel Manbeer Choudhary’s vision of creating a destination-led luxury property in Karnal has entered a new chapter. The hospitality entrepreneur discusses the economics of building luxury beyond metropolitan markets, preserving individuality within a global hotel ecosystem and turning India’s architectural and cultur",
+      "published_at": "Mon, 28 Dec 2026 16:53:54",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/destination/states/delhi-assembly-passes-tourism-bill-monitor-projects-through-ppp-model/137007643",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/hospitality/noor-mahal-looks-beyond-destination-weddings-as-marriott-partnership-opens-new-growth-avenues/137108008",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_409189",
+      "id": "rss_402530",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "Why Rose Audio Visuals is expanding its bets on branded content and regional markets",
-      "summary": "With OTT contributing 70 percent of its revenue and television accounting for 30 percent, the production house is looking to build new revenue streams through branded content, podcasts and regional programming. It has seven projects planned for 2027.",
-      "published_at": "Mon, 28 Dec 2026 09:07:44",
+      "title": "ETBE 2026 in Review: A year of big pitches, changing partnerships and agency shake-ups",
+      "summary": "India’s advertising sector was reshaped in 2026 as global networks consolidated operations and reworked agency structures. Omnicom united several agency brands, while WPP placed Grey and 82.5 Communications under a single brand. Independent firms expanded through acquisitions, broadening creative, digital, performance and technology services.",
+      "published_at": "Tue, 29 Dec 2026 08:11:02",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/why-rose-audio-visuals-is-expanding-its-bets-on-branded-content-and-regional-markets/137088738",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/etbe-2026-in-review-a-year-of-big-pitches-changing-partnerships-and-agency-shake-ups/137119397",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_105144",
+      "id": "rss_778957",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_189924",
+      "id": "rss_772117",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "After eight years, Delhi govt hikes school excursion allocation by 75 per cent",
-      "summary": "The Delhi government has increased educational excursion funding from Rs 200 to Rs 350 per student and extended the facility to Classes 1 to 12. The initiative aims to benefit nearly 15 lakh students, requiring an estimated Rs 52.50 crore annually.",
-      "published_at": "Mon, 28 Dec 2026 20:13:00",
+      "title": "Nagpur University secures Rs 5 crore for 10 research projects under IIT Indore partnership",
+      "summary": "Nagpur University has secured Rs 5 crore under the ANRF-PAIR initiative for 10 interdisciplinary research projects in collaboration with IIT Indore. The partnership covers healthcare, agriculture, environmental sustainability and energy technologies, alongside opportunities for joint doctoral research and academic exchanges.",
+      "published_at": "Tue, 29 Dec 2026 14:32:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/after-eight-years-delhi-govt-hikes-school-excursion-allocation-by-75-per-cent/137113248",
+      "source_url": "https://education.economictimes.indiatimes.com/news/industry/nagpur-university-secures-rs-5-crore-for-10-research-projects-under-iit-indore-partnership/137133168",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
