@@ -686,30 +686,76 @@ def format_closing_today_alert(ipo: dict) -> str:
     min_inv_str = f"₹{format_currency(min_inv)}" if min_inv else "TBA"
 
     issue_size = format_issue_size(ipo.get("issue_size_cr"))
+    fresh_issue = str(ipo.get("fresh_issue_cr") or "").strip()
+    ofs = str(ipo.get("ofs_cr") or "").strip()
+    struct_badge = ""
+    if fresh_issue or ofs:
+        try:
+            f_num = float(re.sub(r"[^\d.]", "", fresh_issue) or "0")
+            o_num = float(re.sub(r"[^\d.]", "", ofs) or "0")
+            tot = f_num + o_num
+            if tot > 0:
+                if f_num == 0 and o_num > 0:
+                    struct_badge = " · 100% OFS ⚠️"
+                elif o_num == 0 and f_num > 0:
+                    struct_badge = " · 100% Fresh 🟢"
+                elif f_num > 0 and o_num > 0:
+                    f_pct = int(round((f_num / tot) * 100))
+                    struct_badge = f" · {f_pct}% Fresh 🟢"
+        except Exception:
+            pass
 
     sub = ipo.get("subscription", {})
-    sub_summary = format_subscription_summary(sub)
-    if not sub_summary or sub_summary.startswith("Bidding"):
-        qib = safe_text(sub.get("qib"), default="Updating...")
-        nii = safe_text(sub.get("nii"), default="Updating...")
-        retail = safe_text(sub.get("retail"), default="Updating...")
-        total = safe_text(sub.get("total"), default="Updating...")
+    qib = str(sub.get("qib") or "").strip()
+    nii = str(sub.get("nii") or "").strip()
+    retail = str(sub.get("retail") or "").strip()
+    total = str(sub.get("total") or "").strip()
+
+    q_badge = ""
+    if qib:
+        m_q = re.search(r"(\d+(?:\.\d+)?)", qib)
+        if m_q:
+            q_val = float(m_q.group(1))
+            if q_val >= 10.0:
+                q_badge = " 🔥"
+            elif q_val < 1.0:
+                q_badge = " ⚠️"
+
+    ret_odds = ""
+    if retail:
+        m_r = re.search(r"(\d+(?:\.\d+)?)", retail)
+        if m_r:
+            r_val = float(m_r.group(1))
+            if r_val > 1.0:
+                odds_pct = (1.0 / r_val) * 100
+                ret_odds = f" (~{odds_pct:.1f}% Odds)"
+            elif r_val > 0.0:
+                ret_odds = " (~100% Odds)"
+
+    if total and ("x" in total.lower() or "times" in total.lower()):
+        sub_box_lines = [
+            f"┌ Total Bids : {safe_text(total)}",
+            f"├ QIB (Inst) : {safe_text(qib or 'N/A')}{q_badge}",
+            f"├ NII (HNI)  : {safe_text(nii or 'N/A')}",
+            f"└ Retail RII : {safe_text(retail or 'N/A')}{ret_odds}",
+        ]
         sub_section = (
-            f"📊 <b>LIVE NSE SUBSCRIPTION DEMAND</b>\n"
-            f"• <b>QIB:</b> {qib}\n"
-            f"• <b>NII / HNI:</b> {nii}\n"
-            f"• <b>Retail (RII):</b> {retail}\n"
-            f"• <b>TOTAL SUBSCRIPTION:</b> <b>{total}</b>\n\n"
+            f"📊 <b>FINAL DAY SUBSCRIPTION TELEMETRY</b>\n"
+            f"<code>" + "\n".join(sub_box_lines) + "</code>\n\n"
         )
     else:
-        sub_section = f"📊 <b>NSE Demand:</b> {sub_summary}\n\n"
+        sub_section = (
+            f"📊 <b>LIVE NSE/BSE SUBSCRIPTION DEMAND</b>\n"
+            f"<code>Bidding updates in progress...</code>\n\n"
+        )
 
     gmp = safe_text(ipo.get("gmp"))
     gmp_pct_str = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and str(gmp).strip() not in ("--", "0", "TBA", ""):
-        gmp_text = f"<b>{gmp}</b> ({gmp_pct_str})" if gmp_pct_str else f"<b>{gmp}</b>"
+        gmp_badge = " 🟢" if gmp_pct_str and not gmp_pct_str.startswith("-") else (" 🔻" if gmp_pct_str.startswith("-") else "")
+        gmp_text = f"<b>{gmp}</b> ({gmp_pct_str}){gmp_badge}" if gmp_pct_str else f"<b>{gmp}</b>{gmp_badge}"
     else:
-        gmp_text = "N/A"
+        gmp_text = "Trading yet to start"
 
     est_list = safe_text(ipo.get("est_listing_price"), default="TBA")
     allot_d = format_short_date(ipo.get("allotment_date"))
@@ -729,7 +775,7 @@ def format_closing_today_alert(ipo: dict) -> str:
         f"├ UPI Mandate    : Approve by 05:00 PM IST\n"
         f"├ Cut-off Price  : {cut_off_str}\n"
         f"├ Minimum Lot    : {lot_size} Shares ({min_inv_str})\n"
-        f"└ Total Issue    : {issue_size}</code>\n\n"
+        f"└ Total Issue    : {issue_size}{struct_badge}</code>\n\n"
     )
 
     timeline_box = (
@@ -934,6 +980,54 @@ def format_listing_today_alert(ipo: dict) -> str:
     )
 
 
+def format_bids_telemetry_lines(sub: dict | None) -> list[str]:
+    """Format complete QIB, NII, Retail demand and mathematical allotment odds."""
+    if not isinstance(sub, dict) or not sub:
+        return []
+    total = str(sub.get("total") or "").strip()
+    if not total or not ("x" in total.lower() or "times" in total.lower()):
+        return []
+
+    qib = str(sub.get("qib") or "").strip()
+    nii = str(sub.get("nii") or "").strip()
+    ret = str(sub.get("retail") or "").strip()
+
+    lines = [f"├ Total Bids : {safe_text(total)}"]
+
+    q_badge = ""
+    if qib:
+        m_q = re.search(r"(\d+(?:\.\d+)?)", qib)
+        if m_q:
+            q_val = float(m_q.group(1))
+            if q_val >= 10.0:
+                q_badge = " 🔥"
+            elif q_val < 1.0:
+                q_badge = " ⚠️"
+
+    ret_odds = ""
+    if ret:
+        m_r = re.search(r"(\d+(?:\.\d+)?)", ret)
+        if m_r:
+            r_val = float(m_r.group(1))
+            if r_val > 1.0:
+                odds_pct = (1.0 / r_val) * 100
+                ret_odds = f" (~{odds_pct:.1f}% Odds)"
+            elif r_val > 0.0:
+                ret_odds = " (~100% Odds)"
+
+    if qib and nii and ret:
+        lines.append(f"│ ├ QIB (FII): {safe_text(qib)}{q_badge}")
+        lines.append(f"│ ├ NII (HNI): {safe_text(nii)}")
+        lines.append(f"│ └ Retail   : {safe_text(ret)}{ret_odds}")
+    elif qib or ret:
+        if qib:
+            lines.append(f"│ ├ QIB (FII): {safe_text(qib)}{q_badge}")
+        if ret:
+            lines.append(f"│ └ Retail   : {safe_text(ret)}{ret_odds}")
+
+    return lines
+
+
 def _format_dashboard_card(ipo: dict) -> str:
     """Format single IPO entry with clear institutional labels, retail lot sizing & clean box connectors."""
     name = safe_text(ipo.get("company_name"))
@@ -971,10 +1065,31 @@ def _format_dashboard_card(ipo: dict) -> str:
     else:
         lot_str = "TBA"
 
+    # Capital Reality / Structure Badge
+    fresh_issue = str(ipo.get("fresh_issue_cr") or "").strip()
+    ofs = str(ipo.get("ofs_cr") or "").strip()
+    struct_badge = ""
+    if fresh_issue or ofs:
+        try:
+            f_num = float(re.sub(r"[^\d.]", "", fresh_issue) or "0")
+            o_num = float(re.sub(r"[^\d.]", "", ofs) or "0")
+            tot = f_num + o_num
+            if tot > 0:
+                if f_num == 0 and o_num > 0:
+                    struct_badge = " · 100% OFS ⚠️"
+                elif o_num == 0 and f_num > 0:
+                    struct_badge = " · 100% Fresh 🟢"
+                elif f_num > 0 and o_num > 0:
+                    f_pct = int(round((f_num / tot) * 100))
+                    struct_badge = f" · {f_pct}% Fresh 🟢"
+        except Exception:
+            pass
+
     gmp = str(ipo.get("gmp") or "").strip()
     gmp_pct = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and gmp not in ("--", "0", "TBA", "N/A"):
-        gmp_str = f"{safe_text(gmp)} ({gmp_pct})" if gmp_pct else safe_text(gmp)
+        gmp_badge = " 🟢" if gmp_pct and not gmp_pct.startswith("-") else (" 🔻" if gmp_pct.startswith("-") else "")
+        gmp_str = f"{safe_text(gmp)} ({gmp_pct}){gmp_badge}" if gmp_pct else f"{safe_text(gmp)}{gmp_badge}"
     else:
         gmp_str = "Trading yet to start"
 
@@ -982,25 +1097,19 @@ def _format_dashboard_card(ipo: dict) -> str:
     if kostak and kostak != "TBA":
         gmp_str += f" | Kostak: {kostak}"
 
-    # Live subscription
-    sub = ipo.get("subscription") or {}
-    sub_total = str(sub.get("total") or "").strip()
-    sub_line = ""
-    if sub_total and re.search(r"\d", sub_total) and "x" in sub_total.lower():
-        r = str(sub.get("retail") or "").strip()
-        detail = f" (Retail: {safe_text(r)})" if r and re.search(r"\d", r) else ""
-        sub_line = f"├ Bids Sub   : {safe_text(sub_total)}{detail}"
-
     box_lines = [
         f"┌ Price Band : {price}",
         f"├ Retail Lot : {lot_str}",
-        f"├ Issue Size : {issue_size}",
+        f"├ Issue Size : {issue_size}{struct_badge}",
         f"├ Bidding    : {bidding_d}",
     ]
     if list_d != "TBA":
         box_lines.append(f"├ Listing    : {list_d}")
-    if sub_line:
-        box_lines.append(sub_line)
+
+    sub_lines = format_bids_telemetry_lines(ipo.get("subscription"))
+    if sub_lines:
+        box_lines.extend(sub_lines)
+
     box_lines.append(f"└ Live GMP   : {gmp_str}")
 
     code_block = "<code>" + "\n".join(box_lines) + "</code>"

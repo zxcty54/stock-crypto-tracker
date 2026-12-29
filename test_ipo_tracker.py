@@ -38,6 +38,7 @@ from ipo_formatter import (
     format_gmp_dashboard,
     format_ipo_post,
     format_issue_size,
+    format_bids_telemetry_lines,
     derive_demat_date,
     get_registrar_link_html,
 )
@@ -555,6 +556,94 @@ class TestIpoFormatters(unittest.TestCase):
         self.assertIn("Demat Credit:</b> 17 Dec 2026", gmp_msg)
         self.assertIn("Registrar:</b> <a href=\"https://kosmic.kfintech.com/ipostatus/\">KFin Technologies</a>", gmp_msg)
         self.assertIn("IPO Issue Size:</b> ₹8,000 Cr", gmp_msg)
+
+    def test_bids_telemetry_lines_and_odds(self):
+        sub_high_qib = {
+            "total": "5.29x",
+            "qib": "15.74x",
+            "nii": "2.73x",
+            "retail": "2.07x",
+        }
+        lines = format_bids_telemetry_lines(sub_high_qib)
+        self.assertEqual(len(lines), 4)
+        self.assertIn("├ Total Bids : 5.29x", lines[0])
+        self.assertIn("QIB (FII): 15.74x 🔥", lines[1])
+        self.assertIn("NII (HNI): 2.73x", lines[2])
+        self.assertIn("Retail   : 2.07x (~48.3% Odds)", lines[3])
+
+        # Test low QIB warning and undersubscribed retail odds
+        sub_low_qib = {
+            "total": "0.85x",
+            "qib": "0.45x",
+            "nii": "0.60x",
+            "retail": "0.95x",
+        }
+        lines_low = format_bids_telemetry_lines(sub_low_qib)
+        self.assertIn("QIB (FII): 0.45x ⚠️", lines_low[1])
+        self.assertIn("Retail   : 0.95x (~100% Odds)", lines_low[3])
+
+        # Verify lines stay strictly under 36 chars
+        for line in lines + lines_low:
+            self.assertLessEqual(len(line), 36)
+
+    def test_dashboard_smart_attention_badges(self):
+        ipo_fresh = {
+            "company_name": "Fresh Co Ltd",
+            "price_band": "₹100 - ₹105",
+            "lot_size": 100,
+            "issue_size_cr": "500",
+            "fresh_issue_cr": "500",
+            "ofs_cr": "0",
+            "open_date": "2026-12-01",
+            "close_date": "2026-12-03",
+            "listing_date": "2026-12-08",
+            "gmp": "+₹25.00",
+            "gmp_percent": "+23.81%",
+            "subscription": {
+                "total": "12.5x",
+                "qib": "25.0x",
+                "nii": "8.0x",
+                "retail": "4.0x",
+            },
+        }
+        dash_fresh = format_gmp_dashboard([ipo_fresh], as_of_date="2026-12-02")
+        self.assertIn("100% Fresh 🟢", dash_fresh)
+        self.assertIn("+23.81%) 🟢", dash_fresh)
+        self.assertIn("QIB (FII): 25.0x 🔥", dash_fresh)
+        self.assertIn("Retail   : 4.0x (~25.0% Odds)", dash_fresh)
+
+        ipo_ofs = {
+            "company_name": "OFS Exit Co Ltd",
+            "price_band": "₹200 - ₹210",
+            "lot_size": 50,
+            "issue_size_cr": "1000",
+            "fresh_issue_cr": "0",
+            "ofs_cr": "1000",
+            "open_date": "2026-12-01",
+            "close_date": "2026-12-03",
+            "listing_date": "2026-12-08",
+            "gmp": "-₹10.00",
+            "gmp_percent": "-4.76%",
+        }
+        dash_ofs = format_gmp_dashboard([ipo_ofs], as_of_date="2026-12-02")
+        self.assertIn("100% OFS ⚠️", dash_ofs)
+        self.assertIn("-4.76%) 🔻", dash_ofs)
+
+    def test_closing_today_telemetry_box(self):
+        ipo = dict(self.sample_ipo)
+        ipo["fresh_issue_cr"] = "6000"
+        ipo["ofs_cr"] = "2000"
+        ipo["subscription"] = {
+            "total": "4.50x",
+            "qib": "12.00x",
+            "nii": "3.10x",
+            "retail": "2.50x",
+        }
+        msg = format_closing_today_alert(ipo)
+        self.assertIn("FINAL DAY SUBSCRIPTION TELEMETRY", msg)
+        self.assertIn("QIB (Inst) : 12.00x 🔥", msg)
+        self.assertIn("Retail RII : 2.50x (~40.0% Odds)", msg)
+        self.assertIn("75% Fresh 🟢", msg)
 
 
 class TestLifecycleEngine(unittest.TestCase):
