@@ -26,7 +26,13 @@ from datetime import datetime, timezone, timedelta
 IST = timezone(timedelta(hours=5, minutes=30))
 CHANNEL_HANDLE = "@ipocentral"
 CHANNEL_URL = "https://t.me/ipocentral"
-DISCLAIMER = "⚠️ <i>Educational update only. Not financial advice. Not SEBI registered. Always read the Red Herring Prospectus (RHP) before applying.</i>"
+DISCLAIMER = (
+    "<blockquote expandable>"
+    "⚠️ <b>SEBI Regulatory &amp; Educational Notice:</b>\n"
+    "<i>Educational market analytics only. Not financial advice or investment recommendation. "
+    "Not SEBI registered. Consult a qualified financial advisor and verify with the official Red Herring Prospectus (RHP) before applying.</i>"
+    "</blockquote>"
+)
 
 REGISTRAR_PORTALS: dict[str, str] = {
     "link intime": "https://linkintime.co.in/initial_offer/public-issues.html",
@@ -665,7 +671,7 @@ def format_opens_today_alert(ipo: dict) -> str:
         f"• <b>Current GMP:</b> {gmp_text}\n"
         f"• <b>Expected Listing:</b> {est_list}{rate_line}\n\n"
         f"{reg_section}"
-        f"💡 <i>Pro Tip: Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</i>\n"
+        f"<blockquote>💡 <b>Pro Tip:</b> Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</blockquote>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Bidding Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -855,7 +861,7 @@ def format_allotment_out_alert(ipo: dict) -> str:
         f"💰 <b>PRE-LISTING METRICS</b>\n"
         f"<code>• Current GMP    : {gmp_text}\n"
         f"• Est. Listing   : {est_list}</code>\n\n"
-        f"<i>Note: If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically.</i>\n"
+        f"<blockquote>💡 <b>Allotment Status Note:</b> If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically via UPI ASBA.</blockquote>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Stay Tuned for Listing Day Updates:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -973,7 +979,7 @@ def format_listing_today_alert(ipo: dict) -> str:
         f"🏷️ <i>Mainboard Listing · Trading Commences at 10:00 AM IST</i>\n\n"
         f"{snapshot_box}"
         f"{reg_line}\n"
-        f"💡 <i>Post-listing note: Allottees can track exchange order book volume and quarterly performance. Consult a SEBI registered advisor for investment decisions.</i>\n"
+        f"<blockquote>💡 <b>Post-Listing Advisory:</b> Allottees can track exchange order book volume and quarterly performance. Consult a SEBI registered advisor for investment decisions.</blockquote>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Debut Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -1171,7 +1177,7 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📅 <i>As of {safe_text(date_str)}</i>\n\n"
         f"{body}\n\n"
-        f"<i>*GMP is unofficial market sentiment &amp; subject to rapid fluctuations.</i>\n"
+        f"<blockquote>⚡ <b>Market Sentiment Note:</b> Grey Market Premium (GMP) is an unofficial indication and subject to rapid volatility. Always make bid decisions based on company fundamentals &amp; RHP filings.</blockquote>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📢 <b>Join {CHANNEL_HANDLE} for Fastest Mainboard IPO Alerts</b>\n"
         f"{DISCLAIMER}"
