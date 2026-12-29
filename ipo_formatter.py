@@ -935,50 +935,76 @@ def format_listing_today_alert(ipo: dict) -> str:
 
 
 def _format_dashboard_card(ipo: dict) -> str:
-    """Format single IPO entry as clean rounded Telegram blockquote card."""
+    """Format single IPO entry with clear institutional labels, retail lot sizing & clean box connectors."""
     name = safe_text(ipo.get("company_name"))
     price = normalize_price_band(ipo.get("price_band") or ipo.get("cut_off_price"))
     issue_size = format_issue_size(ipo.get("issue_size_cr"))
     bidding_d = format_date_range_display(ipo.get("open_date"), ipo.get("close_date"))
     list_d = format_short_date(ipo.get("listing_date"))
 
+    # Lot & Minimum Investment Calculation
+    lot_int = None
+    try:
+        lot_int = int(str(ipo.get("lot_size", "")).strip())
+    except (ValueError, TypeError):
+        pass
+
+    cut_off_num = None
+    try:
+        p_src = str(ipo.get("cut_off_price") or ipo.get("price_band") or "")
+        p_nums = re.findall(r"\d+(?:\.\d+)?", p_src.replace(",", ""))
+        if p_nums:
+            cut_off_num = float(p_nums[-1])
+    except (ValueError, TypeError):
+        pass
+
+    min_inv = ipo.get("min_investment")
+    if not min_inv and lot_int and cut_off_num:
+        min_inv = int(round(lot_int * cut_off_num))
+
+    if lot_int and min_inv:
+        lot_str = f"{lot_int} Sh (₹{format_inr(min_inv)})"
+    elif lot_int:
+        lot_str = f"{lot_int} Shares"
+    elif min_inv:
+        lot_str = f"₹{format_inr(min_inv)}"
+    else:
+        lot_str = "TBA"
+
     gmp = str(ipo.get("gmp") or "").strip()
     gmp_pct = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and gmp not in ("--", "0", "TBA", "N/A"):
-        gmp_str = f"<b>{safe_text(gmp)} ({gmp_pct})</b>" if gmp_pct else f"<b>{safe_text(gmp)}</b>"
+        gmp_str = f"{safe_text(gmp)} ({gmp_pct})" if gmp_pct else safe_text(gmp)
     else:
-        gmp_str = "—"
+        gmp_str = "Trading yet to start"
 
     kostak = safe_text(ipo.get("kostak"), default="")
-    rate_info = f" · Kostak: {kostak}" if kostak and kostak != "TBA" else ""
+    if kostak and kostak != "TBA":
+        gmp_str += f" | Kostak: {kostak}"
 
-    meta = [price]
-    if issue_size != "TBA":
-        meta.append(issue_size)
-    if bidding_d != "TBA":
-        meta.append(f"<i>{bidding_d}</i>")
-    if list_d != "TBA":
-        meta.append(f"Listing: <b>{list_d}</b>")
-
-    lines = [f"<b>{name}</b>", " · ".join(meta)]
-
-    # Live subscription + GMP line
+    # Live subscription
     sub = ipo.get("subscription") or {}
     sub_total = str(sub.get("total") or "").strip()
-    demand_parts = []
+    sub_line = ""
     if sub_total and re.search(r"\d", sub_total) and "x" in sub_total.lower():
         r = str(sub.get("retail") or "").strip()
-        q = str(sub.get("qib") or "").strip()
-        detail = [p for p in (f"R: {safe_text(r)}" if r and re.search(r"\d", r) else "",
-                              f"Q: {safe_text(q)}" if q and re.search(r"\d", q) else "") if p]
-        sep = " · "
-        joined_detail = sep.join(detail)
-        sub_txt = f"Sub: <b>{safe_text(sub_total)}</b>" + (f" ({joined_detail})" if detail else "")
-        demand_parts.append(sub_txt)
-    demand_parts.append(f"GMP: {gmp_str}{rate_info}")
-    lines.append(" · ".join(demand_parts))
+        detail = f" (Retail: {safe_text(r)})" if r and re.search(r"\d", r) else ""
+        sub_line = f"├ Bids Sub   : {safe_text(sub_total)}{detail}"
 
-    # Footer links on one clean line
+    box_lines = [
+        f"┌ Price Band : {price}",
+        f"├ Retail Lot : {lot_str}",
+        f"├ Issue Size : {issue_size}",
+        f"├ Bidding    : {bidding_d}",
+    ]
+    if list_d != "TBA":
+        box_lines.append(f"├ Listing    : {list_d}")
+    if sub_line:
+        box_lines.append(sub_line)
+    box_lines.append(f"└ Live GMP   : {gmp_str}")
+
+    code_block = "<code>" + "\n".join(box_lines) + "</code>"
+
     links = []
     reg_html = get_registrar_link_html(ipo.get("registrar"))
     if reg_html:
@@ -987,10 +1013,10 @@ def _format_dashboard_card(ipo: dict) -> str:
     if tg_raw:
         tg_url = tg_raw.replace("https://telegra.ph/", "https://graph.org/")
         links.append(f'<a href="{html.escape(tg_url, quote=True)}">⚡ Instant View</a>')
-    if links:
-        lines.append(" · ".join(links))
 
-    return "<blockquote>" + "\n".join(lines) + "</blockquote>"
+    links_line = ("\n• " + " · ".join(links)) if links else ""
+
+    return f"🔹 <b>{name}</b>\n{code_block}{links_line}"
 
 
 def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str:
@@ -1025,9 +1051,9 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
 
     sections = []
     if open_now:
-        sections.append(f"🟢 <b>LIVE NOW ({len(open_now)})</b>\n" + "\n\n".join(_format_dashboard_card(i) for i in open_now))
+        sections.append(f"🟢 <b>LIVE NOW ({len(open_now)})</b>\n\n" + "\n\n".join(_format_dashboard_card(i) for i in open_now))
     if upcoming:
-        sections.append(f"📅 <b>UPCOMING ({len(upcoming)})</b>\n" + "\n\n".join(_format_dashboard_card(i) for i in upcoming))
+        sections.append(f"📅 <b>UPCOMING ({len(upcoming)})</b>\n\n" + "\n\n".join(_format_dashboard_card(i) for i in upcoming))
 
     body = "\n\n".join(sections) if sections else "<i>Currently, no Mainboard IPO is actively open for bidding on NSE/BSE. Tracking upcoming SEBI DRHP issue filings &amp; announcements...</i>"
 
