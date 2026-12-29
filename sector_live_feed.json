@@ -1,9 +1,9 @@
 {
-  "last_updated": "29-Dec-2026 15:29 IST",
+  "last_updated": "30-Dec-2026 01:11 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_436461",
+      "id": "rss_382018",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_744698",
+      "id": "rss_086089",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_427144",
+      "id": "rss_282124",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_292353",
+      "id": "rss_445897",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_759105",
+      "id": "rss_031604",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_580817",
+      "id": "rss_912427",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_860821",
+      "id": "rss_396946",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,18 +191,18 @@
       ]
     },
     {
-      "id": "rss_452416",
+      "id": "rss_529133",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Steel Association - Updates",
       "source_type": "ASSOCIATION",
-      "title": "Constructing the next skyline – ISA InfraBuild 2026",
-      "summary": "Constructing the next skyline &#8211; ISA InfraBuild 2026",
-      "published_at": "Wed, 18 Nov 2026 23:59:00",
+      "title": "ISA Macro Monitor – November 2026",
+      "summary": "Economic / ISA Macro Monitor / ISA Macro Monitor &#8211; November 2026 ISA Macro Monitor &#8211; November 2026",
+      "published_at": "Wed, 25 Nov 2026 10:39:16",
       "kya_dekhna_hai": "Hot-rolled coil spot prices, Australian coking coal index, blast furnace spreads.",
-      "source_url": "https://indsteel.org/2026/11/18/constructing-the-next-skyline-isa-infrabuild-2026/",
+      "source_url": "https://indsteel.org/2026/11/25/isa-macro-monitor-november-2026/",
       "key_tickers": [
         "TATASTEEL",
         "JSWSTEEL",
@@ -212,18 +212,18 @@
       ]
     },
     {
-      "id": "rss_452416",
+      "id": "rss_529133",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Steel Association - Updates",
       "source_type": "ASSOCIATION",
-      "title": "Constructing the next skyline – ISA InfraBuild 2026",
-      "summary": "Constructing the next skyline &#8211; ISA InfraBuild 2026",
-      "published_at": "Wed, 18 Nov 2026 23:59:00",
+      "title": "ISA Macro Monitor – November 2026",
+      "summary": "Economic / ISA Macro Monitor / ISA Macro Monitor &#8211; November 2026 ISA Macro Monitor &#8211; November 2026",
+      "published_at": "Wed, 25 Nov 2026 10:39:16",
       "kya_dekhna_hai": "LME cash settlement prices for Aluminium, Copper, Zinc; captive coal tariffs.",
-      "source_url": "https://indsteel.org/2026/11/18/constructing-the-next-skyline-isa-infrabuild-2026/",
+      "source_url": "https://indsteel.org/2026/11/25/isa-macro-monitor-november-2026/",
       "key_tickers": [
         "HINDALCO",
         "VEDL",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_292353",
+      "id": "rss_445897",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_895019",
+      "id": "rss_411731",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_960251",
+      "id": "rss_232132",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_511881",
+      "id": "rss_061717",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_017125",
+      "id": "rss_312419",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_184199",
+      "id": "rss_263951",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_589044",
+      "id": "rss_363042",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -366,10 +366,10 @@
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
       "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
-      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:21:05",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026a-wn.pdf (103.77 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
+      "published_at": "Tue, 29 Dec 2026 10:52:00",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive-0",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_589044",
+      "id": "rss_363042",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -387,10 +387,10 @@
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
       "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
-      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:21:05",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026a-wn.pdf (103.77 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
+      "published_at": "Tue, 29 Dec 2026 10:52:00",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive-0",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_589044",
+      "id": "rss_363042",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -408,10 +408,10 @@
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
       "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
-      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:21:05",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026a-wn.pdf (103.77 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
+      "published_at": "Tue, 29 Dec 2026 10:52:00",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive-0",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_589044",
+      "id": "rss_363042",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -431,10 +431,10 @@
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
       "title": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/",
-      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Fri, 12/18/2026 - 14:51 Attachment File 18-12-2026b-wn.pdf (102.16 KB) Date Fri, 12/18/2026 - 12:00 - Thu, 12/18/2036 - 12:00 Is What's New On",
-      "published_at": "Fri, 18 Dec 2026 09:21:05",
+      "summary": "Notice Regarding Declaration of Selected Applicants under Round I of ₹37,500 Crore Financial Incentive Scheme for Promotion of Surface Coal/Lignite Gasification Projects admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026a-wn.pdf (103.77 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
+      "published_at": "Tue, 29 Dec 2026 10:52:00",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive",
+      "source_url": "http://coal.gov.in/whats-new/notice-regarding-declaration-selected-applicants-under-round-i-rs37500-crore-financial-incentive-0",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_032756",
+      "id": "rss_169734",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_361858",
+      "id": "rss_748154",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_310218",
+      "id": "rss_750374",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Gujarat to Develop Defence Drone Manufacturing Hub",
-      "summary": "Gujarat is set to strengthen its position in India&#8217;s indigenous defence manufacturing ecosystem, with Surat-based defence technology company InsideFPV signing a Rs 50-crore Memorandum of Understanding (MoU) with the state government to establish a new drone manufacturing facility on Monday. The proposed 1-lakh-sq-ft facility, to be developed in phases over three years, will expand the [&#8230;] The post Gujarat",
-      "published_at": "Mon, 28 Dec 2026 17:28:14",
+      "title": "Ukraine’s Starlink Lesson for India’s Satellite Communications Sovereignty",
+      "summary": "Editor’s Note Ukraine’s experience with Starlink exposes a critical vulnerability of modern warfare: a commercial technology provider can influence battlefield capabilities as decisively as an adversary. The author argues that India’s expanding satcom ambitions must go beyond securing satellites and terminals to ensuring sovereign control over software, access and service continuity. The Strategic Cost of [&#8230;] T",
+      "published_at": "Tue, 29 Dec 2026 02:48:38",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/gujarat-to-develop-defence-drone-manufacturing-hub/",
+      "source_url": "https://bharatshakti.in/ukraines-starlink-lesson-for-indias-satellite-communications-sovereignty/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_108121",
+      "id": "rss_134335",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_437399",
+      "id": "rss_743036",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-US trade deal: The door is opening, can the cargo get through?",
-      "summary": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number being welcomed? The answer lies in what could have happened instead. In November, Washington proposed an additional duty of up to 25% on Indian goods, and said 1",
-      "published_at": "Mon, 28 Dec 2026 17:13:34",
+      "title": "Allcargo Logistics' Kalamboli hub, Vasai expansion plans & express growth",
+      "summary": "Allcargo Logistics has started operations at its new mini hub in Kalamboli, Navi Mumbai, and is exploring a new facility in Vasai to strengthen its express distribution network across western India. In this exclusive conversation with Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Express), Allcargo Logistics, discusses the company's network expansion plans, growing logistics demand across ",
+      "published_at": "Tue, 29 Dec 2026 16:16:47",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
+      "source_url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_437399",
+      "id": "rss_743036",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India-US trade deal: The door is opening, can the cargo get through?",
-      "summary": "Here is a puzzle for an Indian exporter. New Delhi and Washington have just announced a breakthrough on trade, with a headline tariff of 17%. Yet most Indian goods entering the United States today pay an additional duty of only 10%. So why is a higher number being welcomed? The answer lies in what could have happened instead. In November, Washington proposed an additional duty of up to 25% on Indian goods, and said 1",
-      "published_at": "Mon, 28 Dec 2026 17:13:34",
+      "title": "Allcargo Logistics' Kalamboli hub, Vasai expansion plans & express growth",
+      "summary": "Allcargo Logistics has started operations at its new mini hub in Kalamboli, Navi Mumbai, and is exploring a new facility in Vasai to strengthen its express distribution network across western India. In this exclusive conversation with Indian Transport and Logistics News , Kaushal Shetty, VP Zonal Head West (Express), Allcargo Logistics, discusses the company's network expansion plans, growing logistics demand across ",
+      "published_at": "Tue, 29 Dec 2026 16:16:47",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/trade/india-us-trade-deal-the-door-is-opening-can-the-cargo-get-through-12956949",
+      "source_url": "https://www.itln.in/videos/allcargo-logistics-kalamboli-hub-vasai-expansion-plans-express-growth-12960440",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_455130",
+      "id": "rss_516135",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IndiGo shares snap 7-day losing streak despite weak market sentiment. Here’s why",
-      "summary": "Sentiment improved after Emkay Global upgraded the stock, and reports emerged that airlines are seeking urgent government intervention to avert another collapse amid SpiceJet&#039;s woes.",
-      "published_at": "Tue, 29 Dec 2026 11:17:20",
+      "title": "Fog disrupts flight operations at Delhi&#039;s IGI Airport, several services cancelled",
+      "summary": "Fog disrupted Delhi flights Tuesday, causing several cancellations and delays as passengers awaited scheduled departures. Monday brought the season’s coldest day, as Safdarjung recorded a temperature of 19.2 degrees Celsius.",
+      "published_at": "Tue, 29 Dec 2026 12:42:16",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-shares-snap-7-day-losing-streak-despite-weak-market-sentiment-heres-why/137128889",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/fog-disrupts-flight-operations-at-delhis-igi-airport-several-services-cancelled/137131398",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_754820",
+      "id": "rss_612602",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
-      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "published_at": "24 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social m",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "published_at": "28 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_105593",
+      "id": "rss_158066",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_754820",
+      "id": "rss_612602",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
-      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "published_at": "24 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social m",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "published_at": "28 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_754820",
+      "id": "rss_612602",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
-      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "published_at": "24 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social m",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "published_at": "28 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_754820",
+      "id": "rss_612602",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
-      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "published_at": "24 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social m",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "published_at": "28 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_754820",
+      "id": "rss_612602",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Heman",
-      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
-      "published_at": "24 Dec, 2026 +0530",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social m",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "published_at": "28 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_238434",
+      "id": "rss_748397",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_028272",
+      "id": "rss_713907",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Jodhpur (Rajasthan) by Rajasthan Information Technology Organization",
-      "summary": "Consumer Awareness Program at Jodhpur (Rajasthan) by Rajasthan Information Technology Organization nitinkumar Tue, 12/29/2026 - 13:25 Date Wed, 12/30/2026 - 12:00 District Jodhpur Division Consumer Affairs Date &amp; Time Wed, 12/30/2026 - 17:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Sh. Khushagra Taunk Contact person Email info@rito.org.in Event Category COP By TRAI Venue Detail",
-      "published_at": "Tue, 29 Dec 2026 07:55:10",
+      "title": "ITU Workshop on Performance, Quality of Service and Quality of Experience",
+      "summary": "ITU Workshop on Performance, Quality of Service and Quality of Experience nitinkumar Tue, 12/29/2026 - 15:32 Weight_order 151",
+      "published_at": "Tue, 29 Dec 2026 10:02:46",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-jodhpur-rajasthan-rajasthan-information-technology",
+      "source_url": "http://www.trai.gov.in/photo-gallery/itu-workshop-performance-quality-service-and-quality-experience",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_667686",
+      "id": "rss_616318",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Over 300 drug samples fail CDSCO quality test in Nov",
-      "summary": "The list features several common medicines such as paracetamol, metformin combos (for diabetes), amoxicillin formulations (antibiotic), vitamin supplements, and cough syrups.",
-      "published_at": "Tue, 29 Dec 2026 07:40:52",
+      "title": "UP govt plans to build biotechnology museum In Lucknow",
+      "summary": "It will feature eight specialised galleries, including &#039;World of Microbes&#039;, &#039;DNA and the Genome&#039;, &#039;Medicines from Life&#039;, &#039;Green Biotech of Uttar Pradesh&#039;, &#039;India&#039;s Biotech Journey&#039;, and &#039;Biomanufacturing and the Future&#039;.",
+      "published_at": "Tue, 29 Dec 2026 15:19:24",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/regulatory-update/over-300-drug-samples-fail-cdsco-quality-test-in-nov/137125626",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/policy-and-regulations/up-govt-plans-to-build-biotechnology-museum-in-lucknow/137135400",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_782517",
+      "id": "rss_004004",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_992369",
+      "id": "rss_725839",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_992369",
+      "id": "rss_725839",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_992369",
+      "id": "rss_725839",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,18 +864,18 @@
       ]
     },
     {
-      "id": "rss_896242",
+      "id": "rss_142712",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "GJEPC Jewellery Monitor",
       "source_type": "ORIGINAL",
-      "title": "Canada to Remove Duties on Indian Jewelry Imports - Rapaport",
-      "summary": "Canada to Remove Duties on Indian Jewelry Imports &nbsp;&nbsp; Rapaport",
-      "published_at": "Tue, 15 Dec 2026 08:18:56",
+      "title": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC - Rediff Money",
+      "summary": "India's Gem & Jewellery Exports Fall 11% in Nov: GJEPC &nbsp;&nbsp; Rediff Money",
+      "published_at": "Mon, 14 Dec 2026 08:00:00",
       "kya_dekhna_hai": "Domestic gold spot prices, customs duty cut impact, Lab-Grown Diamond exports.",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHBWN01weENRdGNaYUZVdU1faFE3Xzk5NklNUXEwd0pwYmlCMFA2cFpsSm9Nc2NOVGV1X2szNVNldHBRSXc1LWJ3Y2MySV9zcnBmeUFpdHNWYXpldXgycDRZTU9uUmFrUXgxUDhSclVRWWxHVTFBWGc3ZkFXcUZxdEpn?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnJ4Q0pZRl9HRExENktDMFZ6alpRWUVNMXdUZk9nSmF3N2dLaHR6S0c5SzVWMHZtRm4xR2lYVTAwYmcyR2pKZ3lXaEdKZkpHSk02a1N6aTY1TFhKSWQ5VW1qT0VPaDdkczBkSkRSdEJfbWdsRmdaQlFRUlFYeVl5VTRlcklTVHFDZmhXZ3BkeDRaWWVrSjk3TDR3MnNnS1FoZlFyNNIBqgFBVV95cUxNTEZ5MTBhR3ZDZVRpOWpvMjVLZmprZlVRX080RmFpU0dSMDJmZGRqX1FxZkk5ZTdqVjZMUFVfOGZxcms0NGFUUVBfQzBCVVc5dkJzR1ZCUWg0UE0tZjhveF9KTnM3Q1BjakpqZm5McHczaXJJMDJhVENaZVlBYkU0aWNIVW9tRG96aXcyQ2tsc1lJd1E4c09TYkRuVWU4Vk1UelkxNDNyYTN3Zw?oc=5",
       "key_tickers": [
         "TITAN",
         "KALYANKJIL",
@@ -884,18 +884,18 @@
       ]
     },
     {
-      "id": "rss_852522",
+      "id": "rss_657351",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETTravelWorld - Top Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Noor Mahal looks beyond destination weddings as Marriott partnership opens new growth avenues",
-      "summary": "With Noor Mahal Palace becoming Marriott International’s first Autograph Collection hotel in India, Colonel Manbeer Choudhary’s vision of creating a destination-led luxury property in Karnal has entered a new chapter. The hospitality entrepreneur discusses the economics of building luxury beyond metropolitan markets, preserving individuality within a global hotel ecosystem and turning India’s architectural and cultur",
-      "published_at": "Mon, 28 Dec 2026 16:53:54",
+      "title": "Gujarat unveils Tourism Policy 2026-30, aims to attract global events, boost investment",
+      "summary": "The policy focuses on developing Meetings, Incentives, Conferences and Exhibitions (MICE), heritage tourism, wellness and medical tourism, eco-tourism, caravan tourism and the Orange Economy, which includes concerts, festivals and e-sports. Projects involving investments of Rs 250 crore or more will also be eligible for long-term land leases at concessional rates.",
+      "published_at": "Tue, 29 Dec 2026 13:34:33",
       "kya_dekhna_hai": "Monthly RevPAR and Average Room Rates (ARR), spiritual & wedding tourism occupancy.",
-      "source_url": "https://travel.economictimes.indiatimes.com/news/hospitality/noor-mahal-looks-beyond-destination-weddings-as-marriott-partnership-opens-new-growth-avenues/137108008",
+      "source_url": "https://travel.economictimes.indiatimes.com/news/destination/states/gujarat-unveils-tourism-policy-2026-30-aims-to-attract-global-events-boost-investment/137132265",
       "key_tickers": [
         "INDHOTEL",
         "EIHOTEL",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_402530",
+      "id": "rss_798440",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_778957",
+      "id": "rss_217612",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_772117",
+      "id": "rss_698880",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Nagpur University secures Rs 5 crore for 10 research projects under IIT Indore partnership",
-      "summary": "Nagpur University has secured Rs 5 crore under the ANRF-PAIR initiative for 10 interdisciplinary research projects in collaboration with IIT Indore. The partnership covers healthcare, agriculture, environmental sustainability and energy technologies, alongside opportunities for joint doctoral research and academic exchanges.",
-      "published_at": "Tue, 29 Dec 2026 14:32:00",
+      "title": "DU announces one-year master&#039;s programmes, university to introduce separate entrance exam",
+      "summary": "Delhi University has announced admissions to 45 one-year postgraduate programmes for the 2027-28 academic session, exclusively for its four-year undergraduate graduates. Admissions will be based on a separate entrance examination, with programme-specific eligibility criteria and category-wise minimum aggregate marks prescribed.",
+      "published_at": "Tue, 29 Dec 2026 22:50:00",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/nagpur-university-secures-rs-5-crore-for-10-research-projects-under-iit-indore-partnership/137133168",
+      "source_url": "https://education.economictimes.indiatimes.com/news/higher-education/du-announces-one-year-masters-programmes-university-to-introduce-separate-entrance-exam/137146053",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
