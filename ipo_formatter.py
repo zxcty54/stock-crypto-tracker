@@ -50,15 +50,47 @@ def safe_text(val: str | None, default: str = "TBA") -> str:
     return html.escape(str(val).strip())
 
 
-def format_currency(val: int | float | str | None) -> str:
-    """Format numeric amount into clean Indian currency string."""
-    if val is None or val == "":
+def format_inr(val: int | float | str | None) -> str:
+    """Format numeric amount into Indian numbering system (e.g. 10,44,480 instead of 1,044,480)."""
+    if val is None or val == "" or val == "TBA":
         return "TBA"
     try:
-        num = float(str(val).replace(",", "").replace("₹", "").strip())
-        return f"{num:,.0f}" if num.is_integer() else f"{num:,.2f}"
+        num = int(round(float(str(val).replace(",", "").replace("₹", "").strip())))
+        s = str(abs(num))
+        if len(s) <= 3:
+            res = s
+        else:
+            last3 = s[-3:]
+            rem = s[:-3]
+            parts = []
+            while len(rem) > 2:
+                parts.append(rem[-2:])
+                rem = rem[:-2]
+            if rem:
+                parts.append(rem)
+            parts.reverse()
+            res = ",".join(parts) + "," + last3
+        return f"-{res}" if num < 0 else res
     except (ValueError, TypeError):
         return str(val)
+
+
+def format_currency(val: int | float | str | None) -> str:
+    """Format numeric amount into clean Indian currency string."""
+    return format_inr(val)
+
+
+def normalize_price_band(val: str | None) -> str:
+    """Convert 'Rs.252 to Rs.265' or '1850 to 1920' into clean '₹252 – ₹265'."""
+    if not val or str(val).strip() in ("TBA", "--", ""):
+        return "TBA"
+    s = str(val).strip()
+    nums = re.findall(r"\d+(?:,\d+)*(?:\.\d+)?", s)
+    if len(nums) >= 2:
+        return f"₹{nums[0]} – ₹{nums[1]}"
+    if len(nums) == 1:
+        return f"₹{nums[0]}"
+    return safe_text(s)
 
 
 def format_issue_size(val: str | int | float | None) -> str:
@@ -79,7 +111,7 @@ def format_issue_size(val: str | int | float | None) -> str:
         if num > 1000000000:
             num = num / 10000000
         return f"₹{num:,.0f} Cr" if num.is_integer() else f"₹{num:,.2f} Cr"
-    return f"₹{s} Cr"
+    return f"₹{safe_text(s)} Cr"
 
 
 def derive_demat_date(allotment_d: str | None, listing_d: str | None, close_d: str | None) -> str:
@@ -100,12 +132,22 @@ def derive_demat_date(allotment_d: str | None, listing_d: str | None, close_d: s
 
 
 def clean_registrar_name(name: str) -> str:
-    """Shorten registrar name for crisp mobile display."""
+    """Shorten registrar name and catch leaked Mumbai / Hyderabad scraper addresses."""
     if not name:
         return ""
-    clean = re.sub(r"(?i)\s*(?:india\s*)?(?:private|pvt\.?|limited|ltd\.?)\b", "", str(name)).strip()
-    clean = re.sub(r"\s+", " ", clean).strip()
-    return clean or str(name)
+    raw = str(name).strip().strip('"').strip()
+    low = raw.lower()
+    # Fix scraper pulling Link Intime / MUFG Intime address instead of name
+    if "247 park" in low or "vikhroli" in low or "link intime" in low or "mufg" in low:
+        return "Link Intime"
+    if "selenium" in low or "kfin" in low or "gachibowli" in low:
+        return "KFin Technologies"
+    if "bigshare" in low:
+        return "Bigshare"
+    if "cameo" in low:
+        return "Cameo"
+    clean = re.sub(r"(?i)\s*(?:india\s*)?(?:private|pvt\.?|limited|ltd\.?)\b", "", raw).strip()
+    return re.sub(r"\s+", " ", clean).strip() or raw
 
 
 def format_short_date(val: str | None, include_year: bool = True) -> str:
@@ -173,19 +215,19 @@ def format_subscription_summary(sub: dict | None) -> str:
     if not total or total in ("Upcoming", "--", "N/A"):
         return ""
     if re.search(r"\d+\.?\d*", total) and ("x" in total.lower() or "times" in total.lower()):
-        parts = [f"<b>Total: {total}</b>"]
+        parts = [f"<b>Total: {safe_text(total)}</b>"]
         retail = str(sub.get("retail") or "").strip()
         if retail and re.search(r"\d", retail) and retail != "Upcoming":
-            parts.append(f"Retail: {retail}")
+            parts.append(f"Retail: {safe_text(retail)}")
         qib = str(sub.get("qib") or "").strip()
         if qib and re.search(r"\d", qib) and qib != "Upcoming":
-            parts.append(f"QIB: {qib}")
+            parts.append(f"QIB: {safe_text(qib)}")
         return " | ".join(parts)
     r_val = sub.get("retail", "")
     q_val = sub.get("qib", "")
     full_text = f"{total} {r_val} {q_val}"
     day_match = re.search(r"Day\s*\d+", full_text, re.IGNORECASE)
-    day_info = f" ({day_match.group(0)})" if day_match else ""
+    day_info = f" ({safe_text(day_match.group(0))})" if day_match else ""
     return f"Bidding Live{day_info}"
 
 
@@ -282,10 +324,8 @@ def format_new_ipo_alert(ipo: dict) -> str:
     face_val = safe_text(ipo.get("face_value"), default="10")
     lot_size = safe_text(ipo.get("lot_size"))
 
-    # Lot & Investment Calculations
+    # Lot & Investment Calculations (Dynamic SEBI Allocation Limits)
     min_inv = ipo.get("min_investment")
-    min_inv_str = f"₹{format_currency(min_inv)}" if min_inv else "TBA"
-
     lot_int = None
     try:
         lot_int = int(str(ipo.get("lot_size", "")).strip())
@@ -294,36 +334,41 @@ def format_new_ipo_alert(ipo: dict) -> str:
 
     cut_off_num = None
     try:
-        cut_off_num = float(str(ipo.get("cut_off_price", "")).replace("₹", "").replace(",", "").strip())
+        price_src = str(ipo.get("cut_off_price") or ipo.get("price_band") or "")
+        p_nums = re.findall(r"\d+(?:\.\d+)?", price_src.replace(",", ""))
+        if p_nums:
+            cut_off_num = float(p_nums[-1])
     except (ValueError, TypeError):
         pass
+
+    min_inv_str = f"₹{format_inr(min_inv)}" if min_inv else ("₹" + format_inr(lot_int * cut_off_num) if (lot_int and cut_off_num) else "TBA")
 
     snii_str = "TBA (> ₹2 Lakhs)"
     bnii_str = "TBA (> ₹10 Lakhs)"
     retail_max_str = "TBA (Max ₹2 Lakhs)"
 
-    if lot_int and cut_off_num:
-        snii_lots = 14
-        bnii_lots = 68
-        ret_max_lots = 13
-        snii_amt = int(round(snii_lots * lot_int * cut_off_num))
-        bnii_amt = int(round(bnii_lots * lot_int * cut_off_num))
-        ret_max_amt = int(round(ret_max_lots * lot_int * cut_off_num))
-        snii_str = f"₹{snii_amt:,.0f} ({snii_lots * lot_int} Shares)"
-        bnii_str = f"₹{bnii_amt:,.0f} ({bnii_lots * lot_int} Shares)"
-        retail_max_str = f"₹{ret_max_amt:,.0f} ({ret_max_lots * lot_int} Shares)"
+    ret_max_lots, snii_lots, bnii_lots = 13, 14, 68
+    ret_max_amt, snii_amt, bnii_amt = 0, 0, 0
+
+    if lot_int and cut_off_num and lot_int > 0 and cut_off_num > 0:
+        lot_val = lot_int * cut_off_num
+        ret_max_lots = max(1, int(200_000 // lot_val))
+        snii_lots = ret_max_lots + 1
+        bnii_lots = max(snii_lots + 1, int(1_000_000 // lot_val) + 1)
+
+        ret_max_amt = ret_max_lots * lot_val
+        snii_amt = snii_lots * lot_val
+        bnii_amt = bnii_lots * lot_val
+
+        retail_max_str = f"₹{format_inr(ret_max_amt)} ({ret_max_lots * lot_int} Sh)"
+        snii_str = f"₹{format_inr(snii_amt)} ({snii_lots * lot_int} Sh)"
+        bnii_str = f"₹{format_inr(bnii_amt)} ({bnii_lots * lot_int} Sh)"
 
     # Issue Size Breakdown
     issue_size = format_issue_size(ipo.get("issue_size_cr"))
 
     fresh_issue = safe_text(ipo.get("fresh_issue_cr"), default="")
     ofs = safe_text(ipo.get("ofs_cr"), default="")
-
-    size_breakdown = ""
-    if fresh_issue or ofs:
-        fresh_txt = f"₹{fresh_issue} Cr" if fresh_issue and not fresh_issue.startswith("₹") else (fresh_issue or "TBA")
-        ofs_txt = f"₹{ofs} Cr" if ofs and not ofs.startswith("₹") else (ofs or "TBA")
-        size_breakdown = f"\n  ├ <b>Fresh Issue:</b> {fresh_txt} (New capital to balance sheet)\n  └ <b>Offer for Sale (OFS):</b> {ofs_txt} (Promoter / PE Exit)"
 
     # Verified GMP & Kostak / Sub2Sauda
     gmp = ipo.get("gmp")
@@ -383,12 +428,13 @@ def format_new_ipo_alert(ipo: dict) -> str:
     if kpi_lines:
         kpi_section = "\n\n⚙️ <b>VALUATION &amp; KEY PERFORMANCE INDICATORS</b>\n" + "\n".join(kpi_lines)
 
-    # Objects of the Issue (Use of Proceeds)
-    objects = ipo.get("drhp_objects", [])
+    # Objects of the Issue (Collapsible)
+    objects = ipo.get("drhp_objects", []) or ipo.get("objects_of_issue", [])
     obj_section = ""
     if objects:
         bullets = [f"• {safe_text(o)}" for o in objects[:4]]
-        obj_section = "\n\n🎯 <b>OBJECTS OF THE ISSUE (USE OF PROCEEDS)</b>\n" + "\n".join(bullets)
+        obj_content = "\n".join(bullets)
+        obj_section = f"\n\n<blockquote expandable>🎯 <b>OBJECTS OF THE ISSUE</b>\n{obj_content}</blockquote>"
 
     # Promoters & Shareholding
     promo = ipo.get("promoter_holding", {})
@@ -407,11 +453,25 @@ def format_new_ipo_alert(ipo: dict) -> str:
     lm_line = f"\n• <b>Lead Managers:</b> {safe_text(', '.join(lms[:4]))}" if lms else ""
 
     reg = ipo.get("registrar", {})
-    reg_name = safe_text(reg.get("name") if isinstance(reg, dict) else reg, default="To be announced")
-    reg_url = (reg.get("url") if isinstance(reg, dict) else "") or "https://www.bseindia.com/investors/appli_check.aspx"
+    reg_name = safe_text(reg.get("name") if isinstance(reg, dict) else reg, default="")
+    reg_url = (reg.get("url") if isinstance(reg, dict) else "") or REGISTRAR_PORTALS.get(clean_registrar_name(reg_name).lower(), "")
+
+    reg_section = ""
+    if reg_name and reg_name != "TBA":
+        allot_url = reg_url or "https://www.bseindia.com/investors/appli_check.aspx"
+        reg_section = (
+            f"\n\n🏛️ <b>INTERMEDIARIES &amp; REGISTRAR</b>\n"
+            f"• <b>Registrar:</b> {reg_name}\n"
+            f"  👉 <a href=\"{html.escape(allot_url, quote=True)}\"><b>1-Click Allotment Status Link ({reg_name})</b></a>"
+            f"{lm_line}"
+        )
+    elif lm_line:
+        reg_section = f"\n\n🏛️ <b>INTERMEDIARIES</b>{lm_line}"
 
     about = safe_text(ipo.get("about"), default="")
-    about_section = f"\n\nℹ️ <b>Business Overview:</b>\n{about}" if about and about != "TBA" else ""
+    if len(about) > 350:
+        about = about[:347].rstrip() + "..."
+    about_section = f"\n\n<blockquote expandable>ℹ️ <b>Business Overview:</b>\n{about}</blockquote>" if about and about != "TBA" else ""
 
     drhp_link = ipo.get("drhp_url")
     drhp_line = f'\n\n📄 <b>Official Prospectus:</b> <a href="{html.escape(drhp_link, quote=True)}">Download Official SEBI DRHP / RHP PDF</a>' if drhp_link else ""
@@ -440,23 +500,23 @@ def format_new_ipo_alert(ipo: dict) -> str:
 
     timetable_box = (
         f"📅 <b>COMPLETE ISSUE TIMETABLE</b>\n"
-        f"<code>• Bidding Opens    : {open_d} (10:00 AM IST)\n"
-        f"• Bidding Closes   : {close_d} (05:00 PM IST)\n"
-        f"• Basis of Allot   : {allot_d}\n"
-        f"• Refunds Initiate : {refund_d}\n"
-        f"• Demat Credit     : {demat_d}\n"
-        f"• Listing Debut    : {list_d} (Mainboard EQ)</code>\n\n"
+        f"<code>• Bidding Opens : {open_d}\n"
+        f"• Bidding Closes: {close_d} (5 PM)\n"
+        f"• Basis of Allot: {allot_d}\n"
+        f"• Refunds Start : {refund_d}\n"
+        f"• Demat Credit  : {demat_d}\n"
+        f"• Listing Debut : {list_d} (NSE/BSE)</code>\n\n"
     )
 
-    retail_min_line = f"• Retail Min (1 Lot)  : {str(lot_size):>3} Sh · {min_inv_str}"
+    retail_min_line = f"• Ret Min (1 Lot) : {str(lot_size):>3} Sh · {min_inv_str}"
     if lot_int and cut_off_num:
-        retail_max_line = f"• Retail Max (13 Lots): {str(ret_max_lots * lot_int):>3} Sh · ₹{ret_max_amt:,.0f}"
-        snii_line = f"• sNII Min  (14 Lots) : {str(snii_lots * lot_int):>3} Sh · ₹{snii_amt:,.0f}"
-        bnii_line = f"• bNII Min  (68 Lots) : {str(bnii_lots * lot_int):>3} Sh · ₹{bnii_amt:,.0f}"
+        retail_max_line = f"• Ret Max ({ret_max_lots:>2} Lot): {ret_max_lots * lot_int:>3} Sh · ₹{format_inr(ret_max_amt)}"
+        snii_line = f"• sNII Min({snii_lots:>2} Lot): {snii_lots * lot_int:>3} Sh · ₹{format_inr(snii_amt)}"
+        bnii_line = f"• bNII Min({bnii_lots:>2} Lot): {bnii_lots * lot_int:>3} Sh · ₹{format_inr(bnii_amt)}"
     else:
-        retail_max_line = f"• Retail Max (13 Lots): {retail_max_str}"
-        snii_line = f"• sNII Min  (14 Lots) : {snii_str}"
-        bnii_line = f"• bNII Min  (68 Lots) : {bnii_str}"
+        retail_max_line = f"• Ret Max: {retail_max_str}"
+        snii_line = f"• sNII Min: {snii_str}"
+        bnii_line = f"• bNII Min: {bnii_str}"
 
     tiers_box = (
         f"💰 <b>BIDDING TIERS &amp; APPLICATION SIZES</b>\n"
@@ -472,25 +532,25 @@ def format_new_ipo_alert(ipo: dict) -> str:
         structure_box = (
             f"📊 <b>ISSUE STRUCTURE &amp; CAPITAL REALITY</b>\n"
             f"<code>• Total Issue Size : {issue_size}\n"
-            f"  ├ Fresh Issue    : {fresh_txt} (Company balance sheet growth)\n"
-            f"  └ Offer for Sale : {ofs_txt} (Promoter / PE Exit)</code>\n\n"
+            f"  ├ Fresh Issue    : {fresh_txt} (Growth)\n"
+            f"  └ Offer for Sale : {ofs_txt} (Exit)</code>\n\n"
         )
     else:
         structure_box = (
             f"📊 <b>ISSUE STRUCTURE &amp; CAPITAL REALITY</b>\n"
-            f"<code>• Total Issue Size : {issue_size} (100% Book Built Mainboard EQ)</code>\n\n"
+            f"<code>• Total Issue Size : {issue_size} (Mainboard EQ)</code>\n\n"
         )
 
     quota_box = (
         f"📊 <b>SEBI DRHP ISSUE ALLOCATION</b>\n"
-        f"<code>• QIB Quota   : {qib_q} (Anchor: up to 60% of QIB)\n"
-        f"• NII / HNI   : {nii_q} (bNII: 10% | sNII: 5%)\n"
-        f"• Retail (RII): {ret_q} Reserved for Individual Bidders</code>"
+        f"<code>• QIB Quota   : {qib_q} (Anchor: max 60%)\n"
+        f"• NII / HNI   : {nii_q} (bNII 10% | sNII 5%)\n"
+        f"• Retail (RII): {ret_q} Reserved for Retail</code>"
     )
 
-    return (
+    post = (
         f"📢 <b>NEW MAINBOARD IPO ALERT · DRHP OVERVIEW</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏭 <b>Sector:</b> {sector} · <i>Mainboard Issue (NSE &amp; BSE)</i>\n\n"
         f"{snapshot_box}"
@@ -504,17 +564,25 @@ def format_new_ipo_alert(ipo: dict) -> str:
         f"{fin_section}"
         f"{kpi_section}"
         f"{obj_section}"
-        f"{promo_section}\n\n"
-        f"🏛️ <b>INTERMEDIARIES &amp; REGISTRAR</b>\n"
-        f"• <b>Registrar:</b> {reg_name}\n"
-        f"  👉 <a href=\"{html.escape(reg_url, quote=True)}\"><b>1-Click Allotment Status Link ({reg_name})</b></a>"
-        f"{lm_line}"
+        f"{promo_section}"
+        f"{reg_section}"
         f"{about_section}"
         f"{drhp_line}\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Official Channel:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
+
+    # Safety Guard: Telegram 4,096-character limit
+    if len(post) > 3900 and about_section:
+        about_short = about[:180].rstrip() + "..."
+        about_section_short = f"\n\n<blockquote expandable>ℹ️ <b>Business Overview:</b>\n{about_short}</blockquote>"
+        post = post.replace(about_section, about_section_short)
+
+    if len(post) > 4050:
+        post = post[:4000] + f"\n...\n━━━━━━━━━━━━━━━━━━━━━━\n📡 <b>Official Channel:</b> {CHANNEL_HANDLE}\n{DISCLAIMER}"
+
+    return post
 
 
 def format_opens_today_alert(ipo: dict) -> str:
@@ -577,15 +645,17 @@ def format_opens_today_alert(ipo: dict) -> str:
 
     timeline_box = (
         f"📅 <b>CONFIRMED TIMELINE &amp; DATES</b>\n"
-        f"<code>• Bidding Window : {bidding_d} (Daily 10 AM - 5 PM)\n"
+        f"<code>• Bidding Window : {bidding_d}\n"
         f"• Basis of Allot : {allot_d}\n"
         f"• Demat Credit   : {demat_d}\n"
-        f"• Exchange Debut : {list_d} (NSE &amp; BSE)</code>\n\n"
+        f"• Exchange Debut : {list_d} (NSE/BSE)</code>\n\n"
     )
+
+    reg_section = f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n👉 {reg_html}\n\n" if reg_html else ""
 
     return (
         f"🟢 <b>IPO OPENS TODAY: BIDDING IS LIVE</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO · NSE &amp; BSE Live Order Book</i>\n\n"
         f"{snapshot_box}"
@@ -594,10 +664,9 @@ def format_opens_today_alert(ipo: dict) -> str:
         f"🔥 <b>LATEST GREY MARKET PREMIUM (GMP)</b>\n"
         f"• <b>Current GMP:</b> {gmp_text}\n"
         f"• <b>Expected Listing:</b> {est_list}{rate_line}\n\n"
-        f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n"
-        f"👉 {reg_html}\n\n"
+        f"{reg_section}"
         f"💡 <i>Pro Tip: Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</i>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Bidding Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
@@ -610,7 +679,7 @@ def format_closing_today_alert(ipo: dict) -> str:
     sym_tag = f" ({sym})" if sym and sym != "TBA" else ""
 
     cut_off = ipo.get("cut_off_price") or ipo.get("price_band")
-    cut_off_str = f"₹{cut_off}" if cut_off and not str(cut_off).startswith("₹") else safe_text(cut_off)
+    cut_off_str = f"₹{safe_text(cut_off)}" if cut_off and not str(cut_off).startswith("₹") else safe_text(cut_off)
 
     lot_size = safe_text(ipo.get("lot_size"))
     min_inv = ipo.get("min_investment")
@@ -652,6 +721,7 @@ def format_closing_today_alert(ipo: dict) -> str:
     list_d = format_short_date(ipo.get("listing_date"))
 
     reg_html = get_registrar_link_html(ipo.get("registrar"))
+    reg_section = f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n👉 {reg_html}\n" if reg_html else ""
 
     snapshot_box = (
         f"⚡ <b>2-SECOND CLOSING SNAPSHOT</b>\n"
@@ -666,12 +736,12 @@ def format_closing_today_alert(ipo: dict) -> str:
         f"📅 <b>NEXT ALLOTMENT MILESTONES</b>\n"
         f"<code>• Basis of Allot : {allot_d}\n"
         f"• Demat Credit   : {demat_d}\n"
-        f"• Exchange Debut : {list_d} (NSE &amp; BSE)</code>\n\n"
+        f"• Exchange Debut : {list_d} (NSE/BSE)</code>\n\n"
     )
 
     return (
         f"🔴 <b>IPO CLOSING TODAY: FINAL BIDDING CALL</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO · Final Bidding Day!</i>\n\n"
         f"{snapshot_box}"
@@ -680,9 +750,8 @@ def format_closing_today_alert(ipo: dict) -> str:
         f"• <b>Current GMP:</b> {gmp_text}\n"
         f"• <b>Expected Listing:</b> {est_list}\n\n"
         f"{timeline_box}"
-        f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n"
-        f"👉 {reg_html}\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"{reg_section}"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Instant Allotment Alerts:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
@@ -714,25 +783,25 @@ def format_allotment_out_alert(ipo: dict) -> str:
     reg = ipo.get("registrar", {})
     reg_name = clean_registrar_name(reg.get("name") if isinstance(reg, dict) else reg) or "Registrar Portal"
     reg_html = get_registrar_link_html(reg)
+    reg_block = f"• <b>Official Registrar ({reg_name}):</b>\n  👉 {reg_html}\n\n" if reg_html else ""
 
     snapshot_box = (
         f"⚡ <b>2-SECOND STATUS SNAPSHOT</b>\n"
         f"<code>┌ Issue Price    : {issue_price}\n"
         f"├ Total Issue    : {issue_size}\n"
         f"├ Demat Credit   : {demat_d}\n"
-        f"└ Listing Debut  : {list_d} (NSE &amp; BSE)</code>\n\n"
+        f"└ Listing Debut  : {list_d} (NSE/BSE)</code>\n\n"
     )
 
     return (
         f"🎯 <b>IPO ALLOTMENT OUT: CHECK STATUS NOW</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO Allotment Finalized</i>\n\n"
         f"{snapshot_box}"
         f"Basis of allotment has been finalized. Investors can verify status using PAN, Application Number, or DP Client ID.\n\n"
         f"🔗 <b>DIRECT 1-CLICK ALLOTMENT VERIFICATION</b>\n"
-        f"• <b>Official Registrar ({reg_name}):</b>\n"
-        f"  👉 {reg_html}\n\n"
+        f"{reg_block}"
         f"• <b>BSE India Official Portal:</b>\n"
         f"  👉 <a href=\"https://www.bseindia.com/investors/appli_check.aspx\"><b>Check Application on BSE India</b></a>\n\n"
         f"• <b>NSE India Allotment Portal:</b>\n"
@@ -741,7 +810,7 @@ def format_allotment_out_alert(ipo: dict) -> str:
         f"<code>• Current GMP    : {gmp_text}\n"
         f"• Est. Listing   : {est_list}</code>\n\n"
         f"<i>Note: If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically.</i>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Stay Tuned for Listing Day Updates:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
@@ -754,6 +823,9 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
     sym_tag = f" ({sym})" if sym and sym != "TBA" else ""
 
     price_band = safe_text(ipo.get("price_band") or ipo.get("cut_off_price"), default="TBA")
+    if not price_band.startswith("₹") and price_band != "TBA":
+        price_band = f"₹{price_band}"
+
     open_d = ipo.get("open_date")
     close_d = ipo.get("close_date")
     bidding_d = format_date_range_display(open_d, close_d)
@@ -769,14 +841,16 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
     gmp = safe_text(ipo.get("gmp"), default="N/A")
     gmp_pct_str = format_gmp_percent(ipo.get("gmp_percent"))
 
-    surge_disp = f" <b>{surge_text}</b>" if surge_text else ""
+    surge_disp = f" <b>{safe_text(surge_text)}</b>" if surge_text else ""
     gmp_str = f"<b>{gmp}</b> ({gmp_pct_str}){surge_disp}" if gmp_pct_str else f"<b>{gmp}</b>{surge_disp}"
 
-    old_str = f"• <b>Previous GMP:</b> {old_gmp}\n" if old_gmp else ""
+    old_gmp_safe = safe_text(old_gmp, default="")
+    old_str = f"• <b>Previous GMP:</b> {old_gmp_safe}\n" if old_gmp_safe else ""
     kostak = safe_text(ipo.get("kostak"), default="")
     kostak_str = f"• <b>Kostak Rate:</b> {kostak}\n" if kostak and kostak != "TBA" else ""
 
     reg_html = get_registrar_link_html(ipo.get("registrar"))
+    reg_line = f"📌 <b>Registrar:</b> {reg_html}\n" if reg_html else ""
 
     # Live NSE Demand / Bids if available
     sub = ipo.get("subscription", {})
@@ -789,7 +863,7 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
 
     return (
         f"⚡ <b>LIVE GMP MOVEMENT ALERT</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard IPO · Grey Market Revision</i>\n\n"
         f"💰 <b>IPO Issue Size:</b> {issue_size}\n"
@@ -797,7 +871,7 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
         f"📅 <b>Bidding:</b> {bidding_d}\n"
         f"🚀 <b>IPO Listing Date:</b> <b>{list_d}</b>\n"
         f"📌 <b>Demat Credit:</b> {demat_d}\n"
-        f"🏛️ <b>Registrar:</b> {reg_html}\n\n"
+        f"{reg_line}\n"
         f"🔥 <b>UPDATED GREY MARKET PREMIUM:</b>\n"
         f"{old_str}"
         f"• <b>Current GMP:</b> {gmp_str}\n"
@@ -806,9 +880,9 @@ def format_gmp_update_alert(ipo: dict, old_gmp: str = "", surge_text: str = "") 
         f"{demand_line}"
         f"{telegraph_line}\n"
         f"<i>*GMP is based on unofficial market trades &amp; subject to rapid fluctuations.</i>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📊 <b>Real-time IPO Tracking:</b> {CHANNEL_HANDLE}\n"
-        f"🏷️ <i>#GMPAlert #LiveGMP #MainboardIPO #GreyMarketPremium</i>"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"📡 <b>Real-time IPO Tracking:</b> {CHANNEL_HANDLE}\n"
+        f"{DISCLAIMER}"
     )
 
 
@@ -848,16 +922,75 @@ def format_listing_today_alert(ipo: dict) -> str:
 
     return (
         f"🚀 <b>IPO LISTING TODAY: MARKET DEBUT</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"🏢 <b>{comp_name}</b>{sym_tag}\n"
         f"🏷️ <i>Mainboard Listing · Trading Commences at 10:00 AM IST</i>\n\n"
         f"{snapshot_box}"
         f"{reg_line}\n"
-        f"💡 <i>Post-listing strategy: Long-term allottees can review quarterly earnings; listing gain seekers can maintain trailing stop-loss.</i>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"💡 <i>Post-listing note: Allottees can track exchange order book volume and quarterly performance. Consult a SEBI registered advisor for investment decisions.</i>\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Debut Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
     )
+
+
+def _format_dashboard_card(ipo: dict) -> str:
+    """Format single IPO entry as clean rounded Telegram blockquote card."""
+    name = safe_text(ipo.get("company_name"))
+    price = normalize_price_band(ipo.get("price_band") or ipo.get("cut_off_price"))
+    issue_size = format_issue_size(ipo.get("issue_size_cr"))
+    bidding_d = format_date_range_display(ipo.get("open_date"), ipo.get("close_date"))
+    list_d = format_short_date(ipo.get("listing_date"))
+
+    gmp = str(ipo.get("gmp") or "").strip()
+    gmp_pct = format_gmp_percent(ipo.get("gmp_percent"))
+    if gmp and gmp not in ("--", "0", "TBA", "N/A"):
+        gmp_str = f"<b>{safe_text(gmp)} ({gmp_pct})</b>" if gmp_pct else f"<b>{safe_text(gmp)}</b>"
+    else:
+        gmp_str = "—"
+
+    kostak = safe_text(ipo.get("kostak"), default="")
+    rate_info = f" · Kostak: {kostak}" if kostak and kostak != "TBA" else ""
+
+    meta = [price]
+    if issue_size != "TBA":
+        meta.append(issue_size)
+    if bidding_d != "TBA":
+        meta.append(f"<i>{bidding_d}</i>")
+    if list_d != "TBA":
+        meta.append(f"Listing: <b>{list_d}</b>")
+
+    lines = [f"<b>{name}</b>", " · ".join(meta)]
+
+    # Live subscription + GMP line
+    sub = ipo.get("subscription") or {}
+    sub_total = str(sub.get("total") or "").strip()
+    demand_parts = []
+    if sub_total and re.search(r"\d", sub_total) and "x" in sub_total.lower():
+        r = str(sub.get("retail") or "").strip()
+        q = str(sub.get("qib") or "").strip()
+        detail = [p for p in (f"R: {safe_text(r)}" if r and re.search(r"\d", r) else "",
+                              f"Q: {safe_text(q)}" if q and re.search(r"\d", q) else "") if p]
+        sep = " · "
+        joined_detail = sep.join(detail)
+        sub_txt = f"Sub: <b>{safe_text(sub_total)}</b>" + (f" ({joined_detail})" if detail else "")
+        demand_parts.append(sub_txt)
+    demand_parts.append(f"GMP: {gmp_str}{rate_info}")
+    lines.append(" · ".join(demand_parts))
+
+    # Footer links on one clean line
+    links = []
+    reg_html = get_registrar_link_html(ipo.get("registrar"))
+    if reg_html:
+        links.append(f"Registrar: {reg_html}")
+    tg_raw = ipo.get("telegraph_url")
+    if tg_raw:
+        tg_url = tg_raw.replace("https://telegra.ph/", "https://graph.org/")
+        links.append(f'<a href="{html.escape(tg_url, quote=True)}">⚡ Instant View</a>')
+    if links:
+        lines.append(" · ".join(links))
+
+    return "<blockquote>" + "\n".join(lines) + "</blockquote>"
 
 
 def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str:
@@ -872,72 +1005,39 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
             except Exception:
                 pass
 
-    lines = []
+    open_now, upcoming = [], []
     for ipo in ipos:
-        # Strictly exclude already listed or expired past issues
+        # Strictly exclude already listed issues
         if ipo.get("is_already_listed"):
             continue
-        close_d = ipo.get("close_date")
-        if close_d and close_d < today_str:
+        open_d = str(ipo.get("open_date") or "")
+        close_d = str(ipo.get("close_date") or "")
+        # Strictly exclude issues closed in the past
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", close_d) and close_d < today_str:
             continue
-
-        name = safe_text(ipo.get("company_name"))
-        gmp = safe_text(ipo.get("gmp"))
-        gmp_pct = ipo.get("gmp_percent", "")
-        gmp_pct_str = format_gmp_percent(gmp_pct)
-        price = safe_text(ipo.get("price_band") or ipo.get("cut_off_price"), default="TBA")
-
-        if gmp and str(gmp).strip() not in ("--", "0", "TBA", ""):
-            gmp_display = f"{gmp} ({gmp_pct_str})" if gmp_pct_str else f"{gmp}"
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", open_d) and re.match(r"^\d{4}-\d{2}-\d{2}$", close_d) and open_d <= today_str <= close_d:
+            open_now.append(ipo)
         else:
-            gmp_display = "Trading yet to start"
+            upcoming.append(ipo)
 
-        open_d = ipo.get("open_date")
-        close_d_val = ipo.get("close_date")
-        bidding_d = format_date_range_display(open_d, close_d_val)
-        list_d = format_short_date(ipo.get("listing_date"))
-        demat_d = format_short_date(
-            ipo.get("demat_credit_date")
-            or ipo.get("demat_date")
-            or derive_demat_date(ipo.get("allotment_date"), ipo.get("listing_date"), ipo.get("close_date"))
-        )
-        issue_size = format_issue_size(ipo.get("issue_size_cr"))
+    # Sort upcoming by earliest open_date first
+    upcoming.sort(key=lambda x: str(x.get("open_date") or "9999-12-31"))
 
-        kostak = safe_text(ipo.get("kostak"), default="")
-        rate_info = f" | Kostak: {kostak}" if kostak and kostak != "TBA" else ""
+    sections = []
+    if open_now:
+        sections.append(f"🟢 <b>LIVE NOW ({len(open_now)})</b>\n" + "\n\n".join(_format_dashboard_card(i) for i in open_now))
+    if upcoming:
+        sections.append(f"📅 <b>UPCOMING ({len(upcoming)})</b>\n" + "\n\n".join(_format_dashboard_card(i) for i in upcoming))
 
-        reg_html = get_registrar_link_html(ipo.get("registrar"))
-
-        # Live NSE Demand / Bids if available
-        sub = ipo.get("subscription", {})
-        sub_summary = format_subscription_summary(sub)
-        demand_line = f"\n• <b>NSE Demand:</b> {sub_summary}" if sub_summary else ""
-
-        tg_raw = ipo.get("telegraph_url")
-        tg_url = tg_raw.replace("https://telegra.ph/", "https://graph.org/") if tg_raw else ""
-        tg_line = f"\n• <b>Full Review:</b> <a href=\"{html.escape(tg_url, quote=True)}\">⚡ Read on Instant View</a>" if tg_url else ""
-
-        lines.append(
-            f"🔹 <b>{name}</b>\n"
-            f"<code>┌ Issue Size : {issue_size}\n"
-            f"├ Price Band : {price}\n"
-            f"├ Bidding    : {bidding_d}\n"
-            f"├ Listing    : {list_d}\n"
-            f"└ Live GMP   : {gmp_display}{rate_info}</code>\n"
-            f"• <b>Registrar:</b> {reg_html}"
-            f"{demand_line}"
-            f"{tg_line}\n"
-        )
-
-    content = "\n".join(lines) if lines else "<i>Currently, no Mainboard IPO is actively open for bidding on NSE/BSE. Tracking upcoming SEBI DRHP issue filings &amp; announcements...</i>"
+    body = "\n\n".join(sections) if sections else "<i>Currently, no Mainboard IPO is actively open for bidding on NSE/BSE. Tracking upcoming SEBI DRHP issue filings &amp; announcements...</i>"
 
     return (
         f"📊 <b>MAINBOARD IPO: LIVE GMP DASHBOARD</b>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"📅 <i>As of {date_str}</i>\n\n"
-        f"{content}\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"📅 <i>As of {safe_text(date_str)}</i>\n\n"
+        f"{body}\n\n"
         f"<i>*GMP is unofficial market sentiment &amp; subject to rapid fluctuations.</i>\n"
-        f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+        f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📢 <b>Join {CHANNEL_HANDLE} for Fastest Mainboard IPO Alerts</b>\n"
         f"{DISCLAIMER}"
     )
