@@ -389,9 +389,12 @@ def format_new_ipo_alert(ipo: dict) -> str:
 
     kostak = safe_text(ipo.get("kostak"), default="")
     sub2 = safe_text(ipo.get("sub2sauda"), default="")
-    rate_line = ""
-    if (kostak and kostak != "TBA") or (sub2 and sub2 != "TBA"):
-        rate_line = f"\n• <b>Kostak:</b> {kostak or 'TBA'} | <b>Sub2Sauda:</b> {sub2 or 'TBA'}"
+    rate_parts = []
+    if kostak and kostak != "TBA":
+        rate_parts.append(f"<b>Kostak:</b> <code>{kostak}</code>")
+    if sub2 and sub2 != "TBA":
+        rate_parts.append(f"<b>Sub2Sauda:</b> <code>{sub2}</code>")
+    rate_line = ("\n• " + " | ".join(rate_parts)) if rate_parts else ""
 
     # DRHP Quota Allocation
     res = ipo.get("reservation", {})
@@ -497,11 +500,11 @@ def format_new_ipo_alert(ipo: dict) -> str:
 
     snapshot_box = (
         f"⚡ <b>2-SECOND EXECUTIVE SNAPSHOT</b>\n"
-        f"<code>┌ Price Band  : {price_band} (FV: ₹{face_val})\n"
-        f"├ Minimum Lot : {lot_size} Shares ({min_inv_str})\n"
-        f"├ Issue Size  : {issue_size} ({size_summary_compact})\n"
-        f"├ Bidding     : {open_d} – {close_d}\n"
-        f"└ Listing Day : {list_d} (NSE / BSE)</code>\n\n"
+        f"• <b>Price Band:</b> <code>{price_band}</code> (FV: ₹{face_val})\n"
+        f"• <b>Minimum Lot:</b> <code>{lot_size} Shares</code> ({min_inv_str})\n"
+        f"• <b>Issue Size:</b> <code>{issue_size}</code> ({size_summary_compact})\n"
+        f"• <b>Bidding Window:</b> <code>{open_d} – {close_d}</code>\n"
+        f"• <b>Listing Day:</b> <code>{list_d}</code> (NSE/BSE)\n\n"
     )
 
     timetable_box = (
@@ -622,14 +625,20 @@ def format_opens_today_alert(ipo: dict) -> str:
     gmp = safe_text(ipo.get("gmp"))
     gmp_pct_str = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and str(gmp).strip() not in ("--", "0", "TBA", ""):
-        gmp_text = f"<b>{gmp}</b> ({gmp_pct_str})" if gmp_pct_str else f"<b>{gmp}</b>"
+        gmp_badge = " 🟢" if gmp_pct_str and not gmp_pct_str.startswith("-") else (" 🔻" if gmp_pct_str.startswith("-") else "")
+        gmp_text = f"<code>{gmp}</code> (<code>{gmp_pct_str}</code>){gmp_badge}" if gmp_pct_str else f"<code>{gmp}</code>{gmp_badge}"
     else:
-        gmp_text = "Trading yet to start"
+        gmp_text = "<code>Trading yet to start</code>"
 
     est_list = safe_text(ipo.get("est_listing_price"), default="TBA")
     kostak = safe_text(ipo.get("kostak"), default="")
     sub2 = safe_text(ipo.get("sub2sauda"), default="")
-    rate_line = f"\n• <b>Kostak:</b> {kostak} | <b>Sub2Sauda:</b> {sub2}" if (kostak and kostak != "TBA") or (sub2 and sub2 != "TBA") else ""
+    rate_parts = []
+    if kostak and kostak != "TBA":
+        rate_parts.append(f"<b>Kostak:</b> <code>{kostak}</code>")
+    if sub2 and sub2 != "TBA":
+        rate_parts.append(f"<b>Sub2Sauda:</b> <code>{sub2}</code>")
+    rate_line = ("\n• " + " | ".join(rate_parts)) if rate_parts else ""
 
     res = ipo.get("reservation", {})
     retail_q = safe_text(res.get("retail_pct"), default="35%")
@@ -642,19 +651,19 @@ def format_opens_today_alert(ipo: dict) -> str:
 
     snapshot_box = (
         f"⚡ <b>2-SECOND EXECUTIVE SNAPSHOT</b>\n"
-        f"<code>┌ Price Band  : {price_band}\n"
-        f"├ Minimum Lot : {lot_size} Shares ({min_inv_str})\n"
-        f"├ Issue Size  : {issue_size}\n"
-        f"├ Retail Quota: {retail_q} Reserved\n"
-        f"└ Bidding Ends: {close_d_str} (05:00 PM IST)</code>\n\n"
+        f"• <b>Price Band:</b> <code>{price_band}</code>\n"
+        f"• <b>Minimum Lot:</b> <code>{lot_size} Shares</code> ({min_inv_str})\n"
+        f"• <b>Issue Size:</b> <code>{issue_size}</code>\n"
+        f"• <b>Retail Quota:</b> <code>{retail_q} Reserved</code>\n"
+        f"• <b>Bidding Ends:</b> <code>{close_d_str} (05:00 PM IST)</code>\n\n"
     )
 
     timeline_box = (
         f"📅 <b>CONFIRMED TIMELINE &amp; DATES</b>\n"
-        f"<code>• Bidding Window : {bidding_d}\n"
-        f"• Basis of Allot : {allot_d}\n"
-        f"• Demat Credit   : {demat_d}\n"
-        f"• Exchange Debut : {list_d} (NSE/BSE)</code>\n\n"
+        f"• <b>Bidding Window:</b> <code>{bidding_d}</code>\n"
+        f"• <b>Basis of Allotment:</b> <code>{allot_d}</code>\n"
+        f"• <b>Demat Credit:</b> <code>{demat_d}</code>\n"
+        f"• <b>Exchange Debut:</b> <code>{list_d}</code> (NSE/BSE)\n\n"
     )
 
     reg_section = f"🏛️ <b>OFFICIAL REGISTRAR PORTAL</b>\n👉 {reg_html}\n\n" if reg_html else ""
@@ -669,9 +678,9 @@ def format_opens_today_alert(ipo: dict) -> str:
         f"{timeline_box}"
         f"🔥 <b>LATEST GREY MARKET PREMIUM (GMP)</b>\n"
         f"• <b>Current GMP:</b> {gmp_text}\n"
-        f"• <b>Expected Listing:</b> {est_list}{rate_line}\n\n"
+        f"• <b>Expected Listing:</b> <code>{est_list}</code>{rate_line}\n\n"
         f"{reg_section}"
-        f"<blockquote>💡 <b>Pro Tip:</b> Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</blockquote>\n\n"
+        f"💡 <i>Pro Tip: Bidding at Cut-Off Price maximizes SEBI randomized draw-of-lots allocation probability.</i>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Bidding Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -740,28 +749,28 @@ def format_closing_today_alert(ipo: dict) -> str:
 
     if total and ("x" in total.lower() or "times" in total.lower()):
         sub_box_lines = [
-            f"┌ Total Bids : {safe_text(total)}",
-            f"├ QIB (Inst) : {safe_text(qib or 'N/A')}{q_badge}",
-            f"├ NII (HNI)  : {safe_text(nii or 'N/A')}",
-            f"└ Retail RII : {safe_text(retail or 'N/A')}{ret_odds}",
+            f"• <b>Total Bids:</b> <code>{safe_text(total)}</code>",
+            f"• <b>QIB (Inst):</b> <code>{safe_text(qib or 'N/A')}</code>{q_badge}",
+            f"• <b>NII (HNI):</b> <code>{safe_text(nii or 'N/A')}</code>",
+            f"• <b>Retail RII:</b> <code>{safe_text(retail or 'N/A')}</code>{ret_odds}",
         ]
         sub_section = (
             f"📊 <b>FINAL DAY SUBSCRIPTION TELEMETRY</b>\n"
-            f"<code>" + "\n".join(sub_box_lines) + "</code>\n\n"
+            + "\n".join(sub_box_lines) + "\n\n"
         )
     else:
         sub_section = (
             f"📊 <b>LIVE NSE/BSE SUBSCRIPTION DEMAND</b>\n"
-            f"<code>Bidding updates in progress...</code>\n\n"
+            f"• <b>Status:</b> <code>Bidding updates in progress...</code>\n\n"
         )
 
     gmp = safe_text(ipo.get("gmp"))
     gmp_pct_str = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and str(gmp).strip() not in ("--", "0", "TBA", ""):
         gmp_badge = " 🟢" if gmp_pct_str and not gmp_pct_str.startswith("-") else (" 🔻" if gmp_pct_str.startswith("-") else "")
-        gmp_text = f"<b>{gmp}</b> ({gmp_pct_str}){gmp_badge}" if gmp_pct_str else f"<b>{gmp}</b>{gmp_badge}"
+        gmp_text = f"<code>{gmp}</code> (<code>{gmp_pct_str}</code>){gmp_badge}" if gmp_pct_str else f"<code>{gmp}</code>{gmp_badge}"
     else:
-        gmp_text = "Trading yet to start"
+        gmp_text = "<code>Trading yet to start</code>"
 
     est_list = safe_text(ipo.get("est_listing_price"), default="TBA")
     allot_d = format_short_date(ipo.get("allotment_date"))
@@ -777,18 +786,18 @@ def format_closing_today_alert(ipo: dict) -> str:
 
     snapshot_box = (
         f"⚡ <b>2-SECOND CLOSING SNAPSHOT</b>\n"
-        f"<code>┌ Bidding Closes : Today by 05:00 PM IST\n"
-        f"├ UPI Mandate    : Approve by 05:00 PM IST\n"
-        f"├ Cut-off Price  : {cut_off_str}\n"
-        f"├ Minimum Lot    : {lot_size} Shares ({min_inv_str})\n"
-        f"└ Total Issue    : {issue_size}{struct_badge}</code>\n\n"
+        f"• <b>Bidding Closes:</b> <code>Today by 05:00 PM IST</code>\n"
+        f"• <b>UPI Mandate:</b> <code>Approve by 05:00 PM IST</code>\n"
+        f"• <b>Cut-off Price:</b> <code>{cut_off_str}</code>\n"
+        f"• <b>Minimum Lot:</b> <code>{lot_size} Shares</code> ({min_inv_str})\n"
+        f"• <b>Total Issue:</b> <code>{issue_size}</code>{struct_badge}\n\n"
     )
 
     timeline_box = (
         f"📅 <b>NEXT ALLOTMENT MILESTONES</b>\n"
-        f"<code>• Basis of Allot : {allot_d}\n"
-        f"• Demat Credit   : {demat_d}\n"
-        f"• Exchange Debut : {list_d} (NSE/BSE)</code>\n\n"
+        f"• <b>Basis of Allotment:</b> <code>{allot_d}</code>\n"
+        f"• <b>Demat Credit:</b> <code>{demat_d}</code>\n"
+        f"• <b>Exchange Debut:</b> <code>{list_d}</code> (NSE/BSE)\n\n"
     )
 
     return (
@@ -822,7 +831,11 @@ def format_allotment_out_alert(ipo: dict) -> str:
 
     gmp = safe_text(ipo.get("gmp"))
     gmp_pct_str = format_gmp_percent(ipo.get("gmp_percent"))
-    gmp_text = f"{gmp} ({gmp_pct_str})" if gmp and str(gmp).strip() not in ("--", "0", "TBA", "") else "TBA"
+    if gmp and str(gmp).strip() not in ("--", "0", "TBA", ""):
+        gmp_badge = " 🟢" if gmp_pct_str and not gmp_pct_str.startswith("-") else (" 🔻" if gmp_pct_str.startswith("-") else "")
+        gmp_text = f"<code>{gmp}</code> (<code>{gmp_pct_str}</code>){gmp_badge}" if gmp_pct_str else f"<code>{gmp}</code>{gmp_badge}"
+    else:
+        gmp_text = "<code>Trading yet to start</code>"
     est_list = safe_text(ipo.get("est_listing_price"), default="TBA")
 
     demat_d = format_short_date(
@@ -839,10 +852,10 @@ def format_allotment_out_alert(ipo: dict) -> str:
 
     snapshot_box = (
         f"⚡ <b>2-SECOND STATUS SNAPSHOT</b>\n"
-        f"<code>┌ Issue Price    : {issue_price}\n"
-        f"├ Total Issue    : {issue_size}\n"
-        f"├ Demat Credit   : {demat_d}\n"
-        f"└ Listing Debut  : {list_d} (NSE/BSE)</code>\n\n"
+        f"• <b>Issue Price:</b> <code>{issue_price}</code>\n"
+        f"• <b>Total Issue:</b> <code>{issue_size}</code>\n"
+        f"• <b>Demat Credit:</b> <code>{demat_d}</code>\n"
+        f"• <b>Listing Debut:</b> <code>{list_d}</code> (NSE/BSE)\n\n"
     )
 
     return (
@@ -859,9 +872,9 @@ def format_allotment_out_alert(ipo: dict) -> str:
         f"• <b>NSE India Allotment Portal:</b>\n"
         f"  👉 <a href=\"https://www.nseindia.com/products/dynaContent/equities/ipos/ipo_login.jsp\"><b>Verify Bids on NSE India</b></a>\n\n"
         f"💰 <b>PRE-LISTING METRICS</b>\n"
-        f"<code>• Current GMP    : {gmp_text}\n"
-        f"• Est. Listing   : {est_list}</code>\n\n"
-        f"<blockquote>💡 <b>Allotment Status Note:</b> If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically via UPI ASBA.</blockquote>\n\n"
+        f"• <b>Current GMP:</b> {gmp_text}\n"
+        f"• <b>Est. Listing Price:</b> <code>{est_list}</code>\n\n"
+        f"💡 <i>Allotment Status Note: If shares are allotted, debit notification or SMS from bank/CDSL will follow. Unallotted funds will be unblocked automatically via UPI ASBA.</i>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Stay Tuned for Listing Day Updates:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -965,11 +978,11 @@ def format_listing_today_alert(ipo: dict) -> str:
 
     snapshot_box = (
         f"⚡ <b>2-SECOND LISTING SNAPSHOT</b>\n"
-        f"<code>┌ Issue Price   : {issue_p}\n"
-        f"├ Listing Price : {list_p}{gain_str}\n"
-        f"├ Total Issue   : {issue_size}\n"
-        f"├ Overall Bids  : {total_sub}\n"
-        f"└ Exchanges     : NSE &amp; BSE Mainboard</code>\n\n"
+        f"• <b>Issue Price:</b> <code>{issue_p}</code>\n"
+        f"• <b>Listing Price:</b> <code>{list_p}</code>{gain_str}\n"
+        f"• <b>Total Issue:</b> <code>{issue_size}</code>\n"
+        f"• <b>Overall Bids:</b> <code>{total_sub}</code>\n"
+        f"• <b>Exchanges:</b> <code>NSE &amp; BSE Mainboard</code>\n\n"
     )
 
     return (
@@ -979,7 +992,7 @@ def format_listing_today_alert(ipo: dict) -> str:
         f"🏷️ <i>Mainboard Listing · Trading Commences at 10:00 AM IST</i>\n\n"
         f"{snapshot_box}"
         f"{reg_line}\n"
-        f"<blockquote>💡 <b>Post-Listing Advisory:</b> Allottees can track exchange order book volume and quarterly performance. Consult a SEBI registered advisor for investment decisions.</blockquote>\n\n"
+        f"💡 <i>Post-Listing Advisory: Allottees can track exchange order book volume and quarterly performance. Consult a SEBI registered advisor for investment decisions.</i>\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📡 <b>Real-time Debut Telemetry:</b> {CHANNEL_HANDLE}\n"
         f"{DISCLAIMER}"
@@ -987,7 +1000,7 @@ def format_listing_today_alert(ipo: dict) -> str:
 
 
 def format_bids_telemetry_lines(sub: dict | None) -> list[str]:
-    """Format complete QIB, NII, Retail demand and mathematical allotment odds."""
+    """Format complete QIB, NII, Retail demand and mathematical allotment odds with high-contrast pills."""
     if not isinstance(sub, dict) or not sub:
         return []
     total = str(sub.get("total") or "").strip()
@@ -998,7 +1011,7 @@ def format_bids_telemetry_lines(sub: dict | None) -> list[str]:
     nii = str(sub.get("nii") or "").strip()
     ret = str(sub.get("retail") or "").strip()
 
-    lines = [f"├ Total Bids : {safe_text(total)}"]
+    lines = [f"• <b>Total Bids:</b> <code>{safe_text(total)}</code>"]
 
     q_badge = ""
     if qib:
@@ -1022,20 +1035,20 @@ def format_bids_telemetry_lines(sub: dict | None) -> list[str]:
                 ret_odds = " (~100% Odds)"
 
     if qib and nii and ret:
-        lines.append(f"│ ├ QIB (FII): {safe_text(qib)}{q_badge}")
-        lines.append(f"│ ├ NII (HNI): {safe_text(nii)}")
-        lines.append(f"│ └ Retail   : {safe_text(ret)}{ret_odds}")
+        lines.append(f"• <b>QIB (FII):</b> <code>{safe_text(qib)}</code>{q_badge}")
+        lines.append(f"• <b>NII (HNI):</b> <code>{safe_text(nii)}</code>")
+        lines.append(f"• <b>Retail:</b> <code>{safe_text(ret)}</code>{ret_odds}")
     elif qib or ret:
         if qib:
-            lines.append(f"│ ├ QIB (FII): {safe_text(qib)}{q_badge}")
+            lines.append(f"• <b>QIB (FII):</b> <code>{safe_text(qib)}</code>{q_badge}")
         if ret:
-            lines.append(f"│ └ Retail   : {safe_text(ret)}{ret_odds}")
+            lines.append(f"• <b>Retail:</b> <code>{safe_text(ret)}</code>{ret_odds}")
 
     return lines
 
 
 def _format_dashboard_card(ipo: dict) -> str:
-    """Format single IPO entry with clear institutional labels, retail lot sizing & clean box connectors."""
+    """Format single IPO entry with clean high-contrast pill badges and native card layout."""
     name = safe_text(ipo.get("company_name"))
     price = normalize_price_band(ipo.get("price_band") or ipo.get("cut_off_price"))
     issue_size = format_issue_size(ipo.get("issue_size_cr"))
@@ -1063,13 +1076,13 @@ def _format_dashboard_card(ipo: dict) -> str:
         min_inv = int(round(lot_int * cut_off_num))
 
     if lot_int and min_inv:
-        lot_str = f"{lot_int} Sh (₹{format_inr(min_inv)})"
+        lot_str = f"<code>{lot_int} Sh</code> (Min <code>₹{format_inr(min_inv)}</code>)"
     elif lot_int:
-        lot_str = f"{lot_int} Shares"
+        lot_str = f"<code>{lot_int} Shares</code>"
     elif min_inv:
-        lot_str = f"₹{format_inr(min_inv)}"
+        lot_str = f"<code>₹{format_inr(min_inv)}</code>"
     else:
-        lot_str = "TBA"
+        lot_str = "<code>TBA</code>"
 
     # Capital Reality / Structure Badge
     fresh_issue = str(ipo.get("fresh_issue_cr") or "").strip()
@@ -1095,30 +1108,30 @@ def _format_dashboard_card(ipo: dict) -> str:
     gmp_pct = format_gmp_percent(ipo.get("gmp_percent"))
     if gmp and gmp not in ("--", "0", "TBA", "N/A"):
         gmp_badge = " 🟢" if gmp_pct and not gmp_pct.startswith("-") else (" 🔻" if gmp_pct.startswith("-") else "")
-        gmp_str = f"{safe_text(gmp)} ({gmp_pct}){gmp_badge}" if gmp_pct else f"{safe_text(gmp)}{gmp_badge}"
+        gmp_str = f"<code>{safe_text(gmp)}</code> (<code>{gmp_pct}</code>){gmp_badge}" if gmp_pct else f"<code>{safe_text(gmp)}</code>{gmp_badge}"
     else:
-        gmp_str = "Trading yet to start"
+        gmp_str = "<code>Trading yet to start</code>"
 
     kostak = safe_text(ipo.get("kostak"), default="")
     if kostak and kostak != "TBA":
-        gmp_str += f" | Kostak: {kostak}"
+        gmp_str += f" | Kostak: <code>{kostak}</code>"
 
-    box_lines = [
-        f"┌ Price Band : {price}",
-        f"├ Retail Lot : {lot_str}",
-        f"├ Issue Size : {issue_size}{struct_badge}",
-        f"├ Bidding    : {bidding_d}",
+    card_lines = [
+        f"• <b>Price Band:</b> <code>{price}</code>",
+        f"• <b>Retail Lot:</b> {lot_str}",
+        f"• <b>Issue Size:</b> <code>{issue_size}</code>{struct_badge}",
+        f"• <b>Bidding:</b> <code>{bidding_d}</code>",
     ]
     if list_d != "TBA":
-        box_lines.append(f"├ Listing    : {list_d}")
+        card_lines.append(f"• <b>Listing:</b> <code>{list_d}</code>")
 
     sub_lines = format_bids_telemetry_lines(ipo.get("subscription"))
     if sub_lines:
-        box_lines.extend(sub_lines)
+        card_lines.extend(sub_lines)
 
-    box_lines.append(f"└ Live GMP   : {gmp_str}")
+    card_lines.append(f"• <b>Live GMP:</b> {gmp_str}")
 
-    code_block = "<code>" + "\n".join(box_lines) + "</code>"
+    card_content = "\n".join(card_lines)
 
     links = []
     reg_html = get_registrar_link_html(ipo.get("registrar"))
@@ -1127,11 +1140,11 @@ def _format_dashboard_card(ipo: dict) -> str:
     tg_raw = ipo.get("telegraph_url")
     if tg_raw:
         tg_url = tg_raw.replace("https://telegra.ph/", "https://graph.org/")
-        links.append(f'<a href="{html.escape(tg_url, quote=True)}">⚡ Instant View</a>')
+        links.append(f'<a href="{html.escape(tg_url, quote=True)}"><b>⚡ Instant View</b></a>')
 
     links_line = ("\n• " + " · ".join(links)) if links else ""
 
-    return f"🔹 <b>{name}</b>\n{code_block}{links_line}"
+    return f"🔹 <b>{name}</b>\n{card_content}{links_line}"
 
 
 def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str:
@@ -1177,7 +1190,7 @@ def format_gmp_dashboard(ipos: list[dict], as_of_date: str | None = None) -> str
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📅 <i>As of {safe_text(date_str)}</i>\n\n"
         f"{body}\n\n"
-        f"<blockquote>⚡ <b>Market Sentiment Note:</b> Grey Market Premium (GMP) is an unofficial indication and subject to rapid volatility. Always make bid decisions based on company fundamentals &amp; RHP filings.</blockquote>\n"
+        f"⚡ <i>*Note: Grey Market Premium (GMP) is unofficial market sentiment &amp; subject to rapid fluctuations.</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━\n"
         f"📢 <b>Join {CHANNEL_HANDLE} for Fastest Mainboard IPO Alerts</b>\n"
         f"{DISCLAIMER}"
