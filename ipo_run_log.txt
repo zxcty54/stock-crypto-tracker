@@ -1,22 +1,27 @@
-2026-12-28 23:43:02 [INFO] ipo_tracker: ======================================================================
-2026-12-28 23:43:02 [INFO] ipo_tracker: 🚀 MAINBOARD IPO TRACKER & TELEGRAM BROADCASTER
-2026-12-28 23:43:02 [INFO] ipo_tracker: 📅 Timestamp: 29-Dec-2026 05:13:02 IST (Today: 2026-12-29)
-2026-12-28 23:43:02 [INFO] ipo_tracker: 🎯 Target Channel: @ipocentral
-2026-12-28 23:43:02 [INFO] ipo_tracker: 🛡️ Dry Run: False | Status Only: False
-2026-12-28 23:43:02 [INFO] ipo_tracker: ======================================================================
-2026-12-28 23:43:02 [INFO] ipo_tracker: Loaded 47 tracked IPOs and 133 historical posted events.
-2026-12-28 23:43:02 [INFO] ipo_tracker: 🌐 Fetching latest Mainboard IPO data from online sources...
-2026-12-28 23:43:07 [INFO] ipo_tracker.scrapers: Collected 3 entries from official NSE India: ['Oswal Cables Limited', 'Shriram Food Industry Limited', 'Transline Technologies Limited']
-2026-12-28 23:43:08 [INFO] ipo_tracker.scrapers: Collected 0 entries from official BSE India: []
-2026-12-28 23:43:15 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Oswal Cables Limited: {'total': '0.42x', 'total_bids': '12456363', 'shares_offered': '29685953', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '29685953', 'total_bids': '7189590', 'cut_off_bids': None, 'no_of_times': '0.24x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '0.17x', 'qib_bids': '1420434', 'qib_offered': '8317953', 'nii': '0.52x', 'nii_bids': '1105299', 'nii_offered': '2136800', 'retail_bids': '8390487', 'retail': '0.56x', 'retail_offered': '14957600', 'updated_at': 'Updated as on 28-Dec-2026 17:00:00'}
-2026-12-28 23:43:17 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Shriram Food Industry Limited: {'total': '2.82x', 'total_bids': '74468680', 'shares_offered': '26400000', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '26400000', 'total_bids': '62090860', 'cut_off_bids': None, 'no_of_times': '2.35x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '15.60x', 'qib_bids': '4104100', 'qib_offered': '263000', 'nii': '1.06x', 'nii_bids': '2697760', 'nii_offered': '2542333', 'retail_bids': '8927100', 'retail': '0.48x', 'retail_offered': '18410000', 'employee': '1.30x', 'employee_bids': '130000', 'employee_offered': '100000', 'updated_at': 'Updated as on 28-Dec-2026 17:00:00'}
-2026-12-28 23:43:24 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Transline Technologies Limited: {'total': '1.63x', 'total_bids': '18443040', 'shares_offered': '11334050', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '11334050', 'total_bids': '14712600', 'cut_off_bids': None, 'no_of_times': '1.30x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '0.66x', 'qib_bids': '2145472', 'qib_offered': '3238300', 'nii': '1.19x', 'nii_bids': '959616', 'nii_offered': '809575', 'retail_bids': '3591840', 'retail': '0.63x', 'retail_offered': '5667025', 'updated_at': 'Updated as on 28-Dec-2026 17:00:00'}
-2026-12-28 23:43:25 [INFO] ipo_tracker.scrapers: Collected 0 entries from IPO Watch: []
-2026-12-28 23:43:26 [INFO] ipo_tracker.scrapers: Collected 0 GMP entries from IPO Central
-2026-12-28 23:43:26 [INFO] ipo_tracker: Aggregated 3 Mainboard IPO records from web.
-2026-12-28 23:43:26 [INFO] ipo_tracker: Master state updated: 0 new, 3 refreshed.
-2026-12-28 23:43:26 [INFO] ipo_tracker: Saved 47 IPO records to ipo_master.json
-2026-12-28 23:43:26 [INFO] ipo_tracker: Synced 47 IPO records to assets/data/ipo_master.json
-2026-12-28 23:43:26 [INFO] ipo_tracker: 🎯 Total pending lifecycle alerts to dispatch: 0
-2026-12-28 23:43:26 [INFO] ipo_tracker: ℹ️ Broadcasting live Mainboard IPO GMP Dashboard for 8 active IPOs...
-2026-12-28 23:43:27 [INFO] ipo_tracker: ✅ Mainboard IPO GMP Dashboard broadcasted to @ipocentral!
+2026-12-29 07:02:30 [INFO] ipo_tracker: Testing Telegram connection with target channel: @ipocentral
+2026-12-29 07:02:31 [INFO] ipo_tracker: ✅ Bot is valid: @Fundamentaltraderbot (AnonBots)
+2026-12-29 07:02:32 [INFO] ipo_tracker: ✅ Channel verified: IPO Central- Live IPO GMP and Allotments (ipocentral)
+2026-12-29 07:02:32 [INFO] ipo_tracker: 📨 Broadcasting live verification test post to @ipocentral...
+2026-12-29 07:02:32 [INFO] ipo_tracker: 🎉 Live verification test post successfully delivered to @ipocentral!
+2026-12-29 07:02:32 [INFO] ipo_tracker: ======================================================================
+2026-12-29 07:02:32 [INFO] ipo_tracker: 🚀 MAINBOARD IPO TRACKER & TELEGRAM BROADCASTER
+2026-12-29 07:02:32 [INFO] ipo_tracker: 📅 Timestamp: 29-Dec-2026 12:32:32 IST (Today: 2026-12-29)
+2026-12-29 07:02:32 [INFO] ipo_tracker: 🎯 Target Channel: @ipocentral
+2026-12-29 07:02:32 [INFO] ipo_tracker: 🛡️ Dry Run: False | Status Only: False
+2026-12-29 07:02:32 [INFO] ipo_tracker: ======================================================================
+2026-12-29 07:02:32 [INFO] ipo_tracker: Loaded 47 tracked IPOs and 133 historical posted events.
+2026-12-29 07:02:32 [INFO] ipo_tracker: 🌐 Fetching latest Mainboard IPO data from online sources...
+2026-12-29 07:02:35 [INFO] ipo_tracker.scrapers: Collected 3 entries from official NSE India: ['Oswal Cables Limited', 'Shriram Food Industry Limited', 'Transline Technologies Limited']
+2026-12-29 07:02:38 [INFO] ipo_tracker.scrapers: Collected 0 entries from official BSE India: []
+2026-12-29 07:02:45 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Oswal Cables Limited: {'total': '0.85x', 'total_bids': '25181754', 'shares_offered': '29685953', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '29685953', 'total_bids': '14877474', 'cut_off_bids': None, 'no_of_times': '0.50x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '0.28x', 'qib_bids': '2363724', 'qib_offered': '8317953', 'nii': '1.27x', 'nii_bids': '2719749', 'nii_offered': '2136800', 'retail_bids': '16962300', 'retail': '1.13x', 'retail_offered': '14957600', 'updated_at': 'Updated as on 29-Dec-2026 12:30:00'}
+2026-12-29 07:02:51 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Shriram Food Industry Limited: {'total': '4.20x', 'total_bids': '110866080', 'shares_offered': '26400000', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '26400000', 'total_bids': '88808980', 'cut_off_bids': None, 'no_of_times': '3.36x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '15.67x', 'qib_bids': '4121780', 'qib_offered': '263000', 'nii': '1.88x', 'nii_bids': '4780620', 'nii_offered': '2542333', 'retail_bids': '24776440', 'retail': '1.35x', 'retail_offered': '18410000', 'employee': '2.74x', 'employee_bids': '274040', 'employee_offered': '100000', 'updated_at': 'Updated as on 29-Dec-2026 12:30:00'}
+2026-12-29 07:02:53 [INFO] ipo_tracker.scrapers:    📊 NSE Live Demand/Bids for Transline Technologies Limited: {'total': '2.39x', 'total_bids': '27113240', 'shares_offered': '11334050', 'source': 'NSE India Official Bidding Feed', 'demand_graph': {'total_issue_size': '11334050', 'total_bids': '20337688', 'cut_off_bids': None, 'no_of_times': '1.79x', 'price_levels': [{'price': '>= No. of Bids', 'shares': None}, {'price': '>= NSE Confirmed Bid Quantity', 'shares': None}, {'price': '>= Cumulative Confirmed Bid Quantity', 'shares': None}], 'source': 'NSE India Official Demand Graph (issue-information)'}, 'qib': '0.66x', 'qib_bids': '2150960', 'qib_offered': '3238300', 'nii': '2.66x', 'nii_bids': '2151128', 'nii_offered': '809575', 'retail_bids': '8255744', 'retail': '1.46x', 'retail_offered': '5667025', 'updated_at': 'Updated as on 29-Dec-2026 12:30:00'}
+2026-12-29 07:02:53 [INFO] ipo_tracker.scrapers: Collected 0 entries from IPO Watch: []
+2026-12-29 07:02:54 [INFO] ipo_tracker.scrapers: Collected 0 GMP entries from IPO Central
+2026-12-29 07:02:54 [INFO] ipo_tracker: Aggregated 3 Mainboard IPO records from web.
+2026-12-29 07:02:54 [INFO] ipo_tracker: Master state updated: 0 new, 3 refreshed.
+2026-12-29 07:02:54 [INFO] ipo_tracker: Saved 47 IPO records to ipo_master.json
+2026-12-29 07:02:54 [INFO] ipo_tracker: Synced 47 IPO records to assets/data/ipo_master.json
+2026-12-29 07:02:54 [INFO] ipo_tracker: 🎯 Total pending lifecycle alerts to dispatch: 0
+2026-12-29 07:02:54 [INFO] ipo_tracker: ℹ️ Broadcasting live Mainboard IPO GMP Dashboard for 8 active IPOs...
+2026-12-29 07:02:55 [INFO] ipo_tracker: ✅ Mainboard IPO GMP Dashboard broadcasted to @ipocentral!
