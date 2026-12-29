@@ -238,9 +238,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "11334050",
-        "total_bids": "20991376",
+        "total_bids": "21754320",
         "cut_off_bids": null,
-        "no_of_times": "1.85x",
+        "no_of_times": "1.92x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -257,17 +257,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "2.48x",
-      "total_bids": "28093240",
-      "updated_at": "Updated as on 29-Dec-2026 12:54:00",
-      "qib": "0.66x",
-      "qib_bids": "2150960",
+      "total": "2.57x",
+      "total_bids": "29122352",
+      "updated_at": "Updated as on 29-Dec-2026 13:24:00",
+      "qib": "0.67x",
+      "qib_bids": "2154768",
       "qib_offered": "3238300",
-      "nii": "2.82x",
-      "nii_bids": "2284184",
+      "nii": "3.00x",
+      "nii_bids": "2425640",
       "nii_offered": "809575",
-      "retail_bids": "8716120",
-      "retail": "1.54x",
+      "retail_bids": "9237872",
+      "retail": "1.63x",
       "retail_offered": "5667025"
     },
     "registrar": {
@@ -305,12 +305,12 @@
     "telegraph_url": "https://graph.org/Transline-Technologies-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-15",
     "last_posted_gmp": "",
     "demat_credit_date": "2026-12-25",
-    "last_updated": "2026-12-29T12:55:47.508068+05:30",
+    "last_updated": "2026-12-29T13:27:22.583746+05:30",
     "demand_graph": {
       "total_issue_size": "11334050",
-      "total_bids": "20991376",
+      "total_bids": "21754320",
       "cut_off_bids": null,
-      "no_of_times": "1.85x",
+      "no_of_times": "1.92x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -358,9 +358,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "26400000",
-        "total_bids": "93138760",
+        "total_bids": "96800080",
         "cut_off_bids": null,
-        "no_of_times": "3.53x",
+        "no_of_times": "3.67x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -377,20 +377,20 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "4.40x",
-      "total_bids": "116263680",
-      "updated_at": "Updated as on 29-Dec-2026 12:54:00",
-      "qib": "15.69x",
-      "qib_bids": "4125420",
+      "total": "4.58x",
+      "total_bids": "120999840",
+      "updated_at": "Updated as on 29-Dec-2026 13:24:00",
+      "qib": "15.73x",
+      "qib_bids": "4136340",
       "qib_offered": "263000",
-      "nii": "2.04x",
-      "nii_bids": "5177120",
+      "nii": "2.13x",
+      "nii_bids": "5416320",
       "nii_offered": "2542333",
-      "retail_bids": "26535080",
-      "retail": "1.44x",
+      "retail_bids": "28512380",
+      "retail": "1.55x",
       "retail_offered": "18410000",
-      "employee": "2.95x",
-      "employee_bids": "295100",
+      "employee": "3.10x",
+      "employee_bids": "310440",
       "employee_offered": "100000"
     },
     "registrar": {
@@ -417,9 +417,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "26400000",
-      "total_bids": "93138760",
+      "total_bids": "96800080",
       "cut_off_bids": null,
-      "no_of_times": "3.53x",
+      "no_of_times": "3.67x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -445,7 +445,7 @@
     "telegraph_url": "https://graph.org/Shriram-Food-Industry-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2027-01-01",
-    "last_updated": "2026-12-29T12:55:47.508068+05:30"
+    "last_updated": "2026-12-29T13:27:22.583746+05:30"
   },
   {
     "id": "oswal-cables",
@@ -475,9 +475,9 @@
       "source": "NSE India Official Bidding Feed",
       "demand_graph": {
         "total_issue_size": "29685953",
-        "total_bids": "15497310",
+        "total_bids": "16367139",
         "cut_off_bids": null,
-        "no_of_times": "0.52x",
+        "no_of_times": "0.55x",
         "price_levels": [
           {
             "price": ">= No. of Bids",
@@ -494,17 +494,17 @@
         ],
         "source": "NSE India Official Demand Graph (issue-information)"
       },
-      "total": "0.89x",
-      "total_bids": "26444550",
-      "updated_at": "Updated as on 29-Dec-2026 12:54:00",
-      "qib": "0.28x",
-      "qib_bids": "2365698",
+      "total": "0.94x",
+      "total_bids": "27892620",
+      "updated_at": "Updated as on 29-Dec-2026 13:24:00",
+      "qib": "0.29x",
+      "qib_bids": "2371620",
       "qib_offered": "8317953",
-      "nii": "1.36x",
-      "nii_bids": "2915598",
+      "nii": "1.47x",
+      "nii_bids": "3133725",
       "nii_offered": "2136800",
-      "retail_bids": "17762757",
-      "retail": "1.19x",
+      "retail_bids": "18693921",
+      "retail": "1.25x",
       "retail_offered": "14957600"
     },
     "registrar": {
@@ -531,9 +531,9 @@
     "tick_size": "Re. 1",
     "demand_graph": {
       "total_issue_size": "29685953",
-      "total_bids": "15497310",
+      "total_bids": "16367139",
       "cut_off_bids": null,
-      "no_of_times": "0.52x",
+      "no_of_times": "0.55x",
       "price_levels": [
         {
           "price": ">= No. of Bids",
@@ -559,7 +559,7 @@
     "telegraph_url": "https://graph.org/Oswal-Cables-Limited-IPO-DRHP-Review-Live-GMP--Allotment-Dates-12-23",
     "last_posted_gmp": "",
     "demat_credit_date": "2027-01-01",
-    "last_updated": "2026-12-29T12:55:47.508068+05:30"
+    "last_updated": "2026-12-29T13:27:22.583746+05:30"
   },
   {
     "id": "supreet-chemicals",
