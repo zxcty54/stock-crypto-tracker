@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-29 02:29:17 IST",
-  "worthy_count": 11,
-  "skipped_count": 1,
+  "generated_at": "2026-12-29 09:48:23 IST",
+  "worthy_count": 8,
+  "skipped_count": 0,
   "content_feed": [
+    {
+      "hash": "c128017ae5a0",
+      "symbol": "INA",
+      "company_name": "Insolation Energy Limited",
+      "category": "CAPACITY_EXPANSION",
+      "event_type": "CAPEX",
+      "broadcast_date": "29-Dec-2026 09:41:22",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf",
+      "headline": "Insolation Energy subsidiary receives BIS license for new aluminium frames facility",
+      "content_worthy": true,
+      "worthiness_reason": "Material update regarding capacity expansion and regulatory certification for a subsidiary.",
+      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Insolation Energy Limited (NSE: INA)</b>\n\n<b>Insolation Energy subsidiary receives BIS license for new aluminium frames facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiary:</b> Insolation Green Energy Private Limited\n- <b>Facility:</b> INA-5 (Narmadapuram, Madhya Pradesh)\n- <b>Capacity:</b> 18,000 MTPA\n- <b>License:</b> BIS License No. CM/L-8200232911\n- <b>Status:</b> Trial-run operations commenced\n- <b>Commercial Production:</b> Expected by January 2027\n\n📌 <b>What happened:</b>\n↳ The company's wholly-owned subsidiary has received a Bureau of Indian Standards (BIS) license for its new aluminium frames manufacturing unit. Trial runs have begun, with full commercial production targeted for January 2027.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-29 09:48:23 IST"
+    },
     {
       "hash": "bccee0631f15",
       "symbol": "RMC",
@@ -100,78 +114,7 @@
       "worthiness_reason": "Commencement of commercial operations of a new manufacturing facility.",
       "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Tanfac Industries Limited (NSE: TANFACIND)</b>\n\n<b>Tanfac Industries commences commercial operations of new downstream fluorinated chemical facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility:</b> New Downstream Fluorinated Chemical Manufacturing Facility\n- <b>Phase Commenced:</b> Phase-I\n- <b>Installed Capacity:</b> 20,000 TPA\n- <b>Location:</b> Cuddalore, Tamil Nadu\n\n📌 <b>What happened:</b>\n↳ Tanfac Industries announced the commencement of commercial operations for Phase-I of its new downstream fluorinated chemical manufacturing facility at Cuddalore. The remaining capacity will be commissioned in a phased manner.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/TANFAC_26122026210007_Intimation.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-29 02:28:09 IST"
-    },
-    {
-      "hash": "25fe67fef127",
-      "symbol": "BFUTILITIE",
-      "company_name": "BF Utilities Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 13:55:31",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
-      "headline": "BF Utilities Reports Q1 FY27 Consolidated Revenue at Rs 23,967.91 Lakhs and PAT at Rs 11,714.56 Lakhs",
-      "content_worthy": true,
-      "worthiness_reason": "Financial results with explicit numeric Revenue and PAT.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities Reports Q1 FY27 Consolidated Revenue at Rs 23,967.91 Lakhs and PAT at Rs 11,714.56 Lakhs</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> Rs 23,967.91 Lakhs\n- <b>Net Profit (PAT):</b> Rs 11,714.56 Lakhs\n- <b>Total Revenue:</b> Rs 25,126.90 Lakhs\n- <b>Profit Before Tax (PBT):</b> Rs 15,874.91 Lakhs\n\n📌 <b>What happened:</b>\n↳ BF Utilities Limited announced its unaudited consolidated financial results for the quarter ended June 30, 2026, reporting a net profit of Rs 11,714.56 Lakhs.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135409_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-28 04:04:14 IST"
-    },
-    {
-      "hash": "4f5c07094e29",
-      "symbol": "BFUTILITIE",
-      "company_name": "BF Utilities Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 13:57:27",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF",
-      "headline": "BF Utilities reports consolidated financial results for quarter ended June 30, 2026",
-      "content_worthy": true,
-      "worthiness_reason": "Financial results disclosure with explicit revenue and PAT figures.",
-      "telegram_post": "📊 <b>#RESULT</b> | <b>BF Utilities Limited (NSE: BFUTILITIE)</b>\n\n<b>BF Utilities reports June 2026 quarter consolidated results</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Revenue from Operations:</b> Rs. 23,967.91 Lakhs (vs Rs. 21,157.13 Lakhs YoY)\n- <b>Total Revenue:</b> Rs. 25,126.90 Lakhs (vs Rs. 21,780.33 Lakhs YoY)\n- <b>Profit After Tax (PAT):</b> Rs. 11,714.56 Lakhs (vs Rs. 9,658.96 Lakhs YoY)\n- <b>Profit Before Tax:</b> Rs. 15,874.91 Lakhs\n\n📌 <b>What happened:</b>\n↳ The board considered and approved the unaudited consolidated financial results for the quarter ended June 30, 2026, alongside results for the quarter and half year ended September 30, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/BFUTILITIE_25122026135708_BFUL_Consolidated_Unaudited_Results_Jun_Sept_2026_25122026.PDF\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-28 04:03:53 IST"
-    },
-    {
-      "hash": "320ecc5e97e7",
-      "symbol": "MINDACORP",
-      "company_name": "Minda Corporation Limited",
-      "category": "STRATEGIC_PARTNERSHIP",
-      "event_type": "JOINT_VENTURE",
-      "broadcast_date": "25-Dec-2026 15:00:51",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf",
-      "headline": "Minda Corporation enters into agreement with Beijing Jingwei Hirain Technologies",
-      "content_worthy": true,
-      "worthiness_reason": "Strategic international business agreement for commercial cooperation in automotive electronics.",
-      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Minda Corporation Limited (NSE: MINDACORP)</b>\n\n<b>Minda Corp partners with Beijing Jingwei Hirain Technologies for automotive electronics</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner Entity:</b> Beijing Jingwei Hirain Technologies Co. Inc. (Hirain), China\n- <b>Scope of Cooperation:</b> Advanced automotive electronics including vehicle connectivity, body/comfort electronics, ADAS, and EV tech for passenger and commercial vehicles in India\n- <b>Geography:</b> International\n- <b>Consideration:</b> NA\n\n📌 <b>What happened:</b>\n↳ The company entered into an agreement to jointly pursue commercial cooperation in India for advanced automotive electronics and EV technologies, aiming to accelerate product localization and address OEM requirements.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/MINDACORP_25122026150040_StockExchangeHirain.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-28 04:03:53 IST"
-    },
-    {
-      "hash": "d23e27cc7b1b",
-      "symbol": "IOLCP",
-      "company_name": "IOL Chemicals and Pharmaceuticals Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "USFDA_OBSERVATION",
-      "broadcast_date": "25-Dec-2026 16:37:36",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf",
-      "headline": "IOL Chemicals receives USFDA inspection report for Punjab facility",
-      "content_worthy": true,
-      "worthiness_reason": "USFDA inspection update with Form 483 issuance at the manufacturing facility.",
-      "telegram_post": "⚠️ <b>#USFDA_OBSERVATION</b> | <b>IOL Chemicals and Pharmaceuticals Limited (NSE: IOLCP)</b>\n\n<b>USFDA inspection concluded at Barnala facility with Form 483</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Facility Location:</b> Barnala, Punjab\n- <b>Inspection Dates:</b> December 21, 2026 to December 25, 2026\n- <b>Outcome:</b> Form 483 issued with 1 inspectional observation\n- <b>Observation Nature:</b> Procedural, not related to data integrity\n\n📌 <b>What happened:</b>\n↳ The United States Food and Drug Administration conducted an inspection at the company's manufacturing facility in Barnala, Punjab, issuing a Form 483 containing a single observation.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/IOLCP_25122026163643_Intimation.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-28 04:03:31 IST"
     }
   ],
-  "skipped_archive": [
-    {
-      "hash": "9ead4f1ce95e",
-      "symbol": "MEHTAHITEC",
-      "company_name": "Mehta Hitech Industries Limited",
-      "category": "RESULT",
-      "event_type": "RESULT",
-      "broadcast_date": "25-Dec-2026 17:37:00",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/MEHTA_25122026173448_Board_Meeting_Outcome_final.pdf",
-      "headline": "Outcome of Board Meeting",
-      "content_worthy": false,
-      "worthiness_reason": "Financial results filing lacks explicit numeric values for Revenue and PAT in the summary text.",
-      "telegram_post": "",
-      "analyzed_at": "2026-12-28 04:03:31 IST"
-    }
-  ]
+  "skipped_archive": []
 }
