@@ -181,7 +181,11 @@ def send_telegram_message(
         "chat_id": target,
         "text": text,
         "parse_mode": "HTML",
-        "disable_web_page_preview": preview_disabled,
+        "link_preview_options": {
+            "is_disabled": preview_disabled,
+            "prefer_small_media": True,
+            "show_above_text": False,
+        },
     }
 
     try:
