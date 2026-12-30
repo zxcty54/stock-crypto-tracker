@@ -73,8 +73,8 @@ CHAT_ID = (
 ).strip()
 
 IST = timezone(timedelta(hours=5, minutes=30))
-POSTING_START_HOUR_IST = 8
-POSTING_END_HOUR_IST = 22
+POSTING_START_HOUR_IST = 9   # Morning 09:00 AM IST
+POSTING_END_HOUR_IST = 20     # Evening 08:00 PM IST (20:00)
 
 DRY_RUN = "--dry-run" in sys.argv
 STATUS_ONLY = "--status" in sys.argv
@@ -253,10 +253,19 @@ def test_telegram_connection(send_sample: bool = False) -> bool:
 # EVENT DETECTION & SCHEDULING
 # ============================================================
 
-def is_posting_window(now: datetime) -> bool:
-    """Check if current time is within Indian trading/daytime posting window."""
+def is_posting_window(now: datetime | None = None) -> bool:
+    """
+    Check if current time is within Indian daytime posting window (09:00 AM to 08:00 PM IST).
+    Strictly suppresses automated Telegram broadcasts from 8:00 PM (20:00 IST) to 9:00 AM IST.
+    """
     if IGNORE_QUIET:
         return True
+    if now is None:
+        now = datetime.now(IST)
+    elif now.tzinfo is None:
+        now = now.replace(tzinfo=IST)
+    else:
+        now = now.astimezone(IST)
     return POSTING_START_HOUR_IST <= now.hour < POSTING_END_HOUR_IST
 
 
@@ -439,7 +448,10 @@ def run_tracker(now: datetime | None = None) -> int:
 
     # 2. Check quiet hours
     if not is_posting_window(now) and not STATUS_ONLY:
-        logger.info(f"🌙 Quiet hours active ({now.hour}:00 IST). Non-critical broadcasts paused until 08:00 IST.")
+        logger.info(
+            f"🌙 Quiet hours active ({now.strftime('%H:%M IST')}). "
+            f"Automated Telegram broadcasts paused until {POSTING_START_HOUR_IST:02d}:00 IST."
+        )
 
     # 3. Scrape and aggregate live internet data
     logger.info("🌐 Fetching latest Mainboard IPO data from online sources...")
@@ -607,6 +619,13 @@ def run_tracker(now: datetime | None = None) -> int:
             logger.info("ℹ️ No active Mainboard IPOs currently open or upcoming. Skipping GMP dashboard broadcast.")
             return 0
 
+        if not is_posting_window(now) and not DRY_RUN:
+            logger.info(
+                f"🌙 Quiet hours active ({now.strftime('%H:%M IST')}). "
+                f"Skipping GMP dashboard broadcast until {POSTING_START_HOUR_IST:02d}:00 IST."
+            )
+            return 0
+
         logger.info(f"ℹ️ Broadcasting live Mainboard IPO GMP Dashboard for {len(active_ipos)} active IPOs...")
         dashboard_text = format_gmp_dashboard(active_ipos, as_of_date=now.strftime("%d-%b-%Y"))
         success, msg = send_telegram_message(dashboard_text)
@@ -629,7 +648,10 @@ def run_tracker(now: datetime | None = None) -> int:
             continue
 
         if not is_posting_window(now) and not DRY_RUN:
-            logger.info(f"🌙 Pausing dispatch of {event_id} due to quiet hours.")
+            logger.info(
+                f"🌙 Quiet hours active ({now.strftime('%H:%M IST')}). "
+                f"Pausing dispatch of {event_id} until {POSTING_START_HOUR_IST:02d}:00 IST."
+            )
             continue
 
         success, msg = send_telegram_message(message_html)
