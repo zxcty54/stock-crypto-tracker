@@ -1,8 +1,50 @@
 {
-  "generated_at": "2026-12-29 23:43:57 IST",
-  "worthy_count": 8,
+  "generated_at": "2026-12-30 12:28:08 IST",
+  "worthy_count": 10,
   "skipped_count": 4,
   "content_feed": [
+    {
+      "hash": "c128017ae5a0",
+      "symbol": "INA",
+      "company_name": "Insolation Energy Limited",
+      "category": "CAPACITY_EXPANSION",
+      "event_type": "CAPEX",
+      "broadcast_date": "29-Dec-2026 09:41:22",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf",
+      "headline": "Insolation Energy subsidiary receives BIS license for new aluminium frames facility",
+      "content_worthy": true,
+      "worthiness_reason": "Material update regarding capacity expansion and regulatory certification for a subsidiary.",
+      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Insolation Energy Limited (NSE: INA)</b>\n\n<b>Insolation Energy subsidiary receives BIS license for new aluminium frames facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiary:</b> Insolation Green Energy Private Limited\n- <b>Facility:</b> INA-5 (Narmadapuram, Madhya Pradesh)\n- <b>Capacity:</b> 18,000 MTPA\n- <b>License:</b> BIS License No. CM/L-8200232911\n- <b>Status:</b> Trial-run operations commenced\n- <b>Commercial Production:</b> Expected by January 2027\n\n📌 <b>What happened:</b>\n↳ The company's wholly-owned subsidiary has received a Bureau of Indian Standards (BIS) license for its new aluminium frames manufacturing unit. Trial runs are underway, with full commercial production targeted for January 2027.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-30 12:28:08 IST"
+    },
+    {
+      "hash": "530bb9c40ffb",
+      "symbol": "UNIDT",
+      "company_name": "United Drilling Tools Limited",
+      "category": "ORDER",
+      "event_type": "ORDER_WIN",
+      "broadcast_date": "30-Dec-2026 11:55:17",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/UNIDT_30122026115502_Intimation.pdf",
+      "headline": "United Drilling Tools secures order worth Rs 7.63 crore from ONGC",
+      "content_worthy": true,
+      "worthiness_reason": "Material order win from ONGC.",
+      "telegram_post": "📜 <b>#ORDER_WIN</b> | <b>United Drilling Tools Limited (NSE: UNIDT)</b>\n\n<b>Company bags domestic order from Oil and Natural Gas Corporation Limited (ONGC)</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Client:</b> Oil and Natural Gas Corporation Limited (ONGC)\n- <b>Order Value:</b> INR 7,63,09,876\n- <b>Scope:</b> Supply of Side Pocket Mandrels and Gas Lift Valve\n- <b>Execution Period:</b> Approx. 6 months\n\n📌 <b>What happened:</b>\n↳ United Drilling Tools has received a domestic commercial order from ONGC for the supply of drilling equipment, to be executed within approximately six months.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/UNIDT_30122026115502_Intimation.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-30 12:27:46 IST"
+    },
+    {
+      "hash": "1dbe9a106d25",
+      "symbol": "VIVIANA",
+      "company_name": "Viviana Power Tech Limited",
+      "category": "STRATEGIC_PARTNERSHIP",
+      "event_type": "JOINT_VENTURE",
+      "broadcast_date": "30-Dec-2026 11:57:49",
+      "pdf_link": "https://nsearchives.nseindia.in/corporate/VIVIANA_30122026115735_VIVIANA__Intimation_of_MOU_with_Megawin_Final_30122026.pdf",
+      "headline": "Viviana Power Tech enters into MOU with Megawin Switchgear",
+      "content_worthy": true,
+      "worthiness_reason": "Strategic partnership for product development and manufacturing expansion.",
+      "telegram_post": "🤝 <b>#JOINT_VENTURE</b> | <b>Viviana Power Tech Limited (NSE: VIVIANA)</b>\n\n<b>Viviana Power Tech signs MOU with Megawin Switchgear for technical collaboration</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Partner:</b> Megawin Switchgear Private Limited\n- <b>Scope:</b> Design, development, manufacturing, and commercialization of Compact Sub-stations (CSS)\n- <b>Objective:</b> Expand product portfolio in electrical switchgear and power distribution\n\n📌 <b>What happened:</b>\n↳ Viviana Power Tech has entered into a Memorandum of Understanding (MOU) with Megawin Switchgear to collaborate on the manufacturing and supply of Compact Sub-stations, Ring Main Units, and related electrical components.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/VIVIANA_30122026115735_VIVIANA__Intimation_of_MOU_with_Megawin_Final_30122026.pdf\">NSE Corporate Filing</a>",
+      "analyzed_at": "2026-12-30 12:27:46 IST"
+    },
     {
       "hash": "09e9ad99d355",
       "symbol": "BANARBEADS",
@@ -100,20 +142,6 @@
       "worthiness_reason": "Commencement of commercial renewable energy capacity commissioning.",
       "telegram_post": "🏭 <b>#COMMERCIAL_PRODUCTION</b> | <b>Juniper Green Energy Limited (NSE: JNPR)</b>\n\n<b>Juniper Green Energy Commissions 6.60 MW Wind Power Capacity</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Commissioned Capacity:</b> 6.60 MW Wind Power\n- <b>Project:</b> Part of 200 MW Firm and Dispatchable Renewable Energy Project\n- <b>Subsidiary:</b> Juniper Green Stellar Private Limited\n- <b>Aggregate Operational Capacity:</b> ~3,068 MWp and ~698 MWh BESS\n\n📌 <b>What happened:</b>\n↳ Juniper Green Energy announced that its wholly owned subsidiary has commissioned 6.60 MW of wind power capacity at its project site on December 29, 2026.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/JGEL2025_29122026221200_2026_12_29_Reg_30_Comm_Stellar.pdf\">NSE Corporate Filing</a>",
       "analyzed_at": "2026-12-29 23:42:03 IST"
-    },
-    {
-      "hash": "c128017ae5a0",
-      "symbol": "INA",
-      "company_name": "Insolation Energy Limited",
-      "category": "CAPACITY_EXPANSION",
-      "event_type": "CAPEX",
-      "broadcast_date": "29-Dec-2026 09:41:22",
-      "pdf_link": "https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf",
-      "headline": "Insolation Energy subsidiary receives BIS license for new aluminium frames facility",
-      "content_worthy": true,
-      "worthiness_reason": "Material update regarding capacity expansion and regulatory certification for a subsidiary.",
-      "telegram_post": "🏭 <b>#CAPEX</b> | <b>Insolation Energy Limited (NSE: INA)</b>\n\n<b>Insolation Energy subsidiary receives BIS license for new aluminium frames facility</b>\n━━━━━━━━━━━━━━━━━━━━━━\n\n🔹 <b>Key Details:</b>\n- <b>Subsidiary:</b> Insolation Green Energy Private Limited\n- <b>Facility:</b> INA-5 (Narmadapuram, Madhya Pradesh)\n- <b>Capacity:</b> 18,000 MTPA\n- <b>License:</b> BIS License No. CM/L-8200232911\n- <b>Status:</b> Trial-run operations commenced\n- <b>Commercial Production:</b> Expected by January 2027\n\n📌 <b>What happened:</b>\n↳ The company's wholly-owned subsidiary has received a Bureau of Indian Standards (BIS) license for its new aluminium frames manufacturing unit. Trial runs have begun, with full commercial production targeted for January 2027.\n━━━━━━━━━━━━━━━━━━━━━━\n📌 <b>Source:</b> <a href=\"https://nsearchives.nseindia.in/corporate/INA_29122026094111_BSE_NSE_Intimation_BIS_Certification_29_12_2026.pdf\">NSE Corporate Filing</a>",
-      "analyzed_at": "2026-12-29 09:48:23 IST"
     }
   ],
   "skipped_archive": [
