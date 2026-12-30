@@ -8,7 +8,7 @@ Tests scrapers, parsers, SME filters, DRHP detail extractor, formatters, and lif
 import json
 import unittest
 from unittest.mock import MagicMock
-from datetime import datetime
+from datetime import datetime, timezone
 
 from ipo_scrapers import (
     clean_company_name,
@@ -42,7 +42,14 @@ from ipo_formatter import (
     derive_demat_date,
     get_registrar_link_html,
 )
-from ipo_tracker import evaluate_ipo_events, check_significant_gmp_movement
+from ipo_tracker import (
+    evaluate_ipo_events,
+    check_significant_gmp_movement,
+    is_posting_window,
+    POSTING_START_HOUR_IST,
+    POSTING_END_HOUR_IST,
+    IST,
+)
 
 
 class TestIpoScraperHelpers(unittest.TestCase):
@@ -1039,6 +1046,67 @@ class TestLifecycleEngine(unittest.TestCase):
             self.assertEqual(dg.get("cut_off_bids"), "74999870")
             self.assertEqual(dg.get("no_of_times"), "0.63x")
             self.assertEqual(len(dg.get("price_levels", [])), 9)
+
+
+class TestPostingWindow(unittest.TestCase):
+    def test_posting_hours_configuration(self):
+        """Verify strict posting window is configured between 09:00 AM IST and 08:00 PM IST."""
+        self.assertEqual(POSTING_START_HOUR_IST, 9)
+        self.assertEqual(POSTING_END_HOUR_IST, 20)
+
+    def test_quiet_hours_at_night_suppressed(self):
+        """Verify dispatches are strictly paused after 08:00 PM IST (20:00) until 09:00 AM IST."""
+        # 8:00 PM IST (20:00) - Quiet hours start
+        t_2000 = datetime(2026, 12, 30, 20, 0, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_2000))
+
+        # 8:30 PM IST (20:30)
+        t_2030 = datetime(2026, 12, 30, 20, 30, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_2030))
+
+        # 10:00 PM IST (22:00)
+        t_2200 = datetime(2026, 12, 30, 22, 0, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_2200))
+
+        # 11:59 PM IST (23:59)
+        t_2359 = datetime(2026, 12, 30, 23, 59, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_2359))
+
+        # 02:00 AM IST (02:00)
+        t_0200 = datetime(2026, 12, 30, 2, 0, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_0200))
+
+        # 08:59 AM IST (08:59) - Morning before 9:00 AM
+        t_0859 = datetime(2026, 12, 30, 8, 59, tzinfo=IST)
+        self.assertFalse(is_posting_window(t_0859))
+
+    def test_active_daytime_window_allowed(self):
+        """Verify dispatches are allowed from 09:00 AM IST to 07:59 PM IST."""
+        # 09:00 AM IST - Morning posting window opens
+        t_0900 = datetime(2026, 12, 30, 9, 0, tzinfo=IST)
+        self.assertTrue(is_posting_window(t_0900))
+
+        # 12:30 PM IST
+        t_1230 = datetime(2026, 12, 30, 12, 30, tzinfo=IST)
+        self.assertTrue(is_posting_window(t_1230))
+
+        # 04:30 PM IST
+        t_1630 = datetime(2026, 12, 30, 16, 30, tzinfo=IST)
+        self.assertTrue(is_posting_window(t_1630))
+
+        # 07:59 PM IST (19:59) - Last minute before 8:00 PM cut-off
+        t_1959 = datetime(2026, 12, 30, 19, 59, tzinfo=IST)
+        self.assertTrue(is_posting_window(t_1959))
+
+    def test_utc_conversion_to_ist(self):
+        """Verify that UTC datetimes are properly converted to IST before checking."""
+        # 14:30 UTC = 20:00 IST (8:00 PM) -> Should be False
+        utc_2000_ist = datetime(2026, 12, 30, 14, 30, tzinfo=timezone.utc)
+        self.assertFalse(is_posting_window(utc_2000_ist))
+
+        # 03:30 UTC = 09:00 IST (9:00 AM) -> Should be True
+        utc_0900_ist = datetime(2026, 12, 30, 3, 30, tzinfo=timezone.utc)
+        self.assertTrue(is_posting_window(utc_0900_ist))
 
 
 if __name__ == "__main__":
