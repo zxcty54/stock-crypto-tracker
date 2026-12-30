@@ -1,5 +1,5 @@
 {
-  "last_updated": "30-Dec-2026 15:22 IST",
+  "last_updated": "31-Dec-2026 00:39 IST",
   "total_items": 47,
   "live_feeds": [
     {
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_856949",
+      "id": "rss_990139",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_176377",
+      "id": "rss_672456",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_825479",
+      "id": "rss_692675",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_850200",
+      "id": "rss_792191",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_055724",
+      "id": "rss_257535",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_931858",
+      "id": "rss_112177",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_288895",
+      "id": "rss_176026",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_288895",
+      "id": "rss_176026",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_825479",
+      "id": "rss_692675",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_201946",
+      "id": "rss_681604",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_318649",
+      "id": "rss_931905",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "Paper Mart - News",
-      "source_type": "SECTOR NEWSROOM",
-      "title": "Trident Group Appoints Dr Sunil Duggal as Group CEO",
-      "summary": "Trident Group has appointed Dr Sunil Duggal as its Group Chief Executive Officer (Group CEO) and Key Managerial Personnel, effective December 28, 2026. The appointment was approved by the company&#8217;s Board of Directors following a recommendation from the Nomination and Remuneration Committee. Dec 29, 2026 Trident Group has appointed Dr...",
-      "published_at": "Tue, 29 Dec 2026 06:53:01",
+      "source_name": "IPMA - Association Updates",
+      "source_type": "ASSOCIATION",
+      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
+      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
+      "published_at": "Wed, 16 Sep 2026 10:49:25",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://papermart.in/trident-group-appoints/",
+      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_967165",
+      "id": "rss_765623",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_845823",
+      "id": "rss_736575",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_040546",
+      "id": "rss_229698",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_951031",
+      "id": "rss_554598",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg",
-      "summary": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026b-wn.pdf (107.12 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
-      "published_at": "Tue, 29 Dec 2026 10:52:34",
+      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:02",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/whats-new/residual-financial-outlay-after-conclusion-round-1-under-scheme-promotion-surface-coallignite",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_951031",
+      "id": "rss_554598",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg",
-      "summary": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026b-wn.pdf (107.12 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
-      "published_at": "Tue, 29 Dec 2026 10:52:34",
+      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:02",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/whats-new/residual-financial-outlay-after-conclusion-round-1-under-scheme-promotion-surface-coallignite",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_951031",
+      "id": "rss_554598",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg",
-      "summary": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026b-wn.pdf (107.12 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
-      "published_at": "Tue, 29 Dec 2026 10:52:34",
+      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:02",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/whats-new/residual-financial-outlay-after-conclusion-round-1-under-scheme-promotion-surface-coallignite",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_951031",
+      "id": "rss_554598",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg",
-      "summary": "Residual Financial Outlay after conclusion of Round 1 under the Scheme for Promotion of Surface Coal/Lignite Gasification Projects – reg admin Tue, 12/29/2026 - 16:22 Attachment File 29-12-2026b-wn.pdf (107.12 KB) Date Tue, 12/29/2026 - 12:00 - Mon, 12/29/2036 - 12:00 Is What's New On",
-      "published_at": "Tue, 29 Dec 2026 10:52:34",
+      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:02",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/whats-new/residual-financial-outlay-after-conclusion-round-1-under-scheme-promotion-surface-coallignite",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_353739",
+      "id": "rss_005164",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -451,9 +451,9 @@
       "source_type": "SECTOR NEWSROOM",
       "title": "Water budgeting should become part of development planning, just as financial budgeting: Murmu",
       "summary": "President Droupadi Murmu called for water budgeting to align consumption with available supplies and build water prosperity.",
-      "published_at": "Mon, 28 Dec 2026 15:04:28",
+      "published_at": "Mon, 28 Dec 2026 15:09:26",
       "kya_dekhna_hai": "MoRTH construction km/day, FASTag daily toll revenue, HAM project pipeline.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/water/water-budgeting-should-become-part-of-development-planning-just-as-financial-budgeting-murmu/137105074",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/water/water-budgeting-should-become-part-of-development-planning-just-as-financial-budgeting-murmu/137105252",
       "key_tickers": [
         "L&T",
         "IRB",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_353341",
+      "id": "rss_572274",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Chennai Metro equips its entire Phase-1 fleet with Anti-Drag Safety System",
-      "summary": "Chennai Metro Rail Limited (CMRL) has strengthened passenger safety by implementing the Anti-Drag System (ADS) across all 52&#8230; The post Chennai Metro equips its entire Phase-1 fleet with Anti-Drag Safety System appeared first on Rail Analysis India .",
-      "published_at": "Tue, 29 Dec 2026 08:42:58",
+      "title": "MSV International successfully monitors Open Web Girder launching for Jhansi–Khairar Railway Doubling Project",
+      "summary": "MSV International Inc. has successfully supervised the launching of a 76.2 metre Open Web Girder (OWG) under the&#8230; The post MSV International successfully monitors Open Web Girder launching for Jhansi–Khairar Railway Doubling Project appeared first on Rail Analysis India .",
+      "published_at": "Wed, 30 Dec 2026 06:27:24",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/metro/chennai-metro-equips-its-entire-phase-1-fleet-with-anti-drag-safety-system/",
+      "source_url": "https://railanalysis.in/rail-news/msv-international-successfully-monitors-open-web-girder-launching-for-jhansi-khairar-railway-doubling-project/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_624124",
+      "id": "rss_414337",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_204744",
+      "id": "rss_525065",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_363877",
+      "id": "rss_966400",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_363877",
+      "id": "rss_966400",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_898657",
+      "id": "rss_036420",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IndiGo to launch international flights from Navi Mumbai Airport on February 15 with Kathmandu service",
-      "summary": "IndiGo will begin international operations from Navi Mumbai Airport on February 15, 2027, launching service to Kathmandu and shifting flights to Fujairah and Ras Al Khaimah from Mumbai Airport.",
-      "published_at": "Wed, 30 Dec 2026 10:58:45",
+      "title": "Centre proposes phased SAF blending mandate for International Flights from 2027",
+      "summary": "The Ministry of Civil Aviation has released a draft National Framework on Sustainable Aviation Fuel (SAF), proposing mandatory blending of 1 per cent SAF in international aviation fuel from 2027, with the target set to increase progressively to 5 per cent by 2030.",
+      "published_at": "Wed, 30 Dec 2026 17:04:05",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-to-launch-international-flights-from-navi-mumbai-airport-on-february-15-with-kathmandu-service/137158970",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/centre-proposes-phased-saf-blending-mandate-for-international-flights-from-2027/137168892",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_811365",
+      "id": "rss_106525",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published_at": "29 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "published_at": "30 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_887477",
+      "id": "rss_611817",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_811365",
+      "id": "rss_106525",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published_at": "29 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "published_at": "30 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_811365",
+      "id": "rss_106525",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published_at": "29 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "published_at": "30 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_811365",
+      "id": "rss_106525",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published_at": "29 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "published_at": "30 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_811365",
+      "id": "rss_106525",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
-      "published_at": "29 Dec, 2026 +0530",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "published_at": "30 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_383566",
+      "id": "rss_528731",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_855156",
+      "id": "rss_024176",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_355212",
+      "id": "rss_646985",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Dr Reddy’s arm served ₹18 lakh tax demand notice for discrepancies in GST return",
-      "summary": "In an intimation to the stock exchanges, the company said, “the authority has passed the order on contention of wring availment of ITC and levies a penalty of Rs. 18,12,804.”",
-      "published_at": "Wed, 30 Dec 2026 09:30:00",
+      "title": "India approves third CAR-T therapy for blood cancer",
+      "summary": "The third-generation therapy, naricabtagene autoleucel, branded as MyCART-01, received accelerated approval from the CDSCO in September and treats two forms of blood cancer: B-cell acute lymphoblastic leukaemia (B-ALL) and non-Hodgkin lymphoma (NHL).",
+      "published_at": "Wed, 30 Dec 2026 13:18:13",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/dr-reddys-arm-served-18-lakh-tax-demand-notice-for-discrepancies-in-gst-return/137156341",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/india-approves-third-car-t-therapy-for-blood-cancer/137162322",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_117303",
+      "id": "rss_383674",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_165038",
+      "id": "rss_427392",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_165038",
+      "id": "rss_427392",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_165038",
+      "id": "rss_427392",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_554743",
+      "id": "rss_452678",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_237300",
+      "id": "rss_079004",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_625838",
+      "id": "rss_282570",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_320669",
+      "id": "rss_590862",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -943,18 +943,18 @@
       ]
     },
     {
-      "id": "feed_46",
+      "id": "rss_282225",
       "sector_id": 46,
       "sector_name": "Alcohol / spirits / wine",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
-      "source_name": "ISWAI Spirits Updates",
+      "source_name": "ISWAI - Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "ISWAI Report: Premium & Prestige IMFL Volumes Expand 14.2%; Glass Bottle Input Costs Soften",
-      "summary": "International Spirits & Wines Association of India highlights accelerating consumer premiumisation toward single malts, craft gins, and premium Indian Made Foreign Liquor (IMFL). Lower natural gas tariffs ease commercial glass bottle procurement costs.",
-      "published_at": "24 Nov 2026",
-      "kya_dekhna_hai": "State excise policy revisions and retail vending auction rules; ENA (Extra Neutral Alcohol) and commercial glass packaging costs.",
-      "source_url": "https://www.iswai.in/news-and-updates/",
+      "title": "ISWAI Financial Report 2026 Forecast: India’s alcobev market is worth Rs 6.2 lakh crore",
+      "summary": "The post ISWAI Financial Report 2026 Forecast: India&#8217;s alcobev market is worth Rs 6.2 lakh crore appeared first on International Spirits and Wines Association of India .",
+      "published_at": "Sun, 11 Oct 2026 08:07:45",
+      "kya_dekhna_hai": "State excise policy revisions, Extra Neutral Alcohol (ENA) costs, premiumisation %.",
+      "source_url": "https://www.iswai.in/iswai-financial-report-2026-forecast-indias-alcobev-market-is-worth-rs-6-2-lakh-crore/",
       "key_tickers": [
         "MCDOWELL-N",
         "RADICO",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_538801",
+      "id": "rss_738157",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Amid global layoffs, CAs remain in demand; ICAI pushes for inclusion of Commerce in school education",
-      "summary": "From classrooms to boardrooms, ICAI&#039;s placement and commerce education initiatives are shaping a new generation of finance professionals, entrepreneurs and business leaders.",
-      "published_at": "Wed, 30 Dec 2026 13:25:38",
+      "title": "One lakh single-teacher schools across India, 29 lakh students enrolled: UDISE+ 2025-26",
+      "summary": "Andhra Pradesh has the highest number of single-teacher schools at 16,357, followed by Jharkhand (9,827) and Maharashtra (9,269); Bihar has 2,006 such schools with over 1.62 lakh students.",
+      "published_at": "Wed, 30 Dec 2026 19:30:13",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/industry/amid-global-layoffs-cas-remain-in-demand-icai-pushes-for-inclusion-of-commerce-in-school-education/137162960",
+      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/one-lakh-single-teacher-schools-across-india-29-lakh-students-enrolled-udise-2025-26/137173330",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
