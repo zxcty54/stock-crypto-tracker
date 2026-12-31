@@ -1,20 +1,20 @@
 {
-  "last_updated": "31-Dec-2026 00:39 IST",
+  "last_updated": "31-Dec-2026 15:21 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_675651",
+      "id": "rss_462338",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Sugar mills urged to verify ethanol allocations before January 5 Supreme Court hearing, says expert",
-      "summary": "Sugar mills should verify their allocation category and ethanol quantity against Bharat Petroleum Corporation Limited&#8217;s (BPCL) methodology following the Supreme Court&#8217;s December interim order, according to an analytical brief by Amarsinh M Mokashi, Advisor at MicroCosmic Agri AI, Bengaluru. Mokashi also advised mills to plan their feedstock mix around confirmed orders rather than installed capacity. [&#82",
-      "published_at": "Tue, 29 Dec 2026 08:38:33",
+      "title": "Maize ethanol needs 136 LMT of grain as crop estimate falls; AIDA seeks price revision",
+      "summary": "Kolhapur: India&#8217;s ethanol programme will need about 136 lakh tonnes (LMT) of maize to produce the 518 crore litres allocated for ESY 2026-27, Minister of State Suresh Gopi told the Rajya Sabha. Surplus FCI rice accounts for another 324 crore litres and damaged foodgrains for 160 crore litres. Supplies are tightening. Kharif maize output is [&#8230;] Vivek Waghmode",
+      "published_at": "Wed, 30 Dec 2026 10:03:07",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/sugar-mills-urged-to-verify-ethanol-allocations-before-january-5-supreme-court-hearing-says-expert/",
+      "source_url": "https://www.chinimandi.com/maize-ethanol-needs-136-lmt-of-grain-as-crop-estimate-falls-aida-seeks-price-revision/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_990139",
+      "id": "rss_425662",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_672456",
+      "id": "rss_021762",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_692675",
+      "id": "rss_306778",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,18 +86,18 @@
       ]
     },
     {
-      "id": "rss_792191",
+      "id": "rss_390849",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "SEA India - Statistical Updates and Industry Posts",
       "source_type": "ASSOCIATION",
-      "title": "International Symposium on Regenerative Agriculture at Indore- 17th -18th Dec, 2026",
+      "title": "Advancing Short-Duration Castor Cultivation through High Density Planting System (HDPS) Field Demonstration & Progress Review, Patan & Sabar",
       "summary": "SEA India Port Intelligence: Tracking edible oil vessel arrivals at Kandla & JNPT, pipeline port inventories, and domestic seed crushing parity across mustard & soybean belts.",
-      "published_at": "Mon, 28 Dec 2026 06:41:21",
+      "published_at": "Mon, 28 Dec 2026 06:48:19",
       "kya_dekhna_hai": "Crude Palm Oil vs RBD import duties, port inventories at Kandla, mustard sowing.",
-      "source_url": "https://seaofindia.com/international-symposium-on-regenerative-agriculture-at-indore-17th-18th-dec-2026/",
+      "source_url": "https://seaofindia.com/advancing-short-duration-castor-cultivation-through-high-density-planting-system-hdps-field-demonstration-progress-review-patan-sabarkantha/",
       "key_tickers": [
         "ADANIENT",
         "PATANJALI",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_257535",
+      "id": "rss_541221",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_112177",
+      "id": "rss_875548",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_176026",
+      "id": "rss_103814",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_176026",
+      "id": "rss_103814",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_692675",
+      "id": "rss_306778",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_681604",
+      "id": "rss_257971",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_931905",
+      "id": "rss_906824",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Birla Cellulose and Lixea Collaborate on Agricultural Residue-Based Fibre Feedstock",
+      "summary": "Birla Cellulose and Swedish biorefinery company Lixea have launched a two-year collaboration under Project SAMBANDH to evaluate agricultural-residue-based cellulose pulp as a sustainable feedstock for man-made cellulosic fibres. Dec 30, 2026 Under the collaboration, the companies will explore the use of agricultural residues such as wheat straw and sugarcane bagasse...",
+      "published_at": "Thu, 31 Dec 2026 07:37:27",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/birla-cellulose-and-lixea-collaborate/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_765623",
+      "id": "rss_528672",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_736575",
+      "id": "rss_076838",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,18 +337,18 @@
       ]
     },
     {
-      "id": "rss_229698",
+      "id": "rss_330881",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Electronics For You - Electronics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Stretchable Electrodes Respond To Changing Organ Signals",
-      "summary": "Can an implant distinguish abnormal organ activity from ordinary movement? A stretchable electrode system combines continuous monitoring with stimulation triggered by detected abnormalities. Researchers at the Korea Advanced Institute of Science and Technology (KAIST) and Pohang University of Science and Technology (POSTECH), South Korea, have developed stretchable gold electrodes that can record electrical signals f",
-      "published_at": "Wed, 30 Dec 2026 07:27:08",
+      "title": "Batteries With 12-Year Shelf Life",
+      "summary": "A small change to the battery surface could address a major household safety concern, while extending storage life to 12 years. Panasonic Energy India has launched three upgraded coin lithium battery models — CR2016E, CR2025E and CR2032E — featuring child-safety measures and a shelf life of up to 12 years. The batteries are upgraded versions [&#8230;]",
+      "published_at": "Thu, 31 Dec 2026 06:28:07",
       "kya_dekhna_hai": "Semiconductor OSAT packaging clearances, domestic PCBA value addition %.",
-      "source_url": "https://www.electronicsforu.com/news/stretchable-electrodes-respond-to-changing-organ-signals",
+      "source_url": "https://www.electronicsforu.com/news/batteries-with-12-year-shelf-life",
       "key_tickers": [
         "DIXON",
         "KAYNES",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_554598",
+      "id": "rss_096517",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_554598",
+      "id": "rss_096517",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_554598",
+      "id": "rss_096517",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_554598",
+      "id": "rss_096517",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_005164",
+      "id": "rss_521613",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,18 +463,18 @@
       ]
     },
     {
-      "id": "rss_572274",
+      "id": "rss_080138",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Rail Analysis India - Latest Posts",
       "source_type": "SECTOR NEWSROOM",
-      "title": "MSV International successfully monitors Open Web Girder launching for Jhansi–Khairar Railway Doubling Project",
-      "summary": "MSV International Inc. has successfully supervised the launching of a 76.2 metre Open Web Girder (OWG) under the&#8230; The post MSV International successfully monitors Open Web Girder launching for Jhansi–Khairar Railway Doubling Project appeared first on Rail Analysis India .",
-      "published_at": "Wed, 30 Dec 2026 06:27:24",
+      "title": "Mumbai Metro Lines 4 & 4A: MMRDA receives first driverless trainset at Mandale Depot",
+      "summary": "Mumbai’s Metro expansion has reached a significant milestone as the Mumbai Metropolitan Region Development Authority (MMRDA) receives the&#8230; The post Mumbai Metro Lines 4 &#038; 4A: MMRDA receives first driverless trainset at Mandale Depot appeared first on Rail Analysis India .",
+      "published_at": "Wed, 30 Dec 2026 10:04:24",
       "kya_dekhna_hai": "Wagon procurement tenders on IREPS, Kavach 4.0 track deployment, Vande Bharat rakes.",
-      "source_url": "https://railanalysis.in/rail-news/msv-international-successfully-monitors-open-web-girder-launching-for-jhansi-khairar-railway-doubling-project/",
+      "source_url": "https://railanalysis.in/metro/mumbai-metro-lines-4-4a-mmrda-receives-first-driverless-trainset-at-mandale-depot/",
       "key_tickers": [
         "TITAGARH",
         "JWL",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_414337",
+      "id": "rss_013608",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Building AMCA Prototype Is A National Project: Baba Kalyani",
-      "summary": "This exclusive interview was aired on December 16, 2026. It crossed 300,000+ views on December 29. The post Building AMCA Prototype Is A National Project: Baba Kalyani appeared first on Bharat Shakti .",
-      "published_at": "Wed, 30 Dec 2026 02:30:14",
+      "title": "China-Pakistan Nexus Exposes Limits of Beijing’s Diplomatic Outreach to India: Pentagon",
+      "summary": "China’s support for Pakistan during India’s Operation Sindoor, launched in response to the April 2025 Pahalgam terror attack, has exposed the contradictions in Beijing’s attempts to stabilise relations with New Delhi, reinforcing concerns over the growing China-Pakistan strategic nexus, according to the Pentagon’s 2026 annual assessment of China’s military and strategic activities. The 2026 China [&#8230;] The post C",
+      "published_at": "Wed, 30 Dec 2026 09:20:42",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/building-amca-prototype-is-a-national-project-baba-kalyani/",
+      "source_url": "https://bharatshakti.in/china-pakistan-nexus-exposes-limits-of-beijings-diplomatic-outreach-to-india-pentagon/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_525065",
+      "id": "rss_908426",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_966400",
+      "id": "rss_712834",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India adopts Velocity cargo system to improve cargo capacity planning",
-      "summary": "Air India has implemented Velocity, a cargo capacity and allotment management system from Revenue Technology Services (RTS), across its domestic and international network. The system helps the airline manage cargo inventory more accurately and allot space based on what is actually available. The system, from Revenue Technology Services (RTS), has been implemented across Air India's domestic and international network.",
-      "published_at": "Wed, 30 Dec 2026 12:52:45",
+      "title": "Air India launches dedicated domestic pharma cargo service",
+      "summary": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet the specialised transportation requirements of the pharmaceutical and healthcare industries. The service will handle a range of shipments, including pharmaceut",
+      "published_at": "Wed, 30 Dec 2026 14:46:11",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/latest-news/air-india-adopts-velocity-cargo-system-to-improve-cargo-capacity-planning-12963170",
+      "source_url": "https://www.itln.in/pharma/air-india-launches-dedicated-domestic-pharma-cargo-service-12963227",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_966400",
+      "id": "rss_712834",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India adopts Velocity cargo system to improve cargo capacity planning",
-      "summary": "Air India has implemented Velocity, a cargo capacity and allotment management system from Revenue Technology Services (RTS), across its domestic and international network. The system helps the airline manage cargo inventory more accurately and allot space based on what is actually available. The system, from Revenue Technology Services (RTS), has been implemented across Air India's domestic and international network.",
-      "published_at": "Wed, 30 Dec 2026 12:52:45",
+      "title": "Air India launches dedicated domestic pharma cargo service",
+      "summary": "Air India has introduced Pharma Domestic, a dedicated cargo product for transporting pharmaceutical and healthcare shipments across India. The service is available across the airline's Good Distribution Practice (GDP)-certified stations and is designed to meet the specialised transportation requirements of the pharmaceutical and healthcare industries. The service will handle a range of shipments, including pharmaceut",
+      "published_at": "Wed, 30 Dec 2026 14:46:11",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/latest-news/air-india-adopts-velocity-cargo-system-to-improve-cargo-capacity-planning-12963170",
+      "source_url": "https://www.itln.in/pharma/air-india-launches-dedicated-domestic-pharma-cargo-service-12963227",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "id": "rss_036420",
+      "id": "rss_836653",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_106525",
+      "id": "rss_693612",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
-      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published_at": "30 Dec, 2026 +0530",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published_at": "31 Dec, 2026 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_611817",
+      "id": "rss_525725",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_106525",
+      "id": "rss_693612",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
-      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published_at": "30 Dec, 2026 +0530",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published_at": "31 Dec, 2026 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_106525",
+      "id": "rss_693612",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
-      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published_at": "30 Dec, 2026 +0530",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published_at": "31 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_106525",
+      "id": "rss_693612",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
-      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published_at": "30 Dec, 2026 +0530",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published_at": "31 Dec, 2026 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_106525",
+      "id": "rss_693612",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matt",
-      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "published_at": "30 Dec, 2026 +0530",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "published_at": "31 Dec, 2026 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "source_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,18 +713,18 @@
       ]
     },
     {
-      "id": "rss_528731",
+      "id": "rss_988550",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "Enterprise Tech Wire",
       "source_type": "ASSOCIATION",
-      "title": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds - Nasscom",
-      "summary": "Q3FY26: Modest revenue growth amid workforce rationalization and labor code headwinds &nbsp;&nbsp; Nasscom",
-      "published_at": "Mon, 02 Feb 2026 08:00:00",
+      "title": "The economics of India's biggest export industry go topsy-turvy - The Economic Times",
+      "summary": "The economics of India's biggest export industry go topsy-turvy &nbsp;&nbsp; The Economic Times",
+      "published_at": "Tue, 06 Oct 2026 07:00:00",
       "kya_dekhna_hai": "Total Contract Value (TCV) deal wins, employee utilization, GCC expansions.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1gxY3dsRnM4YWpiaHdpd1QxWUZFc3lGa2NJUTBFdklWWklNVGpDbEhZME9QUFVHbmJaQTFCeTFJZnVIalFPN2JGU2c4cGJzSDZuazEyc0YwbG1fVlJmbll1TmhkM1BGc1E5dGhaSGNCVG5sQUhFbVBvbXZTVTIyWndNVXdUdENSc25YWlYwMTh6VnZxalo2NU9uU3dZbUxlR09IT3NDT1d2NUtXQ1NHX3BzMVpMVTFLd2RfX3QyOTU4MVJLMmc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV2hPSTZwaElNdmduSWdFaVZjNldPeDc1TWdrWk5zY0d1dkMxSlhsOU1UOUtELXN4TlIwS3pkVGkza0dKbk82WWhoNlduM0s5Snc2b1Q5d1VwdU9DVnlTajFabGpCOWZ2OHV6YnNyNVN6bE5IRkF0VE1TakRoSEswSlRLQXNjTDJVNE1NTnVSZGpGS1otWDNfXzMxQk00V3FUbGVWdEFsUm04eS1qWTc2bUJUMnY2ZklSeGFQakg1eTBYUXVLZXZvVkJRNlhiQVlWb3lfc2hEQXdlZGhmSWtuUVIyWWZQemJBTjlsR0tkR1lEZ9IB9wFBVV95cUxNTFNlWHhNemwxZC13RUpxQXlhLU8wZXJ2Y0Nsc243YmVLQ2NfNlJRRkhyOHNUT25qN2Juc3FTYUFzMTZOMlN2MWVpeFVVY1RlaG5XVzdYd0k4MVFjdEU0MUhtcnZSX2tPUzJzenBLVHpWQy1uWG8wcGZBVWpaRTNmY0k5QWxpWkNQVGVoSkhEYkVpbFYtYk9GUU56d0NQQ0F4WldNbDJ3SHZnNGpRTzB0RFpma29PeWliQ3dFSmVkYVRtOEp3OXZmSG9HTm54T295Y3RBdE9TWmxLY05YYjJZZXZfM0swSTBzakdMOHBDam92VF9nRlgw?oc=5",
       "key_tickers": [
         "TCS",
         "INFY",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_024176",
+      "id": "rss_052264",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Theni (Tamil Nadu) by Citizen Consumer & Civic Action Group",
-      "summary": "Consumer Awareness Program at Theni (Tamil Nadu) by Citizen Consumer &amp; Civic Action Group nitinkumar Wed, 12/30/2026 - 14:17 Date Tue, 01/05/2027 - 12:00 District Theni Division Consumer Affairs Date &amp; Time Tue, 01/05/2027 - 14:15 Programme Category CAP by CAG's Event Status In progress Contact Person Name S Saroja Contact person Email saroja@cag.org.in Event Category COP By TRAI Venue Details Mary Matha Coll",
-      "published_at": "Wed, 30 Dec 2026 08:47:11",
+      "title": "Consumer Awareness Program at Damoh (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE)",
+      "summary": "Consumer Awareness Program at Damoh (Madhya Pradesh) by National Centre for Human Settlement and Enviorment (NCHSE) nitinkumar Wed, 12/30/2026 - 14:17 Date Tue, 01/19/2027 - 12:00 District Damoh Division Consumer Affairs Date &amp; Time Tue, 01/19/2027 - 13:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Avinash Shrivastava Contact person Email nchsebpl@gmail.com Event Category COP By ",
+      "published_at": "Wed, 30 Dec 2026 08:47:17",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-theni-tamil-nadu-citizen-consumer-civic-action-group",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-damoh-madhya-pradesh-national-centre-human-settlement",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_646985",
+      "id": "rss_500947",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India approves third CAR-T therapy for blood cancer",
-      "summary": "The third-generation therapy, naricabtagene autoleucel, branded as MyCART-01, received accelerated approval from the CDSCO in September and treats two forms of blood cancer: B-cell acute lymphoblastic leukaemia (B-ALL) and non-Hodgkin lymphoma (NHL).",
-      "published_at": "Wed, 30 Dec 2026 13:18:13",
+      "title": "2 posing as Maha FDA officials arrested for extortion",
+      "summary": "The duo allegedly threatened to seal the hotels and cancel their licences if the owners refused to hand over the oil. They also approached a bio-solution company, asking it to collect and dispose of the used cooking oil.",
+      "published_at": "Thu, 31 Dec 2026 11:30:00",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/india-approves-third-car-t-therapy-for-blood-cancer/137162322",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/2-posing-as-maha-fda-officials-arrested-for-extortion/137135698",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_383674",
+      "id": "rss_723724",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,18 +799,18 @@
       ]
     },
     {
-      "id": "rss_427392",
+      "id": "rss_293871",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electrolux Australia breach may expose 18k online shoppers",
-      "summary": "Electrolux said as many as 18,000 customers could be affected after a cyberattack hit five of its Australian online stores. The company said it was investigating an unauthorised malicious script installed through supplier access. The code redirected shoppers to a form seeking contact and payment details.",
-      "published_at": "Mon, 28 Dec 2026 14:47:34",
+      "title": "Kirana overtakes phones in online retail purchases",
+      "summary": "India’s online market grew nearly 20 per cent to USD 90 billion in 2026, Redseer estimated. Groceries ranked second online at 20 per cent, behind fashion&#039;s 25 per cent spending share. Smartphones’ share fell from 40 per cent in 2020 to 15 per cent in 2026. Quick commerce sales nearly doubled to USD 20 billion, driving two-thirds of industry growth in 2026.",
+      "published_at": "Wed, 30 Dec 2026 08:19:15",
       "kya_dekhna_hai": "Rural vs urban FMCG volume growth, crude derivative and palm oil input costs.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electrolux-australia-breach-may-expose-18k-online-shoppers/137103750",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/kirana-overtakes-phones-in-online-retail-purchases/137156619",
       "key_tickers": [
         "HINDUNILVR",
         "ITC",
@@ -821,18 +821,18 @@
       ]
     },
     {
-      "id": "rss_427392",
+      "id": "rss_293871",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electrolux Australia breach may expose 18k online shoppers",
-      "summary": "Electrolux said as many as 18,000 customers could be affected after a cyberattack hit five of its Australian online stores. The company said it was investigating an unauthorised malicious script installed through supplier access. The code redirected shoppers to a form seeking contact and payment details.",
-      "published_at": "Mon, 28 Dec 2026 14:47:34",
+      "title": "Kirana overtakes phones in online retail purchases",
+      "summary": "India’s online market grew nearly 20 per cent to USD 90 billion in 2026, Redseer estimated. Groceries ranked second online at 20 per cent, behind fashion&#039;s 25 per cent spending share. Smartphones’ share fell from 40 per cent in 2020 to 15 per cent in 2026. Quick commerce sales nearly doubled to USD 20 billion, driving two-thirds of industry growth in 2026.",
+      "published_at": "Wed, 30 Dec 2026 08:19:15",
       "kya_dekhna_hai": "RAI retail business survey, Same-Store Sales Growth (SSSG), QSR delivery.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electrolux-australia-breach-may-expose-18k-online-shoppers/137103750",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/kirana-overtakes-phones-in-online-retail-purchases/137156619",
       "key_tickers": [
         "TRENT",
         "DMART",
@@ -843,18 +843,18 @@
       ]
     },
     {
-      "id": "rss_427392",
+      "id": "rss_293871",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETRetail - Consumer Durables and IT",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Electrolux Australia breach may expose 18k online shoppers",
-      "summary": "Electrolux said as many as 18,000 customers could be affected after a cyberattack hit five of its Australian online stores. The company said it was investigating an unauthorised malicious script installed through supplier access. The code redirected shoppers to a form seeking contact and payment details.",
-      "published_at": "Mon, 28 Dec 2026 14:47:34",
+      "title": "Kirana overtakes phones in online retail purchases",
+      "summary": "India’s online market grew nearly 20 per cent to USD 90 billion in 2026, Redseer estimated. Groceries ranked second online at 20 per cent, behind fashion&#039;s 25 per cent spending share. Smartphones’ share fell from 40 per cent in 2020 to 15 per cent in 2026. Quick commerce sales nearly doubled to USD 20 billion, driving two-thirds of industry growth in 2026.",
+      "published_at": "Wed, 30 Dec 2026 08:19:15",
       "kya_dekhna_hai": "Dealer channel inventory, copper & compressor raw material costs, summer pre-stocking.",
-      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/electrolux-australia-breach-may-expose-18k-online-shoppers/137103750",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/kirana-overtakes-phones-in-online-retail-purchases/137156619",
       "key_tickers": [
         "VOLTAS",
         "HAVEELLS",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_452678",
+      "id": "rss_632133",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_079004",
+      "id": "rss_455174",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,18 +904,18 @@
       ]
     },
     {
-      "id": "rss_282570",
+      "id": "rss_229045",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETBrandEquity",
       "source_type": "NEWS",
-      "title": "The final word 2026",
-      "summary": "The top brass of India Inc. talk about the big shifts of 2026 and the lessons for the new year",
-      "published_at": "Wed, 30 Dec 2026 07:36:57",
+      "title": "ETBE Year Ender 2026: How India&#039;s TV business navigated a year of change",
+      "summary": "India&#039;s television business navigated a turbulent 2026, with a prolonged BARC ratings blackout, declining linear advertising revenues and continued pressure on pay-TV subscriptions. While broadcasters relied on established entertainment properties and regional programming to sustain advertiser interest, the growth of connected TV and streaming further reshaped the television ecosystem.",
+      "published_at": "Thu, 31 Dec 2026 07:49:11",
       "kya_dekhna_hai": "Festive AdEx growth, digital video spends, multiplex net box office and food spends.",
-      "source_url": "https://brandequity.economictimes.indiatimes.com/news/marketing/the-final-word-2026/137155662",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/media/etbe-year-ender-2026-how-indias-tv-business-navigated-a-year-of-change/137181806",
       "key_tickers": [
         "ZEEL",
         "SUNTV",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_590862",
+      "id": "rss_533731",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,18 +963,18 @@
       ]
     },
     {
-      "id": "rss_738157",
+      "id": "rss_233722",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
       "theme_icon": "🛒",
       "source_name": "ETEducation - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "One lakh single-teacher schools across India, 29 lakh students enrolled: UDISE+ 2025-26",
-      "summary": "Andhra Pradesh has the highest number of single-teacher schools at 16,357, followed by Jharkhand (9,827) and Maharashtra (9,269); Bihar has 2,006 such schools with over 1.62 lakh students.",
-      "published_at": "Wed, 30 Dec 2026 19:30:13",
+      "title": "74% of apprentices secured employment or continued in family businesses after training: Education Ministry",
+      "summary": "NILERD evaluation finds 76% of employed or self-employed trainees secured their first job within three months; over 17 lakh apprentices engaged under NATS in the last five years, including 5.25 lakh in FY26.",
+      "published_at": "Thu, 31 Dec 2026 14:28:20",
       "kya_dekhna_hai": "Vocational skilling grants under NEP, offline test-prep coaching enrollments.",
-      "source_url": "https://education.economictimes.indiatimes.com/news/school-education/one-lakh-single-teacher-schools-across-india-29-lakh-students-enrolled-udise-2025-26/137173330",
+      "source_url": "https://education.economictimes.indiatimes.com/news/skills/74-of-apprentices-secured-employment-or-continued-in-family-businesses-after-training-education-ministry/137194294",
       "key_tickers": [
         "CLEDUCATE",
         "APTECHT",
