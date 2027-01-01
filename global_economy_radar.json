@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2027-01-01T20:56:50.830517+00:00",
-    "last_updated": "01 Jan 2027 \u2022 08:56 PM UTC",
+    "generated_timestamp": "2027-01-01T21:30:11.382691+00:00",
+    "last_updated": "01 Jan 2027 \u2022 09:30 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary Fragility: Brent $90.26, US 10Y Yield 5.2%, DXY 107.45",
+    "regime_headline": "Stagflationary US 10Y @ 5.2%, Brent $90.26/bbl, DXY 107.45 pushing USD/INR to \u20b984.42",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.2%) and King Dollar (DXY 107.45) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 48.0,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Global growth bifurcated: US Services resilient (54.9), Eurozone/Mfg contracting (46.0/48.5), China deflationary (-2.9% PPI)",
+    "health_verdict": "Global bifurcation: US Services resilient @ 54.9; Eurozone Mfg (46.0) & China PPI (-2.9%) weak",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -158,11 +158,11 @@
     }
   ],
   "market_internals": {
-    "total_stocks_screened": 1692,
-    "advances_count": 1025,
-    "declines_count": 652,
+    "total_stocks_screened": 1694,
+    "advances_count": 1016,
+    "declines_count": 663,
     "unchanged_count": 15,
-    "breadth_thrust_pct": 61.1,
+    "breadth_thrust_pct": 60.5,
     "market_regime": "SELECTIVE_STOCK_PICKING",
     "regime_label": "Bifurcated Mixed Breadth",
     "regime_truth": "Select pockets of strength; stock-specific delivery accumulation required.",
@@ -176,6 +176,12 @@
         "change_pct": 2.04,
         "delivery_pct": 99.97,
         "volume": 168716
+      },
+      {
+        "symbol": "MOQUALITY",
+        "change_pct": 0.04,
+        "delivery_pct": 99.95,
+        "volume": 639896
       },
       {
         "symbol": "NIMBSPROJ",
@@ -200,38 +206,20 @@
         "change_pct": 1.87,
         "delivery_pct": 98.57,
         "volume": 189738
-      },
-      {
-        "symbol": "SRGHFL",
-        "change_pct": 1.91,
-        "delivery_pct": 98.26,
-        "volume": 85065
       }
     ],
     "top_churn_distribution_traps": [
       {
-        "symbol": "HINDCOPPER",
-        "change_pct": -1.3,
-        "delivery_pct": 9.29,
-        "volume": 63957210
+        "symbol": "SWIGGY",
+        "change_pct": -6.61,
+        "delivery_pct": 20.36,
+        "volume": 65576871
       },
       {
-        "symbol": "UJINPHARMA",
-        "change_pct": -9.7,
-        "delivery_pct": 7.37,
-        "volume": 39270126
-      },
-      {
-        "symbol": "KALYANKJIL",
-        "change_pct": -2.91,
-        "delivery_pct": 12.78,
-        "volume": 14184443
-      },
-      {
-        "symbol": "TEJASNET",
-        "change_pct": -0.91,
-        "delivery_pct": 5.38,
-        "volume": 6975653
+        "symbol": "NCC",
+        "change_pct": -3.16,
+        "delivery_pct": 28.53,
+        "volume": 13550961
       },
       {
         "symbol": "SHANKESH",
@@ -240,10 +228,22 @@
         "volume": 4942482
       },
       {
-        "symbol": "BLSPOLY",
-        "change_pct": -0.07,
-        "delivery_pct": 14.81,
-        "volume": 3695434
+        "symbol": "INCRDFIN",
+        "change_pct": -1.3,
+        "delivery_pct": 20.83,
+        "volume": 3737262
+      },
+      {
+        "symbol": "PFOCUS",
+        "change_pct": -0.36,
+        "delivery_pct": 8.68,
+        "volume": 3117927
+      },
+      {
+        "symbol": "BELRISE",
+        "change_pct": -1.02,
+        "delivery_pct": 28.81,
+        "volume": 3006060
       }
     ]
   },
@@ -581,7 +581,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent Crude at $90.26/bbl coupled with DXY at 107.45 drives severe imported inflation across emerging markets",
+        "trigger": "Brent breached $90.26/bbl threshold, lifting input costs and tightening import bills",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$37.9B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
@@ -1192,58 +1192,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Manufacturing & Capital Goods Infrastructure",
+      "theme": "Domestic Manufacturing & Capex Infrastructure",
       "benchmark_index": "Nifty India Manufacturing",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "High input metal sensitivity; offset by robust domestic Composite PMI at 58.6",
-      "transmission_channel": "Strong domestic order inflows counter external headwinds driven by 58.6 PMI momentum",
+      "cost_sensitivity": "Raw material metals sensitivity offset by robust domestic Composite PMI @ 58.6",
+      "transmission_channel": "India PMI @ 58.6 buffers external shocks via strong domestic capex pipeline",
       "exposed_segments": [
+        "Capital Goods",
         "Heavy Machinery",
-        "Industrial Automation",
-        "Capital Goods"
+        "Industrial Infrastructure"
       ],
       "stocks": []
     },
     {
-      "theme": "Upstream Energy & Exploration",
-      "benchmark_index": "Nifty Oil & Gas",
+      "theme": "Upstream Energy & Refining Margins",
+      "benchmark_index": "Nifty Energy",
       "impact_direction": "BENEFICIARY",
       "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "Direct realization sensitivity to Brent at $90.26/bbl",
-      "transmission_channel": "Higher crude realizations expand EBITDA margins for upstream producers",
+      "cost_sensitivity": "Direct realization uplift from Brent @ $90.26/bbl crude price environment",
+      "transmission_channel": "Higher crude realizations directly drive upstream EBITDA per barrel expansion",
       "exposed_segments": [
-        "Crude Production",
-        "Natural Gas Exploration",
+        "Oil Exploration",
+        "Natural Gas Utilities",
         "Drilling Services"
       ],
       "stocks": []
     },
     {
-      "theme": "Export-Oriented IT Services & Digital Solutions",
+      "theme": "Technology & Global Digital Services",
       "benchmark_index": "Nifty IT",
       "impact_direction": "PRESSURE_FACING",
       "status": "HEADWIND",
-      "cost_sensitivity": "Employee wage inflation vs USD cross-currency fluctuations at 107.45 DXY",
-      "transmission_channel": "US 10Y at 5.2% dampens enterprise tech spending and discretionary digital transformation budgets",
+      "cost_sensitivity": "USD/INR @ 84.42 tailwind offset by US 10Y @ 5.2% crushing enterprise tech valuation multiples",
+      "transmission_channel": "US 10Y at 5.2% drives high discount rates, pressuring tech valuation multiples",
       "exposed_segments": [
-        "Application Development",
-        "Cloud Infrastructure",
-        "Enterprise Software"
+        "Tier-1 IT Services",
+        "Enterprise SaaS",
+        "Digital Engineering"
       ],
       "stocks": []
     },
     {
-      "theme": "High-Beta Metals & Import-Sensitive Commodities",
+      "theme": "Crude-Derivative Inputs & Base Metals",
       "benchmark_index": "Nifty Metal",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Severe margin squeeze from raw material coking coal/iron ore spikes and China PPI deflation (-2.9%)",
-      "transmission_channel": "Dumping from China (-10.3% property YoY) combined with DXY 107.45 crushes domestic realisations",
+      "cost_sensitivity": "Petrochemical derivative COGS up 15-20% alongside China PPI deflation (-2.9%)",
+      "transmission_channel": "China PPI deflation (-2.9%) and Property YoY (-10.3%) flood markets with dumped steel",
       "exposed_segments": [
-        "Primary Steel",
-        "Non-Ferrous Smelting",
-        "Industrial Alloys"
+        "Paints & Solvents",
+        "Tyres & Elastomers",
+        "Primary Metals"
       ],
       "stocks": []
     }
