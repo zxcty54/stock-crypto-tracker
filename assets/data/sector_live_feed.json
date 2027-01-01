@@ -1,20 +1,20 @@
 {
-  "last_updated": "01-Jan-2027 01:06 IST",
+  "last_updated": "01-Jan-2027 15:42 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_326941",
+      "id": "rss_631984",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "ChiniMandi - Ethanol News (English)",
       "source_type": "SECTOR NEWSROOM",
-      "title": "US fuel ethanol production declines 5.5% as stocks and exports increase",
-      "summary": "US fuel ethanol production declined by 5.5% in the week ending December 25, while inventories and exports recorded increases, according to data released by the US Energy Information Administration (EIA) on December 30, Ethanol Producer Magazine reported. Production averaged 1.125 million barrels per day during the week, down 65,000 barrels per day from 1.19 million [&#8230;] ChiniMandi",
-      "published_at": "Thu, 31 Dec 2026 09:25:49",
+      "title": "Parliamentary panel seeks scientific review of emission norms for higher ethanol blends",
+      "summary": "A parliamentary standing committee has reiterated its call for a formal scientific evaluation of India&#8217;s evaporative emission norms in view of higher ethanol blending, in a report presented to the Rajya Sabha and laid in the Lok Sabha on December 23, 2026. The Department-related Parliamentary Standing Committee on Science and Technology, Environment, Forests and Climate [&#8230;] Vivek Waghmode",
+      "published_at": "Fri, 01 Jan 2027 06:01:52",
       "kya_dekhna_hai": "Ethanol blending allocation, crushing updates, MSP & ex-mill prices.",
-      "source_url": "https://www.chinimandi.com/us-fuel-ethanol-production-declines-5-5-as-stocks-and-exports-increase/",
+      "source_url": "https://www.chinimandi.com/parliamentary-panel-seeks-scientific-review-of-emission-norms-for-higher-ethanol-blends/",
       "key_tickers": [
         "BALRAMCHIN",
         "EIDPARRY",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_368279",
+      "id": "rss_401106",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_396204",
+      "id": "rss_349988",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,18 +65,18 @@
       ]
     },
     {
-      "id": "rss_564114",
+      "id": "rss_292534",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
       "theme_icon": "🌾",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India’s polymer recycling industry must shift from waste processing to high-value manufacturing: Industry Leaders",
-      "summary": "Experts call for better feedstock segregation, advanced analytical technologies, stringent quality standards, digital traceability and stronger industry collaboration to make recycled polymers commercially competitive and suitable for high-performance applications",
-      "published_at": "Thu, 31 Dec 2026 00:00:00",
+      "title": "CCI nod for Novo Holdings & Agastya Capital acquisition of stakes in two agrochemical companies",
+      "summary": "The proposed combination involves the acquisition of shareholdings in Tropical Agro System India and JU Agri Sciences",
+      "published_at": "Fri, 01 Jan 2027 00:00:00",
       "kya_dekhna_hai": "CIB&RC approvals, Chinese active ingredient price spreads, export CSM demand.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/indias-polymer-recycling-industry-must-shift-from-waste-processing-to-high-value-manufacturing-industry-leaders-33203",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/cci-nod-for-novo-holdings-agastya-capital-acquisition-of-stakes-in-two-agrochemical-companies-33208",
       "key_tickers": [
         "PIIND",
         "UPL",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_053337",
+      "id": "rss_143866",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_814921",
+      "id": "rss_208578",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_559555",
+      "id": "rss_564103",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_103814",
+      "id": "rss_756436",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_103814",
+      "id": "rss_756436",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,18 +233,18 @@
       ]
     },
     {
-      "id": "rss_564114",
+      "id": "rss_292534",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
       "source_name": "Indian Chemical News - Latest News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "India’s polymer recycling industry must shift from waste processing to high-value manufacturing: Industry Leaders",
-      "summary": "Experts call for better feedstock segregation, advanced analytical technologies, stringent quality standards, digital traceability and stronger industry collaboration to make recycled polymers commercially competitive and suitable for high-performance applications",
-      "published_at": "Thu, 31 Dec 2026 00:00:00",
+      "title": "CCI nod for Novo Holdings & Agastya Capital acquisition of stakes in two agrochemical companies",
+      "summary": "The proposed combination involves the acquisition of shareholdings in Tropical Agro System India and JU Agri Sciences",
+      "published_at": "Fri, 01 Jan 2027 00:00:00",
       "kya_dekhna_hai": "BIS Quality Control Orders, crude feedstock spreads, specialty chemical recovery.",
-      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/recycling/indias-polymer-recycling-industry-must-shift-from-waste-processing-to-high-value-manufacturing-industry-leaders-33203",
+      "source_url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/ma/cci-nod-for-novo-holdings-agastya-capital-acquisition-of-stakes-in-two-agrochemical-companies-33208",
       "key_tickers": [
         "DEEPAKNTR",
         "AARTIIND",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_555163",
+      "id": "rss_550712",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,7 +274,7 @@
       ]
     },
     {
-      "id": "rss_793259",
+      "id": "rss_236095",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_809949",
+      "id": "rss_489486",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_921523",
+      "id": "rss_453497",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_879014",
+      "id": "rss_629593",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,7 +358,7 @@
       ]
     },
     {
-      "id": "rss_098214",
+      "id": "rss_957521",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -379,7 +379,7 @@
       ]
     },
     {
-      "id": "rss_098214",
+      "id": "rss_957521",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "id": "rss_098214",
+      "id": "rss_957521",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -423,7 +423,7 @@
       ]
     },
     {
-      "id": "rss_098214",
+      "id": "rss_957521",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_876817",
+      "id": "rss_275983",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_964490",
+      "id": "rss_817404",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "id": "rss_523535",
+      "id": "rss_578675",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_455540",
+      "id": "rss_788944",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,18 +528,18 @@
       ]
     },
     {
-      "id": "rss_371841",
+      "id": "rss_092266",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India strengthens domestic cargo portfolio with event logistics",
-      "summary": "Air India has introduced Event Logistics, a dedicated domestic cargo product designed to handle transportation requirements for sporting events, entertainment productions and large-scale gatherings across India. The offering covers the movement of team kits, sporting equipment, event infrastructure, production material, merchandise and other event-related consignments between cities and venues. It is designed to supp",
-      "published_at": "Thu, 31 Dec 2026 12:37:51",
+      "title": "Inside the extraordinary world of special air cargo in 2026",
+      "summary": "In this special year-end episode of Business of Cargo, Let&rsquo;s take a look at some of the most unusual air cargo shipments of 2026. From gorillas, bears and rhinos to dinosaur fossils, satellites, human hair and even a disco chicken, discover the extraordinary consignments transported across the world and the specialised logistics behind them.",
+      "published_at": "Thu, 31 Dec 2026 17:41:11",
       "kya_dekhna_hai": "Major port cargo throughput, container TEU volumes, turnaround times.",
-      "source_url": "https://www.itln.in/event-logistics/air-india-launches-dedicated-domestic-cargo-product-for-events-12968694",
+      "source_url": "https://www.itln.in/business-of-cargo/inside-the-extraordinary-world-of-special-air-cargo-in-2026-12971061",
       "key_tickers": [
         "ADANIPORTS",
         "JSWINFRA",
@@ -548,18 +548,18 @@
       ]
     },
     {
-      "id": "rss_371841",
+      "id": "rss_092266",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Indian Transport and Logistics News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Air India strengthens domestic cargo portfolio with event logistics",
-      "summary": "Air India has introduced Event Logistics, a dedicated domestic cargo product designed to handle transportation requirements for sporting events, entertainment productions and large-scale gatherings across India. The offering covers the movement of team kits, sporting equipment, event infrastructure, production material, merchandise and other event-related consignments between cities and venues. It is designed to supp",
-      "published_at": "Thu, 31 Dec 2026 12:37:51",
+      "title": "Inside the extraordinary world of special air cargo in 2026",
+      "summary": "In this special year-end episode of Business of Cargo, Let&rsquo;s take a look at some of the most unusual air cargo shipments of 2026. From gorillas, bears and rhinos to dinosaur fossils, satellites, human hair and even a disco chicken, discover the extraordinary consignments transported across the world and the specialised logistics behind them.",
+      "published_at": "Thu, 31 Dec 2026 17:41:11",
       "kya_dekhna_hai": "Grade-A warehousing absorption, express parcel shipments, DFC transit time reductions.",
-      "source_url": "https://www.itln.in/event-logistics/air-india-launches-dedicated-domestic-cargo-product-for-events-12968694",
+      "source_url": "https://www.itln.in/business-of-cargo/inside-the-extraordinary-world-of-special-air-cargo-in-2026-12971061",
       "key_tickers": [
         "CONCOR",
         "DELHIVERY",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_225670",
+      "id": "rss_117608",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "Drainage flaws behind nine-day waterlogging at Surat airport in July, finds AAI report",
-      "summary": "The findings included blocked drainage channels, high water levels in the external stormwater network, the water-retaining properties of black cotton soil and prawn cultivation in the surrounding areas.",
-      "published_at": "Wed, 30 Dec 2026 18:40:30",
+      "title": "IndiGo sees &#039;significant opportunities ahead&#039;; to add 10 A321 XLRs in 2027",
+      "summary": "IndiGo plans to add ten A321XLR aircraft in 2027, strengthening its international long-haul network. During 2026, it operated 770,000 departures and carried 122 million passengers across its network.",
+      "published_at": "Thu, 31 Dec 2026 17:03:59",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/drainage-flaws-behind-nine-day-waterlogging-at-surat-airport-in-july-finds-aai-report/137171936",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-sees-significant-opportunities-ahead-to-add-10-a321-xlrs-in-2027/137198384",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "id": "rss_826649",
+      "id": "rss_830851",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_267903",
+      "id": "rss_309496",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "id": "rss_826649",
+      "id": "rss_830851",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
@@ -651,7 +651,7 @@
       ]
     },
     {
-      "id": "rss_826649",
+      "id": "rss_830851",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
@@ -673,7 +673,7 @@
       ]
     },
     {
-      "id": "rss_826649",
+      "id": "rss_830851",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
@@ -694,7 +694,7 @@
       ]
     },
     {
-      "id": "rss_826649",
+      "id": "rss_830851",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_149503",
+      "id": "rss_156821",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "id": "rss_645162",
+      "id": "rss_514117",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
@@ -755,18 +755,18 @@
       ]
     },
     {
-      "id": "rss_384585",
+      "id": "rss_551496",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "ETPharma - Recent Stories",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IOL Chemicals&#039; Barnala plant gets 1 observation from FDA",
-      "summary": "The company said the flagged discrepancy is procedural in nature and does not relate to data integrity.",
-      "published_at": "Thu, 31 Dec 2026 11:57:17",
+      "title": "Karnataka FDA cracks down on pharmacy billing software",
+      "summary": "In a circular, the department warned software developers, vendors and service providers that enabling manipulation of statutory drug purchase and sales records could attract criminal prosecution. It has given software providers 15 days to roll out mandatory patches to disable such features and introduce tamper-proof, time-stamped audit trails.",
+      "published_at": "Fri, 01 Jan 2027 10:00:00",
       "kya_dekhna_hai": "USFDA inspection EIR issuance vs Form 483s, base portfolio pricing erosion.",
-      "source_url": "https://pharma.economictimes.indiatimes.com/news/pharma-industry/iol-chemicals-barnala-plant-gets-1-observation-from-fda/137190555",
+      "source_url": "https://pharma.economictimes.indiatimes.com/news/policy-and-regulations/karnataka-fda-cracks-down-on-pharmacy-billing-software/137136491",
       "key_tickers": [
         "SUNPHARMA",
         "CIPLA",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_520162",
+      "id": "rss_760255",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_147701",
+      "id": "rss_930327",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_147701",
+      "id": "rss_930327",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_147701",
+      "id": "rss_930327",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_097091",
+      "id": "rss_870685",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_311700",
+      "id": "rss_301561",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_199265",
+      "id": "rss_613455",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_715376",
+      "id": "rss_423356",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,7 +963,7 @@
       ]
     },
     {
-      "id": "rss_964760",
+      "id": "rss_373195",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
