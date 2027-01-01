@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2027-01-01T21:30:11.382691+00:00",
-    "last_updated": "01 Jan 2027 \u2022 09:30 PM UTC",
+    "generated_timestamp": "2027-01-01T22:49:11.329040+00:00",
+    "last_updated": "01 Jan 2027 \u2022 10:49 PM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
-    "regime_headline": "Stagflationary US 10Y @ 5.2%, Brent $90.26/bbl, DXY 107.45 pushing USD/INR to \u20b984.42",
+    "regime_headline": "Stagflationary US 10Y 5.2% Yield Surge & $90.26 Crude Strains Emerging Markets",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.2%) and King Dollar (DXY 107.45) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
   },
   "executive_hud": {
     "global_health_score": 48.0,
     "global_health_label": "GLOBAL MACRO CONTRACTION STRESS",
-    "health_verdict": "Global bifurcation: US Services resilient @ 54.9; Eurozone Mfg (46.0) & China PPI (-2.9%) weak",
+    "health_verdict": "Global Divergence: US Services PMI 54.9 vs Eurozone Mfg 46.0; China PPI -2.9% Exporting Deflation",
     "regions_expansion_count": 3,
     "regions_pressure_count": 2,
     "core_pillars": [
@@ -581,7 +581,7 @@
         "shock_name": "Middle East Conflict & Hormuz Crude Supply Choke",
         "is_active": true,
         "severity": "CRITICAL SHOCK ALERT",
-        "trigger": "Brent breached $90.26/bbl threshold, lifting input costs and tightening import bills",
+        "trigger": "Brent Crude at $90.26/bbl combined with DXY at 107.45 threatens import parity and current account balances",
         "supply_demand_choke": "Threat of 2.0-2.5M bpd oil supply disruption; tanker war risk insurance premiums elevated.",
         "import_export_shift": "India's annual crude import deficit impact: ~+$37.9B; emergency crude diversification to Russian and African grades.",
         "currency_impact": "USD/INR trading at \u20b984.42; RBI defending currency with foreign exchange market interventions.",
@@ -1192,58 +1192,58 @@
   },
   "equity_impact_matrix": [
     {
-      "theme": "Domestic Manufacturing & Capex Infrastructure",
-      "benchmark_index": "Nifty India Manufacturing",
+      "theme": "Domestic Capital Goods & Industrial Infrastructure",
+      "benchmark_index": "Nifty India Manufacturing / Infrastructure",
       "impact_direction": "BENEFICIARY",
       "status": "EXPANDING",
-      "cost_sensitivity": "Raw material metals sensitivity offset by robust domestic Composite PMI @ 58.6",
-      "transmission_channel": "India PMI @ 58.6 buffers external shocks via strong domestic capex pipeline",
+      "cost_sensitivity": "High raw material steel/copper sensitivity offset by India Composite PMI 58.6 order book momentum",
+      "transmission_channel": "Robust domestic demand resilience absorbs high 10Y yields and DXY 107.45 currency friction",
       "exposed_segments": [
-        "Capital Goods",
-        "Heavy Machinery",
-        "Industrial Infrastructure"
+        "Heavy Electrical Equipment",
+        "Railway Rolling Stock",
+        "Defense Avionics"
       ],
       "stocks": []
     },
     {
-      "theme": "Upstream Energy & Refining Margins",
-      "benchmark_index": "Nifty Energy",
-      "impact_direction": "BENEFICIARY",
-      "status": "MARGIN EXPANSION",
-      "cost_sensitivity": "Direct realization uplift from Brent @ $90.26/bbl crude price environment",
-      "transmission_channel": "Higher crude realizations directly drive upstream EBITDA per barrel expansion",
-      "exposed_segments": [
-        "Oil Exploration",
-        "Natural Gas Utilities",
-        "Drilling Services"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Technology & Global Digital Services",
-      "benchmark_index": "Nifty IT",
-      "impact_direction": "PRESSURE_FACING",
-      "status": "HEADWIND",
-      "cost_sensitivity": "USD/INR @ 84.42 tailwind offset by US 10Y @ 5.2% crushing enterprise tech valuation multiples",
-      "transmission_channel": "US 10Y at 5.2% drives high discount rates, pressuring tech valuation multiples",
-      "exposed_segments": [
-        "Tier-1 IT Services",
-        "Enterprise SaaS",
-        "Digital Engineering"
-      ],
-      "stocks": []
-    },
-    {
-      "theme": "Crude-Derivative Inputs & Base Metals",
-      "benchmark_index": "Nifty Metal",
+      "theme": "Consumer Discretionary & High-Beta Retail",
+      "benchmark_index": "Nifty Consumption",
       "impact_direction": "PRESSURE_FACING",
       "status": "MARGIN COMPRESSION",
-      "cost_sensitivity": "Petrochemical derivative COGS up 15-20% alongside China PPI deflation (-2.9%)",
-      "transmission_channel": "China PPI deflation (-2.9%) and Property YoY (-10.3%) flood markets with dumped steel",
+      "cost_sensitivity": "Crude $90.26/bbl drives up packaging, logistics, and petrochemical feedstock costs by 450 bps",
+      "transmission_channel": "Stagflationary pressures erode urban discretionary spending power via imported energy inflation",
       "exposed_segments": [
-        "Paints & Solvents",
-        "Tyres & Elastomers",
-        "Primary Metals"
+        "Quick Service Restaurants",
+        "Apparel Retail",
+        "Passenger Vehicles"
+      ],
+      "stocks": []
+    },
+    {
+      "theme": "Tier-1 IT & Enterprise Software Services",
+      "benchmark_index": "Nifty IT",
+      "impact_direction": "BENEFICIARY",
+      "status": "CURRENCY TAILWIND",
+      "cost_sensitivity": "USD/INR at 84.42 provides direct 120-150 bps operating margin expansion for dollar-denominated billings",
+      "transmission_channel": "US Services PMI 54.9 sustains enterprise cloud and digital transformation deal pipelines",
+      "exposed_segments": [
+        "BFSI Digital Solutions",
+        "Healthcare IT Outsourcing",
+        "Engineering R&D Services"
+      ],
+      "stocks": []
+    },
+    {
+      "theme": "Metals, Mining & China Export Proxies",
+      "benchmark_index": "Nifty Metal",
+      "impact_direction": "PRESSURE_FACING",
+      "status": "DUMPING HEADWIND",
+      "cost_sensitivity": "China Property YoY -10.3% and PPI -2.9% redirect surplus metal dumping into global markets",
+      "transmission_channel": "Weak Chinese domestic absorption depresses benchmark LME base metal pricing realisations",
+      "exposed_segments": [
+        "Flat Steel Producers",
+        "Primary Aluminium",
+        "Copper Smelters"
       ],
       "stocks": []
     }
