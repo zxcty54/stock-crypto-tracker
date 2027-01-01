@@ -1,9 +1,9 @@
 {
-  "last_updated": "01-Jan-2027 15:42 IST",
+  "last_updated": "02-Jan-2027 01:02 IST",
   "total_items": 47,
   "live_feeds": [
     {
-      "id": "rss_631984",
+      "id": "rss_469733",
       "sector_id": 1,
       "sector_name": "Sugar / ethanol",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "id": "rss_401106",
+      "id": "rss_580747",
       "sector_id": 2,
       "sector_name": "Cotton / textiles / garments",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "rss_349988",
+      "id": "rss_624840",
       "sector_id": 3,
       "sector_name": "Fertilisers",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "id": "rss_292534",
+      "id": "rss_490059",
       "sector_id": 4,
       "sector_name": "Agrochemicals / pesticides",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "rss_143866",
+      "id": "rss_170450",
       "sector_id": 5,
       "sector_name": "Edible oils / oilseeds",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "id": "rss_208578",
+      "id": "rss_521979",
       "sector_id": 6,
       "sector_name": "Tea / coffee / rubber",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "rss_564103",
+      "id": "rss_981035",
       "sector_id": 7,
       "sector_name": "Agri exports / seafood-shrimp",
       "theme_name": "Agriculture, Sugar & Inputs",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "id": "rss_756436",
+      "id": "rss_141267",
       "sector_id": 10,
       "sector_name": "Steel",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": "rss_756436",
+      "id": "rss_141267",
       "sector_id": 11,
       "sector_name": "Non-ferrous metals / mining",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": "rss_292534",
+      "id": "rss_490059",
       "sector_id": 12,
       "sector_name": "Chemicals / petrochemicals",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -254,7 +254,7 @@
       ]
     },
     {
-      "id": "rss_550712",
+      "id": "rss_612475",
       "sector_id": 13,
       "sector_name": "Plastics / polymers / pipes",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -274,18 +274,18 @@
       ]
     },
     {
-      "id": "rss_236095",
+      "id": "rss_159252",
       "sector_id": 14,
       "sector_name": "Paper / paperboard / packaging",
       "theme_name": "Manufacturing, Metals & Materials",
       "theme_icon": "🏭",
-      "source_name": "IPMA - Association Updates",
-      "source_type": "ASSOCIATION",
-      "title": "Paper Industry a Sustainable Alternative to Single-Use Plastic: IPMA President",
-      "summary": "Paper Tech 2020 for making pulp and paper sector world class India a bright spot for Global Paper Industry: PaperTech 2019 Paper Industry asks consumers to make eco-friendly choices Celebration of Paper Day to bust myths about Paper IPMA 19th Annual Session &#038; Awards Function PaperTech reiterates the call for a world class Paper Sector 12th Papertech gets underway on 29th August 3rd National Conference on Pulp &#",
-      "published_at": "Wed, 16 Sep 2026 10:49:25",
+      "source_name": "Paper Mart - News",
+      "source_type": "SECTOR NEWSROOM",
+      "title": "Birla Cellulose and Lixea Collaborate on Agricultural Residue-Based Fibre Feedstock",
+      "summary": "Birla Cellulose and Swedish biorefinery company Lixea have launched a two-year collaboration under Project SAMBANDH to evaluate agricultural-residue-based cellulose pulp as a sustainable feedstock for man-made cellulosic fibres. Dec 30, 2026 Under the collaboration, the companies will explore the use of agricultural residues such as wheat straw and sugarcane bagasse...",
+      "published_at": "Thu, 31 Dec 2026 07:37:27",
       "kya_dekhna_hai": "ASEAN FTA paper imports, virgin fiber paperboard demand, waste paper recovery rates.",
-      "source_url": "https://ipmaindia.org/paper-industry-a-sustainable-alternative-to-single-use-plastic-ipma-president/",
+      "source_url": "https://papermart.in/birla-cellulose-and-lixea-collaborate/",
       "key_tickers": [
         "JKPAPER",
         "WESTCOAST",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "rss_489486",
+      "id": "rss_215742",
       "sector_id": 15,
       "sector_name": "Cement",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "id": "rss_453497",
+      "id": "rss_994605",
       "sector_id": 16,
       "sector_name": "Electrical equipment / cables / transformers",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "id": "rss_629593",
+      "id": "rss_864813",
       "sector_id": 17,
       "sector_name": "Electronics / EMS / semiconductors",
       "theme_name": "Manufacturing, Metals & Materials",
@@ -358,18 +358,18 @@
       ]
     },
     {
-      "id": "rss_957521",
+      "id": "rss_169383",
       "sector_id": 18,
       "sector_name": "Power generation / utilities",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
-      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
-      "published_at": "Wed, 30 Dec 2026 11:51:02",
+      "title": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026g-rule.pdf (251.39 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:36",
       "kya_dekhna_hai": "Daily CEA peak demand prints, Day-Ahead Market (DAM) clearing prices on IEX.",
-      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-appellate-authority-under-section-25c-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "NTPC",
         "TATAPOWER",
@@ -379,18 +379,18 @@
       ]
     },
     {
-      "id": "rss_957521",
+      "id": "rss_169383",
       "sector_id": 19,
       "sector_name": "Solar / wind / renewable / BESS",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
-      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
-      "published_at": "Wed, 30 Dec 2026 11:51:02",
+      "title": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026g-rule.pdf (251.39 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:36",
       "kya_dekhna_hai": "SECI auction tariffs, ALMM domestic module orders, BESS viability storage tenders.",
-      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-appellate-authority-under-section-25c-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "TATAPOWER",
         "ADANIGREEN",
@@ -400,18 +400,18 @@
       ]
     },
     {
-      "id": "rss_957521",
+      "id": "rss_169383",
       "sector_id": 20,
       "sector_name": "Oil / refining / gas / CGD",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
-      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
-      "published_at": "Wed, 30 Dec 2026 11:51:02",
+      "title": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026g-rule.pdf (251.39 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:36",
       "kya_dekhna_hai": "Gross Refining Margin (GRM) benchmarks, domestic APM natural gas price revisions.",
-      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-appellate-authority-under-section-25c-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "RELIANCE",
         "ONGC",
@@ -423,18 +423,18 @@
       ]
     },
     {
-      "id": "rss_957521",
+      "id": "rss_169383",
       "sector_id": 21,
       "sector_name": "Coal",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Ministry of Coal - Website Updates",
       "source_type": "GOVERNMENT",
-      "title": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
-      "summary": "Appointment of the Adjudicating Officer under Section 25B (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026f-rule.pdf (284.79 KB) Date Wed, 12/30/2026 - 12:00",
-      "published_at": "Wed, 30 Dec 2026 11:51:02",
+      "title": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957",
+      "summary": "Appointment of the Appellate Authority under Section 25C (1) of the Mines and Minerals (Development and Regulation) Act, 1957 admin Wed, 12/30/2026 - 17:21 Act &amp; Policy Category Rules Attachment File 30-12-2026g-rule.pdf (251.39 KB) Date Wed, 12/30/2026 - 12:00",
+      "published_at": "Wed, 30 Dec 2026 11:51:36",
       "kya_dekhna_hai": "Monthly Coal India production/off-take, non-power e-auction premiums.",
-      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-adjudicating-officer-under-section-25b-1-mines-and-minerals-development-and-regulation",
+      "source_url": "http://coal.gov.in/acts-rules-policies/rules/appointment-appellate-authority-under-section-25c-1-mines-and-minerals-development-and-regulation",
       "key_tickers": [
         "COALINDIA",
         "GMDC",
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "id": "rss_275983",
+      "id": "rss_742288",
       "sector_id": 22,
       "sector_name": "Roads / highways / EPC",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "id": "rss_817404",
+      "id": "rss_043842",
       "sector_id": 23,
       "sector_name": "Railways / wagons / metro",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -484,18 +484,18 @@
       ]
     },
     {
-      "id": "rss_578675",
+      "id": "rss_007338",
       "sector_id": 24,
       "sector_name": "Defence",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "Bharat Shakti - Defence News",
       "source_type": "SECTOR NEWSROOM",
-      "title": "China-Pakistan Nexus Exposes Limits of Beijing’s Diplomatic Outreach to India: Pentagon",
-      "summary": "China’s support for Pakistan during India’s Operation Sindoor, launched in response to the April 2025 Pahalgam terror attack, has exposed the contradictions in Beijing’s attempts to stabilise relations with New Delhi, reinforcing concerns over the growing China-Pakistan strategic nexus, according to the Pentagon’s 2026 annual assessment of China’s military and strategic activities. The 2026 China [&#8230;] The post C",
-      "published_at": "Wed, 30 Dec 2026 09:20:42",
+      "title": "China Set to Overtake Russia in Global Arms Exports as Moscow Loses Traditional Customers: Pentagon",
+      "summary": "China is poised to overtake Russia as the world’s second-largest arms exporter, marking a significant shift in the global defence market as Moscow struggles to retain traditional customers amid the prolonged war in Ukraine. Beijing’s expanding domestic defence industrial base, growing military-technology capabilities and willingness to penetrate markets historically dominated by Russian suppliers are accelerating [&#",
+      "published_at": "Thu, 31 Dec 2026 04:43:51",
       "kya_dekhna_hai": "AoN sanctions to commercial contract conversions, DPSU order book execution.",
-      "source_url": "https://bharatshakti.in/china-pakistan-nexus-exposes-limits-of-beijings-diplomatic-outreach-to-india-pentagon/",
+      "source_url": "https://bharatshakti.in/china-set-to-overtake-russia-in-global-arms-exports-as-moscow-loses-traditional-customers-pentagon/",
       "key_tickers": [
         "BEL",
         "HAL",
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "id": "rss_788944",
+      "id": "rss_678990",
       "sector_id": 25,
       "sector_name": "Real estate / housing",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -528,7 +528,7 @@
       ]
     },
     {
-      "id": "rss_092266",
+      "id": "rss_791823",
       "sector_id": 26,
       "sector_name": "Ports / shipping",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "id": "rss_092266",
+      "id": "rss_791823",
       "sector_id": 27,
       "sector_name": "Logistics / warehousing / air cargo",
       "theme_name": "Energy, Infrastructure & Transport",
@@ -569,18 +569,18 @@
       ]
     },
     {
-      "id": "rss_117608",
+      "id": "rss_067404",
       "sector_id": 28,
       "sector_name": "Airlines / airports",
       "theme_name": "Energy, Infrastructure & Transport",
       "theme_icon": "⚡",
       "source_name": "ETInfra - Aviation",
       "source_type": "SECTOR NEWSROOM",
-      "title": "IndiGo sees &#039;significant opportunities ahead&#039;; to add 10 A321 XLRs in 2027",
-      "summary": "IndiGo plans to add ten A321XLR aircraft in 2027, strengthening its international long-haul network. During 2026, it operated 770,000 departures and carried 122 million passengers across its network.",
-      "published_at": "Thu, 31 Dec 2026 17:03:59",
+      "title": "SpiceJet to announce June quarter fin results on or before January 30",
+      "summary": "SpiceJet expects to announce June 2026 quarter results by January 30, 2027, after an auditor review. It had first scheduled them for December 31, but an auditor transition delayed the limited review.",
+      "published_at": "Fri, 01 Jan 2027 11:57:34",
       "kya_dekhna_hai": "DGCA monthly passenger load factors, ATF pricing, non-aeronautical airport revenue.",
-      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/indigo-sees-significant-opportunities-ahead-to-add-10-a321-xlrs-in-2027/137198384",
+      "source_url": "https://infra.economictimes.indiatimes.com/news/aviation/spicejet-to-announce-june-quarter-fin-results-on-or-before-january-30/137217451",
       "key_tickers": [
         "INDIGO",
         "SPICEJET",
@@ -588,18 +588,18 @@
       ]
     },
     {
-      "id": "rss_830851",
+      "id": "rss_781198",
       "sector_id": 29,
       "sector_name": "Banks / NBFC / housing finance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "published_at": "31 Dec, 2026 +0530",
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "published_at": "01 Jan, 2027 +0530",
       "kya_dekhna_hai": "System credit-to-deposit ratio, Net Interest Margins, Gross NPA trajectories.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "key_tickers": [
         "HDFCBANK",
         "ICICIBANK",
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "id": "rss_309496",
+      "id": "rss_614633",
       "sector_id": 30,
       "sector_name": "Microfinance",
       "theme_name": "Banking & Financial Services",
@@ -630,18 +630,18 @@
       ]
     },
     {
-      "id": "rss_830851",
+      "id": "rss_781198",
       "sector_id": 31,
       "sector_name": "Life / general / health insurance",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "published_at": "31 Dec, 2026 +0530",
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "published_at": "01 Jan, 2027 +0530",
       "kya_dekhna_hai": "Individual Retail APE growth, VNB margins, combined ratio for general insurers.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "key_tickers": [
         "HDFCLIFE",
         "SBILIFE",
@@ -651,18 +651,18 @@
       ]
     },
     {
-      "id": "rss_830851",
+      "id": "rss_781198",
       "sector_id": 32,
       "sector_name": "AMCs / mutual funds",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "published_at": "31 Dec, 2026 +0530",
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "published_at": "01 Jan, 2027 +0530",
       "kya_dekhna_hai": "Monthly gross SIP contribution, net equity mutual fund inflows, B-30 penetration.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "key_tickers": [
         "HDFCAMC",
         "NAM-INDIA",
@@ -673,18 +673,18 @@
       ]
     },
     {
-      "id": "rss_830851",
+      "id": "rss_781198",
       "sector_id": 33,
       "sector_name": "Brokers / exchanges / depositories",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "published_at": "31 Dec, 2026 +0530",
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "published_at": "01 Jan, 2027 +0530",
       "kya_dekhna_hai": "Daily average cash turnover, monthly active demat additions on CDSL/NSDL.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "key_tickers": [
         "BSE",
         "MCX",
@@ -694,18 +694,18 @@
       ]
     },
     {
-      "id": "rss_830851",
+      "id": "rss_781198",
       "sector_id": 34,
       "sector_name": "Payments / fintech",
       "theme_name": "Banking & Financial Services",
       "theme_icon": "🏦",
       "source_name": "SEBI - Official Updates",
       "source_type": "REGULATOR",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "published_at": "31 Dec, 2026 +0530",
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "published_at": "01 Jan, 2027 +0530",
       "kya_dekhna_hai": "Monthly NPCI UPI transaction volume & value, merchant soundbox rentals.",
-      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "key_tickers": [
         "PAYTM",
         "PBFINTECH",
@@ -713,7 +713,7 @@
       ]
     },
     {
-      "id": "rss_156821",
+      "id": "rss_449789",
       "sector_id": 35,
       "sector_name": "IT services / BPM / technology",
       "theme_name": "IT, Telecom & Healthcare",
@@ -735,18 +735,18 @@
       ]
     },
     {
-      "id": "rss_514117",
+      "id": "rss_855759",
       "sector_id": 36,
       "sector_name": "Telecom",
       "theme_name": "IT, Telecom & Healthcare",
       "theme_icon": "💻",
       "source_name": "TRAI - Website Updates (Mixed)",
       "source_type": "REGULATOR",
-      "title": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
-      "summary": "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute nitinkumar Thu, 12/31/2026 - 17:58 Date Mon, 12/14/2026 - 12:00 District Kheri Division Consumer Affairs Date &amp; Time Mon, 12/14/2026 - 11:00 Programme Category CAP by CAG's Event Status In progress Contact Person Name Shalini Singh Contact person Email cdiupgov@gmail.com Event Category COP By TRAI Venue Details Block Sabhagar Nak",
-      "published_at": "Thu, 31 Dec 2026 12:28:38",
+      "title": "Consumer Education Workshop at Yadadri Bhuvanagiri (Telangana) by Bharat Sanchar Nigam Ltd",
+      "summary": "Consumer Education Workshop at Yadadri Bhuvanagiri (Telangana) by Bharat Sanchar Nigam Ltd nitinkumar Thu, 12/31/2026 - 17:58 Date Wed, 01/20/2027 - 12:00 District Yadadri Bhuvanagiri Division Consumer Affairs Date &amp; Time Wed, 01/20/2027 - 10:00 Programme Category CEW By TSP's Event Status In progress Contact Person Name M. Gurvaiah Contact person Email agmopngd@gmail.com Event Category COP By TRAI Venue Details ",
+      "published_at": "Thu, 31 Dec 2026 12:28:42",
       "kya_dekhna_hai": "TRAI active VLR subscribers, industry blended ARPU, 5G FWA monetization.",
-      "source_url": "http://www.trai.gov.in/consumer/events/consumer-awareness-program-kheri-uttar-pradesh-citizen-development-institute-0",
+      "source_url": "http://www.trai.gov.in/consumer/events/consumer-education-workshop-yadadri-bhuvanagiri-telangana-bharat-sanchar-nigam-ltd",
       "key_tickers": [
         "BHARTIARTL",
         "IDEA",
@@ -755,7 +755,7 @@
       ]
     },
     {
-      "id": "rss_551496",
+      "id": "rss_473982",
       "sector_id": 37,
       "sector_name": "Pharma / APIs / CDMO",
       "theme_name": "IT, Telecom & Healthcare",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "rss_760255",
+      "id": "rss_150543",
       "sector_id": 38,
       "sector_name": "Hospitals / diagnostics / devices",
       "theme_name": "IT, Telecom & Healthcare",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "id": "rss_930327",
+      "id": "rss_314779",
       "sector_id": 39,
       "sector_name": "FMCG",
       "theme_name": "Consumption, Retail & Other Services",
@@ -821,7 +821,7 @@
       ]
     },
     {
-      "id": "rss_930327",
+      "id": "rss_314779",
       "sector_id": 40,
       "sector_name": "Retail / e-commerce / QSR",
       "theme_name": "Consumption, Retail & Other Services",
@@ -843,7 +843,7 @@
       ]
     },
     {
-      "id": "rss_930327",
+      "id": "rss_314779",
       "sector_id": 41,
       "sector_name": "Consumer durables / AC / appliances",
       "theme_name": "Consumption, Retail & Other Services",
@@ -864,7 +864,7 @@
       ]
     },
     {
-      "id": "rss_870685",
+      "id": "rss_459957",
       "sector_id": 42,
       "sector_name": "Gems / jewellery / diamonds",
       "theme_name": "Consumption, Retail & Other Services",
@@ -884,7 +884,7 @@
       ]
     },
     {
-      "id": "rss_301561",
+      "id": "rss_046130",
       "sector_id": 43,
       "sector_name": "Hotels / hospitality / travel",
       "theme_name": "Consumption, Retail & Other Services",
@@ -904,7 +904,7 @@
       ]
     },
     {
-      "id": "rss_613455",
+      "id": "rss_972980",
       "sector_id": 44,
       "sector_name": "Media / broadcasting / advertising",
       "theme_name": "Consumption, Retail & Other Services",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "rss_423356",
+      "id": "rss_318843",
       "sector_id": 45,
       "sector_name": "Staffing / HR services",
       "theme_name": "Consumption, Retail & Other Services",
@@ -963,7 +963,7 @@
       ]
     },
     {
-      "id": "rss_373195",
+      "id": "rss_238984",
       "sector_id": 47,
       "sector_name": "Education / training services",
       "theme_name": "Consumption, Retail & Other Services",
