@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:10 PM IST",
+  "updated_at": "2027-01-02 01:09 AM IST",
   "source": "IBJA Official & Market Benchmark",
   "usd_inr_rate": 93.56,
   "rates_per_10g": {
@@ -9,9 +9,9 @@
     "silver_per_kg": 140625.11
   },
   "trend_1y": {
-    "rate_1y_ago_24k": 134881.77,
+    "rate_1y_ago_24k": 96636.28,
     "rate_6m_ago_24k": 111672.88,
     "cpi_inflation_1y": 5.4,
-    "nifty_1y_return": -3.33
+    "nifty_1y_return": -3.2
   }
 }
