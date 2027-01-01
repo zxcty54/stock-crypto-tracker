@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Global Macro Economy Pressure & Expansion Radar",
-    "generated_timestamp": "2026-12-31T23:48:17.449311+00:00",
-    "last_updated": "31 Dec 2026 \u2022 11:48 PM UTC",
+    "generated_timestamp": "2027-01-01T07:28:33.796796+00:00",
+    "last_updated": "01 Jan 2027 \u2022 07:28 AM UTC",
     "global_regime": "BIFURCATED_LIQUIDITY_CYCLE",
     "regime_headline": "US AI Capex & Tariff 2.0 vs China Debt Deflation (PPI -2.9%) & Factory Overcapacity",
     "global_conclusion": "The world economy is bifurcated between US technological compute expansion and Chinese industrial dumping. While US 10Y yields (~5.2%) and King Dollar (DXY 107.45) create emerging market currency friction (USD/INR \u20b984.42), China's domestic deflation and cheap commodity supply chains provide major input-cost tailwinds to India."
@@ -112,22 +112,13 @@
   },
   "upcoming_macro_triggers": [
     {
-      "id": "opec_review",
-      "name": "OPEC+ Joint Ministerial Monitoring (JMMC)",
-      "category": "COMMODITIES",
-      "impact": "HIGH",
-      "focus": "Crude Production Quotas & Supply Cuts",
-      "event_date": "01 Jan 2027",
-      "days_remaining": 1
-    },
-    {
       "id": "india_cpi",
       "name": "MoSPI India CPI Inflation",
       "category": "INFLATION",
       "impact": "HIGH",
       "focus": "Food Basket & Core CPI Print",
       "event_date": "12 Jan 2027",
-      "days_remaining": 12
+      "days_remaining": 11
     },
     {
       "id": "fed_fomc",
@@ -136,7 +127,7 @@
       "impact": "CRITICAL",
       "focus": "Fed Funds Rate & Dot Plot Guidance",
       "event_date": "18 Jan 2027",
-      "days_remaining": 18
+      "days_remaining": 17
     },
     {
       "id": "eight_core",
@@ -145,6 +136,15 @@
       "impact": "HIGH",
       "focus": "Steel, Cement & Electricity Growth",
       "event_date": "31 Jan 2027",
+      "days_remaining": 30
+    },
+    {
+      "id": "opec_review",
+      "name": "OPEC+ Joint Ministerial Monitoring (JMMC)",
+      "category": "COMMODITIES",
+      "impact": "HIGH",
+      "focus": "Crude Production Quotas & Supply Cuts",
+      "event_date": "01 Feb 2027",
       "days_remaining": 31
     },
     {
@@ -154,7 +154,7 @@
       "impact": "CRITICAL",
       "focus": "Repo Rate & Domestic Liquidity",
       "event_date": "06 Feb 2027",
-      "days_remaining": 37
+      "days_remaining": 36
     }
   ],
   "market_internals": {
@@ -166,7 +166,7 @@
     "market_regime": "SELECTIVE_STOCK_PICKING",
     "regime_label": "Bifurcated Mixed Breadth",
     "regime_truth": "Select pockets of strength; stock-specific delivery accumulation required.",
-    "india_vix": 13.39,
+    "india_vix": 13.38,
     "vix_zone": "HEALTHY_STEADY",
     "vix_label": "Healthy Structural Trend (12.0 - 15.5)",
     "vix_truth": "Balanced volatility; sustainable trend conditions with low speculative drag.",
@@ -993,9 +993,9 @@
       "name": "US Dollar Index (DXY)",
       "current_value": 107.45,
       "unit": "points",
-      "change": 0.45,
-      "change_pct": 0.42,
-      "prev_close": 107.0,
+      "change": 0.01,
+      "change_pct": 0.01,
+      "prev_close": 107.44,
       "day_high": 107.506,
       "day_low": 106.71,
       "fifty_two_week_high": 107.506,
@@ -1015,10 +1015,10 @@
       "change": 0.14,
       "change_pct": 2.77,
       "prev_close": 5.056,
-      "day_high": 5.21,
-      "day_low": 5.134,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "fifty_two_week_high": 5.364,
-      "fifty_two_week_low": 3.956,
+      "fifty_two_week_low": 0.0,
       "stress_level": "RESTRICTIVE CAPITAL COST",
       "status_label": "YIELD GRAVITY DABAO",
       "bar_ratio": 1.0,
