@@ -2,11 +2,11 @@
   "metadata": {
     "title": "US Market Live Terminal & Screener",
     "provider": "Yahoo Finance (Free Public Endpoint)",
-    "last_updated": "01 Jan 2027 \u2022 10:32 PM UTC",
-    "timestamp_iso": "2027-01-01T22:32:03.525147+00:00",
-    "market_state": "POST",
-    "market_state_label": "After-Hours Active",
-    "market_state_desc": "US After-Hours Trading (4:00 PM - 8:00 PM EST / 2:30 AM - 6:30 AM IST)",
+    "last_updated": "02 Jan 2027 \u2022 01:57 AM UTC",
+    "timestamp_iso": "2027-01-02T01:57:27.589423+00:00",
+    "market_state": "CLOSED",
+    "market_state_label": "Weekend Closed",
+    "market_state_desc": "US Markets open Monday 9:30 AM EST (Pre-market 4:00 AM EST)",
     "exchange_timezone": "America/New_York (EST)"
   },
   "key_indices": [
