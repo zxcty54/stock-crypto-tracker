@@ -1,19 +1,19 @@
-2027-01-01 21:03:31 [INFO] ipo_tracker: ======================================================================
-2027-01-01 21:03:31 [INFO] ipo_tracker: 🚀 MAINBOARD IPO TRACKER & TELEGRAM BROADCASTER
-2027-01-01 21:03:31 [INFO] ipo_tracker: 📅 Timestamp: 02-Jan-2027 02:33:31 IST (Today: 2027-01-02)
-2027-01-01 21:03:31 [INFO] ipo_tracker: 🎯 Target Channel: @ipocentral
-2027-01-01 21:03:31 [INFO] ipo_tracker: 🛡️ Dry Run: False | Status Only: False
-2027-01-01 21:03:31 [INFO] ipo_tracker: ======================================================================
-2027-01-01 21:03:31 [INFO] ipo_tracker: Loaded 47 tracked IPOs and 136 historical posted events.
-2027-01-01 21:03:31 [INFO] ipo_tracker: 🌙 Quiet hours active (02:33 IST). Automated Telegram broadcasts paused until 09:00 IST.
-2027-01-01 21:03:31 [INFO] ipo_tracker: 🌐 Fetching latest Mainboard IPO data from online sources...
-2027-01-01 21:03:33 [INFO] ipo_tracker.scrapers: Collected 0 entries from official NSE India: []
-2027-01-01 21:03:34 [INFO] ipo_tracker.scrapers: Collected 0 entries from official BSE India: []
-2027-01-01 21:03:34 [INFO] ipo_tracker.scrapers: Collected 0 entries from IPO Watch: []
-2027-01-01 21:03:35 [INFO] ipo_tracker.scrapers: Collected 0 GMP entries from IPO Central
-2027-01-01 21:03:35 [INFO] ipo_tracker: Aggregated 0 Mainboard IPO records from web.
-2027-01-01 21:03:35 [INFO] ipo_tracker: Master state updated: 0 new, 0 refreshed.
-2027-01-01 21:03:35 [INFO] ipo_tracker: Saved 47 IPO records to ipo_master.json
-2027-01-01 21:03:35 [INFO] ipo_tracker: Synced 47 IPO records to assets/data/ipo_master.json
-2027-01-01 21:03:35 [INFO] ipo_tracker: 🎯 Total pending lifecycle alerts to dispatch: 0
-2027-01-01 21:03:35 [INFO] ipo_tracker: 🌙 Quiet hours active (02:33 IST). Skipping GMP dashboard broadcast until 09:00 IST.
+2027-01-02 10:56:24 [INFO] ipo_tracker: ======================================================================
+2027-01-02 10:56:24 [INFO] ipo_tracker: 🚀 MAINBOARD IPO TRACKER & TELEGRAM BROADCASTER
+2027-01-02 10:56:24 [INFO] ipo_tracker: 📅 Timestamp: 02-Jan-2027 16:26:24 IST (Today: 2027-01-02)
+2027-01-02 10:56:24 [INFO] ipo_tracker: 🎯 Target Channel: @ipocentral
+2027-01-02 10:56:24 [INFO] ipo_tracker: 🛡️ Dry Run: False | Status Only: False
+2027-01-02 10:56:24 [INFO] ipo_tracker: ======================================================================
+2027-01-02 10:56:24 [INFO] ipo_tracker: Loaded 47 tracked IPOs and 136 historical posted events.
+2027-01-02 10:56:24 [INFO] ipo_tracker: 🌐 Fetching latest Mainboard IPO data from online sources...
+2027-01-02 10:56:25 [INFO] ipo_tracker.scrapers: Collected 0 entries from official NSE India: []
+2027-01-02 10:56:26 [INFO] ipo_tracker.scrapers: Collected 0 entries from official BSE India: []
+2027-01-02 10:56:26 [INFO] ipo_tracker.scrapers: Collected 0 entries from IPO Watch: []
+2027-01-02 10:56:27 [INFO] ipo_tracker.scrapers: Collected 0 GMP entries from IPO Central
+2027-01-02 10:56:27 [INFO] ipo_tracker: Aggregated 0 Mainboard IPO records from web.
+2027-01-02 10:56:27 [INFO] ipo_tracker: Master state updated: 0 new, 0 refreshed.
+2027-01-02 10:56:27 [INFO] ipo_tracker: Saved 47 IPO records to ipo_master.json
+2027-01-02 10:56:27 [INFO] ipo_tracker: Synced 47 IPO records to assets/data/ipo_master.json
+2027-01-02 10:56:27 [INFO] ipo_tracker: 🎯 Total pending lifecycle alerts to dispatch: 0
+2027-01-02 10:56:27 [INFO] ipo_tracker: ℹ️ Broadcasting live Mainboard IPO GMP Dashboard for 5 active IPOs...
+2027-01-02 10:56:28 [INFO] ipo_tracker: ✅ Mainboard IPO GMP Dashboard broadcasted to @ipocentral!
